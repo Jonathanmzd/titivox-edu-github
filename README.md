@@ -2,7 +2,7 @@
 
 PWA para aprender inglés (A1 Elementary, A2 Pre-intermediate, B1 Intermediate,
 B1+ Upper intermediate, B2 Pre advanced y C1 Advanced), publicada como sitio
-estático en GitHub Pages: **https://edu.titivox.com**
+estático en GitHub Pages: **https://github.titivox.com**
 
 No hay servidor ni base de datos:
 
@@ -75,20 +75,27 @@ publica nada. Las reglas de cada tipo están en [CLAUDE.md](CLAUDE.md).
 No cambies el `slug` de una sección o lección ya publicada: el avance se guarda
 con ese nombre.
 
-## Publicarlo en GitHub
+## Publicar
 
-1. Crea en GitHub un repositorio **público** y vacío (con el plan gratuito,
-   Pages lo exige). Sirve un nombre como `titivox-edu-web`.
-2. Súbelo:
+El repositorio es `Jonathanmzd/titivox-edu-github`. Cada push a `main` lanza el
+flujo **Publicar**, que prueba, compila y publica:
 
-   ```bash
-   git remote add origin git@github.com:TU-USUARIO/titivox-edu-web.git
-   git push -u origin main
-   ```
+```bash
+git add -A
+git commit -m "Describe el cambio"
+git push
+```
 
-3. En el repositorio: *Settings → Pages → Source* → **GitHub Actions**.
-4. En la pestaña *Actions*, el flujo **Publicar** prueba, compila y publica. Si
-   el primer intento corrió antes del paso 3, vuelve a lanzarlo.
+El resultado se ve en la pestaña *Actions*. Si algo falla, el sitio publicado no
+cambia.
+
+La primera vez:
+
+1. El repositorio tiene que ser **público** (con el plan gratuito, Pages lo
+   exige).
+2. En *Settings → Pages → Source*, elige **GitHub Actions**.
+3. Si el flujo corrió antes, vuelve a lanzarlo (*Actions → Publicar → Run
+   workflow*).
 
 Antes de publicar:
 
@@ -103,23 +110,20 @@ Antes de publicar:
 - Las semillas se hicieron a partir de láminas de `test-english.com`. Revisa
   que puedas publicarlas.
 
-## El dominio edu.titivox.com
+## El dominio github.titivox.com
 
-El dominio hoy apunta al túnel de Cloudflare del proyecto con Docker. Para
-moverlo:
-
-1. **Cloudflare, túnel:** quita el *Public Hostname* `edu.titivox.com`. Si
-   quieres seguir usando el proyecto con Docker, dale otro (por ejemplo
-   `edu-dev.titivox.com`) y cámbialo en su `.env`.
-2. **Cloudflare, DNS:** crea un `CNAME` con nombre `edu` y destino
-   `TU-USUARIO.github.io`, en modo **DNS only** (nube gris).
-3. **GitHub:** *Settings → Pages → Custom domain* → `edu.titivox.com`.
-4. Vuelve a lanzar el flujo **Publicar** (*Actions → Publicar → Run workflow*):
-   el sitio pasa de `/titivox-edu-web/` a la raíz del dominio.
-5. Cuando GitHub emita el certificado, activa **Enforce HTTPS**. Sin HTTPS no se
+1. **Cloudflare, DNS:** un `CNAME` con nombre `github` y destino
+   `jonathanmzd.github.io`, en modo **DNS only** (nube gris).
+2. **GitHub:** *Settings → Pages → Custom domain* → `github.titivox.com`.
+3. Vuelve a lanzar el flujo **Publicar**: el sitio se compila para la raíz del
+   dominio en vez de `/titivox-edu-github/`.
+4. Cuando GitHub emita el certificado, activa **Enforce HTTPS**. Sin HTTPS no se
    puede entrar, porque el navegador no permite descifrar la cuenta.
 
 No hace falta un archivo `CNAME`: publicando con Actions manda lo que diga la
 configuración de Pages. Conviene además verificar `titivox.com` en los ajustes
 de tu cuenta de GitHub (*Settings → Pages → Add a domain*) para que nadie más
 pueda usar el subdominio.
+
+`edu.titivox.com` sigue siendo del proyecto con Docker, por el túnel de
+Cloudflare.

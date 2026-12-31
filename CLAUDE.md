@@ -4,7 +4,7 @@ Guía para Claude Code al trabajar en este repositorio.
 
 ## Proyecto
 
-**Titivox Edu** como sitio estático en GitHub Pages (`edu.titivox.com`). Es la
+**Titivox Edu** como sitio estático en GitHub Pages (`github.titivox.com`). Es la
 versión sin servidor de `titivox-edu` (FastAPI, PostgreSQL, Redis, Docker): la
 misma app y el mismo contenido. **No hay backend**: nada de lo que se haga en
 el navegador se puede escribir en el repositorio.
