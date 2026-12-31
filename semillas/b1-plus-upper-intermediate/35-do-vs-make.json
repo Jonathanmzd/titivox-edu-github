@@ -1,0 +1,395 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "do-vs-make",
+  "nombre_corto": "S35",
+  "titulo": "Do vs make",
+  "descripcion": "Do para trabajo, tareas, cosas buenas o malas y deporte; make para comida, decisiones, sonidos, relaciones y dinero.",
+  "orden": 35,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las colocaciones con do (estudio y trabajo: homework, a report, business, a course; tareas de casa: the dishes, the laundry, the shopping; good or bad things: well, your best, harm, damage; deporte y cuidado: exercise, yoga, your hair) y con make (comida: lunch, a cake, coffee; planes y decisiones: an appointment, a decision, a mistake, a mess; hablar y relaciones: a promise, a phone call, a joke, friends, sure; dinero: money, a living, a profit). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I have to ___ my homework.\", \"opciones\": [\"do\", \"take\", \"make\"], \"correcta\": \"do\", \"pista\": \"estudio\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I have to ___ my homework.",
+      "opciones": [
+       "do",
+       "take",
+       "make"
+      ],
+      "correcta": "do",
+      "pista": "estudio"
+     },
+     {
+      "frase": "Can you ___ the dishes?",
+      "opciones": [
+       "wash do",
+       "do",
+       "make"
+      ],
+      "correcta": "do",
+      "pista": "tarea de casa"
+     },
+     {
+      "frase": "Don't forget to ___ your bed.",
+      "opciones": [
+       "do",
+       "make",
+       "fix"
+      ],
+      "correcta": "make",
+      "pista": "excepción"
+     },
+     {
+      "frase": "She always ___ her best.",
+      "opciones": [
+       "gives",
+       "makes",
+       "does"
+      ],
+      "correcta": "does",
+      "pista": "cosas buenas"
+     },
+     {
+      "frase": "I ___ yoga twice a week.",
+      "opciones": [
+       "do",
+       "play",
+       "make"
+      ],
+      "correcta": "do",
+      "pista": "deporte"
+     },
+     {
+      "frase": "Let me ___ you a sandwich.",
+      "opciones": [
+       "cook",
+       "make",
+       "do"
+      ],
+      "correcta": "make",
+      "pista": "comida"
+     },
+     {
+      "frase": "We need to ___ a decision.",
+      "opciones": [
+       "make",
+       "take on",
+       "do"
+      ],
+      "correcta": "make",
+      "pista": "decisiones"
+     },
+     {
+      "frase": "I ___ a mistake.",
+      "opciones": [
+       "did",
+       "made",
+       "had"
+      ],
+      "correcta": "made",
+      "pista": "error"
+     },
+     {
+      "frase": "He ___ a joke.",
+      "opciones": [
+       "made",
+       "said",
+       "did"
+      ],
+      "correcta": "made",
+      "pista": "hablar"
+     },
+     {
+      "frase": "They ___ a lot of noise.",
+      "opciones": [
+       "do",
+       "make",
+       "have"
+      ],
+      "correcta": "make",
+      "pista": "sonidos"
+     },
+     {
+      "frase": "She ___ a lot of money.",
+      "opciones": [
+       "makes",
+       "does",
+       "wins"
+      ],
+      "correcta": "makes",
+      "pista": "dinero"
+     },
+     {
+      "frase": "Could you ___ me a favour?",
+      "opciones": [
+       "give",
+       "make",
+       "do"
+      ],
+      "correcta": "do",
+      "pista": "excepción"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Tengo que hacer los deberes\", \"en\": \"I have to do my homework\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Tengo que hacer los deberes",
+      "en": "I have to do my homework"
+     },
+     {
+      "es": "¿Puedes lavar los platos?",
+      "en": "Can you do the dishes?"
+     },
+     {
+      "es": "Haz la cama",
+      "en": "Make your bed"
+     },
+     {
+      "es": "Te preparo un sándwich",
+      "en": "Let me make you a sandwich"
+     },
+     {
+      "es": "Tenemos que tomar una decisión",
+      "en": "We need to make a decision"
+     },
+     {
+      "es": "Cometí un error",
+      "en": "I made a mistake"
+     },
+     {
+      "es": "¿Me haces un favor?",
+      "en": "Could you do me a favour?"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Cometí un error\", \"correcta\": \"I made a mistake.\", \"incorrecta\": \"I did a mistake.\", \"motivo\": \"Con mistake se usa make.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Cometí un error",
+      "correcta": "I made a mistake.",
+      "incorrecta": "I did a mistake.",
+      "motivo": "Con mistake se usa make."
+     },
+     {
+      "pregunta": "Hago los deberes",
+      "correcta": "I do my homework.",
+      "incorrecta": "I make my homework.",
+      "motivo": "Con homework se usa do."
+     },
+     {
+      "pregunta": "Hago la cama",
+      "correcta": "I make my bed.",
+      "incorrecta": "I do my bed.",
+      "motivo": "La cama es una excepción: make your bed."
+     },
+     {
+      "pregunta": "Tomamos una decisión",
+      "correcta": "We made a decision.",
+      "incorrecta": "We did a decision.",
+      "motivo": "Con decision se usa make."
+     },
+     {
+      "pregunta": "¿Me haces un favor?",
+      "correcta": "Can you do me a favour?",
+      "incorrecta": "Can you make me a favour?",
+      "motivo": "Favor va con do."
+     },
+     {
+      "pregunta": "Gana mucho dinero",
+      "correcta": "She makes a lot of money.",
+      "incorrecta": "She does a lot of money.",
+      "motivo": "Con dinero se usa make."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Tengo que hacer los deberes.\", \"en\": [\"I have to do my homework.\", \"I've got to do my homework.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Tengo que hacer los deberes.",
+      "en": [
+       "I have to do my homework.",
+       "I've got to do my homework."
+      ]
+     },
+     {
+      "es": "¿Puedes lavar los platos?",
+      "en": [
+       "Can you do the dishes?",
+       "Could you do the dishes?",
+       "Can you wash the dishes?"
+      ]
+     },
+     {
+      "es": "No te olvides de hacer la cama.",
+      "en": [
+       "Don't forget to make your bed.",
+       "Don't forget to make the bed."
+      ]
+     },
+     {
+      "es": "Tenemos que tomar una decisión.",
+      "en": [
+       "We need to make a decision.",
+       "We have to make a decision."
+      ]
+     },
+     {
+      "es": "Cometí un error.",
+      "en": [
+       "I made a mistake."
+      ]
+     },
+     {
+      "es": "¿Me puedes hacer un favor?",
+      "en": [
+       "Could you do me a favour?",
+       "Can you do me a favour?",
+       "Can you do me a favor?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Hacer: do o make",
+    "contenido": {
+     "parrafos": [
+      "En español todo es **hacer**, pero en inglés hay que elegir. Como regla general, **do** es para **actividades y tareas**, y **make** para **crear o producir** algo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "do",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Estudio y trabajo",
+       "texto": "do homework, work, a report, an assignment, business, a course"
+      },
+      {
+       "etiqueta": "Tareas de casa y repetitivas",
+       "texto": "do the dishes, the laundry, the shopping, the ironing, an errand, sb a favour"
+      },
+      {
+       "etiqueta": "Cosas buenas o malas",
+       "texto": "do well, badly, your best, too much, good, harm, damage"
+      },
+      {
+       "etiqueta": "Deporte y cuidado personal",
+       "texto": "do some exercise, yoga, pilates, karate, your hair, your nails"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "make",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Comida y bebida",
+       "texto": "make lunch, a cake, coffee, a sandwich, a snack"
+      },
+      {
+       "etiqueta": "Planes y decisiones",
+       "texto": "make an appointment, plans, a reservation, a list, a choice, a decision, a mistake, a mess"
+      },
+      {
+       "etiqueta": "Hablar, sonidos y relaciones",
+       "texto": "make a promise, a phone call, a joke, a suggestion, an excuse, a noise, a complaint, friends, sure"
+      },
+      {
+       "etiqueta": "Dinero",
+       "texto": "make money, $10, a living, a profit, an offer"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Excepciones que conviene memorizar",
+    "contenido": {
+     "items": [
+      "**make your bed** (no do)",
+      "**do someone a favour** (no make)",
+      "**make a mistake** (no do)"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: do para todo",
+    "contenido": {
+     "texto": "Mistake, decision y money van con make.",
+     "pares": [
+      {
+       "es": "Cometí un error",
+       "mal": "I did a mistake.",
+       "bien": "I made a mistake."
+      },
+      {
+       "es": "Tomar una decisión",
+       "mal": "do a decision",
+       "bien": "make a decision"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

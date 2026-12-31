@@ -1,0 +1,394 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "sustantivo-y-preposicion",
+  "nombre_corto": "S31",
+  "titulo": "Sustantivo + preposición",
+  "descripcion": "Contact with, demand for, increase in, ban on, solution to, cause of, concern about, difference between...",
+  "orden": 31,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las colocaciones sustantivo + preposición: with (appointment, argument, contact, difficulty, matter, relationship, trouble), for (cure, demand, need, recipe, respect, room, use), in (belief, change, decrease, increase, interest, rise, success), on (agreement, article, ban, debate, decision, information, report), to (addiction, attention, invitation, promise, reaction, solution, threat), of (advantage, cause, chance, cost, lack, possibility, photo), about (argument, article, concern, confusion, conversation, discussion, story) y between (bond, connection, difference, distance, gap, link, relationship). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I have an appointment ___ the doctor.\", \"opciones\": [\"for\", \"to\", \"with\"], \"correcta\": \"with\", \"pista\": \"with\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I have an appointment ___ the doctor.",
+      "opciones": [
+       "for",
+       "to",
+       "with"
+      ],
+      "correcta": "with",
+      "pista": "with"
+     },
+     {
+      "frase": "There's no cure ___ this disease.",
+      "opciones": [
+       "for",
+       "to",
+       "of"
+      ],
+      "correcta": "for",
+      "pista": "for"
+     },
+     {
+      "frase": "There has been an increase ___ prices.",
+      "opciones": [
+       "in",
+       "of",
+       "on"
+      ],
+      "correcta": "in",
+      "pista": "in"
+     },
+     {
+      "frase": "The government imposed a ban ___ smoking.",
+      "opciones": [
+       "to",
+       "of",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "on"
+     },
+     {
+      "frase": "We need a solution ___ this problem.",
+      "opciones": [
+       "of",
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "to"
+     },
+     {
+      "frase": "What's the cause ___ the fire?",
+      "opciones": [
+       "to",
+       "of",
+       "for"
+      ],
+      "correcta": "of",
+      "pista": "of"
+     },
+     {
+      "frase": "There's a lot of concern ___ the economy.",
+      "opciones": [
+       "for",
+       "on",
+       "about"
+      ],
+      "correcta": "about",
+      "pista": "about"
+     },
+     {
+      "frase": "What's the difference ___ these two words?",
+      "opciones": [
+       "among",
+       "between",
+       "of"
+      ],
+      "correcta": "between",
+      "pista": "between"
+     },
+     {
+      "frase": "There's a high demand ___ nurses.",
+      "opciones": [
+       "for",
+       "on",
+       "of"
+      ],
+      "correcta": "for",
+      "pista": "for"
+     },
+     {
+      "frase": "She has an interest ___ art.",
+      "opciones": [
+       "in",
+       "on",
+       "for"
+      ],
+      "correcta": "in",
+      "pista": "in"
+     },
+     {
+      "frase": "Thanks for the invitation ___ the party.",
+      "opciones": [
+       "of",
+       "for",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "to"
+     },
+     {
+      "frase": "The lack ___ sleep made him ill.",
+      "opciones": [
+       "of",
+       "in",
+       "for"
+      ],
+      "correcta": "of",
+      "pista": "of"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Tengo cita con el médico\", \"en\": \"I have an appointment with the doctor\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Tengo cita con el médico",
+      "en": "I have an appointment with the doctor"
+     },
+     {
+      "es": "No hay cura para esta enfermedad",
+      "en": "There's no cure for this disease"
+     },
+     {
+      "es": "Ha habido un aumento de precios",
+      "en": "There has been an increase in prices"
+     },
+     {
+      "es": "Necesitamos una solución a esto",
+      "en": "We need a solution to this"
+     },
+     {
+      "es": "¿Cuál es la causa del incendio?",
+      "en": "What's the cause of the fire?"
+     },
+     {
+      "es": "¿Cuál es la diferencia entre ellas?",
+      "en": "What's the difference between them?"
+     },
+     {
+      "es": "Hay mucha demanda de enfermeras",
+      "en": "There's a high demand for nurses"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Una solución al problema\", \"correcta\": \"a solution to the problem\", \"incorrecta\": \"a solution of the problem\", \"motivo\": \"Solution va con to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Una solución al problema",
+      "correcta": "a solution to the problem",
+      "incorrecta": "a solution of the problem",
+      "motivo": "Solution va con to."
+     },
+     {
+      "pregunta": "Un aumento de precios",
+      "correcta": "an increase in prices",
+      "incorrecta": "an increase of prices",
+      "motivo": "Para la cosa que aumenta se usa in."
+     },
+     {
+      "pregunta": "La causa del incendio",
+      "correcta": "the cause of the fire",
+      "incorrecta": "the cause for the fire",
+      "motivo": "Cause va con of."
+     },
+     {
+      "pregunta": "La demanda de enfermeras",
+      "correcta": "a demand for nurses",
+      "incorrecta": "a demand of nurses",
+      "motivo": "Demand va con for."
+     },
+     {
+      "pregunta": "Interés por el arte",
+      "correcta": "an interest in art",
+      "incorrecta": "an interest for art",
+      "motivo": "Interest va con in."
+     },
+     {
+      "pregunta": "La prohibición de fumar",
+      "correcta": "a ban on smoking",
+      "incorrecta": "a ban of smoking",
+      "motivo": "Ban va con on."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Tengo una cita con el médico.\", \"en\": [\"I have an appointment with the doctor.\", \"I've got an appointment with the doctor.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Tengo una cita con el médico.",
+      "en": [
+       "I have an appointment with the doctor.",
+       "I've got an appointment with the doctor."
+      ]
+     },
+     {
+      "es": "No hay cura para esta enfermedad.",
+      "en": [
+       "There's no cure for this disease.",
+       "There is no cure for this disease."
+      ]
+     },
+     {
+      "es": "Ha habido un aumento de los precios.",
+      "en": [
+       "There has been an increase in prices.",
+       "There's been an increase in prices.",
+       "There has been a rise in prices."
+      ]
+     },
+     {
+      "es": "Necesitamos una solución a este problema.",
+      "en": [
+       "We need a solution to this problem."
+      ]
+     },
+     {
+      "es": "¿Cuál es la diferencia entre estas dos palabras?",
+      "en": [
+       "What's the difference between these two words?",
+       "What is the difference between these two words?"
+      ]
+     },
+     {
+      "es": "La falta de sueño lo enfermó.",
+      "en": [
+       "The lack of sleep made him ill.",
+       "Lack of sleep made him ill.",
+       "The lack of sleep made him sick."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Sustantivo + preposición fija",
+    "contenido": {
+     "parrafos": [
+      "Como los verbos y adjetivos, muchos **sustantivos** van con una **preposición fija** que no siempre coincide con el español."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "with, for, in, on",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "with",
+       "texto": "appointment, argument, contact, difficulty, matter, relationship, trouble"
+      },
+      {
+       "etiqueta": "for",
+       "texto": "cure, demand, need, recipe, respect, room, use"
+      },
+      {
+       "etiqueta": "in",
+       "texto": "belief, change, decrease, increase, interest, rise, success"
+      },
+      {
+       "etiqueta": "on",
+       "texto": "agreement, article, ban, debate, decision, information, report"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "to, of, about, between",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "to",
+       "texto": "addiction, attention, invitation, promise, reaction, solution, threat"
+      },
+      {
+       "etiqueta": "of",
+       "texto": "advantage, cause, chance, cost, lack, possibility, photo"
+      },
+      {
+       "etiqueta": "about",
+       "texto": "argument, article, concern, confusion, conversation, discussion, story"
+      },
+      {
+       "etiqueta": "between",
+       "texto": "bond, connection, difference, distance, gap, link, relationship"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Increase / rise / decrease in** + la cosa que cambia.",
+      "Algunos van con varias: **an argument with** alguien **about** algo · **an article on / about**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: traducir de",
+    "contenido": {
+     "texto": "En español muchos llevan de; en inglés, no.",
+     "pares": [
+      {
+       "es": "Un aumento de precios",
+       "mal": "an increase of prices",
+       "bien": "an increase in prices"
+      },
+      {
+       "es": "La demanda de enfermeras",
+       "mal": "a demand of nurses",
+       "bien": "a demand for nurses"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

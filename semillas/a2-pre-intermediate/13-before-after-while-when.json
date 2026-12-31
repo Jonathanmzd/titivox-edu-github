@@ -1,0 +1,404 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "before-after-while-when",
+  "nombre_corto": "S13",
+  "titulo": "Before, after, while, as soon as, when, once",
+  "descripcion": "Decir cuándo ocurre algo respecto de otra cosa: antes, después, mientras y en cuanto.",
+  "orden": 13,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los conectores de tiempo before, after (+ sustantivo, -ing o frase), while (+ frase), as soon as / when / once (en cuanto), y then / after that para acciones seguidas. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I brush my teeth ___ breakfast.\", \"opciones\": [\"before\", \"after\", \"while\", \"then\"], \"correcta\": \"before\", \"pista\": \"antes\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I brush my teeth ___ breakfast.",
+      "opciones": [
+       "before",
+       "after",
+       "while",
+       "then"
+      ],
+      "correcta": "before",
+      "pista": "antes"
+     },
+     {
+      "frase": "I brush my teeth ___ having breakfast.",
+      "opciones": [
+       "after",
+       "before",
+       "while",
+       "then"
+      ],
+      "correcta": "after",
+      "pista": "después"
+     },
+     {
+      "frase": "I brush my teeth ___ I have breakfast.",
+      "opciones": [
+       "before",
+       "after",
+       "while"
+      ],
+      "correcta": "before",
+      "pista": "antes"
+     },
+     {
+      "frase": "I get up and have a shower. ___, I have breakfast.",
+      "opciones": [
+       "Then",
+       "After",
+       "While",
+       "Before"
+      ],
+      "correcta": "Then",
+      "pista": "acciones seguidas"
+     },
+     {
+      "frase": "I read the newspaper ___ I was waiting.",
+      "opciones": [
+       "while",
+       "before",
+       "after",
+       "once"
+      ],
+      "correcta": "while",
+      "pista": "al mismo tiempo"
+     },
+     {
+      "frase": "___ I get home, I'll finish my homework.",
+      "opciones": [
+       "As soon as",
+       "While",
+       "Before",
+       "Then"
+      ],
+      "correcta": "As soon as",
+      "pista": "en cuanto"
+     },
+     {
+      "frase": "I wash my hands ___ eating.",
+      "opciones": [
+       "before",
+       "after",
+       "while",
+       "then"
+      ],
+      "correcta": "before",
+      "pista": "antes"
+     },
+     {
+      "frase": "I'll call you ___ I arrive.",
+      "opciones": [
+       "when",
+       "while",
+       "before",
+       "then"
+      ],
+      "correcta": "when",
+      "pista": "en cuanto"
+     },
+     {
+      "frase": "She watched TV ___ she was cooking.",
+      "opciones": [
+       "while",
+       "before",
+       "after"
+      ],
+      "correcta": "while",
+      "pista": "al mismo tiempo"
+     },
+     {
+      "frase": "___ the film, we went home.",
+      "opciones": [
+       "After",
+       "Before",
+       "While"
+      ],
+      "correcta": "After",
+      "pista": "después"
+     },
+     {
+      "frase": "Call me ___ you finish.",
+      "opciones": [
+       "when",
+       "while",
+       "before"
+      ],
+      "correcta": "when",
+      "pista": "cuando"
+     },
+     {
+      "frase": "We had lunch. ___, we went for a walk.",
+      "opciones": [
+       "After that",
+       "After",
+       "While",
+       "Before"
+      ],
+      "correcta": "After that",
+      "pista": "acciones seguidas"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me cepillo los dientes antes del desayuno\", \"en\": \"I brush my teeth before breakfast\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me cepillo los dientes antes del desayuno",
+      "en": "I brush my teeth before breakfast"
+     },
+     {
+      "es": "Me cepillo los dientes después de desayunar",
+      "en": "I brush my teeth after having breakfast"
+     },
+     {
+      "es": "Me cepillo los dientes antes de desayunar",
+      "en": "I brush my teeth before I have breakfast"
+     },
+     {
+      "es": "Leo el periódico mientras espero",
+      "en": "I read the newspaper while I am waiting"
+     },
+     {
+      "es": "En cuanto llegue a casa terminaré mi tarea",
+      "en": "As soon as I get home I'll finish my homework"
+     },
+     {
+      "es": "Me lavo las manos antes de comer",
+      "en": "I wash my hands before eating"
+     },
+     {
+      "es": "Me levanto. Luego desayuno",
+      "en": "I get up. Then I have breakfast"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Me levanto y me ducho. Luego…\", \"correcta\": \"I get up and have a shower. Then, I have breakfast.\", \"incorrecta\": \"I get up and have a shower. After, I have breakfast.\", \"motivo\": \"Para acciones seguidas se usa then o after that, no after solo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Me levanto y me ducho. Luego…",
+      "correcta": "I get up and have a shower. Then, I have breakfast.",
+      "incorrecta": "I get up and have a shower. After, I have breakfast.",
+      "motivo": "Para acciones seguidas se usa then o after that, no after solo."
+     },
+     {
+      "pregunta": "Antes de desayunar",
+      "correcta": "I brush my teeth before having breakfast.",
+      "incorrecta": "I brush my teeth before have breakfast.",
+      "motivo": "Después de before va un sustantivo, un -ing o una frase completa."
+     },
+     {
+      "pregunta": "Después de desayunar",
+      "correcta": "I brush my teeth after having breakfast.",
+      "incorrecta": "I brush my teeth after have breakfast.",
+      "motivo": "Después de after va un sustantivo, un -ing o una frase completa."
+     },
+     {
+      "pregunta": "Mientras esperaba",
+      "correcta": "I read the newspaper while I was waiting.",
+      "incorrecta": "I read the newspaper during I was waiting.",
+      "motivo": "Con una frase completa se usa while, no during."
+     },
+     {
+      "pregunta": "En cuanto llegue",
+      "correcta": "As soon as I get home, I'll finish my homework.",
+      "incorrecta": "As soon as I will get home, I'll finish my homework.",
+      "motivo": "Después de as soon as, when, before y after el tiempo es presente, no will."
+     },
+     {
+      "pregunta": "Cuando llegue, te llamaré",
+      "correcta": "When I arrive, I'll call you.",
+      "incorrecta": "When I will arrive, I'll call you.",
+      "motivo": "Después de when el futuro se dice con presente: When I arrive."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me cepillo los dientes antes del desayuno.\", \"en\": [\"I brush my teeth before breakfast.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me cepillo los dientes antes del desayuno.",
+      "en": [
+       "I brush my teeth before breakfast."
+      ]
+     },
+     {
+      "es": "Me cepillo los dientes después de desayunar.",
+      "en": [
+       "I brush my teeth after having breakfast.",
+       "I brush my teeth after breakfast."
+      ]
+     },
+     {
+      "es": "Leo el periódico mientras espero.",
+      "en": [
+       "I read the newspaper while I am waiting.",
+       "I read the newspaper while I'm waiting.",
+       "I read the newspaper while waiting."
+      ]
+     },
+     {
+      "es": "En cuanto llegue a casa, terminaré mi tarea.",
+      "en": [
+       "As soon as I get home, I'll finish my homework.",
+       "As soon as I get home I'll finish my homework."
+      ]
+     },
+     {
+      "es": "Me lavo las manos antes de comer.",
+      "en": [
+       "I wash my hands before eating.",
+       "I wash my hands before I eat."
+      ]
+     },
+     {
+      "es": "Me levanto. Luego desayuno.",
+      "en": [
+       "I get up. Then I have breakfast.",
+       "I get up. Then, I have breakfast.",
+       "I get up. After that, I have breakfast."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Cuándo pasa?",
+    "contenido": {
+     "parrafos": [
+      "Estas palabras dicen **cuándo** ocurre algo respecto de otra cosa: **antes**, **después**, **mientras** o **en cuanto**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Before y after",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "+ sustantivo",
+       "texto": "I brush my teeth before breakfast.  ·  after breakfast"
+      },
+      {
+       "etiqueta": "+ -ing",
+       "texto": "I brush my teeth before having breakfast.  ·  after having breakfast"
+      },
+      {
+       "etiqueta": "+ sujeto + verbo",
+       "texto": "I brush my teeth before I have breakfast.  ·  after I have breakfast"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "While, when, as soon as, once",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "while + sujeto + verbo",
+       "texto": "I read the newspaper while I was waiting."
+      },
+      {
+       "etiqueta": "as soon as / when / once",
+       "texto": "As soon as I get home, I'll finish my homework.  (significado parecido)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Acciones seguidas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "then · after that",
+       "texto": "I get up and have a shower. Then, I have breakfast."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Para **acciones seguidas** se usa **then** o **after that**, no after solo.",
+      "Después de **when, as soon as, before y after** el futuro se dice en **presente**: When I **arrive**, I'll call.",
+      "**While** une dos cosas que ocurren a la vez."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will después de when",
+    "contenido": {
+     "texto": "Después de una palabra de tiempo no se usa will.",
+     "pares": [
+      {
+       "es": "En cuanto llegue",
+       "mal": "As soon as I will get home, I'll finish.",
+       "bien": "As soon as I get home, I'll finish."
+      },
+      {
+       "es": "Acciones seguidas",
+       "mal": "I get up. After, I have breakfast.",
+       "bien": "I get up. Then I have breakfast."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

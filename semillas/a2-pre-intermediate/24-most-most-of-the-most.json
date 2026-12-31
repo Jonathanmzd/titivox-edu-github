@@ -1,0 +1,370 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "most-most-of-the-most",
+  "nombre_corto": "S24",
+  "titulo": "Most, most of y the most",
+  "descripcion": "La mayoría (most, most of) y el superlativo (the most): cuándo va cada uno.",
+  "orden": 24,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: most + sustantivo (la mayoría en general), most of + the/this/my + sustantivo (la mayoría de unos concretos) y the most + adjetivo o adverbio (el superlativo). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ people can't work from home.\", \"opciones\": [\"Most\", \"Most of\", \"The most\"], \"correcta\": \"Most\", \"pista\": \"la mayoría en general\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ people can't work from home.",
+      "opciones": [
+       "Most",
+       "Most of",
+       "The most"
+      ],
+      "correcta": "Most",
+      "pista": "la mayoría en general"
+     },
+     {
+      "frase": "___ the students passed the exam.",
+      "opciones": [
+       "Most of",
+       "Most",
+       "The most"
+      ],
+      "correcta": "Most of",
+      "pista": "unos concretos"
+     },
+     {
+      "frase": "We spend ___ days at the beach.",
+      "opciones": [
+       "most",
+       "most of",
+       "the most"
+      ],
+      "correcta": "most",
+      "pista": "la mayoría en general"
+     },
+     {
+      "frase": "___ my friends live in my village.",
+      "opciones": [
+       "Most of",
+       "Most",
+       "The most"
+      ],
+      "correcta": "Most of",
+      "pista": "unos concretos: my"
+     },
+     {
+      "frase": "These are ___ comfortable sofas.",
+      "opciones": [
+       "the most",
+       "most",
+       "most of"
+      ],
+      "correcta": "the most",
+      "pista": "superlativo"
+     },
+     {
+      "frase": "Here you can find ___ beautiful views.",
+      "opciones": [
+       "the most",
+       "most of",
+       "most"
+      ],
+      "correcta": "the most",
+      "pista": "superlativo"
+     },
+     {
+      "frase": "___ them are tourists.",
+      "opciones": [
+       "Most of",
+       "Most",
+       "The most"
+      ],
+      "correcta": "Most of",
+      "pista": "unos concretos: them"
+     },
+     {
+      "frase": "He is ___ famous singer.",
+      "opciones": [
+       "the most",
+       "most",
+       "most of"
+      ],
+      "correcta": "the most",
+      "pista": "superlativo"
+     },
+     {
+      "frase": "___ children like ice cream.",
+      "opciones": [
+       "Most",
+       "Most of",
+       "The most"
+      ],
+      "correcta": "Most",
+      "pista": "la mayoría en general"
+     },
+     {
+      "frase": "___ the cake is gone.",
+      "opciones": [
+       "Most of",
+       "Most",
+       "The most"
+      ],
+      "correcta": "Most of",
+      "pista": "una cosa concreta"
+     },
+     {
+      "frase": "It's ___ interesting book I've read.",
+      "opciones": [
+       "the most",
+       "most",
+       "most of"
+      ],
+      "correcta": "the most",
+      "pista": "superlativo"
+     },
+     {
+      "frase": "___ cities have parks.",
+      "opciones": [
+       "Most",
+       "Most of",
+       "The most"
+      ],
+      "correcta": "Most",
+      "pista": "la mayoría en general"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"La mayoría de la gente no puede trabajar desde casa\", \"en\": \"Most people can't work from home\"}}]"
+    },
+    "banco": [
+     {
+      "es": "La mayoría de la gente no puede trabajar desde casa",
+      "en": "Most people can't work from home"
+     },
+     {
+      "es": "La mayoría de los estudiantes aprobó",
+      "en": "Most of the students passed the exam"
+     },
+     {
+      "es": "Pasamos la mayoría de los días en la playa",
+      "en": "We spend most days at the beach"
+     },
+     {
+      "es": "La mayoría de mis amigos vive en mi pueblo",
+      "en": "Most of my friends live in my village"
+     },
+     {
+      "es": "Estos son los sofás más cómodos",
+      "en": "These are the most comfortable sofas"
+     },
+     {
+      "es": "Aquí hay las vistas más hermosas",
+      "en": "Here you can find the most beautiful views"
+     },
+     {
+      "es": "A la mayoría de los niños les gusta el helado",
+      "en": "Most children like ice cream"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"La mayoría de la gente\", \"correcta\": \"Most people can't work from home.\", \"incorrecta\": \"Most of people can't work from home.\", \"motivo\": \"Con un sustantivo solo se usa most, sin of.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "La mayoría de la gente",
+      "correcta": "Most people can't work from home.",
+      "incorrecta": "Most of people can't work from home.",
+      "motivo": "Con un sustantivo solo se usa most, sin of."
+     },
+     {
+      "pregunta": "La mayoría de los estudiantes",
+      "correcta": "Most of the students passed.",
+      "incorrecta": "Most the students passed.",
+      "motivo": "Delante de the, this, my… se usa most of."
+     },
+     {
+      "pregunta": "La mayoría de mis amigos",
+      "correcta": "Most of my friends live here.",
+      "incorrecta": "Most my friends live here.",
+      "motivo": "Delante de my se usa most of."
+     },
+     {
+      "pregunta": "Los sofás más cómodos",
+      "correcta": "These are the most comfortable sofas.",
+      "incorrecta": "These are most comfortable sofas.",
+      "motivo": "El superlativo lleva the: the most comfortable."
+     },
+     {
+      "pregunta": "A la mayoría de los niños",
+      "correcta": "Most children like ice cream.",
+      "incorrecta": "The most children like ice cream.",
+      "motivo": "Para «la mayoría» no se usa the: Most children."
+     },
+     {
+      "pregunta": "Las vistas más hermosas",
+      "correcta": "Here you can find the most beautiful views.",
+      "incorrecta": "Here you can find the most of beautiful views.",
+      "motivo": "El superlativo es the most + adjetivo, sin of."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"La mayoría de la gente no puede trabajar desde casa.\", \"en\": [\"Most people can't work from home.\", \"Most people cannot work from home.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "La mayoría de la gente no puede trabajar desde casa.",
+      "en": [
+       "Most people can't work from home.",
+       "Most people cannot work from home."
+      ]
+     },
+     {
+      "es": "La mayoría de los estudiantes aprobó el examen.",
+      "en": [
+       "Most of the students passed the exam."
+      ]
+     },
+     {
+      "es": "Pasamos la mayoría de los días en la playa.",
+      "en": [
+       "We spend most days at the beach."
+      ]
+     },
+     {
+      "es": "La mayoría de mis amigos vive en mi pueblo.",
+      "en": [
+       "Most of my friends live in my village.",
+       "Most of my friends live in my town."
+      ]
+     },
+     {
+      "es": "Estos son los sofás más cómodos.",
+      "en": [
+       "These are the most comfortable sofas."
+      ]
+     },
+     {
+      "es": "A la mayoría de los niños les gusta el helado.",
+      "en": [
+       "Most children like ice cream."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tres usos de most",
+    "contenido": {
+     "parrafos": [
+      "**Most** puede significar **la mayoría**, con dos formas (**most** y **most of**), o formar el **superlativo** (**the most**)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La mayoría",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "most + sustantivo",
+       "texto": "Most people can't work from home.  ·  We spend most days at the beach."
+      },
+      {
+       "etiqueta": "most of + the / this / that / my…",
+       "texto": "Most of the students passed the exam.  ·  Most of my friends live in my village."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "El superlativo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "the most + adjetivo o adverbio",
+       "texto": "These are the most comfortable sofas.  ·  Here you can find the most beautiful views."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Most** + sustantivo solo; **most of** + the, this, my o un pronombre (most of **them**).",
+      "El superlativo siempre lleva **the**: the most beautiful.",
+      "Para «la mayoría» **no** se usa the: **Most** children…"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: most of con un sustantivo solo",
+    "contenido": {
+     "texto": "Si no hay the, this o my, no se usa of.",
+     "pares": [
+      {
+       "es": "La mayoría de la gente",
+       "mal": "Most of people can't work from home.",
+       "bien": "Most people can't work from home."
+      },
+      {
+       "es": "Los sofás más cómodos",
+       "mal": "These are most comfortable sofas.",
+       "bien": "These are the most comfortable sofas."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "this-vs-it",
+  "nombre_corto": "S40",
+  "titulo": "This e it",
+  "descripcion": "Cuándo usar this (algo cerca, presentar a alguien) y cuándo it (volver a algo ya dicho, hora, clima, distancia, valoraciones).",
+  "orden": 40,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la diferencia entre this (algo cerca de ti, presentar a alguien) e it (volver a algo ya mencionado, la hora, las fechas, el clima, la distancia, It's nice to see you). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ is my brother John.\", \"opciones\": [\"This\", \"It\"], \"correcta\": \"This\", \"pista\": \"presentar a alguien\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ is my brother John.",
+      "opciones": [
+       "This",
+       "It"
+      ],
+      "correcta": "This",
+      "pista": "presentar a alguien"
+     },
+     {
+      "frase": "Hello. ___ is Linda.",
+      "opciones": [
+       "This",
+       "It"
+      ],
+      "correcta": "This",
+      "pista": "por teléfono"
+     },
+     {
+      "frase": "This cat is cute. ___ is sleeping.",
+      "opciones": [
+       "This",
+       "It"
+      ],
+      "correcta": "It",
+      "pista": "volver a algo ya dicho"
+     },
+     {
+      "frase": "This is my house. I bought ___ last year.",
+      "opciones": [
+       "this",
+       "it"
+      ],
+      "correcta": "it",
+      "pista": "volver a algo ya dicho"
+     },
+     {
+      "frase": "___ is Tuesday.",
+      "opciones": [
+       "This",
+       "It"
+      ],
+      "correcta": "It",
+      "pista": "la fecha"
+     },
+     {
+      "frase": "___ was sunny yesterday.",
+      "opciones": [
+       "This",
+       "It"
+      ],
+      "correcta": "It",
+      "pista": "el clima"
+     },
+     {
+      "frase": "___ is not very far from here.",
+      "opciones": [
+       "This",
+       "It"
+      ],
+      "correcta": "It",
+      "pista": "la distancia"
+     },
+     {
+      "frase": "___ is nice to see you again.",
+      "opciones": [
+       "This",
+       "It"
+      ],
+      "correcta": "It",
+      "pista": "una valoración"
+     },
+     {
+      "frase": "___ is important that you learn this.",
+      "opciones": [
+       "This",
+       "It"
+      ],
+      "correcta": "It",
+      "pista": "una valoración"
+     },
+     {
+      "frase": "___ is my house.",
+      "opciones": [
+       "This",
+       "It"
+      ],
+      "correcta": "This",
+      "pista": "algo cerca de ti"
+     },
+     {
+      "frase": "I love ___ song.",
+      "opciones": [
+       "this",
+       "it"
+      ],
+      "correcta": "this",
+      "pista": "algo cerca de ti"
+     },
+     {
+      "frase": "I have a bike. I ride ___ every day.",
+      "opciones": [
+       "this",
+       "it"
+      ],
+      "correcta": "it",
+      "pista": "volver a algo ya dicho"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Este gato es lindo\", \"en\": \"This cat is cute\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Este gato es lindo",
+      "en": "This cat is cute"
+     },
+     {
+      "es": "Este es mi hermano John",
+      "en": "This is my brother John"
+     },
+     {
+      "es": "Hola, habla Linda",
+      "en": "Hello, this is Linda"
+     },
+     {
+      "es": "Es martes y es muy tarde",
+      "en": "It is Tuesday and it is very late"
+     },
+     {
+      "es": "Ayer hizo sol",
+      "en": "It was sunny yesterday"
+     },
+     {
+      "es": "No está muy lejos de aquí",
+      "en": "It is not very far from here"
+     },
+     {
+      "es": "Es agradable verte otra vez",
+      "en": "It is nice to see you again"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Este es mi hermano\", \"correcta\": \"This is my brother John.\", \"incorrecta\": \"It is my brother John.\", \"motivo\": \"Para presentar a alguien se usa this, no it.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Este es mi hermano",
+      "correcta": "This is my brother John.",
+      "incorrecta": "It is my brother John.",
+      "motivo": "Para presentar a alguien se usa this, no it."
+     },
+     {
+      "pregunta": "Volver al gato",
+      "correcta": "This cat is cute. It is sleeping.",
+      "incorrecta": "This cat is cute. This is sleeping.",
+      "motivo": "Para volver a algo ya mencionado se usa it."
+     },
+     {
+      "pregunta": "Ayer hizo sol",
+      "correcta": "It was sunny yesterday.",
+      "incorrecta": "This was sunny yesterday.",
+      "motivo": "El clima se dice con it."
+     },
+     {
+      "pregunta": "Es agradable verte",
+      "correcta": "It's nice to see you again.",
+      "incorrecta": "This is nice to see you again.",
+      "motivo": "It + adjetivo + to + verbo: It's nice to see you."
+     },
+     {
+      "pregunta": "Volver a la casa",
+      "correcta": "This is my house. I bought it last year.",
+      "incorrecta": "This is my house. I bought this last year.",
+      "motivo": "Para volver a algo ya mencionado se usa it."
+     },
+     {
+      "pregunta": "No está lejos",
+      "correcta": "It is not very far.",
+      "incorrecta": "This is not very far.",
+      "motivo": "La distancia se dice con it."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Este es mi hermano John.\", \"en\": [\"This is my brother John.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Este es mi hermano John.",
+      "en": [
+       "This is my brother John."
+      ]
+     },
+     {
+      "es": "Este gato es lindo.",
+      "en": [
+       "This cat is cute."
+      ]
+     },
+     {
+      "es": "Es martes.",
+      "en": [
+       "It is Tuesday.",
+       "It's Tuesday."
+      ]
+     },
+     {
+      "es": "Ayer hizo sol.",
+      "en": [
+       "It was sunny yesterday."
+      ]
+     },
+     {
+      "es": "No está muy lejos de aquí.",
+      "en": [
+       "It is not very far from here.",
+       "It's not very far from here.",
+       "It isn't very far from here."
+      ]
+     },
+     {
+      "es": "Es importante que aprendas esto.",
+      "en": [
+       "It is important that you learn this.",
+       "It's important that you learn this."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "This o it",
+    "contenido": {
+     "parrafos": [
+      "**This** señala algo **cerca** o **presenta** a alguien. **It** vuelve a algo que **ya se dijo**, y sirve para la hora, el clima y la distancia."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "This",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Algo cerca de ti",
+       "texto": "This cat is cute.  ·  This is my house."
+      },
+      {
+       "etiqueta": "Presentar a alguien",
+       "texto": "This is my brother John.  ·  Hello. This is Linda. (por teléfono)"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "It",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Volver a algo ya dicho",
+       "texto": "This cat is cute. It is sleeping.  ·  This is my house. I bought it last year."
+      },
+      {
+       "etiqueta": "Hora, fechas, clima, distancia",
+       "texto": "It's Tuesday and it's very late.  ·  It was sunny yesterday.  ·  It's not very far from here."
+      },
+      {
+       "etiqueta": "It + adjetivo + to + verbo / that",
+       "texto": "It's nice to see you again.  ·  It's important that you learn this."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**This** presenta algo o a alguien; **it** lo retoma después.",
+      "Con la **hora, el clima y la distancia** siempre se usa **it**.",
+      "**It's nice to…** y **It's important that…** hablan de una valoración."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: this para volver a algo",
+    "contenido": {
+     "texto": "Para retomar algo ya mencionado se usa it.",
+     "pares": [
+      {
+       "es": "Volver al gato",
+       "mal": "This cat is cute. This is sleeping.",
+       "bien": "This cat is cute. It is sleeping."
+      },
+      {
+       "es": "Ayer hizo sol",
+       "mal": "This was sunny yesterday.",
+       "bien": "It was sunny yesterday."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

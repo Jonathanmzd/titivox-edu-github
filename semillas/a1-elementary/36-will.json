@@ -1,0 +1,397 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "will",
+  "nombre_corto": "S36",
+  "titulo": "Will",
+  "descripcion": "El futuro con will: afirmativas, negativas con won't, preguntas y respuestas cortas.",
+  "orden": 36,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: will para el futuro: afirmativa (will stay / 'll stay), negativa (will not / won't stay), pregunta (Will you stay?) y respuestas cortas (Yes, I will. / No, I won't.). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ stay at home.\", \"opciones\": [\"will\", \"am\", \"do\"], \"correcta\": \"will\", \"pista\": \"yo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ stay at home.",
+      "opciones": [
+       "will",
+       "am",
+       "do"
+      ],
+      "correcta": "will",
+      "pista": "yo"
+     },
+     {
+      "frase": "She ___ not stay.",
+      "opciones": [
+       "will",
+       "does",
+       "is"
+      ],
+      "correcta": "will",
+      "pista": "ella"
+     },
+     {
+      "frase": "___ you stay?",
+      "opciones": [
+       "Will",
+       "Do",
+       "Are"
+      ],
+      "correcta": "Will",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "Yes, he ___.",
+      "opciones": [
+       "will",
+       "does",
+       "is"
+      ],
+      "correcta": "will",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, they ___.",
+      "opciones": [
+       "won't",
+       "don't",
+       "aren't"
+      ],
+      "correcta": "won't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "He will ___ here.",
+      "opciones": [
+       "stay",
+       "stays",
+       "staying"
+      ],
+      "correcta": "stay",
+      "pista": "después de will"
+     },
+     {
+      "frase": "We ___ help you.",
+      "opciones": [
+       "will",
+       "are",
+       "do"
+      ],
+      "correcta": "will",
+      "pista": "nosotros"
+     },
+     {
+      "frase": "They ___ come to the party.",
+      "opciones": [
+       "won't",
+       "don't",
+       "aren't"
+      ],
+      "correcta": "won't",
+      "pista": "negativa"
+     },
+     {
+      "frase": "It ___ rain tomorrow.",
+      "opciones": [
+       "will",
+       "is",
+       "does"
+      ],
+      "correcta": "will",
+      "pista": "mañana"
+     },
+     {
+      "frase": "___ she come to the party?",
+      "opciones": [
+       "Will",
+       "Does",
+       "Is"
+      ],
+      "correcta": "Will",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "I'll ___ you tomorrow.",
+      "opciones": [
+       "call",
+       "calls",
+       "calling"
+      ],
+      "correcta": "call",
+      "pista": "después de 'll"
+     },
+     {
+      "frase": "She won't ___ late.",
+      "opciones": [
+       "be",
+       "is",
+       "being"
+      ],
+      "correcta": "be",
+      "pista": "después de won't"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me quedaré\", \"en\": \"I will stay\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me quedaré",
+      "en": "I will stay"
+     },
+     {
+      "es": "Ella no se quedará",
+      "en": "She won't stay"
+     },
+     {
+      "es": "¿Te quedarás?",
+      "en": "Will you stay"
+     },
+     {
+      "es": "Él se quedará aquí",
+      "en": "He will stay here"
+     },
+     {
+      "es": "Nosotros te ayudaremos",
+      "en": "We will help you"
+     },
+     {
+      "es": "Lloverá mañana",
+      "en": "It will rain tomorrow"
+     },
+     {
+      "es": "Ellos no vendrán",
+      "en": "They won't come"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella se quedará\", \"correcta\": \"She will stay.\", \"incorrecta\": \"She wills stay.\", \"motivo\": \"Will no cambia: no lleva -s con he, she ni it.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella se quedará",
+      "correcta": "She will stay.",
+      "incorrecta": "She wills stay.",
+      "motivo": "Will no cambia: no lleva -s con he, she ni it."
+     },
+     {
+      "pregunta": "Él no se quedará",
+      "correcta": "He will not stay.",
+      "incorrecta": "He will not to stay.",
+      "motivo": "Después de will y won't el verbo va sin to."
+     },
+     {
+      "pregunta": "¿Te quedarás?",
+      "correcta": "Will you stay?",
+      "incorrecta": "Do you will stay?",
+      "motivo": "Will no usa do: la pregunta empieza con will."
+     },
+     {
+      "pregunta": "No iré",
+      "correcta": "I won't go.",
+      "incorrecta": "I don't will go.",
+      "motivo": "Will ya tiene su negativa: won't, sin don't."
+     },
+     {
+      "pregunta": "Ellos vendrán",
+      "correcta": "They will come.",
+      "incorrecta": "They will comes.",
+      "motivo": "Después de will el verbo va en infinitivo, sin -s."
+     },
+     {
+      "pregunta": "Responde: Sí, lo haré",
+      "correcta": "Yes, I will.",
+      "incorrecta": "Yes, I do.",
+      "motivo": "La respuesta corta repite will: Will you…? → Yes, I will."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me quedaré aquí.\", \"en\": [\"I will stay here.\", \"I'll stay here.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me quedaré aquí.",
+      "en": [
+       "I will stay here.",
+       "I'll stay here."
+      ]
+     },
+     {
+      "es": "Ella no se quedará.",
+      "en": [
+       "She won't stay.",
+       "She will not stay."
+      ]
+     },
+     {
+      "es": "¿Te quedarás?",
+      "en": [
+       "Will you stay?"
+      ]
+     },
+     {
+      "es": "Lloverá mañana.",
+      "en": [
+       "It will rain tomorrow."
+      ]
+     },
+     {
+      "es": "Ellos no vendrán.",
+      "en": [
+       "They won't come.",
+       "They will not come."
+      ]
+     },
+     {
+      "es": "Responde con sí a «Will he stay?».",
+      "en": [
+       "Yes, he will."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "El futuro con will",
+    "contenido": {
+     "parrafos": [
+      "**Will** sirve para hablar de lo que **harás** o de lo que **pasará**. Es igual para todas las personas y el verbo que le sigue va **sin to y sin -s**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Afirmativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Todas las personas",
+       "texto": "will stay  ·  'll stay  ·  I'll stay."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Negativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Todas las personas",
+       "texto": "will not stay  ·  won't stay"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pregunta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Todas las personas",
+       "texto": "Will you stay?"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Respuesta corta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sí",
+       "texto": "Yes, I will.  ·  Yes, she will."
+      },
+      {
+       "etiqueta": "No",
+       "texto": "No, I won't.  ·  No, she won't."
+      }
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Will** no cambia con he, she, it: **she will stay**.",
+      "Después de will va el verbo **sin to**: I will stay.",
+      "La negativa es **won't** (will not) y la contracción afirmativa es **'ll**."
+     ]
+    },
+    "orden": 6
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: poner do o -s",
+    "contenido": {
+     "texto": "Will es un verbo especial: no necesita ayuda.",
+     "pares": [
+      {
+       "es": "¿Te quedarás?",
+       "mal": "Do you will stay?",
+       "bien": "Will you stay?"
+      },
+      {
+       "es": "Ella se quedará",
+       "mal": "She wills stay.",
+       "bien": "She will stay."
+      }
+     ]
+    },
+    "orden": 7
+   }
+  ]
+ }
+}

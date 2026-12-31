@@ -1,0 +1,391 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "another-other-others",
+  "nombre_corto": "S13",
+  "titulo": "Another, other, others",
+  "descripcion": "Another, other, the other, others y the others, con sustantivo o sin él.",
+  "orden": 13,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: another (+ singular, o solo), other (+ plural), the other (+ singular o plural, o solo = el otro), others (solo, sin sustantivo) y the others (solo = los otros). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I need ___ cup of coffee.\", \"opciones\": [\"others\", \"another\", \"other\"], \"correcta\": \"another\", \"pista\": \"+ singular\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I need ___ cup of coffee.",
+      "opciones": [
+       "others",
+       "another",
+       "other"
+      ],
+      "correcta": "another",
+      "pista": "+ singular"
+     },
+     {
+      "frase": "I want to talk to ___ doctors.",
+      "opciones": [
+       "another",
+       "other",
+       "others"
+      ],
+      "correcta": "other",
+      "pista": "+ plural"
+     },
+     {
+      "frase": "This TV is new. ___ TV is old.",
+      "opciones": [
+       "The other",
+       "Another",
+       "Other"
+      ],
+      "correcta": "The other",
+      "pista": "el otro de dos"
+     },
+     {
+      "frase": "Where are ___ kids?",
+      "opciones": [
+       "another",
+       "the other",
+       "the others"
+      ],
+      "correcta": "the other",
+      "pista": "+ plural"
+     },
+     {
+      "frase": "I had one beer, but I'll have ___.",
+      "opciones": [
+       "others",
+       "other",
+       "another"
+      ],
+      "correcta": "another",
+      "pista": "sin sustantivo"
+     },
+     {
+      "frase": "Some like tea, while ___ prefer coffee.",
+      "opciones": [
+       "others",
+       "other",
+       "another"
+      ],
+      "correcta": "others",
+      "pista": "sin sustantivo"
+     },
+     {
+      "frase": "Joel is here, but where are ___?",
+      "opciones": [
+       "the other",
+       "others",
+       "the others"
+      ],
+      "correcta": "the others",
+      "pista": "los demás"
+     },
+     {
+      "frase": "This TV is new, but ___ is old.",
+      "opciones": [
+       "another",
+       "the other",
+       "other"
+      ],
+      "correcta": "the other",
+      "pista": "el otro"
+     },
+     {
+      "frase": "Can I have ___ piece of cake?",
+      "opciones": [
+       "others",
+       "other",
+       "another"
+      ],
+      "correcta": "another",
+      "pista": "uno más"
+     },
+     {
+      "frase": "There are ___ ways to do it.",
+      "opciones": [
+       "others",
+       "another",
+       "other"
+      ],
+      "correcta": "other",
+      "pista": "+ plural"
+     },
+     {
+      "frase": "One shoe is here. Where's ___?",
+      "opciones": [
+       "another",
+       "others",
+       "the other"
+      ],
+      "correcta": "the other",
+      "pista": "el otro del par"
+     },
+     {
+      "frase": "I don't like these. Show me ___.",
+      "opciones": [
+       "other",
+       "others",
+       "another"
+      ],
+      "correcta": "others",
+      "pista": "sin sustantivo · plural"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Necesito otra taza de café\", \"en\": \"I need another cup of coffee\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Necesito otra taza de café",
+      "en": "I need another cup of coffee"
+     },
+     {
+      "es": "Quiero hablar con otros médicos",
+      "en": "I want to talk to other doctors"
+     },
+     {
+      "es": "La otra televisión es vieja",
+      "en": "The other TV is old"
+     },
+     {
+      "es": "¿Dónde están los otros niños?",
+      "en": "Where are the other kids?"
+     },
+     {
+      "es": "Tomaré otra",
+      "en": "I'll have another"
+     },
+     {
+      "es": "¿Dónde están los demás?",
+      "en": "Where are the others?"
+     },
+     {
+      "es": "Otros prefieren café",
+      "en": "Others prefer coffee"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Otros médicos\", \"correcta\": \"I want to talk to other doctors.\", \"incorrecta\": \"I want to talk to others doctors.\", \"motivo\": \"Other no lleva -s cuando va con un sustantivo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Otros médicos",
+      "correcta": "I want to talk to other doctors.",
+      "incorrecta": "I want to talk to others doctors.",
+      "motivo": "Other no lleva -s cuando va con un sustantivo."
+     },
+     {
+      "pregunta": "¿Dónde están los otros niños?",
+      "correcta": "Where are the other kids?",
+      "incorrecta": "Where are the others kids?",
+      "motivo": "Con sustantivo es the other, sin -s."
+     },
+     {
+      "pregunta": "Otra taza",
+      "correcta": "I need another cup.",
+      "incorrecta": "I need other cup.",
+      "motivo": "Con un sustantivo singular se usa another."
+     },
+     {
+      "pregunta": "Otros prefieren café",
+      "correcta": "Others prefer coffee.",
+      "incorrecta": "Other prefer coffee.",
+      "motivo": "Sin sustantivo, en plural, se usa others."
+     },
+     {
+      "pregunta": "¿Dónde están los demás?",
+      "correcta": "Where are the others?",
+      "incorrecta": "Where are the other?",
+      "motivo": "Sin sustantivo y en plural se dice the others."
+     },
+     {
+      "pregunta": "Tomaré otra",
+      "correcta": "I'll have another.",
+      "incorrecta": "I'll have other.",
+      "motivo": "Sin sustantivo y en singular se usa another."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Necesito otra taza de café.\", \"en\": [\"I need another cup of coffee.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Necesito otra taza de café.",
+      "en": [
+       "I need another cup of coffee."
+      ]
+     },
+     {
+      "es": "Quiero hablar con otros médicos.",
+      "en": [
+       "I want to talk to other doctors."
+      ]
+     },
+     {
+      "es": "Este televisor es nuevo, pero el otro es viejo.",
+      "en": [
+       "This TV is new, but the other is old.",
+       "This TV is new, but the other one is old."
+      ]
+     },
+     {
+      "es": "¿Dónde están los otros niños?",
+      "en": [
+       "Where are the other kids?",
+       "Where are the other children?"
+      ]
+     },
+     {
+      "es": "Joel está aquí, pero ¿dónde están los demás?",
+      "en": [
+       "Joel is here, but where are the others?"
+      ]
+     },
+     {
+      "es": "Tomé una cerveza, pero tomaré otra.",
+      "en": [
+       "I had one beer, but I'll have another.",
+       "I had one beer, but I'll have another one."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Con sustantivo o solo?",
+    "contenido": {
+     "parrafos": [
+      "La forma depende de **si va con un sustantivo** y de **si es uno o varios**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con sustantivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "another + singular",
+       "texto": "I need another cup of coffee."
+      },
+      {
+       "etiqueta": "other + plural",
+       "texto": "I want to talk to other doctors."
+      },
+      {
+       "etiqueta": "the other + singular",
+       "texto": "The other TV is old."
+      },
+      {
+       "etiqueta": "the other + plural",
+       "texto": "Where are the other kids?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sin sustantivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "another",
+       "texto": "I had one beer, but I'll have another."
+      },
+      {
+       "etiqueta": "others",
+       "texto": "Some people drink tea, while others prefer coffee."
+      },
+      {
+       "etiqueta": "the other (= uno)",
+       "texto": "This TV is new, but the other is old."
+      },
+      {
+       "etiqueta": "the others (= dos o más)",
+       "texto": "Where are the others?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Other** con sustantivo **nunca** lleva -s: other doctors.",
+      "**Others** va **solo**, sin sustantivo.",
+      "**Another** = an + other: sólo singular."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: others + sustantivo",
+    "contenido": {
+     "texto": "Con sustantivo, other sin -s.",
+     "pares": [
+      {
+       "es": "Otros médicos",
+       "mal": "others doctors",
+       "bien": "other doctors"
+      },
+      {
+       "es": "Los otros niños",
+       "mal": "the others kids",
+       "bien": "the other kids"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

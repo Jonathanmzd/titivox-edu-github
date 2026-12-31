@@ -1,0 +1,402 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "contraste-proposito-razon-y-resultado",
+  "nombre_corto": "S2",
+  "titulo": "Contraste, propósito, razón y resultado",
+  "descripcion": "Although, whereas, yet; in order to, in case; as, since, owing to; therefore, as a result.",
+  "orden": 2,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los conectores de contraste (although, however/nevertheless, yet, in spite of/despite, while/whereas), propósito (to, in order (not) to, so as (not) to, so that, for + sustantivo o -ing, in case), razón (because, as/since, because of, due to/owing to, on account of) y resultado (so, for this reason, as a result, consequently/therefore). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She was tired, ___ she continued to work.\", \"opciones\": [\"whereas\", \"yet\", \"despite\"], \"correcta\": \"yet\", \"pista\": \"contraste: y sin embargo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She was tired, ___ she continued to work.",
+      "opciones": [
+       "whereas",
+       "yet",
+       "despite"
+      ],
+      "correcta": "yet",
+      "pista": "contraste: y sin embargo"
+     },
+     {
+      "frase": "___ I love cooking, he prefers to eat out.",
+      "opciones": [
+       "However",
+       "Whereas",
+       "Despite"
+      ],
+      "correcta": "Whereas",
+      "pista": "dos cosas opuestas"
+     },
+     {
+      "frase": "We played well. ___, we lost.",
+      "opciones": [
+       "Nevertheless",
+       "Despite",
+       "Although"
+      ],
+      "correcta": "Nevertheless",
+      "pista": "contraste"
+     },
+     {
+      "frase": "He left home early in order ___ be late.",
+      "opciones": [
+       "to not",
+       "don't",
+       "not to"
+      ],
+      "correcta": "not to",
+      "pista": "propósito negativo"
+     },
+     {
+      "frase": "This knife is used ___ cutting plastic.",
+      "opciones": [
+       "for",
+       "so that",
+       "to"
+      ],
+      "correcta": "for",
+      "pista": "función"
+     },
+     {
+      "frase": "Take an umbrella in ___ it rains.",
+      "opciones": [
+       "spite",
+       "case",
+       "order"
+      ],
+      "correcta": "case",
+      "pista": "por si acaso"
+     },
+     {
+      "frase": "___ the roads were blocked, they used a helicopter.",
+      "opciones": [
+       "Because of",
+       "Owing to",
+       "As"
+      ],
+      "correcta": "As",
+      "pista": "razón + oración"
+     },
+     {
+      "frase": "The event was cancelled ___ lack of interest.",
+      "opciones": [
+       "because",
+       "since",
+       "owing to"
+      ],
+      "correcta": "owing to",
+      "pista": "razón + sustantivo"
+     },
+     {
+      "frase": "I couldn't enjoy the meal on ___ of their arguing.",
+      "opciones": [
+       "account",
+       "cause",
+       "reason"
+      ],
+      "correcta": "account",
+      "pista": "on account of"
+     },
+     {
+      "frase": "We had nothing to do, ___ we rented a film.",
+      "opciones": [
+       "as",
+       "so",
+       "therefore so"
+      ],
+      "correcta": "so",
+      "pista": "resultado"
+     },
+     {
+      "frase": "The flight was delayed. As a ___, people complained.",
+      "opciones": [
+       "consequence of",
+       "result",
+       "reason"
+      ],
+      "correcta": "result",
+      "pista": "resultado"
+     },
+     {
+      "frase": "He was a real asset. ___, they promoted him.",
+      "opciones": [
+       "Because",
+       "Therefore",
+       "Despite"
+      ],
+      "correcta": "Therefore",
+      "pista": "resultado formal"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Estaba cansada y aun así siguió trabajando\", \"en\": \"She was tired yet she continued to work\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Estaba cansada y aun así siguió trabajando",
+      "en": "She was tired yet she continued to work"
+     },
+     {
+      "es": "John es alto mientras que su hermano es bajo",
+      "en": "John is tall whereas his brother is short"
+     },
+     {
+      "es": "Salió temprano para no llegar tarde",
+      "en": "He left early in order not to be late"
+     },
+     {
+      "es": "Lleva un paraguas por si llueve",
+      "en": "Take an umbrella in case it rains"
+     },
+     {
+      "es": "El concierto se aplazó por la lluvia",
+      "en": "The concert was postponed because of the rain"
+     },
+     {
+      "es": "El evento se canceló por falta de interés",
+      "en": "The event was cancelled due to lack of interest"
+     },
+     {
+      "es": "Por eso decidimos mudarnos",
+      "en": "For this reason we decided to move"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Lleva paraguas por si llueve\", \"correcta\": \"Take an umbrella in case it rains.\", \"incorrecta\": \"Take an umbrella in case it will rain.\", \"motivo\": \"Después de in case va el presente, no will.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Lleva paraguas por si llueve",
+      "correcta": "Take an umbrella in case it rains.",
+      "incorrecta": "Take an umbrella in case it will rain.",
+      "motivo": "Después de in case va el presente, no will."
+     },
+     {
+      "pregunta": "Por la lluvia",
+      "correcta": "It was postponed because of the rain.",
+      "incorrecta": "It was postponed because the rain.",
+      "motivo": "Con un sustantivo se usa because of."
+     },
+     {
+      "pregunta": "Debido a la falta de interés",
+      "correcta": "It was cancelled owing to lack of interest.",
+      "incorrecta": "It was cancelled owing lack of interest.",
+      "motivo": "La expresión completa es owing to."
+     },
+     {
+      "pregunta": "Sin embargo, perdimos",
+      "correcta": "We played well. Nevertheless, we lost.",
+      "incorrecta": "We played well, nevertheless we lost.",
+      "motivo": "Nevertheless empieza una nueva oración y lleva coma."
+     },
+     {
+      "pregunta": "Para no llegar tarde",
+      "correcta": "He left early in order not to be late.",
+      "incorrecta": "He left early in order to not be late.",
+      "motivo": "La negativa es in order not to."
+     },
+     {
+      "pregunta": "Por lo tanto, lo ascendieron",
+      "correcta": "Therefore, they decided to promote him.",
+      "incorrecta": "Because, they decided to promote him.",
+      "motivo": "Para presentar un resultado se usa therefore, no because."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Estaba cansada y, aun así, siguió trabajando.\", \"en\": [\"She was tired, yet she continued to work.\", \"She was tired yet she continued to work.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Estaba cansada y, aun así, siguió trabajando.",
+      "en": [
+       "She was tired, yet she continued to work.",
+       "She was tired yet she continued to work."
+      ]
+     },
+     {
+      "es": "Me encanta cocinar, mientras que él prefiere comer fuera.",
+      "en": [
+       "I love cooking, whereas he prefers to eat out.",
+       "While I love cooking, he prefers to eat out.",
+       "Whereas I love cooking, he prefers to eat out."
+      ]
+     },
+     {
+      "es": "Lleva un paraguas por si llueve.",
+      "en": [
+       "Take an umbrella in case it rains."
+      ]
+     },
+     {
+      "es": "El evento se canceló por falta de interés.",
+      "en": [
+       "The event was cancelled due to lack of interest.",
+       "The event was cancelled owing to lack of interest.",
+       "The event was canceled due to lack of interest."
+      ]
+     },
+     {
+      "es": "Como las carreteras estaban bloqueadas, los rescataron en helicóptero.",
+      "en": [
+       "As the roads were blocked, the victims were rescued by helicopter.",
+       "Since the roads were blocked, they were rescued by helicopter."
+      ]
+     },
+     {
+      "es": "El vuelo se retrasó. Como resultado, muchos pasajeros se quejaron.",
+      "en": [
+       "The flight was delayed. As a result, many passengers complained."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cuatro tipos de conectores",
+    "contenido": {
+     "parrafos": [
+      "Los conectores unen ideas para expresar **contraste**, **propósito**, **razón** o **resultado**. En B2 se suman los más formales: **nevertheless, whereas, owing to, on account of, consequently**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Contraste y propósito",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "although / even though · however / nevertheless",
+       "texto": "Although we played well, we lost. · We played well. Nevertheless, we lost."
+      },
+      {
+       "etiqueta": "yet · while / whereas",
+       "texto": "She was tired, yet she continued. · While I love cooking, he prefers to eat out."
+      },
+      {
+       "etiqueta": "in order (not) to · so as (not) to · so that",
+       "texto": "He left early in order not to be late."
+      },
+      {
+       "etiqueta": "for + sustantivo o -ing (función)",
+       "texto": "This knife is used for cutting plastic."
+      },
+      {
+       "etiqueta": "in case + sujeto + verbo",
+       "texto": "Take an umbrella in case it rains."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Razón y resultado",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "because · as / since + oración",
+       "texto": "As the roads were blocked, they were rescued by helicopter."
+      },
+      {
+       "etiqueta": "because of · due to / owing to · on account of + sustantivo",
+       "texto": "The event was cancelled due to lack of interest."
+      },
+      {
+       "etiqueta": "so (a mitad de frase)",
+       "texto": "We had nothing to do, so we rented a film."
+      },
+      {
+       "etiqueta": "for this reason · as a result",
+       "texto": "Rent is expensive. For this reason, we moved."
+      },
+      {
+       "etiqueta": "consequently / therefore",
+       "texto": "He was a real asset. Therefore, they promoted him."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Con **oración** (sujeto + verbo): although, because, as, since, so that, in case.",
+      "Con **sustantivo**: despite, because of, due to, owing to, on account of.",
+      "**However, nevertheless, therefore, as a result** van al principio de otra oración, con coma."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: because sin of",
+    "contenido": {
+     "texto": "Con un sustantivo hace falta of o to.",
+     "pares": [
+      {
+       "es": "Por la lluvia",
+       "mal": "because the rain",
+       "bien": "because of the rain"
+      },
+      {
+       "es": "Debido a la tormenta",
+       "mal": "due the storm",
+       "bien": "due to the storm"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

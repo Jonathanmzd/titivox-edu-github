@@ -1,0 +1,390 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "inversion-tras-adverbios-negativos",
+  "nombre_corto": "S10",
+  "titulo": "Inversión tras adverbios negativos",
+  "descripcion": "Hardly had we arrived when..., Not only will you..., Never have I met...: auxiliar + sujeto tras una expresión negativa.",
+  "orden": 10,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la inversión (auxiliar + sujeto + verbo) después de expresiones negativas o restrictivas al principio de la frase: hardly/barely/scarcely ... when, no sooner ... than, only if/when/now, not only ... but also, not once, not until, under no circumstances, in no way, nowhere, no way, never (before), rarely, seldom y little; registro formal o enfático. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Hardly ___ we arrived home when we heard the news.\", \"opciones\": [\"have\", \"did\", \"had\"], \"correcta\": \"had\", \"pista\": \"hardly ... when\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Hardly ___ we arrived home when we heard the news.",
+      "opciones": [
+       "have",
+       "did",
+       "had"
+      ],
+      "correcta": "had",
+      "pista": "hardly ... when"
+     },
+     {
+      "frase": "No sooner had the shop opened ___ it went bankrupt.",
+      "opciones": [
+       "that",
+       "than",
+       "when"
+      ],
+      "correcta": "than",
+      "pista": "no sooner ... than"
+     },
+     {
+      "frase": "Only if we invest more ___ we save the company.",
+      "opciones": [
+       "we can",
+       "will we can",
+       "can"
+      ],
+      "correcta": "can",
+      "pista": "only if"
+     },
+     {
+      "frase": "Only now ___ I understand what happened.",
+      "opciones": [
+       "I can",
+       "do I can",
+       "can"
+      ],
+      "correcta": "can",
+      "pista": "only now"
+     },
+     {
+      "frase": "Not only ___ you get a good result, but you'll be the best.",
+      "opciones": [
+       "will",
+       "you will",
+       "do"
+      ],
+      "correcta": "will",
+      "pista": "not only"
+     },
+     {
+      "frase": "Not once ___ she look at me at the party.",
+      "opciones": [
+       "did",
+       "has",
+       "she did"
+      ],
+      "correcta": "did",
+      "pista": "not once"
+     },
+     {
+      "frase": "Under no circumstances ___ we allow this to happen.",
+      "opciones": [
+       "should",
+       "do",
+       "we should"
+      ],
+      "correcta": "should",
+      "pista": "under no circumstances"
+     },
+     {
+      "frase": "In no way ___ I related to this man.",
+      "opciones": [
+       "do",
+       "am",
+       "I am"
+      ],
+      "correcta": "am",
+      "pista": "in no way"
+     },
+     {
+      "frase": "Never before ___ I met such a stupid man.",
+      "opciones": [
+       "have",
+       "did",
+       "I have"
+      ],
+      "correcta": "have",
+      "pista": "never"
+     },
+     {
+      "frase": "Rarely ___ they speak to each other.",
+      "opciones": [
+       "are",
+       "they",
+       "do"
+      ],
+      "correcta": "do",
+      "pista": "rarely"
+     },
+     {
+      "frase": "Little ___ we know about him when we hired him.",
+      "opciones": [
+       "did",
+       "had we",
+       "we did"
+      ],
+      "correcta": "did",
+      "pista": "little"
+     },
+     {
+      "frase": "Barely had I opened the book ___ Mark put on music.",
+      "opciones": [
+       "that",
+       "than",
+       "when"
+      ],
+      "correcta": "when",
+      "pista": "barely ... when"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Nunca había conocido a alguien tan tonto\", \"en\": \"Never have I met such a stupid man\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Nunca había conocido a alguien tan tonto",
+      "en": "Never have I met such a stupid man"
+     },
+     {
+      "es": "Ni una vez me miró",
+      "en": "Not once did she look at me"
+     },
+     {
+      "es": "Rara vez hablan entre ellos",
+      "en": "Rarely do they speak to each other"
+     },
+     {
+      "es": "Sólo ahora lo entiendo",
+      "en": "Only now can I understand it"
+     },
+     {
+      "es": "Bajo ningún concepto lo permitiremos",
+      "en": "Under no circumstances should we allow it"
+     },
+     {
+      "es": "Poco sabíamos de él",
+      "en": "Little did we know about him"
+     },
+     {
+      "es": "De ninguna manera vamos a pagar",
+      "en": "No way are we going to pay"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Nunca había conocido a alguien así\", \"correcta\": \"Never have I met such a man.\", \"incorrecta\": \"Never I have met such a man.\", \"motivo\": \"Tras never al principio, va auxiliar + sujeto.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Nunca había conocido a alguien así",
+      "correcta": "Never have I met such a man.",
+      "incorrecta": "Never I have met such a man.",
+      "motivo": "Tras never al principio, va auxiliar + sujeto."
+     },
+     {
+      "pregunta": "Ni una vez me miró",
+      "correcta": "Not once did she look at me.",
+      "incorrecta": "Not once she looked at me.",
+      "motivo": "Si no hay auxiliar, se usa did: did she look."
+     },
+     {
+      "pregunta": "Apenas llegamos, oímos la noticia",
+      "correcta": "Hardly had we arrived when we heard it.",
+      "incorrecta": "Hardly had we arrived than we heard it.",
+      "motivo": "Hardly va con when; no sooner va con than."
+     },
+     {
+      "pregunta": "En cuanto abrió, quebró",
+      "correcta": "No sooner had it opened than it closed.",
+      "incorrecta": "No sooner had it opened when it closed.",
+      "motivo": "No sooner va con than."
+     },
+     {
+      "pregunta": "Rara vez hablan",
+      "correcta": "Rarely do they speak.",
+      "incorrecta": "Rarely they speak.",
+      "motivo": "Tras rarely va do + sujeto + verbo."
+     },
+     {
+      "pregunta": "Sólo si invertimos podremos salvarla",
+      "correcta": "Only if we invest can we save it.",
+      "incorrecta": "Only if we invest we can save it.",
+      "motivo": "La inversión va en la oración principal: can we save."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Nunca antes había conocido a un hombre tan tonto.\", \"en\": [\"Never before have I met such a stupid man.\", \"Never have I met such a stupid man.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Nunca antes había conocido a un hombre tan tonto.",
+      "en": [
+       "Never before have I met such a stupid man.",
+       "Never have I met such a stupid man."
+      ]
+     },
+     {
+      "es": "Ni una vez me miró en la fiesta.",
+      "en": [
+       "Not once did she look at me at the party."
+      ]
+     },
+     {
+      "es": "Rara vez hablan entre ellos.",
+      "en": [
+       "Rarely do they speak to each other.",
+       "Seldom do they speak to each other."
+      ]
+     },
+     {
+      "es": "Sólo ahora puedo entender lo que pasó de verdad.",
+      "en": [
+       "Only now can I understand what really happened."
+      ]
+     },
+     {
+      "es": "Bajo ningún concepto deberíamos permitir que esto pase.",
+      "en": [
+       "Under no circumstances should we allow this to happen."
+      ]
+     },
+     {
+      "es": "Poco sabíamos de él cuando lo contratamos.",
+      "en": [
+       "Little did we know about him when we hired him."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dar la vuelta para enfatizar",
+    "contenido": {
+     "parrafos": [
+      "Cuando una frase empieza con una expresión **negativa o restrictiva**, el orden se invierte como en una pregunta: **auxiliar + sujeto + verbo**. Es un recurso **formal o enfático**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Hardly, no sooner, only, not",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Hardly / Barely / Scarcely ... when",
+       "texto": "Hardly had we arrived home when we heard the news."
+      },
+      {
+       "etiqueta": "No sooner ... than",
+       "texto": "No sooner had the shop opened its doors than it went bankrupt."
+      },
+      {
+       "etiqueta": "Only if / when / now / + cualquier elemento",
+       "texto": "Only if we invest more money can we save the company. · Only Mark could we trust."
+      },
+      {
+       "etiqueta": "Not only ... but also · Not once · Not until",
+       "texto": "Not only will you get a good result, but you will also be the best. · Not until I see her again will I be happy."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "No, never, rarely, little",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Under no circumstances · In no way",
+       "texto": "Under no circumstances should we allow this. · In no way am I related to this man."
+      },
+      {
+       "etiqueta": "Nowhere · No way (informal)",
+       "texto": "Nowhere were the people more excited. · No way are we going to pay for that."
+      },
+      {
+       "etiqueta": "Never (before)",
+       "texto": "Never before have I met such a stupid man."
+      },
+      {
+       "etiqueta": "Rarely · Seldom · Little",
+       "texto": "Rarely did they speak. · Little did we know about him."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Sin auxiliar, se añade **do/does/did**: Not once **did she look**.",
+      "Con only if / only when / not until, la inversión va en la **segunda** oración.",
+      "Pares fijos: **hardly ... when**, **no sooner ... than**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: no invertir",
+    "contenido": {
+     "texto": "Tras la expresión negativa, el auxiliar va antes del sujeto.",
+     "pares": [
+      {
+       "es": "Nunca he visto algo así",
+       "mal": "Never I have seen it.",
+       "bien": "Never have I seen it."
+      },
+      {
+       "es": "Rara vez salen",
+       "mal": "Rarely they go out.",
+       "bien": "Rarely do they go out."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

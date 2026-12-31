@@ -1,0 +1,389 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "pasado-continuo-forma",
+  "nombre_corto": "S10",
+  "titulo": "Pasado continuo: la forma",
+  "descripcion": "Lo que estaba pasando en un momento del pasado: was/were + -ing, negativas, preguntas y respuestas cortas.",
+  "orden": 10,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el pasado continuo: was/were + verbo con -ing (I was working), negativa (wasn't working), pregunta (Were you working?), respuestas cortas y la ortografía del -ing. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ working at six.\", \"opciones\": [\"was\", \"were\", \"did\"], \"correcta\": \"was\", \"pista\": \"I\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ working at six.",
+      "opciones": [
+       "was",
+       "were",
+       "did"
+      ],
+      "correcta": "was",
+      "pista": "I"
+     },
+     {
+      "frase": "They ___ playing football.",
+      "opciones": [
+       "were",
+       "was",
+       "did"
+      ],
+      "correcta": "were",
+      "pista": "they"
+     },
+     {
+      "frase": "She ___ not sleeping.",
+      "opciones": [
+       "was",
+       "were",
+       "is"
+      ],
+      "correcta": "was",
+      "pista": "she"
+     },
+     {
+      "frase": "___ you watching TV?",
+      "opciones": [
+       "Were",
+       "Was",
+       "Did"
+      ],
+      "correcta": "Were",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "___ he working?",
+      "opciones": [
+       "Was",
+       "Were",
+       "Did"
+      ],
+      "correcta": "Was",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "Yes, I ___.",
+      "opciones": [
+       "was",
+       "were",
+       "did"
+      ],
+      "correcta": "was",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, they ___.",
+      "opciones": [
+       "weren't",
+       "wasn't",
+       "didn't"
+      ],
+      "correcta": "weren't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "We were ___.",
+      "opciones": [
+       "studying",
+       "studing",
+       "studdying"
+      ],
+      "correcta": "studying",
+      "pista": "study + -ing"
+     },
+     {
+      "frase": "He was ___.",
+      "opciones": [
+       "swimming",
+       "swiming",
+       "swimmming"
+      ],
+      "correcta": "swimming",
+      "pista": "swim: se duplica la m"
+     },
+     {
+      "frase": "It was ___.",
+      "opciones": [
+       "raining",
+       "rainning",
+       "raineing"
+      ],
+      "correcta": "raining",
+      "pista": "rain + -ing"
+     },
+     {
+      "frase": "I was ___ dinner.",
+      "opciones": [
+       "making",
+       "makeing",
+       "makking"
+      ],
+      "correcta": "making",
+      "pista": "make: se quita la e"
+     },
+     {
+      "frase": "She was ___ a letter.",
+      "opciones": [
+       "writing",
+       "writeing",
+       "writting"
+      ],
+      "correcta": "writing",
+      "pista": "write: se quita la e"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Yo estaba trabajando a las seis\", \"en\": \"I was working at six\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Yo estaba trabajando a las seis",
+      "en": "I was working at six"
+     },
+     {
+      "es": "Ellos estaban jugando al fútbol",
+      "en": "They were playing football"
+     },
+     {
+      "es": "Ella no estaba durmiendo",
+      "en": "She wasn't sleeping"
+     },
+     {
+      "es": "¿Estabas viendo la tele?",
+      "en": "Were you watching TV"
+     },
+     {
+      "es": "Él estaba nadando",
+      "en": "He was swimming"
+     },
+     {
+      "es": "Estaba lloviendo",
+      "en": "It was raining"
+     },
+     {
+      "es": "Yo estaba haciendo la cena",
+      "en": "I was making dinner"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella estaba trabajando\", \"correcta\": \"She was working.\", \"incorrecta\": \"She were working.\", \"motivo\": \"Con she se usa was.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella estaba trabajando",
+      "correcta": "She was working.",
+      "incorrecta": "She were working.",
+      "motivo": "Con she se usa was."
+     },
+     {
+      "pregunta": "Ellos estaban jugando",
+      "correcta": "They were playing.",
+      "incorrecta": "They was playing.",
+      "motivo": "Con they se usa were."
+     },
+     {
+      "pregunta": "¿Estaba trabajando?",
+      "correcta": "Was he working?",
+      "incorrecta": "Did he working?",
+      "motivo": "La pregunta empieza con was o were, no con did."
+     },
+     {
+      "pregunta": "No estaba durmiendo",
+      "correcta": "I wasn't sleeping.",
+      "incorrecta": "I didn't sleeping.",
+      "motivo": "Con -ing se niega con wasn't o weren't, no con didn't."
+     },
+     {
+      "pregunta": "Él estaba nadando",
+      "correcta": "He was swimming.",
+      "incorrecta": "He was swiming.",
+      "motivo": "Consonante + vocal + consonante: se duplica la última: swimming."
+     },
+     {
+      "pregunta": "Responde: sí, yo sí",
+      "correcta": "Yes, I was.",
+      "incorrecta": "Yes, I did.",
+      "motivo": "La respuesta corta repite was o were de la pregunta: Were you…? → Yes, I was."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Yo estaba trabajando a las seis.\", \"en\": [\"I was working at six.\", \"I was working at 6.\", \"I was working at six o'clock.\", \"I was working at 6 o'clock.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Yo estaba trabajando a las seis.",
+      "en": [
+       "I was working at six.",
+       "I was working at 6.",
+       "I was working at six o'clock.",
+       "I was working at 6 o'clock."
+      ]
+     },
+     {
+      "es": "Ellos estaban jugando al fútbol.",
+      "en": [
+       "They were playing football."
+      ]
+     },
+     {
+      "es": "Ella no estaba durmiendo.",
+      "en": [
+       "She wasn't sleeping.",
+       "She was not sleeping."
+      ]
+     },
+     {
+      "es": "¿Estabas viendo la tele?",
+      "en": [
+       "Were you watching TV?",
+       "Were you watching television?"
+      ]
+     },
+     {
+      "es": "Él estaba nadando.",
+      "en": [
+       "He was swimming."
+      ]
+     },
+     {
+      "es": "Estaba lloviendo.",
+      "en": [
+       "It was raining."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Lo que estaba pasando",
+    "contenido": {
+     "parrafos": [
+      "El pasado continuo describe una acción **en progreso** en un momento del pasado. Se forma con **was / were + verbo con -ing**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I/he/she/it was working  ·  you/we/they were working"
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "wasn't working  ·  weren't working"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Was she working?  ·  Were you working?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I was.  ·  No, they weren't."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se escribe el -ing",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Regla general: + ing",
+       "texto": "work → working  ·  study → studying"
+      },
+      {
+       "etiqueta": "consonante + e: se quita la e",
+       "texto": "live → living  ·  make → making"
+      },
+      {
+       "etiqueta": "consonante + vocal + consonante: se duplica",
+       "texto": "run → running  ·  swim → swimming"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Was** con I, he, she, it; **were** con you, we, they.",
+      "En la pregunta y la negativa **no se usa did**: Was she working? · She wasn't working.",
+      "El verbo lleva **-ing** siempre."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: did con was y were",
+    "contenido": {
+     "texto": "Was y were hacen solos la pregunta y la negativa.",
+     "pares": [
+      {
+       "es": "¿Estaba trabajando?",
+       "mal": "Did he working?",
+       "bien": "Was he working?"
+      },
+      {
+       "es": "No estaba durmiendo",
+       "mal": "I didn't sleeping.",
+       "bien": "I wasn't sleeping."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

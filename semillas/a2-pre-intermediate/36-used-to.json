@@ -1,0 +1,396 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "used-to",
+  "nombre_corto": "S36",
+  "titulo": "Used to y didn't use to",
+  "descripcion": "Hablar de hábitos y situaciones del pasado que ya no son verdad: used to, didn't use to, y la diferencia con usually.",
+  "orden": 36,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: used to para hábitos y estados del pasado que ya no son verdad (I used to go dancing), la negativa didn't use to, la pregunta Did you use to…?, y usually para los hábitos de hoy. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"When I was a teenager, I ___ go dancing every weekend.\", \"opciones\": [\"used to\", \"use to\", \"usually\"], \"correcta\": \"used to\", \"pista\": \"hábito del pasado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "When I was a teenager, I ___ go dancing every weekend.",
+      "opciones": [
+       "used to",
+       "use to",
+       "usually"
+      ],
+      "correcta": "used to",
+      "pista": "hábito del pasado"
+     },
+     {
+      "frase": "I ___ be blond when I was a child.",
+      "opciones": [
+       "used to",
+       "usually",
+       "use to"
+      ],
+      "correcta": "used to",
+      "pista": "ya no es verdad"
+     },
+     {
+      "frase": "Every Sunday we ___ play in the street.",
+      "opciones": [
+       "used to",
+       "usually",
+       "use to"
+      ],
+      "correcta": "used to",
+      "pista": "hábito del pasado"
+     },
+     {
+      "frase": "We ___ eat pizza on Sundays. (hoy)",
+      "opciones": [
+       "usually",
+       "used to",
+       "use to"
+      ],
+      "correcta": "usually",
+      "pista": "hábito de hoy"
+     },
+     {
+      "frase": "I ___ have a salad for dinner. (hoy)",
+      "opciones": [
+       "usually",
+       "used to",
+       "use to"
+      ],
+      "correcta": "usually",
+      "pista": "hábito de hoy"
+     },
+     {
+      "frase": "She didn't ___ like coffee.",
+      "opciones": [
+       "use to",
+       "used to",
+       "usually"
+      ],
+      "correcta": "use to",
+      "pista": "negativa"
+     },
+     {
+      "frase": "Did you ___ live here?",
+      "opciones": [
+       "use to",
+       "used to",
+       "usually"
+      ],
+      "correcta": "use to",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "Yes, I ___.",
+      "opciones": [
+       "did",
+       "used",
+       "was"
+      ],
+      "correcta": "did",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, we ___.",
+      "opciones": [
+       "didn't",
+       "didn't use",
+       "weren't"
+      ],
+      "correcta": "didn't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "He ___ smoke, but he stopped.",
+      "opciones": [
+       "used to",
+       "usually",
+       "use to"
+      ],
+      "correcta": "used to",
+      "pista": "ya no es verdad"
+     },
+     {
+      "frase": "I ___ go to school by bus. (hoy)",
+      "opciones": [
+       "usually",
+       "used to",
+       "use to"
+      ],
+      "correcta": "usually",
+      "pista": "hábito de hoy"
+     },
+     {
+      "frase": "They ___ live in Paris. They moved.",
+      "opciones": [
+       "used to",
+       "usually",
+       "use to"
+      ],
+      "correcta": "used to",
+      "pista": "ya no es verdad"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Yo solía ir a bailar\", \"en\": \"I used to go dancing\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Yo solía ir a bailar",
+      "en": "I used to go dancing"
+     },
+     {
+      "es": "Solía ser rubio de niño",
+      "en": "I used to be blond as a child"
+     },
+     {
+      "es": "Cada domingo jugábamos en la calle",
+      "en": "We used to play in the street"
+     },
+     {
+      "es": "Normalmente comemos pizza los domingos",
+      "en": "We usually eat pizza on Sundays"
+     },
+     {
+      "es": "Ella no solía tomar café",
+      "en": "She didn't use to drink coffee"
+     },
+     {
+      "es": "¿Solías vivir aquí?",
+      "en": "Did you use to live here"
+     },
+     {
+      "es": "Normalmente voy a la escuela en autobús",
+      "en": "I usually go to school by bus"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Normalmente comemos pizza (hoy)\", \"correcta\": \"We usually eat pizza on Sundays.\", \"incorrecta\": \"We use to eat pizza on Sundays.\", \"motivo\": \"Para hábitos de hoy se usa usually; used to es sólo del pasado.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Normalmente comemos pizza (hoy)",
+      "correcta": "We usually eat pizza on Sundays.",
+      "incorrecta": "We use to eat pizza on Sundays.",
+      "motivo": "Para hábitos de hoy se usa usually; used to es sólo del pasado."
+     },
+     {
+      "pregunta": "Solía ir a bailar",
+      "correcta": "I used to go dancing.",
+      "incorrecta": "I use to go dancing.",
+      "motivo": "En afirmativa se escribe used to, con -d."
+     },
+     {
+      "pregunta": "Ella no solía beber café",
+      "correcta": "She didn't use to drink coffee.",
+      "incorrecta": "She didn't used to drink coffee.",
+      "motivo": "Después de didn't va use to, sin -d."
+     },
+     {
+      "pregunta": "¿Solías vivir aquí?",
+      "correcta": "Did you use to live here?",
+      "incorrecta": "Did you used to live here?",
+      "motivo": "Después de did va use to, sin -d."
+     },
+     {
+      "pregunta": "Solía ser rubio",
+      "correcta": "He used to be blond.",
+      "incorrecta": "He used be blond.",
+      "motivo": "Hace falta to: used to be."
+     },
+     {
+      "pregunta": "Normalmente voy en autobús (hoy)",
+      "correcta": "I usually go to school by bus.",
+      "incorrecta": "I used to go to school by bus.",
+      "motivo": "Used to dice que ya no es así; para hoy se usa usually."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Solía ir a bailar cada fin de semana.\", \"en\": [\"I used to go dancing every weekend.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Solía ir a bailar cada fin de semana.",
+      "en": [
+       "I used to go dancing every weekend."
+      ]
+     },
+     {
+      "es": "Solía ser rubio de niño.",
+      "en": [
+       "I used to be blond as a child.",
+       "I used to be blond when I was a child."
+      ]
+     },
+     {
+      "es": "Cada domingo jugábamos en la calle.",
+      "en": [
+       "Every Sunday we used to play in the street.",
+       "We used to play in the street every Sunday."
+      ]
+     },
+     {
+      "es": "Normalmente comemos pizza los domingos.",
+      "en": [
+       "We usually eat pizza on Sundays."
+      ]
+     },
+     {
+      "es": "Ella no solía tomar café.",
+      "en": [
+       "She didn't use to drink coffee.",
+       "She did not use to drink coffee."
+      ]
+     },
+     {
+      "es": "¿Solías vivir aquí?",
+      "en": [
+       "Did you use to live here?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Antes sí, ahora no",
+    "contenido": {
+     "parrafos": [
+      "**Used to** habla de **hábitos** y **estados** del pasado que **ya no son verdad**: **I used to** go dancing (y ya no voy)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Qué significa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Hábitos del pasado",
+       "texto": "When I was a teenager, I used to go dancing every weekend.  ·  Every Sunday after lunch, we used to play in the street."
+      },
+      {
+       "etiqueta": "Estados del pasado que ya no son verdad",
+       "texto": "I used to be blond when I was a child."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I / you / he… used to do"
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "didn't use to do"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Did I / you / he… use to do?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I did.  ·  No, I didn't."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Usually: hábitos de hoy",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente",
+       "texto": "I usually have a salad and some fruit for dinner.  ·  I usually go to school by bus."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Used to** (con -d) sólo en afirmativas; en negativas y preguntas, **use to**.",
+      "**Used to** es **sólo pasado**; para los hábitos de **hoy** se usa **usually**.",
+      "Después de **used to** el verbo va en infinitivo."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: use to para hoy",
+    "contenido": {
+     "texto": "Para lo que haces hoy se usa usually.",
+     "pares": [
+      {
+       "es": "Normalmente comemos pizza",
+       "mal": "We use to eat pizza on Sundays.",
+       "bien": "We usually eat pizza on Sundays."
+      },
+      {
+       "es": "Ella no solía beber café",
+       "mal": "She didn't used to drink coffee.",
+       "bien": "She didn't use to drink coffee."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

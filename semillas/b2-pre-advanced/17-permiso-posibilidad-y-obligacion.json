@@ -1,0 +1,396 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "permiso-posibilidad-y-obligacion",
+  "nombre_corto": "S17",
+  "titulo": "Permiso, posibilidad y obligación",
+  "descripcion": "Must y have to, needn't, be allowed/permitted to, be supposed/meant to y had better.",
+  "orden": 17,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: must (obligación de quien habla) y have to (externa), mustn't (prohibido) y don't have to (no hace falta); don't need to / needn't / didn't need to / needn't have; be able to / be allowed to (permiso o posibilidad; no se dice it is allowed to), be permitted to (formal u oficial), be supposed/meant to (lo que se debería o no hacer) y had better (not) con consecuencia negativa. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"MANAGER: You ___ be here at 7.\", \"opciones\": [\"have to\", \"mustn't\", \"must\"], \"correcta\": \"must\", \"pista\": \"lo exige quien habla\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "MANAGER: You ___ be here at 7.",
+      "opciones": [
+       "have to",
+       "mustn't",
+       "must"
+      ],
+      "correcta": "must",
+      "pista": "lo exige quien habla"
+     },
+     {
+      "frase": "WORKER: I ___ be there at 7.",
+      "opciones": [
+       "must",
+       "have to",
+       "mustn't"
+      ],
+      "correcta": "have to",
+      "pista": "obligación externa"
+     },
+     {
+      "frase": "You ___ wait here. It's not allowed.",
+      "opciones": [
+       "mustn't",
+       "needn't",
+       "don't have to"
+      ],
+      "correcta": "mustn't",
+      "pista": "prohibido"
+     },
+     {
+      "frase": "Thanks, but you ___ brought wine.",
+      "opciones": [
+       "don't need",
+       "didn't need",
+       "needn't have"
+      ],
+      "correcta": "needn't have",
+      "pista": "lo hiciste sin hacer falta"
+     },
+     {
+      "frase": "We were allowed ___ eat all we wanted.",
+      "opciones": [
+       "to",
+       "for",
+       "(nada)"
+      ],
+      "correcta": "to",
+      "pista": "permiso"
+     },
+     {
+      "frase": "You ___ to use mobile phones.",
+      "opciones": [
+       "is allowed",
+       "allow",
+       "are allowed"
+      ],
+      "correcta": "are allowed",
+      "pista": "permitido"
+     },
+     {
+      "frase": "It ___ to take photos of the documents.",
+      "opciones": [
+       "is not permitted",
+       "not permits",
+       "doesn't permitted"
+      ],
+      "correcta": "is not permitted",
+      "pista": "formal"
+     },
+     {
+      "frase": "We are ___ to check in one hour before.",
+      "opciones": [
+       "suppose",
+       "supposed",
+       "supposing"
+      ],
+      "correcta": "supposed",
+      "pista": "lo que se debe hacer"
+     },
+     {
+      "frase": "You aren't meant ___ be here.",
+      "opciones": [
+       "(nada)",
+       "for",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "no deberías"
+     },
+     {
+      "frase": "We'd better ___, or we'll miss our train.",
+      "opciones": [
+       "to hurry up",
+       "hurrying up",
+       "hurry up"
+      ],
+      "correcta": "hurry up",
+      "pista": "consecuencia"
+     },
+     {
+      "frase": "You'd better ___ tell her you broke the vase.",
+      "opciones": [
+       "no",
+       "don't",
+       "not"
+      ],
+      "correcta": "not",
+      "pista": "negativa"
+     },
+     {
+      "frase": "You won't be able ___ finish in time.",
+      "opciones": [
+       "to",
+       "(nada)",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "posibilidad"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Debes descansar dos semanas\", \"en\": \"You must rest for two weeks\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Debes descansar dos semanas",
+      "en": "You must rest for two weeks"
+     },
+     {
+      "es": "No puedes esperar aquí",
+      "en": "You mustn't wait here"
+     },
+     {
+      "es": "No hacía falta que trajeras vino",
+      "en": "You needn't have brought wine"
+     },
+     {
+      "es": "Nos dejaron comer todo lo que quisimos",
+      "en": "We were allowed to eat all we wanted"
+     },
+     {
+      "es": "Se supone que debemos facturar una hora antes",
+      "en": "We are supposed to check in an hour before"
+     },
+     {
+      "es": "No deberías estar aquí",
+      "en": "You aren't supposed to be here"
+     },
+     {
+      "es": "Mejor no le digas que rompiste el jarrón",
+      "en": "You'd better not tell her"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Se permite usar el móvil\", \"correcta\": \"You are allowed to use mobile phones.\", \"incorrecta\": \"It is allowed to use mobile phones.\", \"motivo\": \"No se dice it is allowed to: you are allowed to, o using phones is allowed.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Se permite usar el móvil",
+      "correcta": "You are allowed to use mobile phones.",
+      "incorrecta": "It is allowed to use mobile phones.",
+      "motivo": "No se dice it is allowed to: you are allowed to, o using phones is allowed."
+     },
+     {
+      "pregunta": "Está prohibido esperar aquí",
+      "correcta": "You mustn't wait here.",
+      "incorrecta": "You don't have to wait here.",
+      "motivo": "Mustn't prohíbe; don't have to sólo dice que no hace falta."
+     },
+     {
+      "pregunta": "No hacía falta que vinieras (y viniste)",
+      "correcta": "You needn't have come.",
+      "incorrecta": "You didn't need come.",
+      "motivo": "Lo hiciste sin necesidad: needn't have + participio."
+     },
+     {
+      "pregunta": "Se supone que debemos llegar a las 8",
+      "correcta": "We are supposed to arrive at 8.",
+      "incorrecta": "We are suppose to arrive at 8.",
+      "motivo": "Se escribe supposed, con -d."
+     },
+     {
+      "pregunta": "Mejor nos damos prisa",
+      "correcta": "We'd better hurry up.",
+      "incorrecta": "We'd better to hurry up.",
+      "motivo": "Had better va con el verbo sin to."
+     },
+     {
+      "pregunta": "No se permiten picnics en el parque",
+      "correcta": "Picnics are not permitted in the park.",
+      "incorrecta": "Picnics are not permitting in the park.",
+      "motivo": "En pasiva va el participio: permitted."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Debes descansar dos semanas.\", \"en\": [\"You must rest for two weeks.\", \"You have to rest for two weeks.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Debes descansar dos semanas.",
+      "en": [
+       "You must rest for two weeks.",
+       "You have to rest for two weeks."
+      ]
+     },
+     {
+      "es": "No hace falta que esperes aquí.",
+      "en": [
+       "You don't have to wait here.",
+       "You needn't wait here.",
+       "You don't need to wait here."
+      ]
+     },
+     {
+      "es": "Gracias, pero no hacía falta que trajeras vino.",
+      "en": [
+       "Thanks, but you needn't have brought wine.",
+       "Thanks, but you didn't need to bring wine."
+      ]
+     },
+     {
+      "es": "Los empleados tienen permitido usar dispositivos móviles.",
+      "en": [
+       "Employees are permitted to use mobile devices.",
+       "Employees are allowed to use mobile devices."
+      ]
+     },
+     {
+      "es": "No se supone que debas estar aquí.",
+      "en": [
+       "You aren't supposed to be here.",
+       "You're not supposed to be here.",
+       "You aren't meant to be here."
+      ]
+     },
+     {
+      "es": "Mejor nos damos prisa o perderemos el tren.",
+      "en": [
+       "We'd better hurry up, or we'll miss our train.",
+       "We had better hurry up, or we'll miss our train.",
+       "We'd better hurry or we'll miss our train."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Permitido, posible, obligatorio",
+    "contenido": {
+     "parrafos": [
+      "En B2 se repasan **must / have to** y **needn't**, y se suman expresiones más formales de **permiso** y **obligación**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Obligación y necesidad",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "must · have to",
+       "texto": "MANAGER: You must be here at 7. · WORKER: I have to be there at 7."
+      },
+      {
+       "etiqueta": "mustn't · don't have to",
+       "texto": "You mustn't wait here. (prohibido) · You don't have to wait here. (no hace falta)"
+      },
+      {
+       "etiqueta": "don't need to · needn't",
+       "texto": "en general · dar permiso para no hacerlo"
+      },
+      {
+       "etiqueta": "didn't need to · needn't have",
+       "texto": "no se hizo · se hizo sin hacer falta"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Permiso y lo esperado",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "be able to / be allowed to",
+       "texto": "We were allowed to eat all we wanted. · You won't be able to finish in time."
+      },
+      {
+       "etiqueta": "be permitted to · formal u oficial",
+       "texto": "It is not permitted to take photos. · Picnics are not permitted in the park."
+      },
+      {
+       "etiqueta": "be supposed / meant to",
+       "texto": "We are supposed to check in one hour before take-off."
+      },
+      {
+       "etiqueta": "had better (not)",
+       "texto": "We'd better hurry up, or we'll miss our train."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Allowed** no es común después de **it is**: mejor **You are allowed to** o **Using phones is allowed**.",
+      "**Had better** va sin to y suele advertir de una consecuencia."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: it is allowed to",
+    "contenido": {
+     "texto": "Se usa la persona como sujeto.",
+     "pares": [
+      {
+       "es": "Se permite fumar",
+       "mal": "It is allowed to smoke.",
+       "bien": "You are allowed to smoke."
+      },
+      {
+       "es": "Mejor vete",
+       "mal": "You'd better to go.",
+       "bien": "You'd better go."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

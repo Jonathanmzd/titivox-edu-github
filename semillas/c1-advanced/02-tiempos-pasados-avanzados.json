@@ -1,0 +1,398 @@
+{
+ "modulo": "c1-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "C1 Advanced",
+  "orden": 6
+ },
+ "seccion": {
+  "slug": "tiempos-pasados-avanzados",
+  "nombre_corto": "S2",
+  "titulo": "Tiempos pasados avanzados",
+  "descripcion": "Pasados para suavizar, hipótesis, molestias repetidas, lamentos y deducciones sobre el pasado.",
+  "orden": 2,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel C1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los usos avanzados del pasado: pasado simple para suavizar (I thought we agreed...) y con sentido irreal (I wish, I'd rather, it's time, as if); pasado continuo para molestias repetidas (was always interrupting), acciones repetidas temporales y cortesía (we were hoping); pasado perfecto para la acción anterior, lamentos o expectativas no cumplidas (had hoped), y pasado perfecto continuo para deducir o explicar la causa de un estado pasado. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ we agreed to meet on Tuesday?\", \"opciones\": [\"had thought\", \"thought\", \"think\"], \"correcta\": \"thought\", \"pista\": \"suavizar\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ we agreed to meet on Tuesday?",
+      "opciones": [
+       "had thought",
+       "thought",
+       "think"
+      ],
+      "correcta": "thought",
+      "pista": "suavizar"
+     },
+     {
+      "frase": "It's time we ___.",
+      "opciones": [
+       "left",
+       "had left",
+       "leave"
+      ],
+      "correcta": "left",
+      "pista": "irreal"
+     },
+     {
+      "frase": "I'd rather you ___ studying now.",
+      "opciones": [
+       "were",
+       "are",
+       "had been"
+      ],
+      "correcta": "were",
+      "pista": "irreal"
+     },
+     {
+      "frase": "I wish I had ___ the answer.",
+      "opciones": [
+       "knew",
+       "know",
+       "known"
+      ],
+      "correcta": "known",
+      "pista": "lamento"
+     },
+     {
+      "frase": "He was always ___ me during meetings.",
+      "opciones": [
+       "interrupting",
+       "interrupt",
+       "interrupted"
+      ],
+      "correcta": "interrupting",
+      "pista": "molestia"
+     },
+     {
+      "frase": "When she was in hospital, we ___ visiting her every day.",
+      "opciones": [
+       "did",
+       "had",
+       "were"
+      ],
+      "correcta": "were",
+      "pista": "repetido temporal"
+     },
+     {
+      "frase": "We were ___ you might explain the new plan.",
+      "opciones": [
+       "hoped",
+       "hoping",
+       "hope"
+      ],
+      "correcta": "hoping",
+      "pista": "cortesía"
+     },
+     {
+      "frase": "She had ___ better results.",
+      "opciones": [
+       "expecting",
+       "expected",
+       "expect"
+      ],
+      "correcta": "expected",
+      "pista": "expectativa no cumplida"
+     },
+     {
+      "frase": "I had ___ you would let me know.",
+      "opciones": [
+       "hoped",
+       "hoping",
+       "hope"
+      ],
+      "correcta": "hoped",
+      "pista": "esperanza frustrada"
+     },
+     {
+      "frase": "She had been ___. Her eyes were red.",
+      "opciones": [
+       "cried",
+       "crying",
+       "cry"
+      ],
+      "correcta": "crying",
+      "pista": "deducción"
+     },
+     {
+      "frase": "She was exhausted; she had been ___ all day.",
+      "opciones": [
+       "work",
+       "working",
+       "worked"
+      ],
+      "correcta": "working",
+      "pista": "causa"
+     },
+     {
+      "frase": "He ___ finished the report, and then he went home.",
+      "opciones": [
+       "had",
+       "has",
+       "was"
+      ],
+      "correcta": "had",
+      "pista": "acción anterior"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Pensé que habíamos quedado el martes\", \"en\": \"I thought we agreed to meet on Tuesday\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Pensé que habíamos quedado el martes",
+      "en": "I thought we agreed to meet on Tuesday"
+     },
+     {
+      "es": "Ya es hora de irnos",
+      "en": "It's time we left"
+     },
+     {
+      "es": "Siempre me estaba interrumpiendo",
+      "en": "He was always interrupting me"
+     },
+     {
+      "es": "Esperábamos que pudieras explicarlo",
+      "en": "We were hoping you might explain it"
+     },
+     {
+      "es": "Ella esperaba mejores resultados",
+      "en": "She had expected better results"
+     },
+     {
+      "es": "Había estado llorando",
+      "en": "She had been crying"
+     },
+     {
+      "es": "Estaban mojados porque habían caminado",
+      "en": "They were wet because they had been walking"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Siempre me interrumpía (me molestaba)\", \"correcta\": \"He was always interrupting me.\", \"incorrecta\": \"He always interrupted me now.\", \"motivo\": \"Para una molestia repetida: was always + -ing.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Siempre me interrumpía (me molestaba)",
+      "correcta": "He was always interrupting me.",
+      "incorrecta": "He always interrupted me now.",
+      "motivo": "Para una molestia repetida: was always + -ing."
+     },
+     {
+      "pregunta": "Ojalá hubiera sabido la respuesta",
+      "correcta": "I wish I had known the answer.",
+      "incorrecta": "I wish I knew the answer yesterday.",
+      "motivo": "Para lamentar el pasado: wish + pasado perfecto."
+     },
+     {
+      "pregunta": "Había estado llorando: tenía los ojos rojos",
+      "correcta": "She had been crying.",
+      "incorrecta": "She was crying before her eyes were red.",
+      "motivo": "Para deducir la causa de algo visible: pasado perfecto continuo."
+     },
+     {
+      "pregunta": "Esperaba que me avisaras (y no lo hiciste)",
+      "correcta": "I had hoped you would let me know.",
+      "incorrecta": "I hoped you will let me know.",
+      "motivo": "Una esperanza que no se cumplió: had hoped."
+     },
+     {
+      "pregunta": "Ya es hora de irnos",
+      "correcta": "It's time we left.",
+      "incorrecta": "It's time we leave.",
+      "motivo": "It's time + sujeto va con pasado."
+     },
+     {
+      "pregunta": "Esperábamos que lo explicaras",
+      "correcta": "We were hoping you might explain it.",
+      "incorrecta": "We hope you explained it.",
+      "motivo": "El pasado continuo suaviza una petición."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Pensé que habíamos quedado en vernos el martes.\", \"en\": [\"I thought we agreed to meet on Tuesday.\", \"I thought we had agreed to meet on Tuesday.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Pensé que habíamos quedado en vernos el martes.",
+      "en": [
+       "I thought we agreed to meet on Tuesday.",
+       "I thought we had agreed to meet on Tuesday."
+      ]
+     },
+     {
+      "es": "Preferiría que estuvieras estudiando ahora.",
+      "en": [
+       "I'd rather you were studying now.",
+       "I would rather you were studying now."
+      ]
+     },
+     {
+      "es": "Siempre me estaba interrumpiendo en las reuniones.",
+      "en": [
+       "He was always interrupting me during meetings.",
+       "He was always interrupting me in meetings."
+      ]
+     },
+     {
+      "es": "Esperábamos que pudieras explicar el nuevo plan.",
+      "en": [
+       "We were hoping you might explain the new plan.",
+       "We were hoping you could explain the new plan."
+      ]
+     },
+     {
+      "es": "Esperaba que me avisaras.",
+      "en": [
+       "I had hoped you would let me know.",
+       "I had hoped that you would let me know."
+      ]
+     },
+     {
+      "es": "Estaba agotada; había estado trabajando todo el día.",
+      "en": [
+       "She was exhausted; she had been working all day.",
+       "She was exhausted. She had been working all day."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "El pasado que no sólo es pasado",
+    "contenido": {
+     "parrafos": [
+      "En C1 los tiempos pasados también sirven para **suavizar**, hablar de lo **irreal**, quejarse de **molestias** y explicar o **deducir** lo que pasó."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pasado simple y continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Simple · suavizar",
+       "texto": "I thought we agreed to meet on Tuesday?"
+      },
+      {
+       "etiqueta": "Simple · irreal",
+       "texto": "It's time we left. · I'd rather you were studying now. (I wish, I'd rather, it's time, as if)"
+      },
+      {
+       "etiqueta": "Continuo · molestia repetida",
+       "texto": "He was always interrupting me during meetings."
+      },
+      {
+       "etiqueta": "Continuo · repetido temporal",
+       "texto": "When she was in hospital, we were visiting her every day."
+      },
+      {
+       "etiqueta": "Continuo · cortesía",
+       "texto": "We were hoping you might explain the new plan."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pasado perfecto y perfecto continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Acción anterior",
+       "texto": "He had finished the report, and then he went home."
+      },
+      {
+       "etiqueta": "Lamento o expectativa no cumplida",
+       "texto": "She had expected better results. · I had hoped you would let me know."
+      },
+      {
+       "etiqueta": "Deducción",
+       "texto": "She had been crying — her eyes were red."
+      },
+      {
+       "etiqueta": "Causa de un estado pasado",
+       "texto": "She was exhausted; she had been working all day."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**had hoped / had expected** = no se cumplió.",
+      "**was always + -ing** muestra fastidio.",
+      "El pasado tras **wish, it's time, I'd rather** habla del presente."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: presente tras it's time o I'd rather",
+    "contenido": {
+     "texto": "Va el pasado.",
+     "pares": [
+      {
+       "es": "Ya es hora de que te vayas",
+       "mal": "It's time you go.",
+       "bien": "It's time you went."
+      },
+      {
+       "es": "Prefiero que vengas",
+       "mal": "I'd rather you come.",
+       "bien": "I'd rather you came."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

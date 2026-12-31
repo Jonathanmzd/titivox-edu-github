@@ -1,0 +1,390 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "todos-los-tiempos-narrativos",
+  "nombre_corto": "S9",
+  "titulo": "Todos los tiempos narrativos",
+  "descripcion": "Pasado simple y continuo, pasado perfecto simple y continuo para contar una historia.",
+  "orden": 9,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los tiempos narrativos: pasado simple (acciones terminadas, hábitos, secuencia), pasado continuo (acción en curso, escena), pasado perfecto simple (lo anterior, cuánto se había hecho, duración con verbos de estado) y pasado perfecto continuo (duración de una acción hasta un momento pasado, acciones repetidas). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We ___ to the zoo last week.\", \"opciones\": [\"had gone\", \"went\", \"were going\"], \"correcta\": \"went\", \"pista\": \"terminado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We ___ to the zoo last week.",
+      "opciones": [
+       "had gone",
+       "went",
+       "were going"
+      ],
+      "correcta": "went",
+      "pista": "terminado"
+     },
+     {
+      "frase": "Yesterday at 10 p.m. I ___ sleeping.",
+      "opciones": [
+       "did",
+       "was",
+       "had"
+      ],
+      "correcta": "was",
+      "pista": "en curso"
+     },
+     {
+      "frase": "When I met her, I had never ___ in a serious relationship.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "been",
+      "pista": "antes"
+     },
+     {
+      "frase": "We had ___ 500 miles and were tired.",
+      "opciones": [
+       "drove",
+       "driven",
+       "driving"
+      ],
+      "correcta": "driven",
+      "pista": "cuánto"
+     },
+     {
+      "frase": "When she died, they had ___ married for 48 years.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "been",
+      "pista": "duración con estado"
+     },
+     {
+      "frase": "I was furious. I had been ___ for him for an hour.",
+      "opciones": [
+       "wait",
+       "waited",
+       "waiting"
+      ],
+      "correcta": "waiting",
+      "pista": "duración"
+     },
+     {
+      "frase": "We had been ___ for less than an hour when the car broke down.",
+      "opciones": [
+       "driving",
+       "drove",
+       "driven"
+      ],
+      "correcta": "driving",
+      "pista": "duración"
+     },
+     {
+      "frase": "She had been ___ a letter every day for a year.",
+      "opciones": [
+       "wrote",
+       "written",
+       "writing"
+      ],
+      "correcta": "writing",
+      "pista": "repetida"
+     },
+     {
+      "frase": "It was getting dark, and I ___ walking to the pub.",
+      "opciones": [
+       "had",
+       "did",
+       "was"
+      ],
+      "correcta": "was",
+      "pista": "la escena"
+     },
+     {
+      "frase": "She opened the door, ___ at us and left.",
+      "opciones": [
+       "was looking",
+       "looked",
+       "had looked"
+      ],
+      "correcta": "looked",
+      "pista": "secuencia"
+     },
+     {
+      "frase": "How many hours ___ he slept when you woke him up?",
+      "opciones": [
+       "had",
+       "was",
+       "has"
+      ],
+      "correcta": "had",
+      "pista": "cuánto antes"
+     },
+     {
+      "frase": "I ___ her since the day we met.",
+      "opciones": [
+       "was loving",
+       "had been loving",
+       "loved"
+      ],
+      "correcta": "loved",
+      "pista": "pasado terminado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Fuimos al zoológico la semana pasada\", \"en\": \"We went to the zoo last week\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Fuimos al zoológico la semana pasada",
+      "en": "We went to the zoo last week"
+     },
+     {
+      "es": "Estábamos hablando de ella",
+      "en": "We were talking about her"
+     },
+     {
+      "es": "Él notó que yo había limpiado el carro",
+      "en": "He noticed that I had cleaned the car"
+     },
+     {
+      "es": "Habíamos conducido quinientas millas",
+      "en": "We had driven 500 miles"
+     },
+     {
+      "es": "Llevaba una hora esperándolo",
+      "en": "I had been waiting for him for an hour"
+     },
+     {
+      "es": "Ella siempre había odiado a su hermana",
+      "en": "She had always hated her sister"
+     },
+     {
+      "es": "Estaba oscureciendo",
+      "en": "It was getting dark"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Llevaba una hora esperándolo\", \"correcta\": \"I had been waiting for an hour.\", \"incorrecta\": \"I was waiting for an hour already.\", \"motivo\": \"La duración hasta un momento pasado va en pasado perfecto continuo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Llevaba una hora esperándolo",
+      "correcta": "I had been waiting for an hour.",
+      "incorrecta": "I was waiting for an hour already.",
+      "motivo": "La duración hasta un momento pasado va en pasado perfecto continuo."
+     },
+     {
+      "pregunta": "Llevaban 48 años casados",
+      "correcta": "They had been married for 48 years.",
+      "incorrecta": "They had been being married for 48 years.",
+      "motivo": "Con verbos de estado (be) se usa el pasado perfecto simple."
+     },
+     {
+      "pregunta": "Habíamos conducido 500 millas",
+      "correcta": "We had driven 500 miles.",
+      "incorrecta": "We had been driving 500 miles.",
+      "motivo": "Si se dice cuánto se hizo, va el pasado perfecto simple."
+     },
+     {
+      "pregunta": "Nunca había estado en una relación seria",
+      "correcta": "I had never been in a serious relationship.",
+      "incorrecta": "I never was in a serious relationship before.",
+      "motivo": "Una experiencia hasta un momento pasado va en pasado perfecto."
+     },
+     {
+      "pregunta": "Abrió la puerta, nos miró y se fue",
+      "correcta": "She opened the door, looked at us and left.",
+      "incorrecta": "She had opened the door, had looked at us and left.",
+      "motivo": "La secuencia de la historia va en pasado simple."
+     },
+     {
+      "pregunta": "Estábamos hablando de ella cuando abrió",
+      "correcta": "We were talking about her when she opened it.",
+      "incorrecta": "We talked about her when she was opening it.",
+      "motivo": "La acción larga va en continuo; la que interrumpe, en simple."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Cuando la conocí, nunca había estado en una relación seria.\", \"en\": [\"When I met her, I had never been in a serious relationship.\", \"When I met her I had never been in a serious relationship.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Cuando la conocí, nunca había estado en una relación seria.",
+      "en": [
+       "When I met her, I had never been in a serious relationship.",
+       "When I met her I had never been in a serious relationship."
+      ]
+     },
+     {
+      "es": "Habíamos conducido 500 millas y estábamos cansados.",
+      "en": [
+       "We had driven 500 miles and were tired.",
+       "We had driven 500 miles and we were tired."
+      ]
+     },
+     {
+      "es": "Estaba furioso. Llevaba una hora esperándolo.",
+      "en": [
+       "I was furious. I had been waiting for him for an hour."
+      ]
+     },
+     {
+      "es": "Llevábamos menos de una hora conduciendo cuando el carro se averió.",
+      "en": [
+       "We had been driving for less than an hour when the car broke down."
+      ]
+     },
+     {
+      "es": "Cuando ella murió, llevaban 48 años casados.",
+      "en": [
+       "When she died, they had been married for 48 years."
+      ]
+     },
+     {
+      "es": "Estaba oscureciendo y yo caminaba hacia el bar.",
+      "en": [
+       "It was getting dark, and I was walking to the pub.",
+       "It was getting dark and I was walking to the pub."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cuatro pasados para contar",
+    "contenido": {
+     "parrafos": [
+      "A los tiempos de B1 se suma el **pasado perfecto continuo**: cuánto tiempo **llevaba** pasando algo antes de otro momento del pasado."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pasado simple y continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Simple · terminado y secuencia",
+       "texto": "We went to the zoo. · She opened the door, looked at us and went to her room."
+      },
+      {
+       "etiqueta": "Simple · hábitos y duración terminada",
+       "texto": "We often went to the pub. · I played football for 20 years."
+      },
+      {
+       "etiqueta": "Continuo · en curso y escena",
+       "texto": "At 10 p.m. I was sleeping. · It was getting dark, and I was walking..."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pasado perfecto simple y continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Perfecto simple · lo anterior",
+       "texto": "He noticed that I had cleaned the car."
+      },
+      {
+       "etiqueta": "Perfecto simple · cuánto",
+       "texto": "We had driven 500 miles and were tired."
+      },
+      {
+       "etiqueta": "Perfecto simple · estado hasta entonces",
+       "texto": "They had been married for 48 years."
+      },
+      {
+       "etiqueta": "Perfecto continuo · duración",
+       "texto": "I had been waiting for him for an hour."
+      },
+      {
+       "etiqueta": "Perfecto continuo · repetida",
+       "texto": "She had been writing a letter every day."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para elegir entre los perfectos",
+    "contenido": {
+     "items": [
+      "¿Cuánto se hizo o con verbos de estado? → **had + participio**.",
+      "¿Cuánto tiempo llevaba la actividad? → **had been + -ing**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: pasado continuo para la duración",
+    "contenido": {
+     "texto": "Llevaba + tiempo es pasado perfecto continuo.",
+     "pares": [
+      {
+       "es": "Llevaba una hora esperando",
+       "mal": "I was waiting for an hour.",
+       "bien": "I had been waiting for an hour."
+      },
+      {
+       "es": "Llevaban años casados",
+       "mal": "They were married for years when...",
+       "bien": "They had been married for years when..."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

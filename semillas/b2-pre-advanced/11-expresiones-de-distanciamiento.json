@@ -1,0 +1,396 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "expresiones-de-distanciamiento",
+  "nombre_corto": "S11",
+  "titulo": "Expresiones de distanciamiento",
+  "descripcion": "It is said that..., It seems that..., He appears to be..., apparently, allegedly, according to.",
+  "orden": 11,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las formas de tomar distancia de una información: la pasiva con verbos de opinión (It is said that... / They are believed to be...), seem/appear (It seems/appears that..., It would seem that..., Subject + seem/appear + to be / to be having / to have suffered, There seem(s) to be / to have been) y otras expresiones (apparently, allegedly, according to, may/might + infinitivo). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"It ___ that they are in Las Vegas.\", \"opciones\": [\"is said\", \"said\", \"says\"], \"correcta\": \"is said\", \"pista\": \"pasiva\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "It ___ that they are in Las Vegas.",
+      "opciones": [
+       "is said",
+       "said",
+       "says"
+      ],
+      "correcta": "is said",
+      "pista": "pasiva"
+     },
+     {
+      "frase": "They are believed ___ be in Las Vegas.",
+      "opciones": [
+       "for",
+       "to",
+       "that"
+      ],
+      "correcta": "to",
+      "pista": "sujeto + to"
+     },
+     {
+      "frase": "It seems ___ the new series will begin soon.",
+      "opciones": [
+       "that",
+       "to",
+       "for"
+      ],
+      "correcta": "that",
+      "pista": "it seems that"
+     },
+     {
+      "frase": "It ___ seem that the situation is under control.",
+      "opciones": [
+       "will",
+       "would",
+       "is"
+      ],
+      "correcta": "would",
+      "pista": "más prudente"
+     },
+     {
+      "frase": "He seems to ___ very concerned.",
+      "opciones": [
+       "being",
+       "be",
+       "been"
+      ],
+      "correcta": "be",
+      "pista": "seem to be"
+     },
+     {
+      "frase": "They appear to be ___ some difficulties.",
+      "opciones": [
+       "had",
+       "having",
+       "have"
+      ],
+      "correcta": "having",
+      "pista": "en curso"
+     },
+     {
+      "frase": "They seem to have ___ some setbacks.",
+      "opciones": [
+       "suffered",
+       "suffer",
+       "suffering"
+      ],
+      "correcta": "suffered",
+      "pista": "pasado"
+     },
+     {
+      "frase": "There ___ to be two options for kids.",
+      "opciones": [
+       "is seeming",
+       "seem",
+       "seems"
+      ],
+      "correcta": "seem",
+      "pista": "plural"
+     },
+     {
+      "frase": "There seems to have ___ a great response.",
+      "opciones": [
+       "been",
+       "being",
+       "be"
+      ],
+      "correcta": "been",
+      "pista": "pasado"
+     },
+     {
+      "frase": "___, the minister will not visit Cuba.",
+      "opciones": [
+       "Apparently",
+       "Appear",
+       "Seemingly to"
+      ],
+      "correcta": "Apparently",
+      "pista": "parece que"
+     },
+     {
+      "frase": "He ___ used a toy gun to rob the store.",
+      "opciones": [
+       "allegedly",
+       "allege",
+       "alleged"
+      ],
+      "correcta": "allegedly",
+      "pista": "supuestamente"
+     },
+     {
+      "frase": "According ___ witnesses, she left after midnight.",
+      "opciones": [
+       "to",
+       "for",
+       "with"
+      ],
+      "correcta": "to",
+      "pista": "según"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Se dice que están en Las Vegas\", \"en\": \"It is said that they are in Las Vegas\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Se dice que están en Las Vegas",
+      "en": "It is said that they are in Las Vegas"
+     },
+     {
+      "es": "Parece que la serie empezará pronto",
+      "en": "It seems that the series will begin soon"
+     },
+     {
+      "es": "Parece estar muy preocupado",
+      "en": "He seems to be very concerned"
+     },
+     {
+      "es": "Parecen tener algunas dificultades",
+      "en": "They appear to be having some difficulties"
+     },
+     {
+      "es": "Parece que hay dos opciones",
+      "en": "There seem to be two options"
+     },
+     {
+      "es": "Al parecer no visitará Cuba",
+      "en": "Apparently he will not visit Cuba"
+     },
+     {
+      "es": "Según los testigos huyó",
+      "en": "According to witnesses she fled"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Parece estar preocupado\", \"correcta\": \"He seems to be worried.\", \"incorrecta\": \"He seems that he is worried.\", \"motivo\": \"Con sujeto personal: seem + to + verbo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Parece estar preocupado",
+      "correcta": "He seems to be worried.",
+      "incorrecta": "He seems that he is worried.",
+      "motivo": "Con sujeto personal: seem + to + verbo."
+     },
+     {
+      "pregunta": "Parece que hay dos opciones",
+      "correcta": "There seem to be two options.",
+      "incorrecta": "There seems to be two options.",
+      "motivo": "Con un sustantivo plural, seem va sin -s."
+     },
+     {
+      "pregunta": "Según los testigos",
+      "correcta": "According to witnesses, she left.",
+      "incorrecta": "According witnesses, she left.",
+      "motivo": "Según se dice according to."
+     },
+     {
+      "pregunta": "Parecen haber sufrido",
+      "correcta": "They seem to have suffered setbacks.",
+      "incorrecta": "They seem to suffered setbacks.",
+      "motivo": "Para el pasado: to have + participio."
+     },
+     {
+      "pregunta": "Supuestamente usó un arma de juguete",
+      "correcta": "He allegedly used a toy gun.",
+      "incorrecta": "He alleged used a toy gun.",
+      "motivo": "El adverbio es allegedly."
+     },
+     {
+      "pregunta": "Se cree que están aquí",
+      "correcta": "They are believed to be here.",
+      "incorrecta": "They are believed that they are here.",
+      "motivo": "Con sujeto personal se usa to, no that."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Se cree que están en Las Vegas.\", \"en\": [\"They are believed to be in Las Vegas.\", \"It is believed that they are in Las Vegas.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Se cree que están en Las Vegas.",
+      "en": [
+       "They are believed to be in Las Vegas.",
+       "It is believed that they are in Las Vegas."
+      ]
+     },
+     {
+      "es": "Parece que la nueva serie empezará a rodarse pronto.",
+      "en": [
+       "It seems that the new series will begin shooting soon.",
+       "It appears that the new series will begin shooting soon."
+      ]
+     },
+     {
+      "es": "Parecen estar teniendo algunas dificultades.",
+      "en": [
+       "They seem to be having some difficulties.",
+       "They appear to be having some difficulties."
+      ]
+     },
+     {
+      "es": "Parece que ha habido una gran respuesta en redes sociales.",
+      "en": [
+       "There seems to have been a great response on social media."
+      ]
+     },
+     {
+      "es": "Al parecer, el ministro no visitará Cuba hasta mayo.",
+      "en": [
+       "Apparently, the minister will not visit Cuba until May.",
+       "Apparently, the minister won't visit Cuba until May."
+      ]
+     },
+     {
+      "es": "Según los testigos, abandonó el lugar mucho después de medianoche.",
+      "en": [
+       "According to witnesses, she abandoned the place well after midnight.",
+       "According to witnesses, she left the place well after midnight."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Contar sin comprometerse",
+    "contenido": {
+     "parrafos": [
+      "Para dar una información **sin hacerse responsable** de ella hay varias herramientas: la **pasiva con verbos de opinión**, **seem/appear** y adverbios como **apparently** o **allegedly**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pasiva y seem / appear",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "It + verbo pasivo + that",
+       "texto": "It is said / believed that they are in Las Vegas."
+      },
+      {
+       "etiqueta": "Sujeto + verbo pasivo + to",
+       "texto": "They are believed to be in Las Vegas."
+      },
+      {
+       "etiqueta": "It seems / appears / would seem that",
+       "texto": "It would seem that the situation is finally under control."
+      },
+      {
+       "etiqueta": "Sujeto + seem/appear + to be / to be -ing / to have + participio",
+       "texto": "He seems to be concerned. · They seem to be having difficulties. · They seem to have suffered setbacks."
+      },
+      {
+       "etiqueta": "There seem(s) to be / to have been",
+       "texto": "There seem to be two options. · There seems to have been a great response."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Otras expresiones",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "apparently",
+       "texto": "Apparently, the new prime minister will not visit Cuba."
+      },
+      {
+       "etiqueta": "allegedly",
+       "texto": "He allegedly used a toy gun to rob the store."
+      },
+      {
+       "etiqueta": "according to",
+       "texto": "According to witnesses, she abandoned the place."
+      },
+      {
+       "etiqueta": "may / might",
+       "texto": "They might have fled the scene. · They may be spending the holiday together."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Con **it** va **that**; con un **sujeto personal** va **to**.",
+      "**There seem** (plural) / **there seems** (singular)."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: seem that con sujeto",
+    "contenido": {
+     "texto": "Con sujeto personal, seem to.",
+     "pares": [
+      {
+       "es": "Parece cansado",
+       "mal": "He seems that he is tired.",
+       "bien": "He seems to be tired."
+      },
+      {
+       "es": "Según ella",
+       "mal": "according her",
+       "bien": "according to her"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

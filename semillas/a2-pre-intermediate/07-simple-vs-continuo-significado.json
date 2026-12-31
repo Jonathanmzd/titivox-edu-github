@@ -1,0 +1,405 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "simple-vs-continuo-significado",
+  "nombre_corto": "S7",
+  "titulo": "Presente simple y continuo: significado",
+  "descripcion": "Cuándo usar cada uno: hábitos y hechos (simple) o lo que pasa ahora y por estos días (continuo); y los verbos de estado.",
+  "orden": 7,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la diferencia de significado entre el presente simple (hábitos, hechos, verbos de estado) y el presente continuo (ahora, estos días), con sus palabras clave. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ to work by bus every day.\", \"opciones\": [\"go\", \"am going\"], \"correcta\": \"go\", \"pista\": \"un hábito\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ to work by bus every day.",
+      "opciones": [
+       "go",
+       "am going"
+      ],
+      "correcta": "go",
+      "pista": "un hábito"
+     },
+     {
+      "frase": "Look! It ___.",
+      "opciones": [
+       "is raining",
+       "rains"
+      ],
+      "correcta": "is raining",
+      "pista": "ahora mismo"
+     },
+     {
+      "frase": "She ___ French.",
+      "opciones": [
+       "speaks",
+       "is speaking"
+      ],
+      "correcta": "speaks",
+      "pista": "un hecho"
+     },
+     {
+      "frase": "They ___ dinner now.",
+      "opciones": [
+       "are having",
+       "have"
+      ],
+      "correcta": "are having",
+      "pista": "ahora mismo"
+     },
+     {
+      "frase": "He always ___ late.",
+      "opciones": [
+       "arrives",
+       "is arriving"
+      ],
+      "correcta": "arrives",
+      "pista": "always: un hábito"
+     },
+     {
+      "frase": "I ___ you.",
+      "opciones": [
+       "understand",
+       "am understanding"
+      ],
+      "correcta": "understand",
+      "pista": "verbo de estado"
+     },
+     {
+      "frase": "We ___ for a new flat this month.",
+      "opciones": [
+       "are looking",
+       "look"
+      ],
+      "correcta": "are looking",
+      "pista": "por estos días"
+     },
+     {
+      "frase": "The sun ___ in the east.",
+      "opciones": [
+       "rises",
+       "is rising"
+      ],
+      "correcta": "rises",
+      "pista": "un hecho"
+     },
+     {
+      "frase": "She ___ a shower at the moment.",
+      "opciones": [
+       "is taking",
+       "takes"
+      ],
+      "correcta": "is taking",
+      "pista": "ahora mismo"
+     },
+     {
+      "frase": "I ___ coffee every morning.",
+      "opciones": [
+       "drink",
+       "am drinking"
+      ],
+      "correcta": "drink",
+      "pista": "un hábito"
+     },
+     {
+      "frase": "I ___ this song.",
+      "opciones": [
+       "love",
+       "am loving"
+      ],
+      "correcta": "love",
+      "pista": "verbo de estado"
+     },
+     {
+      "frase": "He ___ hard these days.",
+      "opciones": [
+       "is working",
+       "works"
+      ],
+      "correcta": "is working",
+      "pista": "por estos días"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Voy al trabajo en autobús todos los días\", \"en\": \"I go to work by bus every day\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Voy al trabajo en autobús todos los días",
+      "en": "I go to work by bus every day"
+     },
+     {
+      "es": "Mira, está lloviendo",
+      "en": "Look, it is raining"
+     },
+     {
+      "es": "Ella habla francés",
+      "en": "She speaks French"
+     },
+     {
+      "es": "Ellos están cenando ahora",
+      "en": "They are having dinner now"
+     },
+     {
+      "es": "Él siempre llega tarde",
+      "en": "He always arrives late"
+     },
+     {
+      "es": "Te entiendo",
+      "en": "I understand you"
+     },
+     {
+      "es": "Estamos buscando un piso nuevo",
+      "en": "We are looking for a new flat"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Te entiendo\", \"correcta\": \"I understand you.\", \"incorrecta\": \"I am understanding you.\", \"motivo\": \"Understand es un verbo de estado: no se usa en continuo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Te entiendo",
+      "correcta": "I understand you.",
+      "incorrecta": "I am understanding you.",
+      "motivo": "Understand es un verbo de estado: no se usa en continuo."
+     },
+     {
+      "pregunta": "Voy al trabajo cada día",
+      "correcta": "I go to work every day.",
+      "incorrecta": "I am going to work every day.",
+      "motivo": "Un hábito va en presente simple."
+     },
+     {
+      "pregunta": "El sol sale por el este",
+      "correcta": "The sun rises in the east.",
+      "incorrecta": "The sun is rising in the east.",
+      "motivo": "Un hecho siempre verdadero va en presente simple."
+     },
+     {
+      "pregunta": "Me encanta esta canción",
+      "correcta": "I love this song.",
+      "incorrecta": "I am loving this song.",
+      "motivo": "Love es un verbo de estado: no se usa en continuo."
+     },
+     {
+      "pregunta": "Está lloviendo ahora",
+      "correcta": "It is raining now.",
+      "incorrecta": "It rains now.",
+      "motivo": "Una acción que ocurre ahora va en presente continuo."
+     },
+     {
+      "pregunta": "Ellos cenan ahora",
+      "correcta": "They are having dinner now.",
+      "incorrecta": "They have dinner now.",
+      "motivo": "Now indica ahora mismo: presente continuo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Voy al trabajo en autobús todos los días.\", \"en\": [\"I go to work by bus every day.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Voy al trabajo en autobús todos los días.",
+      "en": [
+       "I go to work by bus every day."
+      ]
+     },
+     {
+      "es": "Mira, está lloviendo.",
+      "en": [
+       "Look, it is raining.",
+       "Look, it's raining.",
+       "Look! It's raining.",
+       "Look! It is raining."
+      ]
+     },
+     {
+      "es": "Ella habla francés.",
+      "en": [
+       "She speaks French."
+      ]
+     },
+     {
+      "es": "Ellos están cenando ahora.",
+      "en": [
+       "They are having dinner now.",
+       "They're having dinner now."
+      ]
+     },
+     {
+      "es": "Te entiendo.",
+      "en": [
+       "I understand you."
+      ]
+     },
+     {
+      "es": "Estamos buscando un piso nuevo.",
+      "en": [
+       "We are looking for a new flat.",
+       "We're looking for a new flat.",
+       "We are looking for a new apartment.",
+       "We're looking for a new apartment."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos tiempos, dos ideas",
+    "contenido": {
+     "parrafos": [
+      "El **presente simple** habla de lo que **haces siempre** y de lo que **es verdad**. El **presente continuo** habla de lo que **está pasando ahora** o por estos días."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Hábitos",
+       "texto": "I wash my hair every day.  ·  He usually gets up very early."
+      },
+      {
+       "etiqueta": "Hechos",
+       "texto": "I have one brother.  ·  Water boils at 100 degrees."
+      },
+      {
+       "etiqueta": "Verbos de estado",
+       "texto": "Give me the money. I need it now."
+      },
+      {
+       "etiqueta": "Palabras clave",
+       "texto": "always, never, often, sometimes, every day, once a month, twice a week"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Ahora mismo",
+       "texto": "I'm brushing my teeth.  ·  He's having a shower."
+      },
+      {
+       "etiqueta": "Por estos días",
+       "texto": "I'm reading a new book.  ·  He is training hard these days."
+      },
+      {
+       "etiqueta": "Palabras clave",
+       "texto": "now, at the moment, these days, this week, this month"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Misma acción, dos sentidos",
+    "contenido": {
+     "items": [
+      {
+       "en": "I drink tea.",
+       "es": "Tomo té (como costumbre)."
+      },
+      {
+       "en": "I'm drinking tea.",
+       "es": "Estoy tomando té (ahora)."
+      },
+      {
+       "en": "I do yoga.",
+       "es": "Hago yoga (regularmente)."
+      },
+      {
+       "en": "I'm doing yoga.",
+       "es": "Estoy haciendo yoga (ahora)."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Verbos que no van en continuo",
+    "contenido": {
+     "items": [
+      "Los **sentidos**: hear, see, smell, look, seem, sound.",
+      "La **opinión**: believe, consider, like, love, hate, prefer, think.",
+      "La **posesión**: have, own, belong.",
+      "Y además: **be, need, mean, remember, want**."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: continuo con verbos de estado",
+    "contenido": {
+     "texto": "Love, understand, need y have (tener) no se usan con -ing.",
+     "pares": [
+      {
+       "es": "Te entiendo",
+       "mal": "I am understanding you.",
+       "bien": "I understand you."
+      },
+      {
+       "es": "Me encanta esta canción",
+       "mal": "I am loving this song.",
+       "bien": "I love this song."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

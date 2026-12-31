@@ -1,0 +1,389 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "so-neither-y-question-tags",
+  "nombre_corto": "S3",
+  "titulo": "So, neither y question tags",
+  "descripcion": "So am I, Neither do I y las coletillas ¿verdad? con el auxiliar del verbo.",
+  "orden": 3,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: so + auxiliar + sujeto (yo también) y neither + auxiliar + sujeto (yo tampoco) con el auxiliar del tiempo (am, do, does, was, did, has, will, can, should), y las question tags (verbo afirmativo con coletilla negativa y al revés). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I am tired! — So ___ I.\", \"opciones\": [\"do\", \"am\", \"have\"], \"correcta\": \"am\", \"pista\": \"be\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I am tired! — So ___ I.",
+      "opciones": [
+       "do",
+       "am",
+       "have"
+      ],
+      "correcta": "am",
+      "pista": "be"
+     },
+     {
+      "frase": "I like studying. — So ___ I.",
+      "opciones": [
+       "do",
+       "am",
+       "like"
+      ],
+      "correcta": "do",
+      "pista": "presente simple"
+     },
+     {
+      "frase": "Ed loves music. — So ___ Mary.",
+      "opciones": [
+       "does",
+       "do",
+       "is"
+      ],
+      "correcta": "does",
+      "pista": "tercera persona"
+     },
+     {
+      "frase": "I went to bed late. — So ___ I.",
+      "opciones": [
+       "did",
+       "was",
+       "went"
+      ],
+      "correcta": "did",
+      "pista": "pasado"
+     },
+     {
+      "frase": "I don't like it. — Neither ___ I.",
+      "opciones": [
+       "don't",
+       "am",
+       "do"
+      ],
+      "correcta": "do",
+      "pista": "negativa"
+     },
+     {
+      "frase": "I wasn't ready. — Neither ___ I.",
+      "opciones": [
+       "did",
+       "wasn't",
+       "was"
+      ],
+      "correcta": "was",
+      "pista": "be en pasado"
+     },
+     {
+      "frase": "Sally hasn't called. — Neither ___ Bill.",
+      "opciones": [
+       "did",
+       "hasn't",
+       "has"
+      ],
+      "correcta": "has",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "I won't be late. — Neither ___ I.",
+      "opciones": [
+       "won't",
+       "am",
+       "will"
+      ],
+      "correcta": "will",
+      "pista": "will"
+     },
+     {
+      "frase": "Tom can speak French. — So ___ Mary.",
+      "opciones": [
+       "does",
+       "can",
+       "is"
+      ],
+      "correcta": "can",
+      "pista": "modal"
+     },
+     {
+      "frase": "Your name is Pedro, ___ it?",
+      "opciones": [
+       "is",
+       "isn't",
+       "doesn't"
+      ],
+      "correcta": "isn't",
+      "pista": "coletilla"
+     },
+     {
+      "frase": "You don't live here, ___ you?",
+      "opciones": [
+       "do",
+       "are",
+       "don't"
+      ],
+      "correcta": "do",
+      "pista": "coletilla"
+     },
+     {
+      "frase": "She studied biology, ___ she?",
+      "opciones": [
+       "wasn't",
+       "did",
+       "didn't"
+      ],
+      "correcta": "didn't",
+      "pista": "coletilla"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Estoy cansado — Yo también\", \"en\": \"I'm tired — So am I\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Estoy cansado — Yo también",
+      "en": "I'm tired — So am I"
+     },
+     {
+      "es": "Me gusta estudiar — A mí también",
+      "en": "I like studying — So do I"
+     },
+     {
+      "es": "No me gusta — A mí tampoco",
+      "en": "I don't like it — Neither do I"
+     },
+     {
+      "es": "Me acosté tarde — Yo también",
+      "en": "I went to bed late — So did I"
+     },
+     {
+      "es": "No llegaré tarde — Yo tampoco",
+      "en": "I won't be late — Neither will I"
+     },
+     {
+      "es": "Te llamas Pedro ¿verdad?",
+      "en": "Your name is Pedro isn't it?"
+     },
+     {
+      "es": "No vives aquí ¿verdad?",
+      "en": "You don't live here do you?"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"—Me gusta. —A mí también\", \"correcta\": \"So do I.\", \"incorrecta\": \"So I do.\", \"motivo\": \"Después de so va el auxiliar y luego el sujeto.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "—Me gusta. —A mí también",
+      "correcta": "So do I.",
+      "incorrecta": "So I do.",
+      "motivo": "Después de so va el auxiliar y luego el sujeto."
+     },
+     {
+      "pregunta": "—No me gusta. —A mí tampoco",
+      "correcta": "Neither do I.",
+      "incorrecta": "Neither don't I.",
+      "motivo": "Neither ya es negativo: el auxiliar va en afirmativa."
+     },
+     {
+      "pregunta": "—Fui ayer. —Yo también",
+      "correcta": "So did I.",
+      "incorrecta": "So went I.",
+      "motivo": "Se repite el auxiliar (did), no el verbo."
+     },
+     {
+      "pregunta": "—Estoy cansado. —Yo también",
+      "correcta": "So am I.",
+      "incorrecta": "So do I.",
+      "motivo": "Si la frase lleva be, se responde con be."
+     },
+     {
+      "pregunta": "Vives abajo, ¿no?",
+      "correcta": "You live downstairs, don't you?",
+      "incorrecta": "You live downstairs, isn't it?",
+      "motivo": "La coletilla usa el auxiliar del verbo y el sujeto."
+     },
+     {
+      "pregunta": "Nunca llega tarde, ¿verdad?",
+      "correcta": "She's never late, is she?",
+      "incorrecta": "She's never late, isn't she?",
+      "motivo": "Never hace negativa la frase: la coletilla va en afirmativa."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"—Estoy cansado. —Yo también.\", \"en\": [\"So am I.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "—Estoy cansado. —Yo también.",
+      "en": [
+       "So am I."
+      ]
+     },
+     {
+      "es": "—Me gusta estudiar. —A mí también.",
+      "en": [
+       "So do I."
+      ]
+     },
+     {
+      "es": "—No me gusta el café. —A mí tampoco.",
+      "en": [
+       "Neither do I.",
+       "Nor do I."
+      ]
+     },
+     {
+      "es": "—No estaba listo. —Yo tampoco.",
+      "en": [
+       "Neither was I.",
+       "Nor was I."
+      ]
+     },
+     {
+      "es": "Te llamas Pedro, ¿verdad?",
+      "en": [
+       "Your name is Pedro, isn't it?"
+      ]
+     },
+     {
+      "es": "Estudió biología, ¿no?",
+      "en": [
+       "She studied biology, didn't she?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Responder y confirmar con el auxiliar",
+    "contenido": {
+     "parrafos": [
+      "**So** (yo también), **neither** (yo tampoco) y las **question tags** funcionan igual: repiten el **auxiliar** del verbo, no el verbo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "so y neither",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "so + auxiliar + sujeto",
+       "texto": "I am tired! → So am I. · I like it. → So do I."
+      },
+      {
+       "etiqueta": "neither + auxiliar + sujeto",
+       "texto": "I don't like it. → Neither do I."
+      },
+      {
+       "etiqueta": "Pasado y perfecto",
+       "texto": "I went. → So did I. · Sally hasn't called. → Neither has Bill."
+      },
+      {
+       "etiqueta": "will y modales",
+       "texto": "I won't be late. → Neither will I. · Tom can swim. → So can Mary."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "question tags",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa → coletilla negativa",
+       "texto": "Your name is Pedro, isn't it?"
+      },
+      {
+       "etiqueta": "Negativa → coletilla afirmativa",
+       "texto": "You don't live here, do you?"
+      },
+      {
+       "etiqueta": "Pasado",
+       "texto": "She studied biology, didn't she?"
+      },
+      {
+       "etiqueta": "will y modales",
+       "texto": "You'll be fine, won't you? · She can swim, can't she?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El orden es **auxiliar + sujeto**: So **am I**, no so I am.",
+      "**Neither** y **never** ya niegan: el auxiliar va en afirmativa."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: doble negación con neither",
+    "contenido": {
+     "texto": "Neither va con auxiliar afirmativo.",
+     "pares": [
+      {
+       "es": "A mí tampoco",
+       "mal": "Neither don't I.",
+       "bien": "Neither do I."
+      },
+      {
+       "es": "Yo tampoco estaba",
+       "mal": "Neither wasn't I.",
+       "bien": "Neither was I."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

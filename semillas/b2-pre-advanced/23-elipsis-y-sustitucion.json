@@ -1,0 +1,396 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "elipsis-y-sustitucion",
+  "nombre_corto": "S23",
+  "titulo": "Elipsis y sustitución",
+  "descripcion": "Omitir palabras repetidas y reemplazarlas con one, do so, if so, so, not y neither.",
+  "orden": 23,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la elipsis (omitir el sujeto o sujeto + auxiliar tras and/but/or, el adjetivo o adverbio tras be, el grupo verbal tras el mismo u otro auxiliar, con do/does/did, y tras to) y la sustitución (one/ones por un sustantivo, do so por un grupo verbal, if so/if not por una oración condicional, so/not con think/hope/afraid, y so/neither para estar de acuerdo). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"He closed the door and ___ took off his shoes.\", \"opciones\": [\"he he\", \"(nada)\", \"him\"], \"correcta\": \"(nada)\", \"pista\": \"sujeto omitido\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "He closed the door and ___ took off his shoes.",
+      "opciones": [
+       "he he",
+       "(nada)",
+       "him"
+      ],
+      "correcta": "(nada)",
+      "pista": "sujeto omitido"
+     },
+     {
+      "frase": "Maria should take the exam, but I don't think you ___.",
+      "opciones": [
+       "do",
+       "should take",
+       "should"
+      ],
+      "correcta": "should",
+      "pista": "mismo auxiliar"
+     },
+     {
+      "frase": "She didn't win, but she could have ___.",
+      "opciones": [
+       "win",
+       "(nada)",
+       "won"
+      ],
+      "correcta": "(nada)",
+      "pista": "modal perfecto"
+     },
+     {
+      "frase": "She likes it, but I ___.",
+      "opciones": [
+       "not",
+       "don't",
+       "don't like"
+      ],
+      "correcta": "don't",
+      "pista": "do"
+     },
+     {
+      "frase": "I shouldn't go out, but I really want ___.",
+      "opciones": [
+       "to",
+       "it",
+       "(nada)"
+      ],
+      "correcta": "to",
+      "pista": "tras to"
+     },
+     {
+      "frase": "'Which car do you prefer?' 'I like the red ___.'",
+      "opciones": [
+       "it",
+       "ones",
+       "one"
+      ],
+      "correcta": "one",
+      "pista": "singular"
+     },
+     {
+      "frase": "Will you wear the trousers ___ I gave you?",
+      "opciones": [
+       "one that",
+       "that",
+       "ones that"
+      ],
+      "correcta": "that",
+      "pista": "ones"
+     },
+     {
+      "frase": "Don't apologise, because doing ___ would admit you were wrong.",
+      "opciones": [
+       "it so",
+       "so",
+       "that so"
+      ],
+      "correcta": "so",
+      "pista": "do so"
+     },
+     {
+      "frase": "Do you want to be better? If ___, listen to me.",
+      "opciones": [
+       "so",
+       "yes",
+       "not"
+      ],
+      "correcta": "so",
+      "pista": "if so"
+     },
+     {
+      "frase": "Mr Chen should be there. If ___, give me a call.",
+      "opciones": [
+       "no",
+       "not",
+       "so"
+      ],
+      "correcta": "not",
+      "pista": "if not"
+     },
+     {
+      "frase": "'Are they coming?' 'I think ___.'",
+      "opciones": [
+       "yes",
+       "so",
+       "it"
+      ],
+      "correcta": "so",
+      "pista": "think so"
+     },
+     {
+      "frase": "'I can be there tomorrow.' '___ can I.'",
+      "opciones": [
+       "So",
+       "Too",
+       "Neither"
+      ],
+      "correcta": "So",
+      "pista": "acuerdo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Cerró la puerta y se quitó los zapatos\", \"en\": \"He closed the door and took off his shoes\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Cerró la puerta y se quitó los zapatos",
+      "en": "He closed the door and took off his shoes"
+     },
+     {
+      "es": "Podríamos salir o hacer una fiesta",
+      "en": "We could go out or have a party"
+     },
+     {
+      "es": "A ella le gusta pero a mí no",
+      "en": "She likes it but I don't"
+     },
+     {
+      "es": "Me gusta el rojo",
+      "en": "I like the red one"
+     },
+     {
+      "es": "Creo que sí",
+      "en": "I think so"
+     },
+     {
+      "es": "Me temo que no",
+      "en": "I'm afraid not"
+     },
+     {
+      "es": "Yo tampoco debería",
+      "en": "Neither should I"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"—¿Vienen? —Creo que sí\", \"correcta\": \"I think so.\", \"incorrecta\": \"I think it.\", \"motivo\": \"Para no repetir una oración tras think se usa so.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "—¿Vienen? —Creo que sí",
+      "correcta": "I think so.",
+      "incorrecta": "I think it.",
+      "motivo": "Para no repetir una oración tras think se usa so."
+     },
+     {
+      "pregunta": "—¿Llueve? —Me temo que no",
+      "correcta": "I'm afraid not.",
+      "incorrecta": "I'm afraid no.",
+      "motivo": "La forma negativa es I'm afraid not."
+     },
+     {
+      "pregunta": "Me gusta el rojo",
+      "correcta": "I like the red one.",
+      "incorrecta": "I like the red.",
+      "motivo": "Para no repetir un sustantivo contable se usa one."
+     },
+     {
+      "pregunta": "A ella le gusta, a mí no",
+      "correcta": "She likes it, but I don't.",
+      "incorrecta": "She likes it, but I not.",
+      "motivo": "Sin auxiliar en la frase, se usa do/does/did."
+     },
+     {
+      "pregunta": "Quiero ir, pero no debo",
+      "correcta": "I want to go, but I shouldn't.",
+      "incorrecta": "I want to go, but I shouldn't to.",
+      "motivo": "Tras un modal se omite el verbo, sin to."
+     },
+     {
+      "pregunta": "Si es así, escucha",
+      "correcta": "If so, listen to me.",
+      "incorrecta": "If it so, listen to me.",
+      "motivo": "Para no repetir la condición: if so / if not."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Cerró la puerta y se quitó los zapatos.\", \"en\": [\"He closed the door and took off his shoes.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Cerró la puerta y se quitó los zapatos.",
+      "en": [
+       "He closed the door and took off his shoes."
+      ]
+     },
+     {
+      "es": "Dicen que es el mejor, pero no creo que lo sea.",
+      "en": [
+       "They say he is the best, but I don't think he is."
+      ]
+     },
+     {
+      "es": "A ella le gusta, pero a mí no.",
+      "en": [
+       "She likes it, but I don't."
+      ]
+     },
+     {
+      "es": "—¿Qué carro prefieres? —Me gusta el rojo.",
+      "en": [
+       "I like the red one."
+      ]
+     },
+     {
+      "es": "—¿Vienen? —Creo que sí.",
+      "en": [
+       "I think so."
+      ]
+     },
+     {
+      "es": "—¿Salimos a correr mañana? —Me temo que no.",
+      "en": [
+       "I'm afraid not.",
+       "I am afraid not."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "No repetir",
+    "contenido": {
+     "parrafos": [
+      "El inglés evita repetir palabras: o las **omite** (elipsis) o las **reemplaza** por una palabra corta (sustitución)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Elipsis: omitir",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sujeto o sujeto + auxiliar tras and, but, or",
+       "texto": "He closed the door and (he) took off his shoes."
+      },
+      {
+       "etiqueta": "Adjetivo o adverbio tras be",
+       "texto": "They say he is the best, but I don't think he is (the best)."
+      },
+      {
+       "etiqueta": "Grupo verbal tras auxiliar o modal",
+       "texto": "Maria should take the exam, but I don't think you should. · She didn't win, but she could have."
+      },
+      {
+       "etiqueta": "Con do / does / did",
+       "texto": "She likes it, but I don't."
+      },
+      {
+       "etiqueta": "Tras to",
+       "texto": "I shouldn't go out tonight, but I really want to."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sustitución: reemplazar",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "one / ones",
+       "texto": "'Which car?' 'I like the red one.'"
+      },
+      {
+       "etiqueta": "do so",
+       "texto": "Don't apologise, because doing so would be admitting you were wrong."
+      },
+      {
+       "etiqueta": "if so / if not",
+       "texto": "Do you want to be better? If so, pay attention."
+      },
+      {
+       "etiqueta": "so / not tras think, hope, afraid",
+       "texto": "'Are they coming?' 'I think so.' · 'I'm afraid not.'"
+      },
+      {
+       "etiqueta": "so / neither",
+       "texto": "'I can be there.' 'So can I.' · 'I shouldn't say anything.' 'Neither should you.'"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**I think so / I hope so**; en negativa: **I don't think so / I hope not / I'm afraid not**.",
+      "**One** sólo para sustantivos contables."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: think it",
+    "contenido": {
+     "texto": "Para no repetir una oración se usa so.",
+     "pares": [
+      {
+       "es": "Creo que sí",
+       "mal": "I think it.",
+       "bien": "I think so."
+      },
+      {
+       "es": "Espero que no",
+       "mal": "I hope no.",
+       "bien": "I hope not."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

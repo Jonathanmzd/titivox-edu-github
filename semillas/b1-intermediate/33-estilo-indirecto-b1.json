@@ -1,0 +1,417 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "estilo-indirecto-b1",
+  "nombre_corto": "S33",
+  "titulo": "Estilo indirecto",
+  "descripcion": "Cómo cambian los tiempos, las expresiones de tiempo y lugar, las preguntas y las órdenes al contar lo que alguien dijo.",
+  "orden": 33,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el estilo indirecto: cambio de tiempos (am → was, loved → had loved, will → would, can → could, must → had to, may → might), de expresiones (now → then, today → that day, tomorrow → the next day, yesterday → the day before, here → there), preguntas (asked if/whether, asked when + sujeto + verbo) e imperativos (told me to / asked me not to). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"'I am exhausted.' He said he ___ exhausted.\", \"opciones\": [\"has been\", \"was\", \"is\"], \"correcta\": \"was\", \"pista\": \"presente → pasado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "'I am exhausted.' He said he ___ exhausted.",
+      "opciones": [
+       "has been",
+       "was",
+       "is"
+      ],
+      "correcta": "was",
+      "pista": "presente → pasado"
+     },
+     {
+      "frase": "'I will help you.' He said he ___ help me.",
+      "opciones": [
+       "will",
+       "would",
+       "could"
+      ],
+      "correcta": "would",
+      "pista": "will → would"
+     },
+     {
+      "frase": "'I loved the concert.' He said he ___ loved it.",
+      "opciones": [
+       "had",
+       "has",
+       "was"
+      ],
+      "correcta": "had",
+      "pista": "pasado → pasado perfecto"
+     },
+     {
+      "frase": "'You must pay.' She told me I ___ to pay.",
+      "opciones": [
+       "have",
+       "must",
+       "had"
+      ],
+      "correcta": "had",
+      "pista": "must → had to"
+     },
+     {
+      "frase": "'I'll do it now.' He said he would do it ___.",
+      "opciones": [
+       "today",
+       "now",
+       "then"
+      ],
+      "correcta": "then",
+      "pista": "now → then"
+     },
+     {
+      "frase": "'Call me tomorrow.' He told me to call him ___.",
+      "opciones": [
+       "yesterday",
+       "tomorrow",
+       "the next day"
+      ],
+      "correcta": "the next day",
+      "pista": "tomorrow →"
+     },
+     {
+      "frase": "'I arrived yesterday.' She said she'd arrived ___.",
+      "opciones": [
+       "yesterday",
+       "the day before",
+       "tomorrow"
+      ],
+      "correcta": "the day before",
+      "pista": "yesterday →"
+     },
+     {
+      "frase": "'Did they call?' He asked me ___ they had called.",
+      "opciones": [
+       "if",
+       "did",
+       "that"
+      ],
+      "correcta": "if",
+      "pista": "pregunta sí/no"
+     },
+     {
+      "frase": "'When did they arrive?' He asked me when they ___.",
+      "opciones": [
+       "had arrived",
+       "did arrive",
+       "arrived did"
+      ],
+      "correcta": "had arrived",
+      "pista": "pregunta con wh-"
+     },
+     {
+      "frase": "'Give me the money.' He told me ___ give him the money.",
+      "opciones": [
+       "for",
+       "to",
+       "that"
+      ],
+      "correcta": "to",
+      "pista": "imperativo"
+     },
+     {
+      "frase": "'Don't answer the door.' He asked me ___ to answer.",
+      "opciones": [
+       "not",
+       "no",
+       "don't"
+      ],
+      "correcta": "not",
+      "pista": "imperativo negativo"
+     },
+     {
+      "frase": "'Tom is here.' She said Tom was ___.",
+      "opciones": [
+       "here",
+       "that",
+       "there"
+      ],
+      "correcta": "there",
+      "pista": "here → there"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Dijo que estaba agotado\", \"en\": \"He said he was exhausted\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Dijo que estaba agotado",
+      "en": "He said he was exhausted"
+     },
+     {
+      "es": "Me dijo que estaba estudiando",
+      "en": "She told me she was studying"
+     },
+     {
+      "es": "Dijo que me ayudaría",
+      "en": "He said he would help me"
+     },
+     {
+      "es": "Me preguntó si habían llamado",
+      "en": "He asked me if they had called"
+     },
+     {
+      "es": "Me dijo que lo llamara al día siguiente",
+      "en": "He told me to call him the next day"
+     },
+     {
+      "es": "Me pidió que no abriera la puerta",
+      "en": "He asked me not to answer the door"
+     },
+     {
+      "es": "Dijo que podíamos hacerlo esa semana",
+      "en": "She said we could do it that week"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Me dijo que estaba cansado\", \"correcta\": \"He told me he was tired.\", \"incorrecta\": \"He said me he was tired.\", \"motivo\": \"Tell lleva a quién (told me); say no (said that).\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Me dijo que estaba cansado",
+      "correcta": "He told me he was tired.",
+      "incorrecta": "He said me he was tired.",
+      "motivo": "Tell lleva a quién (told me); say no (said that)."
+     },
+     {
+      "pregunta": "Me preguntó dónde vivía",
+      "correcta": "She asked me where I lived.",
+      "incorrecta": "She asked me where did I live.",
+      "motivo": "En una pregunta indirecta no hay inversión ni did: where I lived."
+     },
+     {
+      "pregunta": "Me preguntó si había llamado",
+      "correcta": "He asked me if I had called.",
+      "incorrecta": "He asked me did I call.",
+      "motivo": "Las preguntas de sí o no se cuentan con if o whether."
+     },
+     {
+      "pregunta": "Me dijo que esperara",
+      "correcta": "He told me to wait.",
+      "incorrecta": "He told me that wait.",
+      "motivo": "Las órdenes se cuentan con told me + to + verbo."
+     },
+     {
+      "pregunta": "Me pidió que no contestara",
+      "correcta": "He asked me not to answer.",
+      "incorrecta": "He asked me to not answer.",
+      "motivo": "La orden negativa es not to + verbo."
+     },
+     {
+      "pregunta": "Dijo que vendría",
+      "correcta": "She said she would come.",
+      "incorrecta": "She said she will come.",
+      "motivo": "Will cambia a would en estilo indirecto."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Dijo que estaba agotado.\", \"en\": [\"He said he was exhausted.\", \"He said that he was exhausted.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Dijo que estaba agotado.",
+      "en": [
+       "He said he was exhausted.",
+       "He said that he was exhausted."
+      ]
+     },
+     {
+      "es": "Me dijo que estaba estudiando.",
+      "en": [
+       "She told me she was studying.",
+       "She told me that she was studying."
+      ]
+     },
+     {
+      "es": "Dijo que me ayudaría.",
+      "en": [
+       "He said he would help me.",
+       "He said that he would help me.",
+       "He said he'd help me."
+      ]
+     },
+     {
+      "es": "Me preguntó si habían llamado.",
+      "en": [
+       "He asked me if they had called.",
+       "He asked me whether they had called.",
+       "He asked me if they'd called."
+      ]
+     },
+     {
+      "es": "Me dijo que lo llamara al día siguiente.",
+      "en": [
+       "He told me to call him the next day.",
+       "He told me to call him the following day."
+      ]
+     },
+     {
+      "es": "Me pidió que no abriera la puerta.",
+      "en": [
+       "He asked me not to answer the door.",
+       "He asked me not to open the door."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Contar lo que dijo otro",
+    "contenido": {
+     "parrafos": [
+      "En **estilo indirecto** los tiempos suelen ir **un paso atrás** y cambian las palabras de tiempo y lugar, porque se cuenta **después** y desde **otro sitio**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cambios de tiempo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "am / is → was",
+       "texto": "'I am exhausted.' → He said he was exhausted."
+      },
+      {
+       "etiqueta": "am studying → was studying",
+       "texto": "She told me she was studying."
+      },
+      {
+       "etiqueta": "loved / have been → had loved / had been",
+       "texto": "He told me he had loved the concert."
+      },
+      {
+       "etiqueta": "will → would · can → could",
+       "texto": "He said he would help me."
+      },
+      {
+       "etiqueta": "must → had to · may → might",
+       "texto": "She told me I had to pay attention."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cambios de expresiones",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "now → then",
+       "texto": "today → that day · tonight → that night"
+      },
+      {
+       "etiqueta": "last night",
+       "texto": "→ the night before / the previous night"
+      },
+      {
+       "etiqueta": "tomorrow",
+       "texto": "→ the next day / the following day"
+      },
+      {
+       "etiqueta": "yesterday",
+       "texto": "→ the day before / the previous day"
+      },
+      {
+       "etiqueta": "this week · next week · here",
+       "texto": "→ that week · the following week · there"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Preguntas y órdenes",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Pregunta con wh-",
+       "texto": "'When did they arrive?' → He asked me when they had arrived."
+      },
+      {
+       "etiqueta": "Pregunta sí/no",
+       "texto": "'Did they call?' → He asked me if/whether they had called."
+      },
+      {
+       "etiqueta": "Orden",
+       "texto": "'Give me the money.' → He told me to give him the money."
+      },
+      {
+       "etiqueta": "Orden negativa",
+       "texto": "'Don't answer.' → He asked me not to answer the door."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: say y tell",
+    "contenido": {
+     "texto": "Tell lleva persona; say no.",
+     "pares": [
+      {
+       "es": "Me dijo que...",
+       "mal": "He said me that...",
+       "bien": "He told me that..."
+      },
+      {
+       "es": "Me preguntó dónde vivía",
+       "mal": "She asked where did I live.",
+       "bien": "She asked where I lived."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

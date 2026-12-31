@@ -1,0 +1,417 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "articulos-a-the-sin-articulo",
+  "nombre_corto": "S12",
+  "titulo": "Artículos: a, the o sin artículo",
+  "descripcion": "Cuándo usar a/an, cuándo the y cuándo no va ningún artículo.",
+  "orden": 12,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el uso de los artículos: a/an (primera mención, profesiones, uno, frecuencia, what a/such a), the (ya conocido, específico, único, lugares de la ciudad, superlativos, océanos y ríos) y sin artículo (en general, home/work/school/bed, comidas, días, TV, next/last, países y ciudades). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Paula is ___ teacher.\", \"opciones\": [\"an\", \"the\", \"a\"], \"correcta\": \"a\", \"pista\": \"profesión\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Paula is ___ teacher.",
+      "opciones": [
+       "an",
+       "the",
+       "a"
+      ],
+      "correcta": "a",
+      "pista": "profesión"
+     },
+     {
+      "frase": "I saw ___ old woman with a dog.",
+      "opciones": [
+       "a",
+       "the",
+       "an"
+      ],
+      "correcta": "an",
+      "pista": "primera mención · vocal"
+     },
+     {
+      "frase": "___ moon is huge tonight.",
+      "opciones": [
+       "The",
+       "A",
+       "An"
+      ],
+      "correcta": "The",
+      "pista": "sólo hay una"
+     },
+     {
+      "frase": "I love ___ music.",
+      "opciones": [
+       "a",
+       "(nada)",
+       "the"
+      ],
+      "correcta": "(nada)",
+      "pista": "en general"
+     },
+     {
+      "frase": "I work 7 hours ___ day.",
+      "opciones": [
+       "a",
+       "the",
+       "(nada)"
+      ],
+      "correcta": "a",
+      "pista": "frecuencia"
+     },
+     {
+      "frase": "I'm going to ___ bank.",
+      "opciones": [
+       "the",
+       "a",
+       "(nada)"
+      ],
+      "correcta": "the",
+      "pista": "lugar de la ciudad"
+     },
+     {
+      "frase": "___ dinner is ready.",
+      "opciones": [
+       "(nada)",
+       "The",
+       "A"
+      ],
+      "correcta": "(nada)",
+      "pista": "comidas"
+     },
+     {
+      "frase": "This is ___ best restaurant in town.",
+      "opciones": [
+       "the",
+       "(nada)",
+       "a"
+      ],
+      "correcta": "the",
+      "pista": "superlativo"
+     },
+     {
+      "frase": "I saw him ___ last week.",
+      "opciones": [
+       "(nada)",
+       "the",
+       "a"
+      ],
+      "correcta": "(nada)",
+      "pista": "last + tiempo"
+     },
+     {
+      "frase": "What ___ great idea!",
+      "opciones": [
+       "a",
+       "(nada)",
+       "the"
+      ],
+      "correcta": "a",
+      "pista": "what a"
+     },
+     {
+      "frase": "We crossed ___ Mediterranean.",
+      "opciones": [
+       "(nada)",
+       "the",
+       "a"
+      ],
+      "correcta": "the",
+      "pista": "mares"
+     },
+     {
+      "frase": "You should be at ___ school.",
+      "opciones": [
+       "the",
+       "(nada)",
+       "a"
+      ],
+      "correcta": "(nada)",
+      "pista": "school como institución"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Paula es profesora\", \"en\": \"Paula is a teacher\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Paula es profesora",
+      "en": "Paula is a teacher"
+     },
+     {
+      "es": "Me encanta la música",
+      "en": "I love music"
+     },
+     {
+      "es": "La luna es enorme",
+      "en": "The moon is huge"
+     },
+     {
+      "es": "Trabajo siete horas al día",
+      "en": "I work seven hours a day"
+     },
+     {
+      "es": "Voy al banco",
+      "en": "I'm going to the bank"
+     },
+     {
+      "es": "La cena está lista",
+      "en": "Dinner is ready"
+     },
+     {
+      "es": "Lo vi la semana pasada",
+      "en": "I saw him last week"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Es profesora\", \"correcta\": \"She's a teacher.\", \"incorrecta\": \"She's teacher.\", \"motivo\": \"Con profesiones se usa a/an.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Es profesora",
+      "correcta": "She's a teacher.",
+      "incorrecta": "She's teacher.",
+      "motivo": "Con profesiones se usa a/an."
+     },
+     {
+      "pregunta": "Me encantan los hongos",
+      "correcta": "I love mushrooms.",
+      "incorrecta": "I love the mushrooms.",
+      "motivo": "Para hablar en general no se usa the."
+     },
+     {
+      "pregunta": "La cena está lista",
+      "correcta": "Dinner is ready.",
+      "incorrecta": "The dinner is ready.",
+      "motivo": "Las comidas del día van sin artículo."
+     },
+     {
+      "pregunta": "Me voy a la cama",
+      "correcta": "I'm going to bed.",
+      "incorrecta": "I'm going to the bed.",
+      "motivo": "Con bed, home, work o school (su uso normal) no va artículo."
+     },
+     {
+      "pregunta": "El lunes que viene",
+      "correcta": "See you next Monday.",
+      "incorrecta": "See you the next Monday.",
+      "motivo": "Next y last + tiempo van sin artículo."
+     },
+     {
+      "pregunta": "Lo vi en la tele",
+      "correcta": "I saw it on TV.",
+      "incorrecta": "I saw it on the TV.",
+      "motivo": "TV como programación va sin artículo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Paula es profesora.\", \"en\": [\"Paula is a teacher.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Paula es profesora.",
+      "en": [
+       "Paula is a teacher."
+      ]
+     },
+     {
+      "es": "Me encanta la música.",
+      "en": [
+       "I love music."
+      ]
+     },
+     {
+      "es": "Voy al banco.",
+      "en": [
+       "I'm going to the bank.",
+       "I am going to the bank."
+      ]
+     },
+     {
+      "es": "La cena está lista.",
+      "en": [
+       "Dinner is ready."
+      ]
+     },
+     {
+      "es": "Es el mejor restaurante de la ciudad.",
+      "en": [
+       "This is the best restaurant in town.",
+       "It's the best restaurant in town.",
+       "It's the best restaurant in the city."
+      ]
+     },
+     {
+      "es": "Lo vi la semana pasada.",
+      "en": [
+       "I saw him last week.",
+       "I saw it last week."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tres opciones",
+    "contenido": {
+     "parrafos": [
+      "En inglés hay tres caminos: **a/an**, **the** o **ningún artículo**. Varios usos son distintos del español."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "a / an",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Primera mención",
+       "texto": "I saw an old woman with a dog."
+      },
+      {
+       "etiqueta": "Profesiones",
+       "texto": "Paula is a teacher."
+      },
+      {
+       "etiqueta": "Uno",
+       "texto": "Can I have an orange?"
+      },
+      {
+       "etiqueta": "Frecuencia y precios",
+       "texto": "7 hours a day · $500 a month"
+      },
+      {
+       "etiqueta": "what a / such a",
+       "texto": "What a great idea! · It's such a nice place."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "the",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Ya conocido",
+       "texto": "There's a woman with a dog. The dog's huge."
+      },
+      {
+       "etiqueta": "Específico",
+       "texto": "I sat on the chair in the corner."
+      },
+      {
+       "etiqueta": "Único",
+       "texto": "The moon is huge."
+      },
+      {
+       "etiqueta": "Lugares de la ciudad",
+       "texto": "the bank · the library"
+      },
+      {
+       "etiqueta": "Superlativos, mares y ríos",
+       "texto": "the best · the Mediterranean · the Nile"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sin artículo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "En general",
+       "texto": "I love music. · Mushrooms are delicious."
+      },
+      {
+       "etiqueta": "home, work, school, bed",
+       "texto": "I go to bed."
+      },
+      {
+       "etiqueta": "Comidas, días, años",
+       "texto": "Dinner is ready. · Friday · in 2020"
+      },
+      {
+       "etiqueta": "TV, next/last",
+       "texto": "on TV · next Monday · last week"
+      },
+      {
+       "etiqueta": "Países, ciudades, montañas",
+       "texto": "Spain, Rome, mount Everest"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: the para hablar en general",
+    "contenido": {
+     "texto": "En español decimos el/la; en inglés, nada.",
+     "pares": [
+      {
+       "es": "Me encanta la música",
+       "mal": "I love the music.",
+       "bien": "I love music."
+      },
+      {
+       "es": "La vida es corta",
+       "mal": "The life is short.",
+       "bien": "Life is short."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

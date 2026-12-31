@@ -1,0 +1,389 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "comparativos-y-superlativos",
+  "nombre_corto": "S21",
+  "titulo": "Comparativos y superlativos",
+  "descripcion": "Comparar (taller, more interesting) y elegir lo máximo (the tallest, the most expensive): cómo se forma cada uno.",
+  "orden": 21,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los comparativos y superlativos: -er/-est, consonante doble, -ier/-iest, more/most con adjetivos largos e irregulares (good, bad, far). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"He is the ___ in the team.\", \"opciones\": [\"tallest\", \"most tall\", \"taller\"], \"correcta\": \"tallest\", \"pista\": \"el más alto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "He is the ___ in the team.",
+      "opciones": [
+       "tallest",
+       "most tall",
+       "taller"
+      ],
+      "correcta": "tallest",
+      "pista": "el más alto"
+     },
+     {
+      "frase": "She is ___ than me.",
+      "opciones": [
+       "faster",
+       "more fast",
+       "fastest"
+      ],
+      "correcta": "faster",
+      "pista": "más rápida que"
+     },
+     {
+      "frase": "This is the ___ road.",
+      "opciones": [
+       "longest",
+       "most long",
+       "longer"
+      ],
+      "correcta": "longest",
+      "pista": "la más larga"
+     },
+     {
+      "frase": "My room is ___ than yours.",
+      "opciones": [
+       "bigger",
+       "biger",
+       "more big"
+      ],
+      "correcta": "bigger",
+      "pista": "big: se duplica la g"
+     },
+     {
+      "frase": "Today is the ___ day.",
+      "opciones": [
+       "hottest",
+       "hotest",
+       "most hot"
+      ],
+      "correcta": "hottest",
+      "pista": "hot: se duplica la t"
+     },
+     {
+      "frase": "This test is ___ than the last one.",
+      "opciones": [
+       "easier",
+       "more easy",
+       "easyer"
+      ],
+      "correcta": "easier",
+      "pista": "easy → -ier"
+     },
+     {
+      "frase": "It's the ___ hotel in town.",
+      "opciones": [
+       "most expensive",
+       "expensivest",
+       "more expensive"
+      ],
+      "correcta": "most expensive",
+      "pista": "palabra larga"
+     },
+     {
+      "frase": "This book is ___ than that one.",
+      "opciones": [
+       "more interesting",
+       "interestinger",
+       "most interesting"
+      ],
+      "correcta": "more interesting",
+      "pista": "palabra larga"
+     },
+     {
+      "frase": "He is a ___ player than me.",
+      "opciones": [
+       "better",
+       "gooder",
+       "more good"
+      ],
+      "correcta": "better",
+      "pista": "good: irregular"
+     },
+     {
+      "frase": "This is the ___ film I've seen.",
+      "opciones": [
+       "worst",
+       "baddest",
+       "most bad"
+      ],
+      "correcta": "worst",
+      "pista": "bad: irregular"
+     },
+     {
+      "frase": "My brother is the ___ in the family.",
+      "opciones": [
+       "oldest",
+       "most old",
+       "older"
+      ],
+      "correcta": "oldest",
+      "pista": "el mayor"
+     },
+     {
+      "frase": "Her car is the ___ in the street.",
+      "opciones": [
+       "cheapest",
+       "most cheap",
+       "cheaper"
+      ],
+      "correcta": "cheapest",
+      "pista": "el más barato"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Él es el más alto del equipo\", \"en\": \"He is the tallest in the team\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Él es el más alto del equipo",
+      "en": "He is the tallest in the team"
+     },
+     {
+      "es": "Ella es más rápida que yo",
+      "en": "She is faster than me"
+     },
+     {
+      "es": "Este es el camino más largo",
+      "en": "This is the longest road"
+     },
+     {
+      "es": "Mi habitación es más grande que la tuya",
+      "en": "My room is bigger than yours"
+     },
+     {
+      "es": "Hoy es el día más caluroso",
+      "en": "Today is the hottest day"
+     },
+     {
+      "es": "Esta prueba es más fácil que la última",
+      "en": "This test is easier than the last one"
+     },
+     {
+      "es": "Es el hotel más caro de la ciudad",
+      "en": "It's the most expensive hotel in town"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Más alto que yo\", \"correcta\": \"He is taller than me.\", \"incorrecta\": \"He is more tall than me.\", \"motivo\": \"Los adjetivos cortos forman el comparativo con -er, no con more.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Más alto que yo",
+      "correcta": "He is taller than me.",
+      "incorrecta": "He is more tall than me.",
+      "motivo": "Los adjetivos cortos forman el comparativo con -er, no con more."
+     },
+     {
+      "pregunta": "El más alto",
+      "correcta": "He is the tallest.",
+      "incorrecta": "He is the most tall.",
+      "motivo": "Los adjetivos cortos forman el superlativo con -est, no con most."
+     },
+     {
+      "pregunta": "Más fácil",
+      "correcta": "This test is easier.",
+      "incorrecta": "This test is more easy.",
+      "motivo": "Los adjetivos en -y cambian la y por -ier: easier."
+     },
+     {
+      "pregunta": "El más caro",
+      "correcta": "It's the most expensive hotel.",
+      "incorrecta": "It's the expensivest hotel.",
+      "motivo": "Los adjetivos largos usan most, no -est."
+     },
+     {
+      "pregunta": "Mejor",
+      "correcta": "He is a better player.",
+      "incorrecta": "He is a gooder player.",
+      "motivo": "Good es irregular: su comparativo es better."
+     },
+     {
+      "pregunta": "El peor",
+      "correcta": "This is the worst film.",
+      "incorrecta": "This is the baddest film.",
+      "motivo": "Bad es irregular: su superlativo es worst."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Él es el más alto del equipo.\", \"en\": [\"He is the tallest in the team.\", \"He's the tallest in the team.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Él es el más alto del equipo.",
+      "en": [
+       "He is the tallest in the team.",
+       "He's the tallest in the team."
+      ]
+     },
+     {
+      "es": "Ella es más rápida que yo.",
+      "en": [
+       "She is faster than me.",
+       "She's faster than me.",
+       "She is faster than I am."
+      ]
+     },
+     {
+      "es": "Este es el camino más largo.",
+      "en": [
+       "This is the longest road.",
+       "This is the longest way."
+      ]
+     },
+     {
+      "es": "Hoy es el día más caluroso.",
+      "en": [
+       "Today is the hottest day."
+      ]
+     },
+     {
+      "es": "Esta prueba es más fácil que la última.",
+      "en": [
+       "This test is easier than the last one."
+      ]
+     },
+     {
+      "es": "Es el hotel más caro de la ciudad.",
+      "en": [
+       "It's the most expensive hotel in town.",
+       "It is the most expensive hotel in town."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Más y el más",
+    "contenido": {
+     "parrafos": [
+      "El **comparativo** compara **dos** cosas (**taller than**). El **superlativo** elige la que **más** tiene una cualidad (**the tallest**) y lleva **the**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se forman",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "1 sílaba: -er / -est",
+       "texto": "old → older → the oldest  ·  cheap → cheaper → the cheapest"
+      },
+      {
+       "etiqueta": "consonante-vocal-consonante: se duplica",
+       "texto": "hot → hotter → the hottest  ·  big → bigger → the biggest"
+      },
+      {
+       "etiqueta": "2 sílabas en -y: -ier / -iest",
+       "texto": "happy → happier → the happiest  ·  noisy → noisier → the noisiest"
+      },
+      {
+       "etiqueta": "2 o más sílabas: more / most",
+       "texto": "famous → more famous → the most famous"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Irregulares",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "good",
+       "texto": "better → the best"
+      },
+      {
+       "etiqueta": "bad",
+       "texto": "worse → the worst"
+      },
+      {
+       "etiqueta": "far",
+       "texto": "farther / further → the farthest / the furthest"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El superlativo siempre lleva **the**.",
+      "**-er / more** comparan dos cosas; **-est / most** eligen entre varias.",
+      "Con adverbios se usa more/most: more **slowly**, no slowlier."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: more con un adjetivo corto",
+    "contenido": {
+     "texto": "Los adjetivos cortos usan -er y -est, no more y most.",
+     "pares": [
+      {
+       "es": "Más alto",
+       "mal": "He is more tall than me.",
+       "bien": "He is taller than me."
+      },
+      {
+       "es": "Mejor",
+       "mal": "He is a gooder player.",
+       "bien": "He is a better player."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

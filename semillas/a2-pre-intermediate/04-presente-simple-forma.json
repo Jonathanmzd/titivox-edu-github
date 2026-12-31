@@ -1,0 +1,408 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "presente-simple-forma",
+  "nombre_corto": "S4",
+  "titulo": "Presente simple: la forma",
+  "descripcion": "Afirmativas, negativas, preguntas y respuestas cortas del presente simple, y el error más común con does.",
+  "orden": 4,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el presente simple: afirmativa (work / works), negativa (do not / does not + verbo), pregunta (Do / Does + sujeto + verbo) y respuestas cortas (Yes, he does. / No, we don't.). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"My sister ___ in Madrid.\", \"opciones\": [\"lives\", \"live\", \"living\"], \"correcta\": \"lives\", \"pista\": \"she\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "My sister ___ in Madrid.",
+      "opciones": [
+       "lives",
+       "live",
+       "living"
+      ],
+      "correcta": "lives",
+      "pista": "she"
+     },
+     {
+      "frase": "We ___ English every day.",
+      "opciones": [
+       "study",
+       "studies",
+       "studying"
+      ],
+      "correcta": "study",
+      "pista": "we"
+     },
+     {
+      "frase": "He doesn't ___ milk.",
+      "opciones": [
+       "like",
+       "likes",
+       "liked"
+      ],
+      "correcta": "like",
+      "pista": "después de doesn't"
+     },
+     {
+      "frase": "I ___ not know him.",
+      "opciones": [
+       "do",
+       "does",
+       "am"
+      ],
+      "correcta": "do",
+      "pista": "I"
+     },
+     {
+      "frase": "It ___ not work.",
+      "opciones": [
+       "does",
+       "do",
+       "is"
+      ],
+      "correcta": "does",
+      "pista": "it"
+     },
+     {
+      "frase": "___ they live here?",
+      "opciones": [
+       "Do",
+       "Does",
+       "Are"
+      ],
+      "correcta": "Do",
+      "pista": "they"
+     },
+     {
+      "frase": "___ she speak Spanish?",
+      "opciones": [
+       "Does",
+       "Do",
+       "Is"
+      ],
+      "correcta": "Does",
+      "pista": "she"
+     },
+     {
+      "frase": "Yes, he ___.",
+      "opciones": [
+       "does",
+       "do",
+       "is"
+      ],
+      "correcta": "does",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, we ___.",
+      "opciones": [
+       "don't",
+       "doesn't",
+       "aren't"
+      ],
+      "correcta": "don't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "The film ___ at eight.",
+      "opciones": [
+       "starts",
+       "start",
+       "starting"
+      ],
+      "correcta": "starts",
+      "pista": "the film = it"
+     },
+     {
+      "frase": "My brothers ___ football.",
+      "opciones": [
+       "play",
+       "plays",
+       "playing"
+      ],
+      "correcta": "play",
+      "pista": "my brothers = they"
+     },
+     {
+      "frase": "Anna ___ coffee in the morning.",
+      "opciones": [
+       "drinks",
+       "drink",
+       "drinking"
+      ],
+      "correcta": "drinks",
+      "pista": "Anna = she"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Mi hermana vive en Madrid\", \"en\": \"My sister lives in Madrid\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Mi hermana vive en Madrid",
+      "en": "My sister lives in Madrid"
+     },
+     {
+      "es": "Nosotros estudiamos inglés",
+      "en": "We study English"
+     },
+     {
+      "es": "Él no toma leche",
+      "en": "He doesn't drink milk"
+     },
+     {
+      "es": "¿Ellos viven aquí?",
+      "en": "Do they live here"
+     },
+     {
+      "es": "¿Ella habla español?",
+      "en": "Does she speak Spanish"
+     },
+     {
+      "es": "La película empieza a las ocho",
+      "en": "The film starts at eight"
+     },
+     {
+      "es": "Yo no lo conozco",
+      "en": "I don't know him"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Él no trabaja\", \"correcta\": \"He doesn't work.\", \"incorrecta\": \"He doesn't works.\", \"motivo\": \"Después de doesn't el verbo va sin -s: work.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Él no trabaja",
+      "correcta": "He doesn't work.",
+      "incorrecta": "He doesn't works.",
+      "motivo": "Después de doesn't el verbo va sin -s: work."
+     },
+     {
+      "pregunta": "¿Ella trabaja?",
+      "correcta": "Does she work?",
+      "incorrecta": "Does she works?",
+      "motivo": "Después de does el verbo va sin -s: work."
+     },
+     {
+      "pregunta": "Ella vive aquí",
+      "correcta": "She lives here.",
+      "incorrecta": "She live here.",
+      "motivo": "Con he, she e it el verbo lleva -s en afirmativa: lives."
+     },
+     {
+      "pregunta": "Ellos no saben",
+      "correcta": "They don't know.",
+      "incorrecta": "They doesn't know.",
+      "motivo": "Con they se usa don't; doesn't es sólo para he, she e it."
+     },
+     {
+      "pregunta": "Responde: sí, ella sí",
+      "correcta": "Yes, she does.",
+      "incorrecta": "Yes, she do.",
+      "motivo": "La respuesta corta con she usa does."
+     },
+     {
+      "pregunta": "¿Hablas inglés?",
+      "correcta": "Do you speak English?",
+      "incorrecta": "Does you speak English?",
+      "motivo": "Con you se usa do, no does."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Mi hermana vive en Madrid.\", \"en\": [\"My sister lives in Madrid.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Mi hermana vive en Madrid.",
+      "en": [
+       "My sister lives in Madrid."
+      ]
+     },
+     {
+      "es": "Nosotros estudiamos inglés.",
+      "en": [
+       "We study English."
+      ]
+     },
+     {
+      "es": "Él no toma leche.",
+      "en": [
+       "He doesn't drink milk.",
+       "He does not drink milk."
+      ]
+     },
+     {
+      "es": "¿Ellos viven aquí?",
+      "en": [
+       "Do they live here?"
+      ]
+     },
+     {
+      "es": "La película empieza a las ocho.",
+      "en": [
+       "The film starts at eight.",
+       "The movie starts at eight."
+      ]
+     },
+     {
+      "es": "Yo no lo conozco.",
+      "en": [
+       "I don't know him.",
+       "I do not know him."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Hábitos y hechos",
+    "contenido": {
+     "parrafos": [
+      "El presente simple habla de lo que haces siempre y de lo que es verdad. Sólo cambia con **he, she, it**, que llevan **-s**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Afirmativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I · you · we · they",
+       "texto": "work"
+      },
+      {
+       "etiqueta": "he · she · it",
+       "texto": "works"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Negativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I · you · we · they",
+       "texto": "do not work  ·  don't work"
+      },
+      {
+       "etiqueta": "he · she · it",
+       "texto": "does not work  ·  doesn't work"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pregunta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I · you · we · they",
+       "texto": "Do you work?"
+      },
+      {
+       "etiqueta": "he · she · it",
+       "texto": "Does she work?"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Respuesta corta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sí",
+       "texto": "Yes, I do.  ·  Yes, he does."
+      },
+      {
+       "etiqueta": "No",
+       "texto": "No, we don't.  ·  No, she doesn't."
+      }
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "La **-s** de he, she, it sólo va en la **afirmativa**: en negativas y preguntas pasa a **does**.",
+      "Después de **do, does, don't y doesn't** el verbo va sin -s."
+     ]
+    },
+    "orden": 6
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la -s después de does",
+    "contenido": {
+     "texto": "Con does o doesn't el verbo queda sin -s.",
+     "pares": [
+      {
+       "es": "Él no trabaja",
+       "mal": "He doesn't works.",
+       "bien": "He doesn't work."
+      },
+      {
+       "es": "¿Ella trabaja?",
+       "mal": "Does she works?",
+       "bien": "Does she work?"
+      }
+     ]
+    },
+    "orden": 7
+   }
+  ]
+ }
+}

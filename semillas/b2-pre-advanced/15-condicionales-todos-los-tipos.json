@@ -1,0 +1,386 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "condicionales-todos-los-tipos",
+  "nombre_corto": "S15",
+  "titulo": "Condicionales: todos los tipos",
+  "descripcion": "Cero, primero, segundo, tercero y mixtos, con sus tiempos simples, continuos y perfectos.",
+  "orden": 15,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: todos los condicionales: cero (presente / presente: siempre verdad), primero (presente / futuro, imperativo, can, must, might), segundo (pasado simple o continuo / would, could, might + infinitivo), tercero (pasado perfecto simple o continuo / would, could, might have + participio) y mixtos (3/2: pasado perfecto / would + infinitivo; 2/3: pasado / would have + participio). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"If I've drunk, I ___ drive.\", \"opciones\": [\"wouldn't\", \"won't\", \"don't\"], \"correcta\": \"don't\", \"pista\": \"cero\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "If I've drunk, I ___ drive.",
+      "opciones": [
+       "wouldn't",
+       "won't",
+       "don't"
+      ],
+      "correcta": "don't",
+      "pista": "cero"
+     },
+     {
+      "frase": "If he doesn't call you, ___ me immediately.",
+      "opciones": [
+       "tell",
+       "told",
+       "would tell"
+      ],
+      "correcta": "tell",
+      "pista": "primero + imperativo"
+     },
+     {
+      "frase": "If you've come to class, the exam ___ going to be easy.",
+      "opciones": [
+       "is",
+       "was",
+       "would be"
+      ],
+      "correcta": "is",
+      "pista": "primero"
+     },
+     {
+      "frase": "If you weren't talking, I ___ concentrate.",
+      "opciones": [
+       "will",
+       "could",
+       "can"
+      ],
+      "correcta": "could",
+      "pista": "segundo"
+     },
+     {
+      "frase": "If I ___ you, I might wait.",
+      "opciones": [
+       "had been",
+       "am",
+       "were"
+      ],
+      "correcta": "were",
+      "pista": "segundo"
+     },
+     {
+      "frase": "If I hadn't been wearing a helmet, I ___ have died.",
+      "opciones": [
+       "will",
+       "can",
+       "could"
+      ],
+      "correcta": "could",
+      "pista": "tercero"
+     },
+     {
+      "frase": "If I had won the lottery, now I ___ be rich.",
+      "opciones": [
+       "had",
+       "would",
+       "will"
+      ],
+      "correcta": "would",
+      "pista": "mixto 3/2"
+     },
+     {
+      "frase": "If I hadn't been wearing a helmet, I might ___ dead now.",
+      "opciones": [
+       "be",
+       "have been",
+       "being"
+      ],
+      "correcta": "be",
+      "pista": "mixto 3/2"
+     },
+     {
+      "frase": "If I ___ German better, I might not have had problems.",
+      "opciones": [
+       "spoke",
+       "had spoken",
+       "speak"
+      ],
+      "correcta": "spoke",
+      "pista": "mixto 2/3"
+     },
+     {
+      "frase": "If I weren't a woman, they would have ___ me the job.",
+      "opciones": [
+       "gave",
+       "given",
+       "give"
+      ],
+      "correcta": "given",
+      "pista": "mixto 2/3"
+     },
+     {
+      "frase": "If the food ___ out of date, I don't eat it.",
+      "opciones": [
+       "is",
+       "was",
+       "will be"
+      ],
+      "correcta": "is",
+      "pista": "cero"
+     },
+     {
+      "frase": "If you had come to class, you ___ have passed.",
+      "opciones": [
+       "will",
+       "had",
+       "would"
+      ],
+      "correcta": "would",
+      "pista": "tercero"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Si he bebido no conduzco\", \"en\": \"If I've drunk I don't drive\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Si he bebido no conduzco",
+      "en": "If I've drunk I don't drive"
+     },
+     {
+      "es": "Si no te llama avísame",
+      "en": "If he doesn't call you tell me"
+     },
+     {
+      "es": "Si no hablaras podría concentrarme",
+      "en": "If you weren't talking I could concentrate"
+     },
+     {
+      "es": "Si hubieras venido habrías aprobado",
+      "en": "If you had come you would have passed"
+     },
+     {
+      "es": "Si hubiera ganado ahora sería rico",
+      "en": "If I had won I would be rich now"
+     },
+     {
+      "es": "Si hablara alemán no habría tenido problemas",
+      "en": "If I spoke German I wouldn't have had problems"
+     },
+     {
+      "es": "Si fuera tú esperaría",
+      "en": "If I were you I would wait"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Si hubiera ganado, ahora sería rico\", \"correcta\": \"If I had won, I would be rich now.\", \"incorrecta\": \"If I had won, I would have been rich now.\", \"motivo\": \"Pasado irreal con resultado presente (now): would + infinitivo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Si hubiera ganado, ahora sería rico",
+      "correcta": "If I had won, I would be rich now.",
+      "incorrecta": "If I had won, I would have been rich now.",
+      "motivo": "Pasado irreal con resultado presente (now): would + infinitivo."
+     },
+     {
+      "pregunta": "Si hablara mejor, no habría tenido problemas",
+      "correcta": "If I spoke better, I wouldn't have had problems.",
+      "incorrecta": "If I spoke better, I wouldn't have problems yesterday.",
+      "motivo": "Presente irreal con resultado pasado: would have + participio."
+     },
+     {
+      "pregunta": "Si he bebido, no conduzco",
+      "correcta": "If I've drunk, I don't drive.",
+      "incorrecta": "If I will drink, I don't drive.",
+      "motivo": "En la condición no va will."
+     },
+     {
+      "pregunta": "Si fuera tú",
+      "correcta": "If I were you, I'd wait.",
+      "incorrecta": "If I would be you, I'd wait.",
+      "motivo": "En la condición no va would."
+     },
+     {
+      "pregunta": "Si hubieras venido",
+      "correcta": "If you had come, you'd have passed.",
+      "incorrecta": "If you would have come, you'd have passed.",
+      "motivo": "La condición del tercero va en pasado perfecto."
+     },
+     {
+      "pregunta": "Si no llama, avísame",
+      "correcta": "If he doesn't call, tell me.",
+      "incorrecta": "If he won't call, tell me.",
+      "motivo": "En el primero, la condición va en presente."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Si la comida está caducada, no me la como.\", \"en\": [\"If the food is out of date, I don't eat it.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Si la comida está caducada, no me la como.",
+      "en": [
+       "If the food is out of date, I don't eat it."
+      ]
+     },
+     {
+      "es": "Si no estuvieras hablando, podría concentrarme.",
+      "en": [
+       "If you weren't talking, I could concentrate.",
+       "If you were not talking, I could concentrate."
+      ]
+     },
+     {
+      "es": "Si hubieras venido a clase, habrías aprobado el examen.",
+      "en": [
+       "If you had come to class, you would have passed the exam.",
+       "If you'd come to class, you'd have passed the exam."
+      ]
+     },
+     {
+      "es": "Si hubiera ganado la lotería, ahora sería rico.",
+      "en": [
+       "If I had won the lottery, I would be rich now.",
+       "If I'd won the lottery, I would be rich now.",
+       "If I had won the lottery, now I would be rich."
+      ]
+     },
+     {
+      "es": "Si no hubiera llevado casco, ahora podría estar muerto.",
+      "en": [
+       "If I hadn't been wearing a helmet, I might be dead now.",
+       "If I hadn't worn a helmet, I might be dead now."
+      ]
+     },
+     {
+      "es": "Si hablara alemán con más fluidez, no habría tenido esos problemas.",
+      "en": [
+       "If I spoke German more fluently, I might not have had such problems.",
+       "If I spoke German more fluently, I wouldn't have had those problems."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "El mapa completo",
+    "contenido": {
+     "parrafos": [
+      "Cada condicional combina un tiempo en la **condición** con otro en el **resultado**. En B2 se suman los **mixtos**, que cruzan el pasado y el presente."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cero, primero, segundo y tercero",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Cero · siempre verdad",
+       "texto": "presente / presente · If I've drunk, I don't drive."
+      },
+      {
+       "etiqueta": "Primero · probable en el futuro",
+       "texto": "presente / futuro, imperativo, modal · If he doesn't call you, tell me immediately."
+      },
+      {
+       "etiqueta": "Segundo · irreal presente o futuro",
+       "texto": "pasado / would, could, might + verbo · If you weren't talking, I could concentrate."
+      },
+      {
+       "etiqueta": "Tercero · irreal pasado",
+       "texto": "pasado perfecto / would, could, might have + participio · If you had come to class, you would have passed."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Mixtos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "3/2 · pasado irreal, resultado presente",
+       "texto": "pasado perfecto / would + verbo · If I had won the lottery, I would be rich now."
+      },
+      {
+       "etiqueta": "2/3 · presente irreal, resultado pasado",
+       "texto": "pasado / would have + participio · If I weren't a woman, they would have given me the job."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Nunca **will** ni **would** en la parte con if.",
+      "Las condiciones pueden ir en forma **simple, continua o perfecta**.",
+      "Palabras como **now** delatan un resultado presente."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: would en la condición",
+    "contenido": {
+     "texto": "La condición nunca lleva would.",
+     "pares": [
+      {
+       "es": "Si fuera rico",
+       "mal": "If I would be rich",
+       "bien": "If I were rich"
+      },
+      {
+       "es": "Si hubiera sabido",
+       "mal": "If I would have known",
+       "bien": "If I had known"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

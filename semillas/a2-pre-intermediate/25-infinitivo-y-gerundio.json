@@ -1,0 +1,414 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "infinitivo-y-gerundio",
+  "nombre_corto": "S25",
+  "titulo": "Infinitivo y gerundio",
+  "descripcion": "Cuándo usar el verbo con -ing, to + infinitivo o el infinitivo sin to.",
+  "orden": 25,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el verbo con -ing (sujeto, después de una preposición, después de verbos como enjoy o mind), to + infinitivo (propósito, después de be + adjetivo, de palabras de pregunta y de verbos como decide o want) y el infinitivo sin to (después de do/does/did y de verbos modales). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I don't mind ___.\", \"opciones\": [\"waiting\", \"to wait\", \"wait\"], \"correcta\": \"waiting\", \"pista\": \"mind + -ing\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I don't mind ___.",
+      "opciones": [
+       "waiting",
+       "to wait",
+       "wait"
+      ],
+      "correcta": "waiting",
+      "pista": "mind + -ing"
+     },
+     {
+      "frase": "She recommended ___ here.",
+      "opciones": [
+       "eating",
+       "to eat",
+       "eat"
+      ],
+      "correcta": "eating",
+      "pista": "recommend + -ing"
+     },
+     {
+      "frase": "I went to Madrid ___ some family.",
+      "opciones": [
+       "to visit",
+       "visiting",
+       "visit"
+      ],
+      "correcta": "to visit",
+      "pista": "propósito"
+     },
+     {
+      "frase": "I'm tired of ___ for you.",
+      "opciones": [
+       "waiting",
+       "to wait",
+       "wait"
+      ],
+      "correcta": "waiting",
+      "pista": "después de una preposición"
+     },
+     {
+      "frase": "It's important ___ early.",
+      "opciones": [
+       "to arrive",
+       "arriving",
+       "arrive"
+      ],
+      "correcta": "to arrive",
+      "pista": "be + adjetivo"
+     },
+     {
+      "frase": "I don't know what ___.",
+      "opciones": [
+       "to eat",
+       "eating",
+       "eat"
+      ],
+      "correcta": "to eat",
+      "pista": "después de what"
+     },
+     {
+      "frase": "He didn't ___ anything.",
+      "opciones": [
+       "say",
+       "to say",
+       "saying"
+      ],
+      "correcta": "say",
+      "pista": "después de didn't"
+     },
+     {
+      "frase": "You should ___ with us.",
+      "opciones": [
+       "come",
+       "to come",
+       "coming"
+      ],
+      "correcta": "come",
+      "pista": "después de should"
+     },
+     {
+      "frase": "I enjoy ___ to music.",
+      "opciones": [
+       "listening",
+       "to listen",
+       "listen"
+      ],
+      "correcta": "listening",
+      "pista": "enjoy + -ing"
+     },
+     {
+      "frase": "She decided ___ the job.",
+      "opciones": [
+       "to take",
+       "taking",
+       "take"
+      ],
+      "correcta": "to take",
+      "pista": "decide + to"
+     },
+     {
+      "frase": "I'm good at ___.",
+      "opciones": [
+       "painting",
+       "to paint",
+       "paint"
+      ],
+      "correcta": "painting",
+      "pista": "después de una preposición"
+     },
+     {
+      "frase": "I hope ___ you again.",
+      "opciones": [
+       "to see",
+       "seeing",
+       "see"
+      ],
+      "correcta": "to see",
+      "pista": "hope + to"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No me importa esperar\", \"en\": \"I don't mind waiting\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No me importa esperar",
+      "en": "I don't mind waiting"
+     },
+     {
+      "es": "Ella recomendó comer aquí",
+      "en": "She recommended eating here"
+     },
+     {
+      "es": "Fui a Madrid a visitar a la familia",
+      "en": "I went to Madrid to visit some family"
+     },
+     {
+      "es": "Estoy cansado de esperarte",
+      "en": "I'm tired of waiting for you"
+     },
+     {
+      "es": "Es importante llegar temprano",
+      "en": "It's important to arrive early"
+     },
+     {
+      "es": "No sé qué comer",
+      "en": "I don't know what to eat"
+     },
+     {
+      "es": "Él no dijo nada",
+      "en": "He didn't say anything"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No me importa esperar\", \"correcta\": \"I don't mind waiting.\", \"incorrecta\": \"I don't mind to wait.\", \"motivo\": \"Después de mind va el verbo con -ing.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No me importa esperar",
+      "correcta": "I don't mind waiting.",
+      "incorrecta": "I don't mind to wait.",
+      "motivo": "Después de mind va el verbo con -ing."
+     },
+     {
+      "pregunta": "Cansado de esperar",
+      "correcta": "I'm tired of waiting.",
+      "incorrecta": "I'm tired of wait.",
+      "motivo": "Después de una preposición va el verbo con -ing."
+     },
+     {
+      "pregunta": "Es importante llegar",
+      "correcta": "It's important to arrive early.",
+      "incorrecta": "It's important arriving early.",
+      "motivo": "Después de be + adjetivo suele ir to + infinitivo."
+     },
+     {
+      "pregunta": "No dijo nada",
+      "correcta": "He didn't say anything.",
+      "incorrecta": "He didn't to say anything.",
+      "motivo": "Después de didn't el verbo va sin to."
+     },
+     {
+      "pregunta": "Deberías venir",
+      "correcta": "You should come with us.",
+      "incorrecta": "You should to come with us.",
+      "motivo": "Después de un verbo modal el verbo va sin to."
+     },
+     {
+      "pregunta": "Decidió aceptar",
+      "correcta": "She decided to take it.",
+      "incorrecta": "She decided taking it.",
+      "motivo": "Después de decide va to + infinitivo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"No me importa esperar.\", \"en\": [\"I don't mind waiting.\", \"I do not mind waiting.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "No me importa esperar.",
+      "en": [
+       "I don't mind waiting.",
+       "I do not mind waiting."
+      ]
+     },
+     {
+      "es": "Ella recomendó comer aquí.",
+      "en": [
+       "She recommended eating here."
+      ]
+     },
+     {
+      "es": "Fui a Madrid a visitar a la familia.",
+      "en": [
+       "I went to Madrid to visit some family.",
+       "I went to Madrid to visit my family."
+      ]
+     },
+     {
+      "es": "Estoy cansado de esperarte.",
+      "en": [
+       "I'm tired of waiting for you.",
+       "I am tired of waiting for you."
+      ]
+     },
+     {
+      "es": "Es importante llegar temprano.",
+      "en": [
+       "It's important to arrive early.",
+       "It is important to arrive early."
+      ]
+     },
+     {
+      "es": "No sé qué comer.",
+      "en": [
+       "I don't know what to eat.",
+       "I do not know what to eat."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tres formas del verbo",
+    "contenido": {
+     "parrafos": [
+      "Después de otro verbo o de una palabra, el segundo verbo puede ir con **-ing**, con **to + infinitivo** o **sin to**. Depende de lo que lo precede."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con -ing",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sujeto de la frase",
+       "texto": "Cheating is not allowed."
+      },
+      {
+       "etiqueta": "Después de una preposición",
+       "texto": "I'm tired of waiting for you.  ·  He's good at painting."
+      },
+      {
+       "etiqueta": "Después de ciertos verbos",
+       "texto": "avoid, enjoy, finish, hate, keep, like, love, mind, prefer, recommend, spend time, stop, suggest"
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "not + -ing  ·  I love not having to go to work."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con to + infinitivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Propósito",
+       "texto": "I went to Madrid to visit some family."
+      },
+      {
+       "etiqueta": "Después de be + adjetivo",
+       "texto": "It's important to arrive early.  ·  I'm glad to see you."
+      },
+      {
+       "etiqueta": "Después de what, where, how…",
+       "texto": "I don't know what to eat.  ·  I want to learn how to play the guitar."
+      },
+      {
+       "etiqueta": "Después de ciertos verbos",
+       "texto": "decide, forget, help, hope, learn, need, offer, plan, promise, remember, seem, try, want, would like"
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "not + to + infinitivo  ·  I promise not to lie again."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Infinitivo sin to",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Después de do, does, did",
+       "texto": "He didn't say anything.  ·  Does Tim work with you?"
+      },
+      {
+       "etiqueta": "Después de verbos modales",
+       "texto": "You should come with us.  ·  I can't play the guitar."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Después de una **preposición** siempre va **-ing**.",
+      "Después de **modales** (will, can, must, should) y de **do, does, did** va el verbo sin to.",
+      "Cada verbo pide su forma: **enjoy** + -ing, **want** + to + infinitivo."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: to con un modal o con did",
+    "contenido": {
+     "texto": "Después de should, can o didn't no se pone to.",
+     "pares": [
+      {
+       "es": "Deberías venir",
+       "mal": "You should to come with us.",
+       "bien": "You should come with us."
+      },
+      {
+       "es": "No me importa esperar",
+       "mal": "I don't mind to wait.",
+       "bien": "I don't mind waiting."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

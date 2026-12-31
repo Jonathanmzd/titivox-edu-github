@@ -1,0 +1,410 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "there-is-are-was-were",
+  "nombre_corto": "S30",
+  "titulo": "There is, there are, there was, there were",
+  "descripcion": "Hay y había/hubo: afirmativas, negativas, preguntas y respuestas cortas, en presente y en pasado.",
+  "orden": 30,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: there is / there are (presente) y there was / there were (pasado): afirmativas, negativas (isn't, aren't, wasn't, weren't), preguntas (Is there…? Were there…?) y respuestas cortas. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"There ___ a cat in the garden.\", \"opciones\": [\"is\", \"are\", \"was\"], \"correcta\": \"is\", \"pista\": \"ahora · una\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "There ___ a cat in the garden.",
+      "opciones": [
+       "is",
+       "are",
+       "was"
+      ],
+      "correcta": "is",
+      "pista": "ahora · una"
+     },
+     {
+      "frase": "There ___ two cats in the garden.",
+      "opciones": [
+       "are",
+       "is",
+       "were"
+      ],
+      "correcta": "are",
+      "pista": "ahora · varias"
+     },
+     {
+      "frase": "There ___ a party last night.",
+      "opciones": [
+       "was",
+       "were",
+       "is"
+      ],
+      "correcta": "was",
+      "pista": "ayer · una"
+     },
+     {
+      "frase": "There ___ many people at the concert.",
+      "opciones": [
+       "were",
+       "was",
+       "are"
+      ],
+      "correcta": "were",
+      "pista": "ayer · varias"
+     },
+     {
+      "frase": "___ there a bank near here?",
+      "opciones": [
+       "Is",
+       "Are",
+       "Was"
+      ],
+      "correcta": "Is",
+      "pista": "ahora · una"
+     },
+     {
+      "frase": "___ there any questions?",
+      "opciones": [
+       "Are",
+       "Is",
+       "Were"
+      ],
+      "correcta": "Are",
+      "pista": "ahora · varias"
+     },
+     {
+      "frase": "___ there a problem yesterday?",
+      "opciones": [
+       "Was",
+       "Were",
+       "Is"
+      ],
+      "correcta": "Was",
+      "pista": "ayer · una"
+     },
+     {
+      "frase": "No, there ___.",
+      "opciones": [
+       "wasn't",
+       "weren't",
+       "isn't"
+      ],
+      "correcta": "wasn't",
+      "pista": "ayer · una"
+     },
+     {
+      "frase": "There ___ not any milk.",
+      "opciones": [
+       "is",
+       "are",
+       "was"
+      ],
+      "correcta": "is",
+      "pista": "ahora · incontable"
+     },
+     {
+      "frase": "There ___ any tickets yesterday.",
+      "opciones": [
+       "weren't",
+       "wasn't",
+       "aren't"
+      ],
+      "correcta": "weren't",
+      "pista": "ayer · varias"
+     },
+     {
+      "frase": "There ___ a lot of traffic last night.",
+      "opciones": [
+       "was",
+       "were",
+       "is"
+      ],
+      "correcta": "was",
+      "pista": "ayer · incontable"
+     },
+     {
+      "frase": "___ there two bedrooms in the flat?",
+      "opciones": [
+       "Are",
+       "Is",
+       "Were"
+      ],
+      "correcta": "Are",
+      "pista": "ahora · varias"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Hay un gato en el jardín\", \"en\": \"There is a cat in the garden\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Hay un gato en el jardín",
+      "en": "There is a cat in the garden"
+     },
+     {
+      "es": "Hay dos gatos",
+      "en": "There are two cats"
+     },
+     {
+      "es": "Hubo una fiesta anoche",
+      "en": "There was a party last night"
+     },
+     {
+      "es": "Había mucha gente",
+      "en": "There were many people"
+     },
+     {
+      "es": "¿Hay un banco cerca?",
+      "en": "Is there a bank near here"
+     },
+     {
+      "es": "¿Hubo un problema?",
+      "en": "Was there a problem"
+     },
+     {
+      "es": "No había entradas",
+      "en": "There weren't any tickets"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Hubo una fiesta\", \"correcta\": \"There was a party.\", \"incorrecta\": \"There were a party.\", \"motivo\": \"Con una sola cosa se usa there was.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Hubo una fiesta",
+      "correcta": "There was a party.",
+      "incorrecta": "There were a party.",
+      "motivo": "Con una sola cosa se usa there was."
+     },
+     {
+      "pregunta": "Había mucha gente",
+      "correcta": "There were many people.",
+      "incorrecta": "There was many people.",
+      "motivo": "People es plural: va con there were."
+     },
+     {
+      "pregunta": "¿Hay un banco?",
+      "correcta": "Is there a bank?",
+      "incorrecta": "Has there a bank?",
+      "motivo": "La pregunta se hace con is there, no con has."
+     },
+     {
+      "pregunta": "No hubo problema",
+      "correcta": "There wasn't a problem.",
+      "incorrecta": "There didn't was a problem.",
+      "motivo": "Was ya tiene su negativa (wasn't): no se usa did."
+     },
+     {
+      "pregunta": "¿Había entradas?",
+      "correcta": "Were there any tickets?",
+      "incorrecta": "Did there were any tickets?",
+      "motivo": "La pregunta empieza con were there, sin did."
+     },
+     {
+      "pregunta": "Responde: Sí, hay",
+      "correcta": "Yes, there are.",
+      "incorrecta": "Yes, there have.",
+      "motivo": "La respuesta corta repite el verbo: Are there…? → Yes, there are."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Hay un gato en el jardín.\", \"en\": [\"There is a cat in the garden.\", \"There's a cat in the garden.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Hay un gato en el jardín.",
+      "en": [
+       "There is a cat in the garden.",
+       "There's a cat in the garden."
+      ]
+     },
+     {
+      "es": "Hubo una fiesta anoche.",
+      "en": [
+       "There was a party last night."
+      ]
+     },
+     {
+      "es": "Había mucha gente.",
+      "en": [
+       "There were many people.",
+       "There were a lot of people."
+      ]
+     },
+     {
+      "es": "¿Hay un banco cerca?",
+      "en": [
+       "Is there a bank near here?",
+       "Is there a bank nearby?"
+      ]
+     },
+     {
+      "es": "¿Hubo un problema?",
+      "en": [
+       "Was there a problem?"
+      ]
+     },
+     {
+      "es": "No había entradas.",
+      "en": [
+       "There weren't any tickets.",
+       "There were not any tickets."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Hay, había, hubo",
+    "contenido": {
+     "parrafos": [
+      "**There is / there are** dicen lo que **hay** ahora; **there was / there were**, lo que **había o hubo** en el pasado. Con **una** cosa va el singular; con **varias**, el plural."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Afirmativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente",
+       "texto": "there is  ·  there's  ·  there are"
+      },
+      {
+       "etiqueta": "Pasado",
+       "texto": "there was  ·  there were"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Negativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente",
+       "texto": "there is not  ·  there isn't  ·  there are not  ·  there aren't"
+      },
+      {
+       "etiqueta": "Pasado",
+       "texto": "there was not  ·  there wasn't  ·  there were not  ·  there weren't"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pregunta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente",
+       "texto": "Is there…?  ·  Are there…?"
+      },
+      {
+       "etiqueta": "Pasado",
+       "texto": "Was there…?  ·  Were there…?"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Respuesta corta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente",
+       "texto": "Yes, there is.  ·  Yes, there are.  ·  No, there isn't.  ·  No, there aren't."
+      },
+      {
+       "etiqueta": "Pasado",
+       "texto": "Yes, there was.  ·  Yes, there were.  ·  No, there wasn't.  ·  No, there weren't."
+      }
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Is / was** con una cosa o un incontable; **are / were** con varias.",
+      "La pregunta invierte: **Is there**…? · **Were there**…?",
+      "Con **was y were** no se usa did."
+     ]
+    },
+    "orden": 6
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: was con plurales",
+    "contenido": {
+     "texto": "Con varias cosas, el pasado es were.",
+     "pares": [
+      {
+       "es": "Hubo una fiesta",
+       "mal": "There were a party.",
+       "bien": "There was a party."
+      },
+      {
+       "es": "Había mucha gente",
+       "mal": "There was many people.",
+       "bien": "There were many people."
+      }
+     ]
+    },
+    "orden": 7
+   }
+  ]
+ }
+}

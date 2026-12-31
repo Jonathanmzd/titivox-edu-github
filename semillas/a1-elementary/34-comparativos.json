@@ -1,0 +1,390 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "comparativos",
+  "nombre_corto": "S34",
+  "titulo": "Comparativos",
+  "descripcion": "Comparar dos cosas: older, hotter, happier, more famous, better. Cómo se forma según el adjetivo.",
+  "orden": 34,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los adjetivos comparativos: una sílaba + -er (older), consonante-vocal-consonante duplica (hotter, bigger), dos sílabas en -y → -ier (happier), dos o más sílabas con more (more famous) e irregulares (better, worse, farther). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"My car is ___ than yours.\", \"opciones\": [\"older\", \"more old\", \"oldest\"], \"correcta\": \"older\", \"pista\": \"old\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "My car is ___ than yours.",
+      "opciones": [
+       "older",
+       "more old",
+       "oldest"
+      ],
+      "correcta": "older",
+      "pista": "old"
+     },
+     {
+      "frase": "This phone is ___ than that one.",
+      "opciones": [
+       "cheaper",
+       "more cheap",
+       "cheapest"
+      ],
+      "correcta": "cheaper",
+      "pista": "cheap"
+     },
+     {
+      "frase": "Today is ___ than yesterday.",
+      "opciones": [
+       "hotter",
+       "hoter",
+       "more hot"
+      ],
+      "correcta": "hotter",
+      "pista": "hot: se duplica la t"
+     },
+     {
+      "frase": "He is ___ than me.",
+      "opciones": [
+       "bigger",
+       "biger",
+       "more big"
+      ],
+      "correcta": "bigger",
+      "pista": "big: se duplica la g"
+     },
+     {
+      "frase": "She is ___ than her sister.",
+      "opciones": [
+       "thinner",
+       "thiner",
+       "more thin"
+      ],
+      "correcta": "thinner",
+      "pista": "thin: se duplica la n"
+     },
+     {
+      "frase": "Fruit is ___ than chocolate.",
+      "opciones": [
+       "healthier",
+       "more healthy",
+       "healthyer"
+      ],
+      "correcta": "healthier",
+      "pista": "healthy → -ier"
+     },
+     {
+      "frase": "I am ___ today.",
+      "opciones": [
+       "happier",
+       "more happy",
+       "happyer"
+      ],
+      "correcta": "happier",
+      "pista": "happy → -ier"
+     },
+     {
+      "frase": "This street is ___ than that one.",
+      "opciones": [
+       "noisier",
+       "more noisy",
+       "noisyer"
+      ],
+      "correcta": "noisier",
+      "pista": "noisy → -ier"
+     },
+     {
+      "frase": "He is ___ than his brother.",
+      "opciones": [
+       "more famous",
+       "famouser",
+       "most famous"
+      ],
+      "correcta": "more famous",
+      "pista": "famous: dos sílabas"
+     },
+     {
+      "frase": "She is ___ than him.",
+      "opciones": [
+       "more generous",
+       "generouser",
+       "most generous"
+      ],
+      "correcta": "more generous",
+      "pista": "generous: tres sílabas"
+     },
+     {
+      "frase": "This film is ___ than that one.",
+      "opciones": [
+       "better",
+       "gooder",
+       "more good"
+      ],
+      "correcta": "better",
+      "pista": "good: irregular"
+     },
+     {
+      "frase": "The weather is ___ today.",
+      "opciones": [
+       "worse",
+       "badder",
+       "more bad"
+      ],
+      "correcta": "worse",
+      "pista": "bad: irregular"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Mi coche es más viejo que el tuyo\", \"en\": \"My car is older than yours\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Mi coche es más viejo que el tuyo",
+      "en": "My car is older than yours"
+     },
+     {
+      "es": "Este teléfono es más barato",
+      "en": "This phone is cheaper"
+     },
+     {
+      "es": "Hoy hace más calor que ayer",
+      "en": "Today is hotter than yesterday"
+     },
+     {
+      "es": "Él es más grande que yo",
+      "en": "He is bigger than me"
+     },
+     {
+      "es": "La fruta es más sana que el chocolate",
+      "en": "Fruit is healthier than chocolate"
+     },
+     {
+      "es": "Él es más famoso que su hermano",
+      "en": "He is more famous than his brother"
+     },
+     {
+      "es": "Esta película es mejor que esa",
+      "en": "This film is better than that one"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Más viejo\", \"correcta\": \"My car is older than yours.\", \"incorrecta\": \"My car is more old than yours.\", \"motivo\": \"Los adjetivos de una sílaba forman el comparativo con -er, no con more.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Más viejo",
+      "correcta": "My car is older than yours.",
+      "incorrecta": "My car is more old than yours.",
+      "motivo": "Los adjetivos de una sílaba forman el comparativo con -er, no con more."
+     },
+     {
+      "pregunta": "Más grande",
+      "correcta": "He is bigger than me.",
+      "incorrecta": "He is biger than me.",
+      "motivo": "Consonante + vocal + consonante: se duplica la última letra: bigger."
+     },
+     {
+      "pregunta": "Más sano",
+      "correcta": "Fruit is healthier than chocolate.",
+      "incorrecta": "Fruit is healthyer than chocolate.",
+      "motivo": "Los adjetivos de dos sílabas en -y cambian la y por -ier: healthier."
+     },
+     {
+      "pregunta": "Más famoso",
+      "correcta": "He is more famous than his brother.",
+      "incorrecta": "He is famouser than his brother.",
+      "motivo": "Los adjetivos largos usan more, no -er."
+     },
+     {
+      "pregunta": "Mejor",
+      "correcta": "This film is better than that one.",
+      "incorrecta": "This film is more good than that one.",
+      "motivo": "Good es irregular: su comparativo es better."
+     },
+     {
+      "pregunta": "Más alto que yo",
+      "correcta": "He is taller than me.",
+      "incorrecta": "He is taller that me.",
+      "motivo": "Los comparativos se unen con than, no con that."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Mi coche es más viejo que el tuyo.\", \"en\": [\"My car is older than yours.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Mi coche es más viejo que el tuyo.",
+      "en": [
+       "My car is older than yours."
+      ]
+     },
+     {
+      "es": "Este teléfono es más barato.",
+      "en": [
+       "This phone is cheaper."
+      ]
+     },
+     {
+      "es": "Hoy hace más calor que ayer.",
+      "en": [
+       "Today is hotter than yesterday.",
+       "It is hotter today than yesterday.",
+       "It's hotter today than yesterday."
+      ]
+     },
+     {
+      "es": "Él es más grande que yo.",
+      "en": [
+       "He is bigger than me.",
+       "He's bigger than me.",
+       "He is bigger than I am."
+      ]
+     },
+     {
+      "es": "Él es más famoso que su hermano.",
+      "en": [
+       "He is more famous than his brother.",
+       "He's more famous than his brother."
+      ]
+     },
+     {
+      "es": "Esta película es mejor que esa.",
+      "en": [
+       "This film is better than that one.",
+       "This movie is better than that one."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Comparar dos cosas",
+    "contenido": {
+     "parrafos": [
+      "El **comparativo** dice que algo tiene **más** de una cualidad que otra cosa: **older than**, **more famous than**. La forma depende de cuántas sílabas tiene el adjetivo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "1 sílaba: + -er",
+       "texto": "old → older  ·  cheap → cheaper  ·  high → higher"
+      },
+      {
+       "etiqueta": "1 sílaba, consonante-vocal-consonante: se duplica + -er",
+       "texto": "hot → hotter  ·  big → bigger  ·  thin → thinner"
+      },
+      {
+       "etiqueta": "2 sílabas en -y: -y → -ier",
+       "texto": "healthy → healthier  ·  happy → happier  ·  noisy → noisier"
+      },
+      {
+       "etiqueta": "2 o más sílabas: more + adjetivo",
+       "texto": "famous → more famous  ·  generous → more generous"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Irregulares",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "good",
+       "texto": "better"
+      },
+      {
+       "etiqueta": "bad",
+       "texto": "worse"
+      },
+      {
+       "etiqueta": "far",
+       "texto": "farther / further"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Se compara con **than**: older **than** me.",
+      "Los **cortos** llevan **-er**; los **largos**, **more**: nunca las dos cosas a la vez.",
+      "**Good → better** y **bad → worse** no siguen la regla."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: more con un adjetivo corto",
+    "contenido": {
+     "texto": "Los adjetivos cortos usan -er, no more.",
+     "pares": [
+      {
+       "es": "Más viejo",
+       "mal": "My car is more old than yours.",
+       "bien": "My car is older than yours."
+      },
+      {
+       "es": "Mejor",
+       "mal": "This film is more good than that one.",
+       "bien": "This film is better than that one."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

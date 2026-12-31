@@ -1,0 +1,391 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "can-y-cant",
+  "nombre_corto": "S16",
+  "titulo": "Can y can't",
+  "descripcion": "Poder y saber hacer algo: forma, preguntas, respuestas cortas y usos (habilidad, permiso, posibilidad y pedidos).",
+  "orden": 16,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el verbo can/can't: forma (can + verbo, sin to ni -s), preguntas (Can I sit here?), respuestas cortas (Yes, I can.) y usos (habilidad, permiso, posibilidad, pedidos). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She ___ swim.\", \"opciones\": [\"can\", \"cans\", \"can to\"], \"correcta\": \"can\", \"pista\": \"ella sabe\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She ___ swim.",
+      "opciones": [
+       "can",
+       "cans",
+       "can to"
+      ],
+      "correcta": "can",
+      "pista": "ella sabe"
+     },
+     {
+      "frase": "___ you speak English?",
+      "opciones": [
+       "Can",
+       "Do",
+       "Are",
+       "Does"
+      ],
+      "correcta": "Can",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "I ___ come to the party.",
+      "opciones": [
+       "can't",
+       "don't can",
+       "can"
+      ],
+      "correcta": "can't",
+      "pista": "no puedo"
+     },
+     {
+      "frase": "Laura ___ sing very well.",
+      "opciones": [
+       "can",
+       "cans",
+       "is can"
+      ],
+      "correcta": "can",
+      "pista": "habilidad"
+     },
+     {
+      "frase": "___ I sit here?",
+      "opciones": [
+       "Can",
+       "Do",
+       "Am"
+      ],
+      "correcta": "Can",
+      "pista": "permiso"
+     },
+     {
+      "frase": "Yes, I ___.",
+      "opciones": [
+       "can",
+       "do",
+       "am"
+      ],
+      "correcta": "can",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, he ___.",
+      "opciones": [
+       "can't",
+       "doesn't",
+       "isn't"
+      ],
+      "correcta": "can't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "You ___ park your car here.",
+      "opciones": [
+       "can't",
+       "don't can",
+       "can"
+      ],
+      "correcta": "can't",
+      "pista": "prohibido"
+     },
+     {
+      "frase": "___ you drive me to the station?",
+      "opciones": [
+       "Can",
+       "Do",
+       "Are"
+      ],
+      "correcta": "Can",
+      "pista": "un pedido"
+     },
+     {
+      "frase": "She can ___ English.",
+      "opciones": [
+       "speak",
+       "speaks",
+       "to speak"
+      ],
+      "correcta": "speak",
+      "pista": "después de can"
+     },
+     {
+      "frase": "He can't ___ German.",
+      "opciones": [
+       "speak",
+       "speaks",
+       "speaking"
+      ],
+      "correcta": "speak",
+      "pista": "después de can't"
+     },
+     {
+      "frase": "___ I have a soda, please?",
+      "opciones": [
+       "Can",
+       "Do",
+       "Am"
+      ],
+      "correcta": "Can",
+      "pista": "un pedido"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella sabe nadar\", \"en\": \"She can swim\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella sabe nadar",
+      "en": "She can swim"
+     },
+     {
+      "es": "Laura canta muy bien",
+      "en": "Laura can sing very well"
+     },
+     {
+      "es": "No puedo hablar alemán",
+      "en": "I can't speak German"
+     },
+     {
+      "es": "¿Puedo sentarme aquí?",
+      "en": "Can I sit here"
+     },
+     {
+      "es": "No puedes estacionar aquí",
+      "en": "You can't park here"
+     },
+     {
+      "es": "¿Puedes llevarme a la estación?",
+      "en": "Can you drive me to the station"
+     },
+     {
+      "es": "¿Hablas inglés?",
+      "en": "Can you speak English"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella sabe nadar\", \"correcta\": \"She can swim.\", \"incorrecta\": \"She cans swim.\", \"motivo\": \"Can no cambia: no lleva -s con he, she ni it.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella sabe nadar",
+      "correcta": "She can swim.",
+      "incorrecta": "She cans swim.",
+      "motivo": "Can no cambia: no lleva -s con he, she ni it."
+     },
+     {
+      "pregunta": "¿Hablas inglés?",
+      "correcta": "Can you speak English?",
+      "incorrecta": "Do you can speak English?",
+      "motivo": "Can no usa do: la pregunta empieza con can."
+     },
+     {
+      "pregunta": "No puedo venir",
+      "correcta": "I can't come.",
+      "incorrecta": "I can't to come.",
+      "motivo": "Después de can no va to: can't come."
+     },
+     {
+      "pregunta": "¿Él sabe nadar?",
+      "correcta": "Can he swim?",
+      "incorrecta": "Does he can swim?",
+      "motivo": "Can no usa does: Can he swim?"
+     },
+     {
+      "pregunta": "No pueden estacionar",
+      "correcta": "They can't park here.",
+      "incorrecta": "They don't can park here.",
+      "motivo": "Can ya tiene su negativa: can't, sin don't."
+     },
+     {
+      "pregunta": "Responde: Sí, puedo",
+      "correcta": "Yes, I can.",
+      "incorrecta": "Yes, I do.",
+      "motivo": "La respuesta corta repite el verbo de la pregunta: Can you…? → Yes, I can."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella sabe nadar.\", \"en\": [\"She can swim.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella sabe nadar.",
+      "en": [
+       "She can swim."
+      ]
+     },
+     {
+      "es": "No puedo venir.",
+      "en": [
+       "I can't come.",
+       "I cannot come."
+      ]
+     },
+     {
+      "es": "¿Puedo sentarme aquí?",
+      "en": [
+       "Can I sit here?"
+      ]
+     },
+     {
+      "es": "¿Puedes hablar inglés?",
+      "en": [
+       "Can you speak English?"
+      ]
+     },
+     {
+      "es": "No puedes estacionar aquí.",
+      "en": [
+       "You can't park here.",
+       "You cannot park here."
+      ]
+     },
+     {
+      "es": "Responde con sí a «Can you swim?».",
+      "en": [
+       "Yes, I can."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Can: poder y saber",
+    "contenido": {
+     "parrafos": [
+      "**Can** sirve para decir lo que **puedes** o **sabes** hacer. Es igual para todas las personas y el verbo que le sigue va **sin to** y **sin -s**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I/you/he/she/we/they can sing."
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "cannot sing  ·  can't sing"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Can you sing?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I can.  ·  No, I can't."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Para qué se usa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Habilidad",
+       "texto": "Laura can sing very well.  ·  I can't speak German."
+      },
+      {
+       "etiqueta": "Permiso",
+       "texto": "Can I sit here?  ·  You can't park your car here."
+      },
+      {
+       "etiqueta": "Posibilidad",
+       "texto": "I can't come to the party.  ·  Can you go?"
+      },
+      {
+       "etiqueta": "Pedir algo",
+       "texto": "Can I have a soda, please?  ·  Can you drive me to the station?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Can** no cambia con he, she, it: **she can swim**, no she cans.",
+      "Después de can va el verbo **sin to**: I can come.",
+      "En preguntas y negativas **no se usa do**: Can you…? · I can't…"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: poner do o to",
+    "contenido": {
+     "texto": "Can es un verbo especial: no necesita ayuda.",
+     "pares": [
+      {
+       "es": "¿Hablas inglés?",
+       "mal": "Do you can speak English?",
+       "bien": "Can you speak English?"
+      },
+      {
+       "es": "No puedo venir",
+       "mal": "I can't to come.",
+       "bien": "I can't come."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

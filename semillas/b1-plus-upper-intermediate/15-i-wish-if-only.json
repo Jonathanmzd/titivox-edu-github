@@ -1,0 +1,387 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "i-wish-if-only",
+  "nombre_corto": "S15",
+  "titulo": "I wish e if only",
+  "descripcion": "Desear que algo fuera distinto ahora, lamentar el pasado y quejarse de lo que molesta.",
+  "orden": 15,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: I wish / if only + pasado simple (lo que se quiere distinto ahora o en el futuro, could), + pasado perfecto (lamentar el pasado) y + would (algo que molesta y se quiere que cambie, nunca sobre uno mismo); if only es más enfático; I/he/she/it were. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"If only I ___ a bit taller.\", \"opciones\": [\"am\", \"were\", \"would be\"], \"correcta\": \"were\", \"pista\": \"presente distinto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "If only I ___ a bit taller.",
+      "opciones": [
+       "am",
+       "were",
+       "would be"
+      ],
+      "correcta": "were",
+      "pista": "presente distinto"
+     },
+     {
+      "frase": "I wish I ___ be there for you tomorrow.",
+      "opciones": [
+       "could",
+       "will",
+       "can"
+      ],
+      "correcta": "could",
+      "pista": "futuro"
+     },
+     {
+      "frase": "I wish I ___ quit my job two years ago.",
+      "opciones": [
+       "didn't",
+       "hadn't",
+       "wouldn't"
+      ],
+      "correcta": "hadn't",
+      "pista": "lamentar el pasado"
+     },
+     {
+      "frase": "If only we hadn't ___ all that money.",
+      "opciones": [
+       "waste",
+       "wasted",
+       "wasting"
+      ],
+      "correcta": "wasted",
+      "pista": "participio"
+     },
+     {
+      "frase": "I wish you would ___ biting your nails.",
+      "opciones": [
+       "stop",
+       "stopped",
+       "to stop"
+      ],
+      "correcta": "stop",
+      "pista": "molestia"
+     },
+     {
+      "frase": "If only it ___ stop raining!",
+      "opciones": [
+       "would",
+       "had",
+       "will"
+      ],
+      "correcta": "would",
+      "pista": "molestia"
+     },
+     {
+      "frase": "I wish I ___ more money.",
+      "opciones": [
+       "would have",
+       "had",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "ahora"
+     },
+     {
+      "frase": "I wish I ___ to the party last night.",
+      "opciones": [
+       "went",
+       "had gone",
+       "would go"
+      ],
+      "correcta": "had gone",
+      "pista": "pasado"
+     },
+     {
+      "frase": "I wish I ___ speak French.",
+      "opciones": [
+       "could",
+       "can",
+       "would"
+      ],
+      "correcta": "could",
+      "pista": "habilidad"
+     },
+     {
+      "frase": "I wish she ___ here now.",
+      "opciones": [
+       "will be",
+       "were",
+       "is"
+      ],
+      "correcta": "were",
+      "pista": "ahora"
+     },
+     {
+      "frase": "I wish I ___ said that.",
+      "opciones": [
+       "didn't",
+       "hadn't",
+       "wouldn't"
+      ],
+      "correcta": "hadn't",
+      "pista": "lamentar"
+     },
+     {
+      "frase": "I wish you ___ call me more often.",
+      "opciones": [
+       "will",
+       "would",
+       "had"
+      ],
+      "correcta": "would",
+      "pista": "molestia"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ojalá fuera un poco más alto\", \"en\": \"If only I were a bit taller\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ojalá fuera un poco más alto",
+      "en": "If only I were a bit taller"
+     },
+     {
+      "es": "Ojalá pudiera estar contigo mañana",
+      "en": "I wish I could be there for you tomorrow"
+     },
+     {
+      "es": "Ojalá no hubiera dejado mi trabajo",
+      "en": "I wish I hadn't quit my job"
+     },
+     {
+      "es": "Ojalá no hubiéramos gastado ese dinero",
+      "en": "If only we hadn't wasted that money"
+     },
+     {
+      "es": "Ojalá dejaras de morderte las uñas",
+      "en": "I wish you would stop biting your nails"
+     },
+     {
+      "es": "Ojalá dejara de llover",
+      "en": "If only it would stop raining"
+     },
+     {
+      "es": "Ojalá tuviera más dinero",
+      "en": "I wish I had more money"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ojalá tuviera más dinero\", \"correcta\": \"I wish I had more money.\", \"incorrecta\": \"I wish I have more money.\", \"motivo\": \"Para desear algo distinto ahora se usa el pasado simple.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ojalá tuviera más dinero",
+      "correcta": "I wish I had more money.",
+      "incorrecta": "I wish I have more money.",
+      "motivo": "Para desear algo distinto ahora se usa el pasado simple."
+     },
+     {
+      "pregunta": "Ojalá no lo hubiera dicho",
+      "correcta": "I wish I hadn't said that.",
+      "incorrecta": "I wish I didn't say that.",
+      "motivo": "Para lamentar el pasado se usa el pasado perfecto."
+     },
+     {
+      "pregunta": "Ojalá dejara de llover",
+      "correcta": "I wish it would stop raining.",
+      "incorrecta": "I wish it stops raining.",
+      "motivo": "Para algo que molesta y se quiere que cambie, wish + would."
+     },
+     {
+      "pregunta": "Ojalá fuera más alto",
+      "correcta": "I wish I were taller.",
+      "incorrecta": "I wish I would be taller.",
+      "motivo": "No se usa wish + would sobre uno mismo."
+     },
+     {
+      "pregunta": "Ojalá pudiera ir",
+      "correcta": "I wish I could go.",
+      "incorrecta": "I wish I can go.",
+      "motivo": "Para la habilidad o posibilidad se usa could."
+     },
+     {
+      "pregunta": "Ojalá hubiera ido a la fiesta",
+      "correcta": "I wish I had gone to the party.",
+      "incorrecta": "I wish I went to the party last night.",
+      "motivo": "Un pasado que se lamenta va con had + participio."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ojalá fuera un poco más alto.\", \"en\": [\"If only I were a bit taller.\", \"I wish I were a bit taller.\", \"I wish I was a bit taller.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ojalá fuera un poco más alto.",
+      "en": [
+       "If only I were a bit taller.",
+       "I wish I were a bit taller.",
+       "I wish I was a bit taller."
+      ]
+     },
+     {
+      "es": "Ojalá pudiera estar contigo mañana.",
+      "en": [
+       "I wish I could be there for you tomorrow.",
+       "I wish I could be with you tomorrow."
+      ]
+     },
+     {
+      "es": "Ojalá no hubiera dejado mi trabajo hace dos años.",
+      "en": [
+       "I wish I hadn't quit my job two years ago.",
+       "I wish I hadn't left my job two years ago."
+      ]
+     },
+     {
+      "es": "Ojalá dejaras de morderte las uñas.",
+      "en": [
+       "I wish you would stop biting your nails.",
+       "I wish you'd stop biting your nails."
+      ]
+     },
+     {
+      "es": "¡Ojalá dejara de llover!",
+      "en": [
+       "If only it would stop raining!",
+       "I wish it would stop raining!"
+      ]
+     },
+     {
+      "es": "Ojalá tuviera más dinero.",
+      "en": [
+       "I wish I had more money.",
+       "If only I had more money."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Ojalá",
+    "contenido": {
+     "parrafos": [
+      "**I wish** e **if only** expresan **deseos** y **lamentos**. If only es igual que I wish, pero **más enfático**. El tiempo que va después cambia el sentido."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Qué va después",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "+ pasado simple",
+       "texto": "lo que querríamos distinto ahora o en el futuro · If only I were a bit taller. · I wish I could be there."
+      },
+      {
+       "etiqueta": "+ pasado perfecto",
+       "texto": "lo que pasó y lamentamos · I wish I hadn't quit my job."
+      },
+      {
+       "etiqueta": "+ would",
+       "texto": "algo que molesta y queremos que cambie · I wish you would stop biting your nails."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "I wish I could be there for you tomorrow.",
+       "es": "Ojalá pudiera estar contigo mañana."
+      },
+      {
+       "en": "If only we hadn't wasted all that money.",
+       "es": "Ojalá no hubiéramos gastado todo ese dinero."
+      },
+      {
+       "en": "If only it would stop raining! It's been ten days!",
+       "es": "¡Ojalá dejara de llover! ¡Lleva diez días!"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Con I/he/she/it se puede decir **was** (informal) o **were**.",
+      "**No** se usa wish + would sobre **uno mismo**: I wish I would ✗.",
+      "En español es **ojalá**, siempre con subjuntivo."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: presente después de wish",
+    "contenido": {
+     "texto": "Wish nunca va con presente.",
+     "pares": [
+      {
+       "es": "Ojalá tuviera tiempo",
+       "mal": "I wish I have time.",
+       "bien": "I wish I had time."
+      },
+      {
+       "es": "Ojalá fuera más alto",
+       "mal": "I wish I would be taller.",
+       "bien": "I wish I were taller."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

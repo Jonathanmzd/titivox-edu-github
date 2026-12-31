@@ -1,0 +1,414 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "palabras-de-pregunta",
+  "nombre_corto": "S10",
+  "titulo": "Palabras de pregunta",
+  "descripcion": "Who, where, when, why, what, what time, how, how often y how old: qué pregunta cada una.",
+  "orden": 10,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las palabras de pregunta: who (persona), where (lugar), when (tiempo), why (razón), what (cosa o idea), what time, how (manera), how often (frecuencia) y how old (edad). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ is that man?\", \"opciones\": [\"Who\", \"Where\", \"When\", \"Why\"], \"correcta\": \"Who\", \"pista\": \"una persona\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ is that man?",
+      "opciones": [
+       "Who",
+       "Where",
+       "When",
+       "Why"
+      ],
+      "correcta": "Who",
+      "pista": "una persona"
+     },
+     {
+      "frase": "___ do you live?",
+      "opciones": [
+       "Who",
+       "Where",
+       "When",
+       "Why"
+      ],
+      "correcta": "Where",
+      "pista": "un lugar"
+     },
+     {
+      "frase": "___ do you study? In the afternoon.",
+      "opciones": [
+       "Who",
+       "Where",
+       "When",
+       "What"
+      ],
+      "correcta": "When",
+      "pista": "un momento"
+     },
+     {
+      "frase": "___ do you need?",
+      "opciones": [
+       "What",
+       "Where",
+       "Who",
+       "How"
+      ],
+      "correcta": "What",
+      "pista": "una cosa"
+     },
+     {
+      "frase": "___ time does he call?",
+      "opciones": [
+       "What",
+       "When",
+       "Who",
+       "How"
+      ],
+      "correcta": "What",
+      "pista": "la hora"
+     },
+     {
+      "frase": "___ do you go to work? By car.",
+      "opciones": [
+       "How",
+       "Who",
+       "Where",
+       "Why"
+      ],
+      "correcta": "How",
+      "pista": "la manera"
+     },
+     {
+      "frase": "___ do you go to the gym? Every day.",
+      "opciones": [
+       "How often",
+       "How old",
+       "What time",
+       "How"
+      ],
+      "correcta": "How often",
+      "pista": "la frecuencia"
+     },
+     {
+      "frase": "___ is your sister? She's 27.",
+      "opciones": [
+       "How old",
+       "How often",
+       "How",
+       "Who"
+      ],
+      "correcta": "How old",
+      "pista": "la edad"
+     },
+     {
+      "frase": "___ are you tired? Because I work a lot.",
+      "opciones": [
+       "Why",
+       "Who",
+       "Where",
+       "When"
+      ],
+      "correcta": "Why",
+      "pista": "la razón"
+     },
+     {
+      "frase": "___ is your teacher? Mr. Brown.",
+      "opciones": [
+       "Who",
+       "What",
+       "When",
+       "Where"
+      ],
+      "correcta": "Who",
+      "pista": "una persona"
+     },
+     {
+      "frase": "___ do you work? In an office.",
+      "opciones": [
+       "Where",
+       "Why",
+       "Who",
+       "When"
+      ],
+      "correcta": "Where",
+      "pista": "un lugar"
+     },
+     {
+      "frase": "___ do you study English? Because I need it.",
+      "opciones": [
+       "Why",
+       "When",
+       "Who",
+       "How often"
+      ],
+      "correcta": "Why",
+      "pista": "la razón"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Quién es ese hombre?\", \"en\": \"Who is that man\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Quién es ese hombre?",
+      "en": "Who is that man"
+     },
+     {
+      "es": "¿Dónde vives?",
+      "en": "Where do you live"
+     },
+     {
+      "es": "¿Cuándo llegas?",
+      "en": "When do you arrive"
+     },
+     {
+      "es": "¿Por qué estás cansado?",
+      "en": "Why are you tired"
+     },
+     {
+      "es": "¿Qué necesitas?",
+      "en": "What do you need"
+     },
+     {
+      "es": "¿Cuántos años tiene tu hermana?",
+      "en": "How old is your sister"
+     },
+     {
+      "es": "¿Con qué frecuencia vas?",
+      "en": "How often do you go"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Preguntar por una persona\", \"correcta\": \"Who is that man?\", \"incorrecta\": \"What is that man?\", \"motivo\": \"Para preguntar por una persona se usa who; what es para cosas.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Preguntar por una persona",
+      "correcta": "Who is that man?",
+      "incorrecta": "What is that man?",
+      "motivo": "Para preguntar por una persona se usa who; what es para cosas."
+     },
+     {
+      "pregunta": "Preguntar por un lugar",
+      "correcta": "Where do you live?",
+      "incorrecta": "When do you live?",
+      "motivo": "Para preguntar por un lugar se usa where; when es para el tiempo."
+     },
+     {
+      "pregunta": "Preguntar la edad",
+      "correcta": "How old is your sister?",
+      "incorrecta": "How many is your sister?",
+      "motivo": "La edad se pregunta con how old."
+     },
+     {
+      "pregunta": "Preguntar la frecuencia",
+      "correcta": "How often do you go?",
+      "incorrecta": "How much do you go?",
+      "motivo": "Con qué frecuencia se dice how often."
+     },
+     {
+      "pregunta": "Preguntar la razón",
+      "correcta": "Why are you tired?",
+      "incorrecta": "How are you tired?",
+      "motivo": "La razón se pregunta con why; how es para la manera."
+     },
+     {
+      "pregunta": "Preguntar la hora",
+      "correcta": "What time does he call?",
+      "incorrecta": "What hour does he call?",
+      "motivo": "A qué hora se dice what time."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Quién es ese hombre?\", \"en\": [\"Who is that man?\", \"Who's that man?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Quién es ese hombre?",
+      "en": [
+       "Who is that man?",
+       "Who's that man?"
+      ]
+     },
+     {
+      "es": "¿Dónde vives?",
+      "en": [
+       "Where do you live?"
+      ]
+     },
+     {
+      "es": "¿Por qué estás cansado?",
+      "en": [
+       "Why are you tired?"
+      ]
+     },
+     {
+      "es": "¿Qué necesitas?",
+      "en": [
+       "What do you need?"
+      ]
+     },
+     {
+      "es": "¿Con qué frecuencia vas?",
+      "en": [
+       "How often do you go?"
+      ]
+     },
+     {
+      "es": "¿A qué hora llama él?",
+      "en": [
+       "What time does he call?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cada palabra pregunta una cosa",
+    "contenido": {
+     "parrafos": [
+      "Para saber **quién**, **dónde**, **cuándo** o **por qué**, se empieza la pregunta con una palabra distinta. Elegir bien la palabra es elegir qué quieres saber."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Personas, lugares y momentos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Who (persona)",
+       "texto": "Who's that man? → That's Peter."
+      },
+      {
+       "etiqueta": "Where (lugar)",
+       "texto": "Where do you live? → In London."
+      },
+      {
+       "etiqueta": "When (tiempo)",
+       "texto": "When did he arrive? → In the afternoon."
+      },
+      {
+       "etiqueta": "What time (hora)",
+       "texto": "What time did he call? → At seven."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Razones, cosas y maneras",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Why (razón)",
+       "texto": "Why did you leave? → Because I was tired."
+      },
+      {
+       "etiqueta": "What (cosa, idea, acción)",
+       "texto": "What do you need? → I need your car."
+      },
+      {
+       "etiqueta": "How (manera)",
+       "texto": "How did you go? → By car."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Frecuencia y edad",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "How often",
+       "texto": "How often do you go? → Every day."
+      },
+      {
+       "etiqueta": "How old",
+       "texto": "How old is your sister? → She's 27."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Who** es para personas y **what** es para cosas.",
+      "**Why** pregunta la razón; la respuesta empieza con **because**.",
+      "**How** pregunta la manera; con **often** o **old** cambia de significado: how often, how old."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: who y what",
+    "contenido": {
+     "texto": "Who es para personas y what para cosas.",
+     "pares": [
+      {
+       "es": "Preguntar por una persona",
+       "mal": "What is that man?",
+       "bien": "Who is that man?"
+      },
+      {
+       "es": "Preguntar por un lugar",
+       "mal": "When do you live?",
+       "bien": "Where do you live?"
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

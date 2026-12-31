@@ -1,0 +1,392 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "tercer-condicional",
+  "nombre_corto": "S32",
+  "titulo": "Tercer condicional",
+  "descripcion": "If + pasado perfecto, would / could / might have + participio: situaciones irreales del pasado.",
+  "orden": 32,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el tercer condicional: if + pasado perfecto (simple o continuo) para una condición irreal del pasado y would/could/might have + participio en el resultado; habla de algo que no pasó. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"If you had come to class, you ___ have passed.\", \"opciones\": [\"will\", \"had\", \"would\"], \"correcta\": \"would\", \"pista\": \"resultado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "If you had come to class, you ___ have passed.",
+      "opciones": [
+       "will",
+       "had",
+       "would"
+      ],
+      "correcta": "would",
+      "pista": "resultado"
+     },
+     {
+      "frase": "If you ___ come to class, you'd have passed.",
+      "opciones": [
+       "would have",
+       "had",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "pasado perfecto"
+     },
+     {
+      "frase": "If he hadn't been wearing a helmet, he might ___ died.",
+      "opciones": [
+       "have",
+       "had",
+       "has"
+      ],
+      "correcta": "have",
+      "pista": "might have"
+     },
+     {
+      "frase": "He might have died if he ___ been wearing a helmet.",
+      "opciones": [
+       "wouldn't",
+       "didn't",
+       "hadn't"
+      ],
+      "correcta": "hadn't",
+      "pista": "sin coma"
+     },
+     {
+      "frase": "If I had known, I would have ___ you.",
+      "opciones": [
+       "tell",
+       "told",
+       "telling"
+      ],
+      "correcta": "told",
+      "pista": "participio"
+     },
+     {
+      "frase": "If we had left earlier, we ___ have missed the train.",
+      "opciones": [
+       "hadn't",
+       "won't",
+       "wouldn't"
+      ],
+      "correcta": "wouldn't",
+      "pista": "resultado negativo"
+     },
+     {
+      "frase": "If she had studied, she ___ have passed.",
+      "opciones": [
+       "can",
+       "could",
+       "will"
+      ],
+      "correcta": "could",
+      "pista": "posibilidad"
+     },
+     {
+      "frase": "If they ___ the map, they wouldn't have got lost.",
+      "opciones": [
+       "read",
+       "had read",
+       "would read"
+      ],
+      "correcta": "had read",
+      "pista": "condición"
+     },
+     {
+      "frase": "I would have called if I ___ your number.",
+      "opciones": [
+       "have",
+       "had",
+       "had had"
+      ],
+      "correcta": "had had",
+      "pista": "had + had"
+     },
+     {
+      "frase": "If it hadn't rained, we would have ___ to the beach.",
+      "opciones": [
+       "went",
+       "go",
+       "gone"
+      ],
+      "correcta": "gone",
+      "pista": "participio"
+     },
+     {
+      "frase": "If you had asked me, I ___ have helped.",
+      "opciones": [
+       "would",
+       "will",
+       "had"
+      ],
+      "correcta": "would",
+      "pista": "resultado"
+     },
+     {
+      "frase": "What would you have done if you ___ the job?",
+      "opciones": [
+       "would lose",
+       "had lost",
+       "lost"
+      ],
+      "correcta": "had lost",
+      "pista": "pregunta"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Si hubieras venido a clase habrías aprobado\", \"en\": \"If you had come to class you would have passed\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Si hubieras venido a clase habrías aprobado",
+      "en": "If you had come to class you would have passed"
+     },
+     {
+      "es": "Si no hubiera llevado casco habría muerto",
+      "en": "If he hadn't worn a helmet he'd have died"
+     },
+     {
+      "es": "Si lo hubiera sabido te lo habría dicho",
+      "en": "If I had known I would have told you"
+     },
+     {
+      "es": "Si hubiéramos salido antes",
+      "en": "If we had left earlier"
+     },
+     {
+      "es": "Te habría llamado si hubiera tenido tu número",
+      "en": "I would have called if I had had your number"
+     },
+     {
+      "es": "Si no hubiera llovido habríamos ido",
+      "en": "If it hadn't rained we would have gone"
+     },
+     {
+      "es": "Ella podría haber aprobado",
+      "en": "She could have passed"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Si hubieras venido, habrías aprobado\", \"correcta\": \"If you had come, you would have passed.\", \"incorrecta\": \"If you would have come, you would have passed.\", \"motivo\": \"En la parte con if va el pasado perfecto, no would have.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Si hubieras venido, habrías aprobado",
+      "correcta": "If you had come, you would have passed.",
+      "incorrecta": "If you would have come, you would have passed.",
+      "motivo": "En la parte con if va el pasado perfecto, no would have."
+     },
+     {
+      "pregunta": "Te lo habría dicho",
+      "correcta": "I would have told you.",
+      "incorrecta": "I would have tell you.",
+      "motivo": "Después de would have va el participio: told."
+     },
+     {
+      "pregunta": "Si lo hubiera sabido",
+      "correcta": "If I had known, I'd have come.",
+      "incorrecta": "If I knew, I'd have come.",
+      "motivo": "Para un pasado irreal la condición va en pasado perfecto: had known."
+     },
+     {
+      "pregunta": "Habría muerto si no hubiera llevado casco",
+      "correcta": "He might have died if he hadn't been wearing a helmet.",
+      "incorrecta": "He might have died, if he hadn't been wearing a helmet.",
+      "motivo": "Si la oración principal va primero, no lleva coma."
+     },
+     {
+      "pregunta": "Habríamos ido a la playa",
+      "correcta": "We would have gone to the beach.",
+      "incorrecta": "We would have went to the beach.",
+      "motivo": "El participio de go es gone."
+     },
+     {
+      "pregunta": "Si hubiera tenido tu número",
+      "correcta": "If I had had your number, I'd have called.",
+      "incorrecta": "If I had your number, I'd have called yesterday.",
+      "motivo": "El pasado perfecto de have es had had."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Si hubieras venido a clase, habrías aprobado el examen.\", \"en\": [\"If you had come to class, you would have passed the exam.\", \"If you'd come to class, you'd have passed the exam.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Si hubieras venido a clase, habrías aprobado el examen.",
+      "en": [
+       "If you had come to class, you would have passed the exam.",
+       "If you'd come to class, you'd have passed the exam."
+      ]
+     },
+     {
+      "es": "Si lo hubiera sabido, te lo habría dicho.",
+      "en": [
+       "If I had known, I would have told you.",
+       "If I'd known, I would have told you.",
+       "If I had known, I'd have told you."
+      ]
+     },
+     {
+      "es": "Si no hubiera llevado casco, podría haber muerto.",
+      "en": [
+       "If he hadn't been wearing a helmet, he might have died.",
+       "If he hadn't worn a helmet, he might have died."
+      ]
+     },
+     {
+      "es": "Si no hubiera llovido, habríamos ido a la playa.",
+      "en": [
+       "If it hadn't rained, we would have gone to the beach.",
+       "If it hadn't rained, we'd have gone to the beach."
+      ]
+     },
+     {
+      "es": "Te habría llamado si hubiera tenido tu número.",
+      "en": [
+       "I would have called you if I had had your number.",
+       "I'd have called you if I'd had your number."
+      ]
+     },
+     {
+      "es": "Si me hubieras preguntado, te habría ayudado.",
+      "en": [
+       "If you had asked me, I would have helped you.",
+       "If you'd asked me, I would have helped you.",
+       "If you had asked me, I'd have helped you."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Un pasado que no fue",
+    "contenido": {
+     "parrafos": [
+      "El **tercer condicional** imagina un **pasado distinto**: lo que habría pasado si algo hubiera sido de otra forma. Habla de cosas que **no pasaron**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Las dos partes",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Condición (if)",
+       "texto": "pasado perfecto (simple o continuo) · If a condition had existed,"
+      },
+      {
+       "etiqueta": "Resultado",
+       "texto": "would / could / might + have + participio · the result would have been true."
+      },
+      {
+       "etiqueta": "Ejemplo",
+       "texto": "If you had come to class, you would have passed the exam."
+      },
+      {
+       "etiqueta": "Sin coma",
+       "texto": "He might have died if he hadn't been wearing a helmet."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Qué pasó en realidad",
+    "contenido": {
+     "items": [
+      {
+       "en": "If you had come to class, you would have passed.",
+       "es": "No viniste a clase y no aprobaste."
+      },
+      {
+       "en": "If he hadn't been wearing a helmet, he might have died.",
+       "es": "Llevaba casco y no murió."
+      },
+      {
+       "en": "If I had known, I would have told you.",
+       "es": "No lo sabía, así que no te lo dije."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Nunca **would have** en la parte con if.",
+      "Después de **have** va el **participio**: gone, told, passed.",
+      "**'d** puede ser **had** (en la condición) o **would** (en el resultado)."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: would have en la condición",
+    "contenido": {
+     "texto": "En la condición va had + participio.",
+     "pares": [
+      {
+       "es": "Si hubieras venido",
+       "mal": "If you would have come",
+       "bien": "If you had come"
+      },
+      {
+       "es": "Habríamos ido",
+       "mal": "we would have went",
+       "bien": "we would have gone"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

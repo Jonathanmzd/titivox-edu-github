@@ -1,0 +1,395 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "was-y-were",
+  "nombre_corto": "S20",
+  "titulo": "Was y were",
+  "descripcion": "El pasado de to be: afirmativas, negativas, preguntas y respuestas cortas con was y were.",
+  "orden": 20,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el pasado de to be: was (I, he, she, it) y were (you, we, they), negativas (wasn't, weren't), preguntas (Was she…? Were you…?) y respuestas cortas. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ at home yesterday.\", \"opciones\": [\"was\", \"were\", \"am\"], \"correcta\": \"was\", \"pista\": \"I\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ at home yesterday.",
+      "opciones": [
+       "was",
+       "were",
+       "am"
+      ],
+      "correcta": "was",
+      "pista": "I"
+     },
+     {
+      "frase": "They ___ happy.",
+      "opciones": [
+       "was",
+       "were",
+       "are"
+      ],
+      "correcta": "were",
+      "pista": "they"
+     },
+     {
+      "frase": "She ___ not here.",
+      "opciones": [
+       "was",
+       "were",
+       "did"
+      ],
+      "correcta": "was",
+      "pista": "she"
+     },
+     {
+      "frase": "We ___ tired.",
+      "opciones": [
+       "was",
+       "were",
+       "is"
+      ],
+      "correcta": "were",
+      "pista": "we"
+     },
+     {
+      "frase": "___ you at the party?",
+      "opciones": [
+       "Was",
+       "Were",
+       "Did"
+      ],
+      "correcta": "Were",
+      "pista": "you"
+     },
+     {
+      "frase": "___ he late?",
+      "opciones": [
+       "Was",
+       "Were",
+       "Did"
+      ],
+      "correcta": "Was",
+      "pista": "he"
+     },
+     {
+      "frase": "Yes, she ___.",
+      "opciones": [
+       "was",
+       "were",
+       "did"
+      ],
+      "correcta": "was",
+      "pista": "respuesta corta · she"
+     },
+     {
+      "frase": "No, they ___.",
+      "opciones": [
+       "weren't",
+       "wasn't",
+       "didn't"
+      ],
+      "correcta": "weren't",
+      "pista": "respuesta corta · they"
+     },
+     {
+      "frase": "It ___ a good film.",
+      "opciones": [
+       "was",
+       "were",
+       "is"
+      ],
+      "correcta": "was",
+      "pista": "it"
+     },
+     {
+      "frase": "You ___ right.",
+      "opciones": [
+       "were",
+       "was",
+       "are"
+      ],
+      "correcta": "were",
+      "pista": "you"
+     },
+     {
+      "frase": "He ___ at school.",
+      "opciones": [
+       "was",
+       "were",
+       "did"
+      ],
+      "correcta": "was",
+      "pista": "he"
+     },
+     {
+      "frase": "The kids ___ in the park.",
+      "opciones": [
+       "were",
+       "was",
+       "are"
+      ],
+      "correcta": "were",
+      "pista": "the kids = they"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Yo estaba en casa\", \"en\": \"I was at home\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Yo estaba en casa",
+      "en": "I was at home"
+     },
+     {
+      "es": "Ellos estaban felices",
+      "en": "They were happy"
+     },
+     {
+      "es": "Ella no estaba aquí",
+      "en": "She wasn't here"
+     },
+     {
+      "es": "¿Estabas en la fiesta?",
+      "en": "Were you at the party"
+     },
+     {
+      "es": "Él no estaba cansado",
+      "en": "He wasn't tired"
+     },
+     {
+      "es": "Era una buena película",
+      "en": "It was a good film"
+     },
+     {
+      "es": "Nosotros estábamos en el parque",
+      "en": "We were in the park"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Él no estaba\", \"correcta\": \"He wasn't.\", \"incorrecta\": \"He didn't was.\", \"motivo\": \"Was y were ya tienen su negativa (wasn't, weren't): no se usa did.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Él no estaba",
+      "correcta": "He wasn't.",
+      "incorrecta": "He didn't was.",
+      "motivo": "Was y were ya tienen su negativa (wasn't, weren't): no se usa did."
+     },
+     {
+      "pregunta": "¿Estaba ella?",
+      "correcta": "Was she?",
+      "incorrecta": "Did she was?",
+      "motivo": "La pregunta con was empieza con was: no se usa did."
+     },
+     {
+      "pregunta": "Ellos estaban felices",
+      "correcta": "They were happy.",
+      "incorrecta": "They was happy.",
+      "motivo": "Con they, we y you se usa were."
+     },
+     {
+      "pregunta": "Yo estaba en casa",
+      "correcta": "I was at home.",
+      "incorrecta": "I were at home.",
+      "motivo": "Con I, he, she e it se usa was."
+     },
+     {
+      "pregunta": "Nosotros no estábamos cansados",
+      "correcta": "We weren't tired.",
+      "incorrecta": "We wasn't tired.",
+      "motivo": "Con we se usa weren't."
+     },
+     {
+      "pregunta": "Responde: Sí, él estaba",
+      "correcta": "Yes, he was.",
+      "incorrecta": "Yes, he were.",
+      "motivo": "Con he se usa was."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Yo estaba en casa.\", \"en\": [\"I was at home.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Yo estaba en casa.",
+      "en": [
+       "I was at home."
+      ]
+     },
+     {
+      "es": "Ellos estaban felices.",
+      "en": [
+       "They were happy."
+      ]
+     },
+     {
+      "es": "Ella no estaba aquí.",
+      "en": [
+       "She wasn't here.",
+       "She was not here."
+      ]
+     },
+     {
+      "es": "¿Estabas en la fiesta?",
+      "en": [
+       "Were you at the party?"
+      ]
+     },
+     {
+      "es": "Era una buena película.",
+      "en": [
+       "It was a good film.",
+       "It was a good movie."
+      ]
+     },
+     {
+      "es": "Nosotros no estábamos cansados.",
+      "en": [
+       "We weren't tired.",
+       "We were not tired."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "El pasado de to be",
+    "contenido": {
+     "parrafos": [
+      "**Am** e **is** pasan a **was**; **are** pasa a **were**. Así se dice **estaba**, **era**, **estuve**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Afirmativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I · he · she · it",
+       "texto": "was"
+      },
+      {
+       "etiqueta": "you · we · they",
+       "texto": "were"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Negativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I · he · she · it",
+       "texto": "was not  ·  wasn't"
+      },
+      {
+       "etiqueta": "you · we · they",
+       "texto": "were not  ·  weren't"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pregunta y respuesta corta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Was she late?  ·  Were you at the party?"
+      },
+      {
+       "etiqueta": "Sí",
+       "texto": "Yes, I was.  ·  Yes, they were."
+      },
+      {
+       "etiqueta": "No",
+       "texto": "No, he wasn't.  ·  No, they weren't."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Was** va con I, he, she, it; **were** va con you, we, they.",
+      "Con was y were **no se usa did**: Was she…? · He wasn't…"
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: did con was o were",
+    "contenido": {
+     "texto": "Was y were ya hacen solos la negativa y la pregunta.",
+     "pares": [
+      {
+       "es": "Él no estaba",
+       "mal": "He didn't was.",
+       "bien": "He wasn't."
+      },
+      {
+       "es": "¿Estaba ella?",
+       "mal": "Did she was?",
+       "bien": "Was she?"
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

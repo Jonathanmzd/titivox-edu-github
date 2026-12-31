@@ -1,0 +1,388 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "phrasal-verbs-separables",
+  "nombre_corto": "S48",
+  "titulo": "Phrasal verbs: separables e inseparables",
+  "descripcion": "Dónde va el objeto: put on your jacket / put your jacket on / put it on, y los que no se separan (look for).",
+  "orden": 48,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los phrasal verbs (verbo + partícula): intransitivos sin objeto (get up, go out), transitivos separables (put on your jacket / put your jacket on; con pronombre siempre en medio: put it on) e inseparables (look for my keys, look for them). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"What time do you ___?\", \"opciones\": [\"get up\", \"get it up\", \"up get\"], \"correcta\": \"get up\", \"pista\": \"sin objeto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "What time do you ___?",
+      "opciones": [
+       "get up",
+       "get it up",
+       "up get"
+      ],
+      "correcta": "get up",
+      "pista": "sin objeto"
+     },
+     {
+      "frase": "Put ___ your jacket.",
+      "opciones": [
+       "on",
+       "it on",
+       "off"
+      ],
+      "correcta": "on",
+      "pista": "verbo + partícula + objeto"
+     },
+     {
+      "frase": "Put your jacket ___.",
+      "opciones": [
+       "on",
+       "in",
+       "to"
+      ],
+      "correcta": "on",
+      "pista": "verbo + objeto + partícula"
+     },
+     {
+      "frase": "Put ___ on.",
+      "opciones": [
+       "it",
+       "on it",
+       "up"
+      ],
+      "correcta": "it",
+      "pista": "con pronombre va en medio"
+     },
+     {
+      "frase": "I took ___ off.",
+      "opciones": [
+       "them",
+       "off them",
+       "on"
+      ],
+      "correcta": "them",
+      "pista": "con pronombre va en medio"
+     },
+     {
+      "frase": "I am looking ___ my keys.",
+      "opciones": [
+       "for",
+       "it for",
+       "at"
+      ],
+      "correcta": "for",
+      "pista": "inseparable"
+     },
+     {
+      "frase": "I am looking for ___.",
+      "opciones": [
+       "them",
+       "for them",
+       "it for"
+      ],
+      "correcta": "them",
+      "pista": "inseparable: el pronombre al final"
+     },
+     {
+      "frase": "I took ___ my shoes.",
+      "opciones": [
+       "off",
+       "it off",
+       "on"
+      ],
+      "correcta": "off",
+      "pista": "verbo + partícula + objeto"
+     },
+     {
+      "frase": "I took my shoes ___.",
+      "opciones": [
+       "off",
+       "on",
+       "in"
+      ],
+      "correcta": "off",
+      "pista": "verbo + objeto + partícula"
+     },
+     {
+      "frase": "I'd like to ___ out.",
+      "opciones": [
+       "go",
+       "go it",
+       "going"
+      ],
+      "correcta": "go",
+      "pista": "sin objeto"
+     },
+     {
+      "frase": "Energy prices will go ___.",
+      "opciones": [
+       "up",
+       "it up",
+       "at"
+      ],
+      "correcta": "up",
+      "pista": "sin objeto"
+     },
+     {
+      "frase": "Turn ___ the light.",
+      "opciones": [
+       "off",
+       "it off",
+       "of"
+      ],
+      "correcta": "off",
+      "pista": "verbo + partícula + objeto"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿A qué hora te levantas?\", \"en\": \"What time do you get up\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿A qué hora te levantas?",
+      "en": "What time do you get up"
+     },
+     {
+      "es": "Ponte la chaqueta",
+      "en": "Put on your jacket"
+     },
+     {
+      "es": "Ponte la chaqueta",
+      "en": "Put your jacket on"
+     },
+     {
+      "es": "Póntela",
+      "en": "Put it on"
+     },
+     {
+      "es": "Me quité los zapatos",
+      "en": "I took off my shoes"
+     },
+     {
+      "es": "Me los quité",
+      "en": "I took them off"
+     },
+     {
+      "es": "Estoy buscando mis llaves",
+      "en": "I am looking for my keys"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Póntela\", \"correcta\": \"Put it on.\", \"incorrecta\": \"Put on it.\", \"motivo\": \"Con un pronombre, el objeto va en medio: put it on.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Póntela",
+      "correcta": "Put it on.",
+      "incorrecta": "Put on it.",
+      "motivo": "Con un pronombre, el objeto va en medio: put it on."
+     },
+     {
+      "pregunta": "Me los quité",
+      "correcta": "I took them off.",
+      "incorrecta": "I took off them.",
+      "motivo": "Con un pronombre, el objeto va en medio: took them off."
+     },
+     {
+      "pregunta": "Estoy buscándolos",
+      "correcta": "I am looking for them.",
+      "incorrecta": "I am looking them for.",
+      "motivo": "Look for es inseparable: el pronombre va al final."
+     },
+     {
+      "pregunta": "Me quité los zapatos",
+      "correcta": "I took my shoes off.",
+      "incorrecta": "I took off my shoes.",
+      "motivo": "Las dos formas son correctas con un sustantivo; con pronombre sólo took them off."
+     },
+     {
+      "pregunta": "¿A qué hora te levantas?",
+      "correcta": "What time do you get up?",
+      "incorrecta": "What time do you get it up?",
+      "motivo": "Get up es intransitivo: no lleva objeto."
+     },
+     {
+      "pregunta": "Estoy buscando mis llaves",
+      "correcta": "I am looking for my keys.",
+      "incorrecta": "I am looking my keys for.",
+      "motivo": "Look for es inseparable: la partícula va pegada al verbo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿A qué hora te levantas?\", \"en\": [\"What time do you get up?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿A qué hora te levantas?",
+      "en": [
+       "What time do you get up?"
+      ]
+     },
+     {
+      "es": "Ponte la chaqueta.",
+      "en": [
+       "Put on your jacket.",
+       "Put your jacket on."
+      ]
+     },
+     {
+      "es": "Póntela.",
+      "en": [
+       "Put it on."
+      ]
+     },
+     {
+      "es": "Me quité los zapatos.",
+      "en": [
+       "I took off my shoes.",
+       "I took my shoes off."
+      ]
+     },
+     {
+      "es": "Me los quité.",
+      "en": [
+       "I took them off."
+      ]
+     },
+     {
+      "es": "Estoy buscando mis llaves.",
+      "en": [
+       "I am looking for my keys.",
+       "I'm looking for my keys."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Verbo + partícula",
+    "contenido": {
+     "parrafos": [
+      "Un **phrasal verb** es un **verbo + una partícula** (wake + up). Hay tres casos según si llevan **objeto** y si se pueden **separar**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Intransitivos: sin objeto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "verbo + partícula",
+       "texto": "What time do you get up?  ·  I'd like to go out.  ·  Energy prices will go up."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Transitivos separables",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "verbo + partícula + objeto",
+       "texto": "Put on your jacket.  ·  I took off my shoes."
+      },
+      {
+       "etiqueta": "verbo + objeto + partícula",
+       "texto": "Put your jacket on.  ·  I took my shoes off."
+      },
+      {
+       "etiqueta": "verbo + pronombre + partícula",
+       "texto": "Put it on.  ·  I took them off.  (✗ Put on it · took off them)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Transitivos inseparables",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "verbo + partícula + objeto o pronombre",
+       "texto": "I am looking for my keys.  ·  I am looking for them.  (✗ looking them for)"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "En los **separables**, un **pronombre** va **siempre en medio**: put **it** on.",
+      "En los **inseparables**, la partícula **no se separa** del verbo: look **for** them.",
+      "Los **intransitivos** no llevan objeto: get up, go out."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el pronombre al final",
+    "contenido": {
+     "texto": "Con un pronombre, en los separables va en medio.",
+     "pares": [
+      {
+       "es": "Póntela",
+       "mal": "Put on it.",
+       "bien": "Put it on."
+      },
+      {
+       "es": "Estoy buscándolos",
+       "mal": "I am looking them for.",
+       "bien": "I am looking for them."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

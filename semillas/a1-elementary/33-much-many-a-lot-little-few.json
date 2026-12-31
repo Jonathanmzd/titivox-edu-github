@@ -1,0 +1,405 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "much-many-a-lot-little-few",
+  "nombre_corto": "S33",
+  "titulo": "Much, many, a lot of, little, few",
+  "descripcion": "Decir cuánto hay: mucho, poco o nada, con cosas que se cuentan y con las que no.",
+  "orden": 33,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las cantidades: a lot of (mucho, todo tipo), many (muchos contables), much (mucho incontable; negativas y preguntas), (a) few (pocos contables), (a) little y a bit of (poco incontable), no, any y none (nada). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"How ___ milk is there?\", \"opciones\": [\"much\", \"many\", \"few\", \"little\"], \"correcta\": \"much\", \"pista\": \"incontable\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "How ___ milk is there?",
+      "opciones": [
+       "much",
+       "many",
+       "few",
+       "little"
+      ],
+      "correcta": "much",
+      "pista": "incontable"
+     },
+     {
+      "frase": "How ___ books are there?",
+      "opciones": [
+       "many",
+       "much",
+       "little",
+       "a bit of"
+      ],
+      "correcta": "many",
+      "pista": "contable"
+     },
+     {
+      "frase": "She has ___ friends.",
+      "opciones": [
+       "a lot of",
+       "much",
+       "little",
+       "a bit of"
+      ],
+      "correcta": "a lot of",
+      "pista": "muchos"
+     },
+     {
+      "frase": "I don't have ___ time.",
+      "opciones": [
+       "much",
+       "many",
+       "few"
+      ],
+      "correcta": "much",
+      "pista": "incontable · negativa"
+     },
+     {
+      "frase": "There are ___ people here.",
+      "opciones": [
+       "few",
+       "little",
+       "much",
+       "a bit of"
+      ],
+      "correcta": "few",
+      "pista": "pocos · contable"
+     },
+     {
+      "frase": "I have ___ money.",
+      "opciones": [
+       "little",
+       "few",
+       "many"
+      ],
+      "correcta": "little",
+      "pista": "poco · incontable"
+     },
+     {
+      "frase": "There is ___ milk.",
+      "opciones": [
+       "no",
+       "none",
+       "any"
+      ],
+      "correcta": "no",
+      "pista": "nada · con sustantivo"
+     },
+     {
+      "frase": "There isn't ___ milk.",
+      "opciones": [
+       "any",
+       "no",
+       "none"
+      ],
+      "correcta": "any",
+      "pista": "negativa"
+     },
+     {
+      "frase": "Is there any milk? No, there is ___.",
+      "opciones": [
+       "none",
+       "no",
+       "any"
+      ],
+      "correcta": "none",
+      "pista": "nada · sin sustantivo"
+     },
+     {
+      "frase": "We have ___ sugar.",
+      "opciones": [
+       "a bit of",
+       "a few",
+       "many"
+      ],
+      "correcta": "a bit of",
+      "pista": "un poco · incontable"
+     },
+     {
+      "frase": "Do you have ___ brothers?",
+      "opciones": [
+       "many",
+       "much",
+       "little"
+      ],
+      "correcta": "many",
+      "pista": "contable · pregunta"
+     },
+     {
+      "frase": "He eats ___ rice.",
+      "opciones": [
+       "a lot of",
+       "many",
+       "few"
+      ],
+      "correcta": "a lot of",
+      "pista": "mucho"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Cuánta leche hay?\", \"en\": \"How much milk is there\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Cuánta leche hay?",
+      "en": "How much milk is there"
+     },
+     {
+      "es": "¿Cuántos libros hay?",
+      "en": "How many books are there"
+     },
+     {
+      "es": "Ella tiene muchos amigos",
+      "en": "She has a lot of friends"
+     },
+     {
+      "es": "No tengo mucho tiempo",
+      "en": "I don't have much time"
+     },
+     {
+      "es": "Hay pocas personas aquí",
+      "en": "There are few people here"
+     },
+     {
+      "es": "Tengo poco dinero",
+      "en": "I have little money"
+     },
+     {
+      "es": "No hay nada de leche",
+      "en": "There is no milk"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"¿Cuánta leche?\", \"correcta\": \"How much milk?\", \"incorrecta\": \"How many milk?\", \"motivo\": \"Milk es incontable: se usa much.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "¿Cuánta leche?",
+      "correcta": "How much milk?",
+      "incorrecta": "How many milk?",
+      "motivo": "Milk es incontable: se usa much."
+     },
+     {
+      "pregunta": "¿Cuántos libros?",
+      "correcta": "How many books?",
+      "incorrecta": "How much books?",
+      "motivo": "Books es contable: se usa many."
+     },
+     {
+      "pregunta": "No tengo mucho tiempo",
+      "correcta": "I don't have much time.",
+      "incorrecta": "I don't have many time.",
+      "motivo": "Time es incontable: se usa much."
+     },
+     {
+      "pregunta": "Muchos amigos",
+      "correcta": "She has a lot of friends.",
+      "incorrecta": "She has a lot friends.",
+      "motivo": "A lot lleva of antes del sustantivo: a lot of."
+     },
+     {
+      "pregunta": "No hay leche",
+      "correcta": "There isn't any milk.",
+      "incorrecta": "There isn't no milk.",
+      "motivo": "No se usan dos negaciones: isn't any."
+     },
+     {
+      "pregunta": "No hay nada",
+      "correcta": "There is none.",
+      "incorrecta": "There is no.",
+      "motivo": "Sin sustantivo se usa none; no necesita un sustantivo detrás."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Cuánta leche hay?\", \"en\": [\"How much milk is there?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Cuánta leche hay?",
+      "en": [
+       "How much milk is there?"
+      ]
+     },
+     {
+      "es": "¿Cuántos libros hay?",
+      "en": [
+       "How many books are there?"
+      ]
+     },
+     {
+      "es": "Ella tiene muchos amigos.",
+      "en": [
+       "She has a lot of friends.",
+       "She has many friends."
+      ]
+     },
+     {
+      "es": "No tengo mucho tiempo.",
+      "en": [
+       "I don't have much time.",
+       "I do not have much time."
+      ]
+     },
+     {
+      "es": "Hay pocas personas aquí.",
+      "en": [
+       "There are few people here."
+      ]
+     },
+     {
+      "es": "No hay nada de leche.",
+      "en": [
+       "There is no milk.",
+       "There isn't any milk.",
+       "There's no milk."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Cuánto hay?",
+    "contenido": {
+     "parrafos": [
+      "Para decir **mucho** o **poco**, la palabra depende de si lo que cuentas se **puede contar** (books) o **no** (milk)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Mucho",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "a lot of",
+       "texto": "contables e incontables  ·  She has a lot of friends."
+      },
+      {
+       "etiqueta": "many",
+       "texto": "contables  ·  How many books?"
+      },
+      {
+       "etiqueta": "much",
+       "texto": "incontables, en negativas y preguntas  ·  How much milk?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Poco",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "(a) few",
+       "texto": "contables  ·  There are few people."
+      },
+      {
+       "etiqueta": "(a) little · a bit of",
+       "texto": "incontables  ·  I have little money.  ·  a bit of sugar"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Nada",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "no + sustantivo",
+       "texto": "There is no milk."
+      },
+      {
+       "etiqueta": "any (negativa y pregunta)",
+       "texto": "There isn't any milk."
+      },
+      {
+       "etiqueta": "none (sin sustantivo)",
+       "texto": "There is none."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**How many** + contable (books); **how much** + incontable (milk).",
+      "**Many** y **much** se usan sobre todo en negativas y preguntas; en afirmativas es más natural **a lot of**.",
+      "**No** y **any** no se juntan con una negación: There isn't **any** milk."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: much con contables",
+    "contenido": {
+     "texto": "Many es para lo que se cuenta, much para lo que no.",
+     "pares": [
+      {
+       "es": "¿Cuántos libros?",
+       "mal": "How much books?",
+       "bien": "How many books?"
+      },
+      {
+       "es": "¿Cuánta leche?",
+       "mal": "How many milk?",
+       "bien": "How much milk?"
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

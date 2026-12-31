@@ -1,0 +1,389 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "a-an-some-any",
+  "nombre_corto": "S28",
+  "titulo": "A, an, some, any",
+  "descripcion": "Cuándo usar a/an, some y any con cosas contables e incontables, y la excepción de las ofertas y los pedidos.",
+  "orden": 28,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los determinantes a/an (un objeto contable), some (afirmativas, ofertas y pedidos) y any (negativas y preguntas), con contables en singular y plural e incontables como milk o sugar. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I have ___ questions for you.\", \"opciones\": [\"a\", \"an\", \"some\", \"any\"], \"correcta\": \"some\", \"pista\": \"afirmativa · plural\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I have ___ questions for you.",
+      "opciones": [
+       "a",
+       "an",
+       "some",
+       "any"
+      ],
+      "correcta": "some",
+      "pista": "afirmativa · plural"
+     },
+     {
+      "frase": "Is there ___ sugar in the jar?",
+      "opciones": [
+       "a",
+       "some",
+       "any"
+      ],
+      "correcta": "any",
+      "pista": "pregunta · incontable"
+     },
+     {
+      "frase": "We don't have ___ problems.",
+      "opciones": [
+       "a",
+       "some",
+       "any"
+      ],
+      "correcta": "any",
+      "pista": "negativa · plural"
+     },
+     {
+      "frase": "Would you like ___ tea?",
+      "opciones": [
+       "a",
+       "some",
+       "any"
+      ],
+      "correcta": "some",
+      "pista": "una oferta"
+     },
+     {
+      "frase": "Can I have ___ tea?",
+      "opciones": [
+       "a",
+       "some",
+       "any"
+      ],
+      "correcta": "some",
+      "pista": "un pedido"
+     },
+     {
+      "frase": "She has ___ car.",
+      "opciones": [
+       "a",
+       "an",
+       "some",
+       "any"
+      ],
+      "correcta": "a",
+      "pista": "un objeto"
+     },
+     {
+      "frase": "He eats ___ apple.",
+      "opciones": [
+       "a",
+       "an",
+       "some",
+       "any"
+      ],
+      "correcta": "an",
+      "pista": "un objeto · vocal"
+     },
+     {
+      "frase": "I haven't got ___ milk.",
+      "opciones": [
+       "a",
+       "some",
+       "any"
+      ],
+      "correcta": "any",
+      "pista": "negativa · incontable"
+     },
+     {
+      "frase": "There is ___ milk in the fridge.",
+      "opciones": [
+       "a",
+       "some",
+       "any"
+      ],
+      "correcta": "some",
+      "pista": "afirmativa · incontable"
+     },
+     {
+      "frase": "Do you have ___ brothers?",
+      "opciones": [
+       "a",
+       "some",
+       "any"
+      ],
+      "correcta": "any",
+      "pista": "pregunta · plural"
+     },
+     {
+      "frase": "I need ___ water.",
+      "opciones": [
+       "a",
+       "some",
+       "any"
+      ],
+      "correcta": "some",
+      "pista": "afirmativa · incontable"
+     },
+     {
+      "frase": "She doesn't have ___ pen.",
+      "opciones": [
+       "a",
+       "some",
+       "any"
+      ],
+      "correcta": "a",
+      "pista": "un objeto"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Tengo algunas preguntas para ti\", \"en\": \"I have some questions for you\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Tengo algunas preguntas para ti",
+      "en": "I have some questions for you"
+     },
+     {
+      "es": "¿Hay azúcar en el frasco?",
+      "en": "Is there any sugar in the jar"
+     },
+     {
+      "es": "No tenemos ningún problema",
+      "en": "We don't have any problems"
+     },
+     {
+      "es": "¿Quieres un poco de té?",
+      "en": "Would you like some tea"
+     },
+     {
+      "es": "¿Puedo tomar un poco de té?",
+      "en": "Can I have some tea"
+     },
+     {
+      "es": "Ella tiene un coche",
+      "en": "She has a car"
+     },
+     {
+      "es": "No tengo leche",
+      "en": "I haven't got any milk"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No tenemos problemas\", \"correcta\": \"We don't have any problems.\", \"incorrecta\": \"We don't have some problems.\", \"motivo\": \"En negativas se usa any, no some.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No tenemos problemas",
+      "correcta": "We don't have any problems.",
+      "incorrecta": "We don't have some problems.",
+      "motivo": "En negativas se usa any, no some."
+     },
+     {
+      "pregunta": "¿Quieres té?",
+      "correcta": "Would you like some tea?",
+      "incorrecta": "Would you like any tea?",
+      "motivo": "En ofertas y pedidos se usa some, aunque sea una pregunta."
+     },
+     {
+      "pregunta": "Tengo preguntas",
+      "correcta": "I have some questions.",
+      "incorrecta": "I have any questions.",
+      "motivo": "En afirmativas se usa some, no any."
+     },
+     {
+      "pregunta": "¿Hay azúcar?",
+      "correcta": "Is there any sugar?",
+      "incorrecta": "Is there some sugar?",
+      "motivo": "En preguntas normales se usa any."
+     },
+     {
+      "pregunta": "Ella tiene un coche",
+      "correcta": "She has a car.",
+      "incorrecta": "She has some car.",
+      "motivo": "Con un solo objeto contable se usa a, no some."
+     },
+     {
+      "pregunta": "Necesito leche",
+      "correcta": "I need some milk.",
+      "incorrecta": "I need a milk.",
+      "motivo": "Milk es incontable: no lleva a; se usa some."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Tengo algunas preguntas para ti.\", \"en\": [\"I have some questions for you.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Tengo algunas preguntas para ti.",
+      "en": [
+       "I have some questions for you."
+      ]
+     },
+     {
+      "es": "¿Hay azúcar en el frasco?",
+      "en": [
+       "Is there any sugar in the jar?"
+      ]
+     },
+     {
+      "es": "No tenemos ningún problema.",
+      "en": [
+       "We don't have any problems.",
+       "We do not have any problems."
+      ]
+     },
+     {
+      "es": "¿Quieres un poco de té?",
+      "en": [
+       "Would you like some tea?"
+      ]
+     },
+     {
+      "es": "¿Puedo tomar un poco de té?",
+      "en": [
+       "Can I have some tea?"
+      ]
+     },
+     {
+      "es": "Ella tiene un coche.",
+      "en": [
+       "She has a car.",
+       "She has got a car."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cuánto hay",
+    "contenido": {
+     "parrafos": [
+      "**A / an**, **some** y **any** dicen cuánto hay de algo. La palabra correcta depende de si se puede **contar** y de si la frase es **afirmativa, negativa o pregunta**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Qué palabra va con qué",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Contable singular",
+       "texto": "a car  ·  an apple"
+      },
+      {
+       "etiqueta": "Contable plural",
+       "texto": "some cars  ·  any cars"
+      },
+      {
+       "etiqueta": "Incontable",
+       "texto": "some milk  ·  any milk"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Some y any",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "some: afirmativa",
+       "texto": "I have some questions for you."
+      },
+      {
+       "etiqueta": "any: negativa",
+       "texto": "We don't have any problems."
+      },
+      {
+       "etiqueta": "any: pregunta",
+       "texto": "Is there any sugar in the jar?"
+      },
+      {
+       "etiqueta": "some: oferta o pedido",
+       "texto": "Would you like some tea?  ·  Can I have some tea?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**A** y **an** sólo van con **un** objeto contable; con incontables (milk, sugar) no se usan.",
+      "**Some** en afirmativas; **any** en negativas y preguntas.",
+      "Cuando **ofreces o pides** algo, se usa **some**: Would you like **some** tea?"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: some en una negativa",
+    "contenido": {
+     "texto": "Con la negación va any.",
+     "pares": [
+      {
+       "es": "No tenemos problemas",
+       "mal": "We don't have some problems.",
+       "bien": "We don't have any problems."
+      },
+      {
+       "es": "¿Quieres té?",
+       "mal": "Would you like any tea?",
+       "bien": "Would you like some tea?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

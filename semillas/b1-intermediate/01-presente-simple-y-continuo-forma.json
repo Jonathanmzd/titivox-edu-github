@@ -1,0 +1,393 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "presente-simple-y-continuo-forma",
+  "nombre_corto": "S1",
+  "titulo": "Presente simple y continuo: forma",
+  "descripcion": "Afirmativa, negativa, pregunta y respuesta corta del presente simple (work, works) y del continuo (am working).",
+  "orden": 1,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la forma del presente simple (I work, she works, don't/doesn't, Do/Does...?) y del presente continuo (am/is/are + -ing, isn't/aren't, Are you working?), con sus respuestas cortas. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She ___ in a bank.\", \"opciones\": [\"working\", \"works\", \"work\"], \"correcta\": \"works\", \"pista\": \"presente simple · she\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She ___ in a bank.",
+      "opciones": [
+       "working",
+       "works",
+       "work"
+      ],
+      "correcta": "works",
+      "pista": "presente simple · she"
+     },
+     {
+      "frase": "They ___ working right now.",
+      "opciones": [
+       "do",
+       "is",
+       "are"
+      ],
+      "correcta": "are",
+      "pista": "presente continuo · they"
+     },
+     {
+      "frase": "He ___ like coffee.",
+      "opciones": [
+       "doesn't",
+       "isn't",
+       "don't"
+      ],
+      "correcta": "doesn't",
+      "pista": "negativa · he"
+     },
+     {
+      "frase": "___ you live near here?",
+      "opciones": [
+       "Do",
+       "Does",
+       "Are"
+      ],
+      "correcta": "Do",
+      "pista": "pregunta · presente simple"
+     },
+     {
+      "frase": "I'm not ___ today.",
+      "opciones": [
+       "works",
+       "work",
+       "working"
+      ],
+      "correcta": "working",
+      "pista": "be + -ing"
+     },
+     {
+      "frase": "___ she studying now?",
+      "opciones": [
+       "Is",
+       "Are",
+       "Does"
+      ],
+      "correcta": "Is",
+      "pista": "pregunta · presente continuo"
+     },
+     {
+      "frase": "We ___ go out on Mondays.",
+      "opciones": [
+       "aren't",
+       "doesn't",
+       "don't"
+      ],
+      "correcta": "don't",
+      "pista": "negativa · we"
+     },
+     {
+      "frase": "Does he ___ in Madrid?",
+      "opciones": [
+       "live",
+       "lives",
+       "living"
+      ],
+      "correcta": "live",
+      "pista": "después de does, verbo base"
+     },
+     {
+      "frase": "Are they coming? Yes, they ___.",
+      "opciones": [
+       "do",
+       "is",
+       "are"
+      ],
+      "correcta": "are",
+      "pista": "respuesta corta · continuo"
+     },
+     {
+      "frase": "Does it rain a lot? No, it ___.",
+      "opciones": [
+       "doesn't",
+       "isn't",
+       "don't"
+      ],
+      "correcta": "doesn't",
+      "pista": "respuesta corta · simple"
+     },
+     {
+      "frase": "My brother ___ watching TV.",
+      "opciones": [
+       "are",
+       "does",
+       "is"
+      ],
+      "correcta": "is",
+      "pista": "presente continuo · he"
+     },
+     {
+      "frase": "Do you play tennis? Yes, I ___.",
+      "opciones": [
+       "play",
+       "am",
+       "do"
+      ],
+      "correcta": "do",
+      "pista": "respuesta corta · simple"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella trabaja en un banco\", \"en\": \"She works in a bank\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella trabaja en un banco",
+      "en": "She works in a bank"
+     },
+     {
+      "es": "Ellos están trabajando ahora",
+      "en": "They are working now"
+     },
+     {
+      "es": "Él no toma café",
+      "en": "He doesn't drink coffee"
+     },
+     {
+      "es": "¿Vives cerca de aquí?",
+      "en": "Do you live near here?"
+     },
+     {
+      "es": "¿Está estudiando ella ahora?",
+      "en": "Is she studying now?"
+     },
+     {
+      "es": "No estoy trabajando hoy",
+      "en": "I'm not working today"
+     },
+     {
+      "es": "Mi hermano está viendo televisión",
+      "en": "My brother is watching TV"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella trabaja en un banco\", \"correcta\": \"She works in a bank.\", \"incorrecta\": \"She work in a bank.\", \"motivo\": \"En presente simple, con he, she e it el verbo lleva -s: works.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella trabaja en un banco",
+      "correcta": "She works in a bank.",
+      "incorrecta": "She work in a bank.",
+      "motivo": "En presente simple, con he, she e it el verbo lleva -s: works."
+     },
+     {
+      "pregunta": "Él no toma café",
+      "correcta": "He doesn't drink coffee.",
+      "incorrecta": "He doesn't drinks coffee.",
+      "motivo": "Después de doesn't el verbo va en forma base, sin -s."
+     },
+     {
+      "pregunta": "Están trabajando ahora",
+      "correcta": "They are working now.",
+      "incorrecta": "They working now.",
+      "motivo": "El presente continuo necesita el verbo be: are working."
+     },
+     {
+      "pregunta": "¿Vives aquí?",
+      "correcta": "Do you live here?",
+      "incorrecta": "Are you live here?",
+      "motivo": "Las preguntas del presente simple llevan do o does, no be."
+     },
+     {
+      "pregunta": "¿Está estudiando?",
+      "correcta": "Is she studying?",
+      "incorrecta": "Does she studying?",
+      "motivo": "El presente continuo forma la pregunta con be: Is she studying?"
+     },
+     {
+      "pregunta": "—¿Juegas tenis? —Sí",
+      "correcta": "Yes, I do.",
+      "incorrecta": "Yes, I play.",
+      "motivo": "La respuesta corta repite el auxiliar: Yes, I do."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella trabaja en un banco.\", \"en\": [\"She works in a bank.\", \"She works at a bank.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella trabaja en un banco.",
+      "en": [
+       "She works in a bank.",
+       "She works at a bank."
+      ]
+     },
+     {
+      "es": "Ellos están trabajando ahora.",
+      "en": [
+       "They are working now.",
+       "They're working now."
+      ]
+     },
+     {
+      "es": "Él no toma café.",
+      "en": [
+       "He doesn't drink coffee.",
+       "He does not drink coffee."
+      ]
+     },
+     {
+      "es": "¿Vives cerca de aquí?",
+      "en": [
+       "Do you live near here?",
+       "Do you live nearby?"
+      ]
+     },
+     {
+      "es": "No estoy trabajando hoy.",
+      "en": [
+       "I'm not working today.",
+       "I am not working today."
+      ]
+     },
+     {
+      "es": "¿Está ella estudiando ahora?",
+      "en": [
+       "Is she studying now?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos presentes",
+    "contenido": {
+     "parrafos": [
+      "El **presente simple** se forma con el verbo base (y **-s** con he, she, it). El **presente continuo** se forma con **am/is/are + verbo-ing**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I/You/We/They work · He/She/It works"
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "I don't work · He doesn't work"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Do you work? · Does she work?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I do. · No, she doesn't."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I am working · You are working · He is working"
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "I'm not working · They aren't working · It isn't working"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Am I working? · Are you working? · Is he working?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I am. · No, they aren't. · No, it isn't."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Después de **do/does/doesn't** el verbo va en forma base: Does he **live**…?",
+      "El continuo siempre lleva **be**: She **is** working.",
+      "La respuesta corta repite el auxiliar: Yes, I **do** / Yes, I **am**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mezclar las dos formas",
+    "contenido": {
+     "texto": "Cada presente tiene su auxiliar.",
+     "pares": [
+      {
+       "es": "¿Vives aquí?",
+       "mal": "Are you live here?",
+       "bien": "Do you live here?"
+      },
+      {
+       "es": "Él no trabaja",
+       "mal": "He doesn't works.",
+       "bien": "He doesn't work."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "modulo": "c1-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "C1 Advanced",
+  "orden": 6
+ },
+ "seccion": {
+  "slug": "can-could-may-might-c1",
+  "nombre_corto": "S4",
+  "titulo": "Can, could, be able to, may y might (C1)",
+  "descripcion": "Habilidad, posibilidad, permiso, registro y concesión con los modales de poder.",
+  "orden": 4,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel C1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: can/could/be able to para habilidad (could o was able to en general; was able to para un logro concreto; couldn't en negativa; could + see/hear), posibilidad (can general, could concreta, can't y can't/couldn't have para imposibilidad, could have para posibilidad pasada) y permiso pasado (could, was allowed to); y may/might: registro (may formal, might hablado), may/might well, may/might as well, could / be likely to en preguntas de posibilidad, may para permiso formal, may/might have + participio, may/might be + -ing, might have como crítica y may (not) ... but para conceder. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She ___ swim when she was five.\", \"opciones\": [\"is able\", \"could\", \"can\"], \"correcta\": \"could\", \"pista\": \"habilidad general pasada\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She ___ swim when she was five.",
+      "opciones": [
+       "is able",
+       "could",
+       "can"
+      ],
+      "correcta": "could",
+      "pista": "habilidad general pasada"
+     },
+     {
+      "frase": "After hours, they ___ able to rescue him.",
+      "opciones": [
+       "were",
+       "can",
+       "could"
+      ],
+      "correcta": "were",
+      "pista": "logro concreto"
+     },
+     {
+      "frase": "I ___ hear the music from my room.",
+      "opciones": [
+       "could",
+       "can to",
+       "was able"
+      ],
+      "correcta": "could",
+      "pista": "percepción"
+     },
+     {
+      "frase": "It ___ be very cold in winter here.",
+      "opciones": [
+       "could have",
+       "may to",
+       "can"
+      ],
+      "correcta": "can",
+      "pista": "posibilidad general"
+     },
+     {
+      "frase": "You ___ have seen him. He was in Spain.",
+      "opciones": [
+       "mustn't",
+       "can't",
+       "may not"
+      ],
+      "correcta": "can't",
+      "pista": "imposibilidad pasada"
+     },
+     {
+      "frase": "We were ___ to stay up late on holiday.",
+      "opciones": [
+       "able allowed",
+       "allow",
+       "allowed"
+      ],
+      "correcta": "allowed",
+      "pista": "permiso pasado"
+     },
+     {
+      "frase": "I ___ go to the cinema tonight, I'm not sure.",
+      "opciones": [
+       "might",
+       "can",
+       "may well to"
+      ],
+      "correcta": "might",
+      "pista": "plan hablado"
+     },
+     {
+      "frase": "He may ___ be right.",
+      "opciones": [
+       "well",
+       "as well",
+       "good"
+      ],
+      "correcta": "well",
+      "pista": "más probable"
+     },
+     {
+      "frase": "There's nothing on TV. We might as ___ go to bed.",
+      "opciones": [
+       "soon",
+       "well",
+       "good"
+      ],
+      "correcta": "well",
+      "pista": "no hay mejor opción"
+     },
+     {
+      "frase": "___ it be true?",
+      "opciones": [
+       "Might to",
+       "May",
+       "Could"
+      ],
+      "correcta": "Could",
+      "pista": "pregunta de posibilidad"
+     },
+     {
+      "frase": "You ___ have told me! I waited for hours.",
+      "opciones": [
+       "can",
+       "might",
+       "may"
+      ],
+      "correcta": "might",
+      "pista": "crítica"
+     },
+     {
+      "frase": "It may be expensive, ___ it's worth it.",
+      "opciones": [
+       "so",
+       "and",
+       "but"
+      ],
+      "correcta": "but",
+      "pista": "concesión"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Sabía nadar a los cinco años\", \"en\": \"She could swim when she was five\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Sabía nadar a los cinco años",
+      "en": "She could swim when she was five"
+     },
+     {
+      "es": "Lograron rescatarlo",
+      "en": "They were able to rescue him"
+     },
+     {
+      "es": "Puede hacer mucho frío aquí",
+      "en": "It can be very cold here"
+     },
+     {
+      "es": "No puedes haberlo visto",
+      "en": "You can't have seen him"
+     },
+     {
+      "es": "Bien podría tener razón",
+      "en": "He may well be right"
+     },
+     {
+      "es": "Ya puestos podemos irnos a dormir",
+      "en": "We might as well go to bed"
+     },
+     {
+      "es": "Podrías habérmelo dicho",
+      "en": "You might have told me"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Lograron rescatarlo\", \"correcta\": \"They were able to rescue him.\", \"incorrecta\": \"They could rescue him after hours.\", \"motivo\": \"Para un logro concreto en afirmativa se usa was/were able to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Lograron rescatarlo",
+      "correcta": "They were able to rescue him.",
+      "incorrecta": "They could rescue him after hours.",
+      "motivo": "Para un logro concreto en afirmativa se usa was/were able to."
+     },
+     {
+      "pregunta": "¿Puede ser verdad?",
+      "correcta": "Could it be true?",
+      "incorrecta": "May it be true?",
+      "motivo": "En preguntas de posibilidad no se usa may."
+     },
+     {
+      "pregunta": "No puede haberlo visto",
+      "correcta": "She can't have seen him.",
+      "incorrecta": "She mustn't have seen him.",
+      "motivo": "Imposibilidad pasada: can't / couldn't have."
+     },
+     {
+      "pregunta": "Podrías habérmelo dicho (me molesta)",
+      "correcta": "You might have told me.",
+      "incorrecta": "You might told me.",
+      "motivo": "Crítica: might have + participio."
+     },
+     {
+      "pregunta": "Puede que esté durmiendo",
+      "correcta": "He may be sleeping.",
+      "incorrecta": "He may sleeping.",
+      "motivo": "Algo en curso: may / might be + -ing."
+     },
+     {
+      "pregunta": "Será caro, pero vale la pena",
+      "correcta": "It may be expensive, but it's worth it.",
+      "incorrecta": "It may be expensive, so it's worth it.",
+      "motivo": "Para conceder un punto: may ... but."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Sabía nadar cuando tenía cinco años.\", \"en\": [\"She could swim when she was five.\", \"She was able to swim when she was five.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Sabía nadar cuando tenía cinco años.",
+      "en": [
+       "She could swim when she was five.",
+       "She was able to swim when she was five."
+      ]
+     },
+     {
+      "es": "Después de horas, lograron rescatarlo.",
+      "en": [
+       "After hours, they were able to rescue him.",
+       "After hours, they managed to rescue him."
+      ]
+     },
+     {
+      "es": "No puedes haberlo visto; estaba en España.",
+      "en": [
+       "You can't have seen him; he was in Spain.",
+       "You couldn't have seen him. He was in Spain.",
+       "You can't have seen him. He was in Spain."
+      ]
+     },
+     {
+      "es": "Bien podría tener razón.",
+      "en": [
+       "He may well be right.",
+       "He might well be right."
+      ]
+     },
+     {
+      "es": "No hay nada en la tele. Ya puestos, vámonos a dormir.",
+      "en": [
+       "There's nothing on TV. We might as well go to bed.",
+       "There's nothing on TV. We may as well go to bed."
+      ]
+     },
+     {
+      "es": "Podrías habérmelo dicho.",
+      "en": [
+       "You might have told me.",
+       "You could have told me."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Poder, en todos sus matices",
+    "contenido": {
+     "parrafos": [
+      "En C1 se distinguen la **habilidad** general y el **logro** concreto, los grados de **posibilidad**, el **permiso** y el **registro** (formal o hablado)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "can, could, be able to",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Habilidad",
+       "texto": "can (ahora) · could / was able to (en general, could es más común) · was able to (logro concreto, sólo afirmativa) · couldn't (negativa) · could + see/hear"
+      },
+      {
+       "etiqueta": "Posibilidad",
+       "texto": "can (general) · could (concreta, menos segura; también futuro) · can't (imposible) · can't / couldn't have + participio · could have + participio"
+      },
+      {
+       "etiqueta": "Permiso pasado",
+       "texto": "could / was allowed to (general) · was allowed to (situación concreta) · couldn't / wasn't allowed to"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "may, might",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Registro",
+       "texto": "may · formal o académico · might · planes hablados"
+      },
+      {
+       "etiqueta": "Matices",
+       "texto": "may/might well · más probable · may/might as well · no hay mejor opción"
+      },
+      {
+       "etiqueta": "Preguntas y permiso",
+       "texto": "could / be likely to para preguntar (no may) · may para permiso formal"
+      },
+      {
+       "etiqueta": "Tiempo",
+       "texto": "may/might have + participio · may/might be + -ing · might have + participio = crítica"
+      },
+      {
+       "etiqueta": "Concesión",
+       "texto": "may (not) ... but · may have (not) ... but"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Logro concreto: **was able to**, no could.",
+      "No se pregunta posibilidad con **may**: **Could** it be true?"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: could para un logro",
+    "contenido": {
+     "texto": "En afirmativa, was able to o managed to.",
+     "pares": [
+      {
+       "es": "Lograron salir",
+       "mal": "They could get out after hours.",
+       "bien": "They were able to get out after hours."
+      },
+      {
+       "es": "¿Puede ser cierto?",
+       "mal": "May it be true?",
+       "bien": "Could it be true?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

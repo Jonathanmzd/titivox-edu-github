@@ -1,0 +1,387 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "infinitivos-reducidos",
+  "nombre_corto": "S33",
+  "titulo": "Infinitivos reducidos",
+  "descripcion": "I'm going to, I used to, there's no need (to): dejar sólo to en vez de repetir el infinitivo.",
+  "orden": 33,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los infinitivos reducidos: usar sólo to para no repetir un grupo de infinitivo (I'm going to, I used to), manteniendo to be; omitir también to cuando el sentido es claro (she really tried (to), there's no need (to)); to no se omite tras afford, advise, be able, choose, decide, plan, pretend, would like/love/hate/prefer, want, ni en not to; pero se omite con want/like tras if, when, what, as. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I haven't watched the film, but I'm going ___.\", \"opciones\": [\"it\", \"to\", \"(nada)\"], \"correcta\": \"to\", \"pista\": \"no repetir\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I haven't watched the film, but I'm going ___.",
+      "opciones": [
+       "it",
+       "to",
+       "(nada)"
+      ],
+      "correcta": "to",
+      "pista": "no repetir"
+     },
+     {
+      "frase": "I don't play tennis now, but I used ___.",
+      "opciones": [
+       "it",
+       "(nada)",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "used to"
+     },
+     {
+      "frase": "I'm not very positive, but I really try to ___.",
+      "opciones": [
+       "(nada)",
+       "it",
+       "be"
+      ],
+      "correcta": "be",
+      "pista": "to be"
+     },
+     {
+      "frase": "She wanted to help, and she really tried ___.",
+      "opciones": [
+       "it",
+       "(nada)",
+       "so"
+      ],
+      "correcta": "(nada)",
+      "pista": "se puede omitir"
+     },
+     {
+      "frase": "We need a new car, but we can't afford ___.",
+      "opciones": [
+       "it to",
+       "(nada)",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "afford + to"
+     },
+     {
+      "frase": "'Will you help me?' 'I don't want ___.'",
+      "opciones": [
+       "it",
+       "to",
+       "(nada)"
+      ],
+      "correcta": "to",
+      "pista": "want + to"
+     },
+     {
+      "frase": "I wanted to go, but David advised me not ___.",
+      "opciones": [
+       "to",
+       "it",
+       "(nada)"
+      ],
+      "correcta": "to",
+      "pista": "not to"
+     },
+     {
+      "frase": "You can leave if you ___.",
+      "opciones": [
+       "want",
+       "want it",
+       "wanted to it"
+      ],
+      "correcta": "want",
+      "pista": "if + want"
+     },
+     {
+      "frase": "You can come over when you ___.",
+      "opciones": [
+       "like to",
+       "like it",
+       "like"
+      ],
+      "correcta": "like",
+      "pista": "when + like"
+     },
+     {
+      "frase": "I'd love ___, but I'm busy.",
+      "opciones": [
+       "(nada)",
+       "it",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "would love + to"
+     },
+     {
+      "frase": "He didn't call, though he promised ___.",
+      "opciones": [
+       "it",
+       "(nada)",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "promise + to"
+     },
+     {
+      "frase": "We wanted to stay, but we decided ___ to.",
+      "opciones": [
+       "no",
+       "don't",
+       "not"
+      ],
+      "correcta": "not",
+      "pista": "not to"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No he visto la película pero la voy a ver\", \"en\": \"I haven't seen the film but I'm going to\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No he visto la película pero la voy a ver",
+      "en": "I haven't seen the film but I'm going to"
+     },
+     {
+      "es": "Ya no juego al tenis pero antes sí",
+      "en": "I don't play tennis now but I used to"
+     },
+     {
+      "es": "Quiso ayudar y lo intentó",
+      "en": "She wanted to help and she really tried"
+     },
+     {
+      "es": "No podemos permitírnoslo",
+      "en": "We can't afford to"
+     },
+     {
+      "es": "—¿Me ayudas? —No quiero",
+      "en": "Will you help me? I don't want to"
+     },
+     {
+      "es": "Me aconsejó que no",
+      "en": "He advised me not to"
+     },
+     {
+      "es": "Puedes irte si quieres",
+      "en": "You can leave if you want"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"La voy a ver\", \"correcta\": \"I'm going to.\", \"incorrecta\": \"I'm going.\", \"motivo\": \"Para no repetir el infinitivo se deja to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "La voy a ver",
+      "correcta": "I'm going to.",
+      "incorrecta": "I'm going.",
+      "motivo": "Para no repetir el infinitivo se deja to."
+     },
+     {
+      "pregunta": "Intento ser positivo",
+      "correcta": "I really try to be.",
+      "incorrecta": "I really try to.",
+      "motivo": "Con be se mantiene la forma completa: to be."
+     },
+     {
+      "pregunta": "No podemos permitírnoslo",
+      "correcta": "We can't afford to.",
+      "incorrecta": "We can't afford.",
+      "motivo": "Tras afford no se puede omitir to."
+     },
+     {
+      "pregunta": "Me aconsejó que no",
+      "correcta": "He advised me not to.",
+      "incorrecta": "He advised me not.",
+      "motivo": "En la negativa se mantiene to: not to."
+     },
+     {
+      "pregunta": "Ven cuando quieras",
+      "correcta": "Come over when you like.",
+      "incorrecta": "Come over when you like to.",
+      "motivo": "Con like/want tras when o if, to suele omitirse."
+     },
+     {
+      "pregunta": "Me encantaría",
+      "correcta": "I'd love to.",
+      "incorrecta": "I'd love.",
+      "motivo": "Tras would love no se puede omitir to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"No he visto la película, pero la voy a ver.\", \"en\": [\"I haven't watched the film, but I'm going to.\", \"I haven't seen the film, but I'm going to.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "No he visto la película, pero la voy a ver.",
+      "en": [
+       "I haven't watched the film, but I'm going to.",
+       "I haven't seen the film, but I'm going to."
+      ]
+     },
+     {
+      "es": "Ya no juego al tenis, pero antes sí.",
+      "en": [
+       "I don't play tennis now, but I used to."
+      ]
+     },
+     {
+      "es": "Sé que no soy muy positivo, pero de verdad intento serlo.",
+      "en": [
+       "I know I'm not very positive, but I really try to be."
+      ]
+     },
+     {
+      "es": "Necesitamos un carro nuevo, pero no podemos permitírnoslo.",
+      "en": [
+       "We need to buy a new car, but we can't afford to.",
+       "We need a new car, but we can't afford to."
+      ]
+     },
+     {
+      "es": "Quería viajar allí, pero David me aconsejó que no.",
+      "en": [
+       "I wanted to travel there, but David advised me not to."
+      ]
+     },
+     {
+      "es": "Puedes venir cuando quieras.",
+      "en": [
+       "You can come over when you like.",
+       "You can come over whenever you like.",
+       "You can come when you want."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dejar sólo el to",
+    "contenido": {
+     "parrafos": [
+      "Para no repetir un grupo de infinitivo que ya se dijo, el inglés deja **sólo to**. A veces se puede omitir hasta el to."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Se usa to",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "En lugar de repetir",
+       "texto": "I haven't watched the film, but I'm going to. · I don't play tennis now, but I used to."
+      },
+      {
+       "etiqueta": "Con be, la forma completa",
+       "texto": "I know I'm not very positive, but I really try to be."
+      },
+      {
+       "etiqueta": "Se puede omitir to si está claro",
+       "texto": "She wanted to help, and she really tried (to). · There's no need (to)."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuándo no se omite to",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Tras ciertos verbos",
+       "texto": "afford, advise, be able, choose, decide, plan, pretend · We can't afford to."
+      },
+      {
+       "etiqueta": "would like / love / hate / prefer, want, choose",
+       "texto": "'Will you help me?' 'I don't want to.'"
+      },
+      {
+       "etiqueta": "Negativas: not to",
+       "texto": "I wanted to travel there, but David advised me not to."
+      },
+      {
+       "etiqueta": "Pero tras if, when, what, as",
+       "texto": "want/like suelen ir sin to: You can leave if you want (to). · Come over when you like."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**To be** se mantiene completo.",
+      "**Not to** nunca se reduce a not."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: quitar to donde hace falta",
+    "contenido": {
+     "texto": "Muchos verbos no se quedan sin to.",
+     "pares": [
+      {
+       "es": "Me encantaría",
+       "mal": "I'd love.",
+       "bien": "I'd love to."
+      },
+      {
+       "es": "No me lo puedo permitir",
+       "mal": "I can't afford.",
+       "bien": "I can't afford to."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

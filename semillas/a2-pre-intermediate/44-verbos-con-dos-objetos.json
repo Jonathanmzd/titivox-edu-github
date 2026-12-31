@@ -1,0 +1,389 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "verbos-con-dos-objetos",
+  "nombre_corto": "S44",
+  "titulo": "Verbos con dos objetos",
+  "descripcion": "Decir a quién y qué: I sent my friends a picture / I sent a picture to my friends. Verbos con to y verbos con for.",
+  "orden": 44,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los verbos con dos objetos: verbo + alguien + algo (I sent my friends a picture) o verbo + algo + to/for + alguien (I sent a picture to my friends); con to: give, lend, offer, pass, promise, read, sell, send, show, tell, write; con for: bring, buy, cook, find, get, make. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I sent a picture ___ my friends.\", \"opciones\": [\"to\", \"for\", \"at\"], \"correcta\": \"to\", \"pista\": \"send + to\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I sent a picture ___ my friends.",
+      "opciones": [
+       "to",
+       "for",
+       "at"
+      ],
+      "correcta": "to",
+      "pista": "send + to"
+     },
+     {
+      "frase": "She bought a gift ___ her mother.",
+      "opciones": [
+       "for",
+       "to",
+       "at"
+      ],
+      "correcta": "for",
+      "pista": "buy + for"
+     },
+     {
+      "frase": "He gave a book ___ me.",
+      "opciones": [
+       "to",
+       "for",
+       "at"
+      ],
+      "correcta": "to",
+      "pista": "give + to"
+     },
+     {
+      "frase": "I cooked dinner ___ my family.",
+      "opciones": [
+       "for",
+       "to",
+       "at"
+      ],
+      "correcta": "for",
+      "pista": "cook + for"
+     },
+     {
+      "frase": "She told a story ___ the children.",
+      "opciones": [
+       "to",
+       "for",
+       "at"
+      ],
+      "correcta": "to",
+      "pista": "tell + to"
+     },
+     {
+      "frase": "He made a cake ___ his wife.",
+      "opciones": [
+       "for",
+       "to",
+       "at"
+      ],
+      "correcta": "for",
+      "pista": "make + for"
+     },
+     {
+      "frase": "I sent ___ a picture.",
+      "opciones": [
+       "my friends",
+       "to my friends",
+       "for my friends"
+      ],
+      "correcta": "my friends",
+      "pista": "verbo + alguien + algo"
+     },
+     {
+      "frase": "She showed ___ the photos.",
+      "opciones": [
+       "me",
+       "to me",
+       "for me"
+      ],
+      "correcta": "me",
+      "pista": "verbo + alguien + algo"
+     },
+     {
+      "frase": "Can you lend a pen ___ me?",
+      "opciones": [
+       "to",
+       "for",
+       "at"
+      ],
+      "correcta": "to",
+      "pista": "lend + to"
+     },
+     {
+      "frase": "He found a job ___ his brother.",
+      "opciones": [
+       "for",
+       "to",
+       "at"
+      ],
+      "correcta": "for",
+      "pista": "find + for"
+     },
+     {
+      "frase": "They sold the car ___ a neighbour.",
+      "opciones": [
+       "to",
+       "for",
+       "at"
+      ],
+      "correcta": "to",
+      "pista": "sell + to"
+     },
+     {
+      "frase": "Can you bring a coffee ___ me?",
+      "opciones": [
+       "for",
+       "to",
+       "at"
+      ],
+      "correcta": "for",
+      "pista": "bring + for"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Envié una foto a mis amigos\", \"en\": \"I sent a picture to my friends\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Envié una foto a mis amigos",
+      "en": "I sent a picture to my friends"
+     },
+     {
+      "es": "Envié a mis amigos una foto",
+      "en": "I sent my friends a picture"
+     },
+     {
+      "es": "Ella compró un regalo para su madre",
+      "en": "She bought a gift for her mother"
+     },
+     {
+      "es": "Él me dio un libro",
+      "en": "He gave me a book"
+     },
+     {
+      "es": "Cociné la cena para mi familia",
+      "en": "I cooked dinner for my family"
+     },
+     {
+      "es": "Ella contó una historia a los niños",
+      "en": "She told a story to the children"
+     },
+     {
+      "es": "Él hizo un pastel para su esposa",
+      "en": "He made a cake for his wife"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Envié una foto a mis amigos\", \"correcta\": \"I sent a picture to my friends.\", \"incorrecta\": \"I sent a picture my friends.\", \"motivo\": \"Si el objeto de la cosa va primero, hace falta to: a picture to my friends.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Envié una foto a mis amigos",
+      "correcta": "I sent a picture to my friends.",
+      "incorrecta": "I sent a picture my friends.",
+      "motivo": "Si el objeto de la cosa va primero, hace falta to: a picture to my friends."
+     },
+     {
+      "pregunta": "Compró un regalo para su madre",
+      "correcta": "She bought a gift for her mother.",
+      "incorrecta": "She bought a gift to her mother.",
+      "motivo": "Buy se usa con for, no con to."
+     },
+     {
+      "pregunta": "Le contó una historia",
+      "correcta": "She told a story to the children.",
+      "incorrecta": "She told a story for the children.",
+      "motivo": "Tell se usa con to, no con for."
+     },
+     {
+      "pregunta": "Él me dio un libro",
+      "correcta": "He gave me a book.",
+      "incorrecta": "He gave to me a book.",
+      "motivo": "Con verbo + alguien + algo no se pone to: gave me a book."
+     },
+     {
+      "pregunta": "Cociné para mi familia",
+      "correcta": "I cooked dinner for my family.",
+      "incorrecta": "I cooked dinner to my family.",
+      "motivo": "Cook se usa con for, no con to."
+     },
+     {
+      "pregunta": "Le envié a mis amigos una foto",
+      "correcta": "I sent my friends a picture.",
+      "incorrecta": "I sent to my friends a picture.",
+      "motivo": "Con verbo + alguien + algo no se pone to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Envié una foto a mis amigos.\", \"en\": [\"I sent a picture to my friends.\", \"I sent a photo to my friends.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Envié una foto a mis amigos.",
+      "en": [
+       "I sent a picture to my friends.",
+       "I sent a photo to my friends."
+      ]
+     },
+     {
+      "es": "Envié a mis amigos una foto.",
+      "en": [
+       "I sent my friends a picture.",
+       "I sent my friends a photo."
+      ]
+     },
+     {
+      "es": "Ella compró un regalo para su madre.",
+      "en": [
+       "She bought a gift for her mother.",
+       "She bought a present for her mother.",
+       "She bought her mother a gift.",
+       "She bought her mother a present."
+      ]
+     },
+     {
+      "es": "Él me dio un libro.",
+      "en": [
+       "He gave me a book.",
+       "He gave a book to me."
+      ]
+     },
+     {
+      "es": "Cociné la cena para mi familia.",
+      "en": [
+       "I cooked dinner for my family.",
+       "I cooked my family dinner."
+      ]
+     },
+     {
+      "es": "Ella contó una historia a los niños.",
+      "en": [
+       "She told a story to the children.",
+       "She told the children a story."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos objetos",
+    "contenido": {
+     "parrafos": [
+      "Algunos verbos llevan **dos objetos**: **a quién** (alguien) y **qué** (algo). Se pueden ordenar de **dos maneras**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Dos órdenes",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "verbo + alguien + algo",
+       "texto": "I sent my friends a picture."
+      },
+      {
+       "etiqueta": "verbo + algo + to / for + alguien",
+       "texto": "I sent a picture to my friends."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Verbos con to",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "give, lend, offer, pass, promise, read, sell, send, show, tell, write",
+       "texto": "He gave a book to me.  ·  She told a story to the children."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Verbos con for",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "bring, buy, cook, find, get, make",
+       "texto": "She bought a gift for her mother.  ·  I cooked dinner for my family."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Con **verbo + alguien + algo** no se pone to ni for: gave **me** a book.",
+      "Con **verbo + algo + alguien** hace falta **to** o **for**, según el verbo.",
+      "**Buy, make, cook** van con **for**; **give, send, tell** van con **to**."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: to con buy y cook",
+    "contenido": {
+     "texto": "Cada verbo pide su preposición.",
+     "pares": [
+      {
+       "es": "Compró un regalo para su madre",
+       "mal": "She bought a gift to her mother.",
+       "bien": "She bought a gift for her mother."
+      },
+      {
+       "es": "Cociné para mi familia",
+       "mal": "I cooked dinner to my family.",
+       "bien": "I cooked dinner for my family."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

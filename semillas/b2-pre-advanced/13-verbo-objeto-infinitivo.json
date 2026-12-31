@@ -1,0 +1,394 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "verbo-objeto-infinitivo",
+  "nombre_corto": "S13",
+  "titulo": "Verbo + objeto + infinitivo",
+  "descripcion": "Advise me to, want you to, arrange for you to, essential for us to, let me pay, made us write.",
+  "orden": 13,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: verbo + objeto + to-infinitivo (advise, allow, ask, beg, cause, convince, encourage, expect, force, help, invite, order, persuade, remind, teach, tell, warn; want, need, would like/hate/prefer), advise/persuade/remind/tell/warn + objeto + that, advise/allow + -ing; for someone + to-infinitivo tras verbos (arrange, ask, plan, wait), adjetivos, sustantivos, too/enough y de propósito; y verbo + objeto + infinitivo sin to (let, make, help; be made to; hear/see para acciones completas). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The doctor advised me ___ a diet.\", \"opciones\": [\"to start\", \"starting\", \"start\"], \"correcta\": \"to start\", \"pista\": \"+ objeto + to\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The doctor advised me ___ a diet.",
+      "opciones": [
+       "to start",
+       "starting",
+       "start"
+      ],
+      "correcta": "to start",
+      "pista": "+ objeto + to"
+     },
+     {
+      "frase": "Mike's parents didn't allow him ___ to the festival.",
+      "opciones": [
+       "go",
+       "to go",
+       "going"
+      ],
+      "correcta": "to go",
+      "pista": "+ objeto + to"
+     },
+     {
+      "frase": "I need you ___ something for me.",
+      "opciones": [
+       "do",
+       "doing",
+       "to do"
+      ],
+      "correcta": "to do",
+      "pista": "want/need + objeto + to"
+     },
+     {
+      "frase": "He advised ___. (sin objeto)",
+      "opciones": [
+       "to go",
+       "go",
+       "going"
+      ],
+      "correcta": "going",
+      "pista": "advise + -ing"
+     },
+     {
+      "frase": "I will arrange for you ___ a meeting with him.",
+      "opciones": [
+       "to have",
+       "having",
+       "have"
+      ],
+      "correcta": "to have",
+      "pista": "for + persona + to"
+     },
+     {
+      "frase": "It's essential ___ us to be ready.",
+      "opciones": [
+       "to",
+       "of",
+       "for"
+      ],
+      "correcta": "for",
+      "pista": "adjetivo + for"
+     },
+     {
+      "frase": "It was a mistake for you ___ him the money.",
+      "opciones": [
+       "to lend",
+       "lending",
+       "lend"
+      ],
+      "correcta": "to lend",
+      "pista": "sustantivo + for + to"
+     },
+     {
+      "frase": "It was warm enough for us ___ in the open.",
+      "opciones": [
+       "to sit",
+       "sit",
+       "sitting"
+      ],
+      "correcta": "to sit",
+      "pista": "enough + for"
+     },
+     {
+      "frase": "She never lets me ___ for the petrol.",
+      "opciones": [
+       "to pay",
+       "pay",
+       "paying"
+      ],
+      "correcta": "pay",
+      "pista": "let + objeto"
+     },
+     {
+      "frase": "The teacher made us ___ a long essay.",
+      "opciones": [
+       "write",
+       "writing",
+       "to write"
+      ],
+      "correcta": "write",
+      "pista": "make + objeto"
+     },
+     {
+      "frase": "We were made ___ a long essay.",
+      "opciones": [
+       "to write",
+       "write",
+       "writing"
+      ],
+      "correcta": "to write",
+      "pista": "be made to"
+     },
+     {
+      "frase": "I heard someone ___ your name.",
+      "opciones": [
+       "shouted",
+       "shout",
+       "to shout"
+      ],
+      "correcta": "shout",
+      "pista": "acción completa"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"El médico me aconsejó empezar una dieta\", \"en\": \"The doctor advised me to start a diet\"}}]"
+    },
+    "banco": [
+     {
+      "es": "El médico me aconsejó empezar una dieta",
+      "en": "The doctor advised me to start a diet"
+     },
+     {
+      "es": "Necesito que hagas algo por mí",
+      "en": "I need you to do something for me"
+     },
+     {
+      "es": "Organizaré que tengas una reunión",
+      "en": "I will arrange for you to have a meeting"
+     },
+     {
+      "es": "Es esencial que estemos listos",
+      "en": "It's essential for us to be ready"
+     },
+     {
+      "es": "Ella nunca me deja pagar",
+      "en": "She never lets me pay"
+     },
+     {
+      "es": "Nos obligaron a escribir un ensayo",
+      "en": "We were made to write an essay"
+     },
+     {
+      "es": "Los vi besarse",
+      "en": "I saw them kiss"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Necesito que me ayudes\", \"correcta\": \"I need you to help me.\", \"incorrecta\": \"I need that you help me.\", \"motivo\": \"Want/need + persona + to + verbo, no that.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Necesito que me ayudes",
+      "correcta": "I need you to help me.",
+      "incorrecta": "I need that you help me.",
+      "motivo": "Want/need + persona + to + verbo, no that."
+     },
+     {
+      "pregunta": "Me deja pagar",
+      "correcta": "She lets me pay.",
+      "incorrecta": "She lets me to pay.",
+      "motivo": "Let + objeto va con el verbo sin to."
+     },
+     {
+      "pregunta": "Nos hicieron escribir",
+      "correcta": "We were made to write.",
+      "incorrecta": "We were made write.",
+      "motivo": "En pasiva, make lleva to: be made to."
+     },
+     {
+      "pregunta": "Es esencial que estemos listos",
+      "correcta": "It's essential for us to be ready.",
+      "incorrecta": "It's essential that us to be ready.",
+      "motivo": "Adjetivo + for + persona + to + verbo."
+     },
+     {
+      "pregunta": "Organizaré que tengas una reunión",
+      "correcta": "I'll arrange for you to have a meeting.",
+      "incorrecta": "I'll arrange you to have a meeting.",
+      "motivo": "Arrange va con for + persona + to."
+     },
+     {
+      "pregunta": "Nos aconsejó que llegáramos temprano",
+      "correcta": "He has advised us that we should arrive early.",
+      "incorrecta": "He has advised us that arrive early.",
+      "motivo": "Advise + objeto + that va seguido de sujeto + verbo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"El médico me aconsejó empezar una dieta.\", \"en\": [\"The doctor advised me to start a diet.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "El médico me aconsejó empezar una dieta.",
+      "en": [
+       "The doctor advised me to start a diet."
+      ]
+     },
+     {
+      "es": "Le pidió a Anna que lo ayudara con su proyecto.",
+      "en": [
+       "He asked Anna to help him with his project."
+      ]
+     },
+     {
+      "es": "Le pedí a alguien que me arreglara el aire acondicionado.",
+      "en": [
+       "I asked for somebody to repair my air conditioner.",
+       "I asked somebody to repair my air conditioner.",
+       "I asked someone to fix my air conditioner."
+      ]
+     },
+     {
+      "es": "Sería bueno que estuvieras allí el día del ensayo.",
+      "en": [
+       "It would be nice for you to be there on the day of the rehearsal."
+      ]
+     },
+     {
+      "es": "¿Te ayudo a arreglar la valla?",
+      "en": [
+       "Can I help you fix the fence?",
+       "Can I help you to fix the fence?"
+      ]
+     },
+     {
+      "es": "Nos obligaron a escribir un ensayo muy largo.",
+      "en": [
+       "We were made to write a very long essay."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Que otro haga algo",
+    "contenido": {
+     "parrafos": [
+      "Muchos verbos y expresiones van con **objeto + infinitivo**. Lo difícil es saber si el infinitivo lleva **to** o no."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con to",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "verbo + objeto + to",
+       "texto": "advise, allow, ask, beg, convince, encourage, expect, force, invite, order, persuade, remind, teach, tell, warn · The doctor advised me to start a diet."
+      },
+      {
+       "etiqueta": "want, need, would like / hate / prefer",
+       "texto": "I need you to do something for me."
+      },
+      {
+       "etiqueta": "Otro uso: + objeto + that",
+       "texto": "He has advised us that we should arrive early."
+      },
+      {
+       "etiqueta": "Otro uso: advise / allow + -ing",
+       "texto": "He advised going. · They don't allow drinking."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "for someone + to y sin to",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Verbos: arrange, ask, plan, wait",
+       "texto": "I will arrange for you to have a meeting."
+      },
+      {
+       "etiqueta": "Adjetivos, sustantivos, too / enough",
+       "texto": "It's essential for us to be ready. · It was a mistake for you to lend him the money. · It was warm enough for us to sit."
+      },
+      {
+       "etiqueta": "Propósito",
+       "texto": "The goal is for the dog to relax."
+      },
+      {
+       "etiqueta": "Sin to: let, make, help",
+       "texto": "She never lets me pay. · Can I help you fix the fence? · The teacher made us write."
+      },
+      {
+       "etiqueta": "Pero: be made to · hear/see + sin to",
+       "texto": "We were made to write. · I heard someone shout your name."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "En español: **quiero que vengas**; en inglés: **I want you to come**.",
+      "**Let** y **make** van sin to, salvo **be made to**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: want that",
+    "contenido": {
+     "texto": "Con want, need, would like no va that.",
+     "pares": [
+      {
+       "es": "Quiero que vengas",
+       "mal": "I want that you come.",
+       "bien": "I want you to come."
+      },
+      {
+       "es": "Me hizo esperar",
+       "mal": "He made me to wait.",
+       "bien": "He made me wait."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

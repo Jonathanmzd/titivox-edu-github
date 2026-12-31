@@ -1,0 +1,391 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "tiempos-narrativos",
+  "nombre_corto": "S19",
+  "titulo": "Tiempos narrativos",
+  "descripcion": "Pasado simple, pasado continuo y pasado perfecto para contar una historia.",
+  "orden": 19,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los tiempos narrativos: pasado simple (acciones terminadas, hábitos pasados, la secuencia de la historia), pasado continuo (acción en curso en un momento del pasado, ambientar la escena) y pasado perfecto (lo que pasó antes, duración hasta un momento del pasado). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We ___ to the zoo last week.\", \"opciones\": [\"had gone\", \"went\", \"were going\"], \"correcta\": \"went\", \"pista\": \"acción terminada\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We ___ to the zoo last week.",
+      "opciones": [
+       "had gone",
+       "went",
+       "were going"
+      ],
+      "correcta": "went",
+      "pista": "acción terminada"
+     },
+     {
+      "frase": "At 10 p.m. I ___ sleeping.",
+      "opciones": [
+       "had",
+       "did",
+       "was"
+      ],
+      "correcta": "was",
+      "pista": "en curso a esa hora"
+     },
+     {
+      "frase": "When Natasha opened the door, we ___ about her.",
+      "opciones": [
+       "talked",
+       "were talking",
+       "had talked"
+      ],
+      "correcta": "were talking",
+      "pista": "en curso"
+     },
+     {
+      "frase": "He noticed that I ___ the car.",
+      "opciones": [
+       "was cleaning",
+       "had cleaned",
+       "cleaned"
+      ],
+      "correcta": "had cleaned",
+      "pista": "antes"
+     },
+     {
+      "frase": "It was getting dark, and I ___ to the pub.",
+      "opciones": [
+       "walked",
+       "had walked",
+       "was walking"
+      ],
+      "correcta": "was walking",
+      "pista": "la escena"
+     },
+     {
+      "frase": "She opened the door, ___ at us and left.",
+      "opciones": [
+       "was looking",
+       "looked",
+       "had looked"
+      ],
+      "correcta": "looked",
+      "pista": "secuencia"
+     },
+     {
+      "frase": "When I met her, I had never ___ in love.",
+      "opciones": [
+       "was",
+       "been",
+       "be"
+      ],
+      "correcta": "been",
+      "pista": "pasado perfecto"
+     },
+     {
+      "frase": "When she died, they had ___ married for 48 years.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "been",
+      "pista": "duración antes"
+     },
+     {
+      "frase": "We often ___ to the pub after work.",
+      "opciones": [
+       "had gone",
+       "were going",
+       "went"
+      ],
+      "correcta": "went",
+      "pista": "hábito pasado"
+     },
+     {
+      "frase": "How long ___ you live in Brussels?",
+      "opciones": [
+       "did",
+       "had",
+       "were"
+      ],
+      "correcta": "did",
+      "pista": "duración terminada"
+     },
+     {
+      "frase": "I ___ football for 20 years.",
+      "opciones": [
+       "was playing",
+       "played",
+       "had play"
+      ],
+      "correcta": "played",
+      "pista": "duración terminada"
+     },
+     {
+      "frase": "Sorry, what ___ you say?",
+      "opciones": [
+       "did",
+       "had",
+       "were"
+      ],
+      "correcta": "did",
+      "pista": "pregunta en pasado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Fuimos al zoológico la semana pasada\", \"en\": \"We went to the zoo last week\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Fuimos al zoológico la semana pasada",
+      "en": "We went to the zoo last week"
+     },
+     {
+      "es": "A las diez estaba durmiendo",
+      "en": "At 10 p.m. I was sleeping"
+     },
+     {
+      "es": "Estábamos hablando de ella",
+      "en": "We were talking about her"
+     },
+     {
+      "es": "Él notó que yo había limpiado el carro",
+      "en": "He noticed that I had cleaned the car"
+     },
+     {
+      "es": "Estaba oscureciendo",
+      "en": "It was getting dark"
+     },
+     {
+      "es": "Abrió la puerta y nos miró",
+      "en": "She opened the door and looked at us"
+     },
+     {
+      "es": "Llevaban 48 años casados",
+      "en": "They had been married for 48 years"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Cuando abrió la puerta, hablábamos de ella\", \"correcta\": \"We were talking about her.\", \"incorrecta\": \"We talked about her when she opened it.\", \"motivo\": \"Una acción en curso cuando pasó otra va en pasado continuo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Cuando abrió la puerta, hablábamos de ella",
+      "correcta": "We were talking about her.",
+      "incorrecta": "We talked about her when she opened it.",
+      "motivo": "Una acción en curso cuando pasó otra va en pasado continuo."
+     },
+     {
+      "pregunta": "Notó que había limpiado el carro",
+      "correcta": "He noticed I had cleaned the car.",
+      "incorrecta": "He noticed I have cleaned the car.",
+      "motivo": "Lo que pasó antes de otro hecho pasado va en pasado perfecto."
+     },
+     {
+      "pregunta": "Abrió la puerta, nos miró y se fue",
+      "correcta": "She opened the door, looked at us and left.",
+      "incorrecta": "She was opening the door, looked at us and left.",
+      "motivo": "Una secuencia de hechos va en pasado simple."
+     },
+     {
+      "pregunta": "Nunca había estado en una relación seria",
+      "correcta": "I had never been in a serious relationship.",
+      "incorrecta": "I have never been in a serious relationship then.",
+      "motivo": "Experiencia hasta un momento del pasado: pasado perfecto."
+     },
+     {
+      "pregunta": "¿Qué dijiste?",
+      "correcta": "What did you say?",
+      "incorrecta": "What you said?",
+      "motivo": "La pregunta en pasado simple lleva did."
+     },
+     {
+      "pregunta": "Jugué fútbol durante 20 años",
+      "correcta": "I played football for 20 years.",
+      "incorrecta": "I was played football for 20 years.",
+      "motivo": "Una duración terminada va en pasado simple."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Fuimos al zoológico la semana pasada.\", \"en\": [\"We went to the zoo last week.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Fuimos al zoológico la semana pasada.",
+      "en": [
+       "We went to the zoo last week."
+      ]
+     },
+     {
+      "es": "A las diez de la noche estaba durmiendo.",
+      "en": [
+       "At 10 p.m. I was sleeping.",
+       "I was sleeping at 10 p.m.",
+       "At ten p.m. I was sleeping."
+      ]
+     },
+     {
+      "es": "Cuando Natasha abrió la puerta, estábamos hablando de ella.",
+      "en": [
+       "When Natasha opened the door, we were talking about her."
+      ]
+     },
+     {
+      "es": "Él notó que yo había limpiado el carro.",
+      "en": [
+       "He noticed that I had cleaned the car.",
+       "He noticed I had cleaned the car."
+      ]
+     },
+     {
+      "es": "Estaba oscureciendo y yo caminaba hacia el bar.",
+      "en": [
+       "It was getting dark, and I was walking to the pub.",
+       "It was getting dark and I was walking to the pub."
+      ]
+     },
+     {
+      "es": "Cuando ella murió, llevaban 48 años casados.",
+      "en": [
+       "When she died, they had been married for 48 years."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tres pasados para contar",
+    "contenido": {
+     "parrafos": [
+      "Para contar una historia se combinan el **pasado simple** (lo que pasó), el **pasado continuo** (lo que estaba pasando) y el **pasado perfecto** (lo que había pasado antes)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pasado simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Acciones terminadas",
+       "texto": "We went to the zoo last week."
+      },
+      {
+       "etiqueta": "Hábitos o estados pasados",
+       "texto": "We often went to the pub after work."
+      },
+      {
+       "etiqueta": "Duración terminada",
+       "texto": "I played football for 20 years."
+      },
+      {
+       "etiqueta": "La secuencia de la historia",
+       "texto": "She opened the door, looked at us and went to her room."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pasado continuo y pasado perfecto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Acción en curso",
+       "texto": "Yesterday at 10 p.m. I was sleeping."
+      },
+      {
+       "etiqueta": "Ambientar la escena",
+       "texto": "It was getting dark, and I was walking to the pub when..."
+      },
+      {
+       "etiqueta": "Lo que pasó antes",
+       "texto": "He noticed that I had cleaned the car."
+      },
+      {
+       "etiqueta": "Duración hasta un momento pasado",
+       "texto": "When she died, they had been married for 48 years."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El **pasado continuo** pinta el fondo; el **pasado simple** cuenta lo que pasó.",
+      "El **pasado perfecto** (had + participio) va un paso más atrás."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: presente perfecto en una historia",
+    "contenido": {
+     "texto": "En una historia pasada, lo anterior va en pasado perfecto.",
+     "pares": [
+      {
+       "es": "Ya se había ido",
+       "mal": "He has already left when I arrived.",
+       "bien": "He had already left when I arrived."
+      },
+      {
+       "es": "Había limpiado el carro",
+       "mal": "I have cleaned the car before he came.",
+       "bien": "I had cleaned the car before he came."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

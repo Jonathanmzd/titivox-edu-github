@@ -1,0 +1,389 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "modificar-comparativos",
+  "nombre_corto": "S32",
+  "titulo": "Modificar comparativos",
+  "descripcion": "Almost as tall as, a lot cheaper, nowhere near as good, by far the best, slightly colder.",
+  "orden": 32,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los modificadores de comparativos: sin diferencia o casi (not quite, almost, nearly, roughly, more or less, just, exactly + as ... as), diferencia grande (quite, much, a lot, far, way, a good deal + comparativo; nowhere near, not nearly, not at all + as ... as; by far + superlativo) y diferencia pequeña (a bit, a little, slightly, not much + comparativo). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"He is ___ as tall as his brother.\", \"opciones\": [\"almost\", \"much\", \"far\"], \"correcta\": \"almost\", \"pista\": \"casi igual\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "He is ___ as tall as his brother.",
+      "opciones": [
+       "almost",
+       "much",
+       "far"
+      ],
+      "correcta": "almost",
+      "pista": "casi igual"
+     },
+     {
+      "frase": "He is exactly ___ tall as his brother.",
+      "opciones": [
+       "than",
+       "as",
+       "so"
+      ],
+      "correcta": "as",
+      "pista": "igual"
+     },
+     {
+      "frase": "This dress is ___ cheaper than I thought.",
+      "opciones": [
+       "much",
+       "more",
+       "very"
+      ],
+      "correcta": "much",
+      "pista": "mucho"
+     },
+     {
+      "frase": "This dress is a ___ deal cheaper.",
+      "opciones": [
+       "great of",
+       "good",
+       "big"
+      ],
+      "correcta": "good",
+      "pista": "mucho"
+     },
+     {
+      "frase": "His second film is ___ near as good as the first.",
+      "opciones": [
+       "nowhere",
+       "none",
+       "not"
+      ],
+      "correcta": "nowhere",
+      "pista": "ni de lejos"
+     },
+     {
+      "frase": "His second film is not ___ as good.",
+      "opciones": [
+       "nowhere",
+       "near",
+       "nearly"
+      ],
+      "correcta": "nearly",
+      "pista": "ni de lejos"
+     },
+     {
+      "frase": "This is ___ far the best pizza in town.",
+      "opciones": [
+       "very",
+       "by",
+       "so"
+      ],
+      "correcta": "by",
+      "pista": "el mejor con diferencia"
+     },
+     {
+      "frase": "The coffee is a ___ colder than I prefer.",
+      "opciones": [
+       "few",
+       "lot of",
+       "bit"
+      ],
+      "correcta": "bit",
+      "pista": "un poco"
+     },
+     {
+      "frase": "The coffee is ___ colder than I prefer.",
+      "opciones": [
+       "slight",
+       "very",
+       "slightly"
+      ],
+      "correcta": "slightly",
+      "pista": "un poco"
+     },
+     {
+      "frase": "This one is way ___ than that one.",
+      "opciones": [
+       "good",
+       "best",
+       "better"
+      ],
+      "correcta": "better",
+      "pista": "mucho mejor"
+     },
+     {
+      "frase": "The coffee is not ___ colder.",
+      "opciones": [
+       "many",
+       "much",
+       "very"
+      ],
+      "correcta": "much",
+      "pista": "no mucho"
+     },
+     {
+      "frase": "It's roughly the same size ___ mine.",
+      "opciones": [
+       "than",
+       "that",
+       "as"
+      ],
+      "correcta": "as",
+      "pista": "más o menos igual"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Es casi tan alto como su hermano\", \"en\": \"He is almost as tall as his brother\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Es casi tan alto como su hermano",
+      "en": "He is almost as tall as his brother"
+     },
+     {
+      "es": "Este vestido es mucho más barato",
+      "en": "This dress is much cheaper"
+     },
+     {
+      "es": "No es ni de lejos tan buena",
+      "en": "It's nowhere near as good"
+     },
+     {
+      "es": "Es con diferencia la mejor pizza",
+      "en": "This is by far the best pizza"
+     },
+     {
+      "es": "El café está un poco más frío",
+      "en": "The coffee is a bit colder"
+     },
+     {
+      "es": "Es exactamente igual de alto",
+      "en": "He is exactly as tall"
+     },
+     {
+      "es": "Es muchísimo mejor",
+      "en": "It's way better"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Mucho más barato\", \"correcta\": \"It's much cheaper.\", \"incorrecta\": \"It's very cheaper.\", \"motivo\": \"Very no va con comparativos: much, far, a lot.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Mucho más barato",
+      "correcta": "It's much cheaper.",
+      "incorrecta": "It's very cheaper.",
+      "motivo": "Very no va con comparativos: much, far, a lot."
+     },
+     {
+      "pregunta": "Con diferencia el mejor",
+      "correcta": "It's by far the best.",
+      "incorrecta": "It's by far the better.",
+      "motivo": "By far va con el superlativo."
+     },
+     {
+      "pregunta": "Ni de lejos tan bueno",
+      "correcta": "It's nowhere near as good.",
+      "incorrecta": "It's nowhere near as good than.",
+      "motivo": "Con as ... as no se usa than."
+     },
+     {
+      "pregunta": "Un poco más frío",
+      "correcta": "It's a bit colder.",
+      "incorrecta": "It's a bit more cold.",
+      "motivo": "Cold es corto: colder."
+     },
+     {
+      "pregunta": "Casi tan alto como",
+      "correcta": "almost as tall as his brother",
+      "incorrecta": "almost as tall than his brother",
+      "motivo": "La comparación de igualdad es as ... as."
+     },
+     {
+      "pregunta": "No mucho más frío",
+      "correcta": "It's not much colder.",
+      "incorrecta": "It's not many colder.",
+      "motivo": "Con comparativos se usa much, no many."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Es casi tan alto como su hermano.\", \"en\": [\"He is almost as tall as his brother.\", \"He's almost as tall as his brother.\", \"He is nearly as tall as his brother.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Es casi tan alto como su hermano.",
+      "en": [
+       "He is almost as tall as his brother.",
+       "He's almost as tall as his brother.",
+       "He is nearly as tall as his brother."
+      ]
+     },
+     {
+      "es": "Este vestido es mucho más barato de lo que pensaba.",
+      "en": [
+       "This dress is much cheaper than I thought.",
+       "This dress is a lot cheaper than I thought.",
+       "This dress is far cheaper than I thought."
+      ]
+     },
+     {
+      "es": "Su segunda película no es ni de lejos tan buena como la primera.",
+      "en": [
+       "His second film is nowhere near as good as the first one.",
+       "His second film is not nearly as good as the first one.",
+       "His second film is nowhere near as good as the first."
+      ]
+     },
+     {
+      "es": "Esta es con diferencia la mejor pizza de la ciudad.",
+      "en": [
+       "This is by far the best pizza in town."
+      ]
+     },
+     {
+      "es": "El café está un poco más frío de lo que me gusta.",
+      "en": [
+       "The coffee is a bit colder than I prefer.",
+       "The coffee is slightly colder than I like.",
+       "The coffee is a little colder than I like."
+      ]
+     },
+     {
+      "es": "Es exactamente igual de alto que su hermano.",
+      "en": [
+       "He is exactly as tall as his brother.",
+       "He's exactly as tall as his brother."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Cuánta diferencia hay?",
+    "contenido": {
+     "parrafos": [
+      "Los comparativos se pueden matizar para decir si la diferencia es **ninguna**, **grande** o **pequeña**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Ninguna o casi ninguna",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "+ as ... as",
+       "texto": "not quite, almost, nearly, roughly, more or less, just, exactly"
+      },
+      {
+       "etiqueta": "Ejemplo",
+       "texto": "He is almost / exactly as tall as his brother."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Grande y pequeña",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Grande + comparativo",
+       "texto": "quite, much, a lot, far, way, a good deal · This dress is a lot cheaper than I thought."
+      },
+      {
+       "etiqueta": "Grande + as ... as (negativo)",
+       "texto": "nowhere near, not nearly, not at all · His second film is nowhere near as good as the first."
+      },
+      {
+       "etiqueta": "by far + superlativo",
+       "texto": "This is by far the best pizza in town."
+      },
+      {
+       "etiqueta": "Pequeña + comparativo",
+       "texto": "a bit, a little, slightly, not much · The coffee is slightly colder than I prefer."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Very** no modifica comparativos: **much** cheaper, no very cheaper.",
+      "**As ... as** nunca va con **than**.",
+      "**Way** es informal."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: very + comparativo",
+    "contenido": {
+     "texto": "Con comparativos se usa much, far o a lot.",
+     "pares": [
+      {
+       "es": "Mucho mejor",
+       "mal": "very better",
+       "bien": "much better"
+      },
+      {
+       "es": "Mucho más caro",
+       "mal": "very more expensive",
+       "bien": "far more expensive"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

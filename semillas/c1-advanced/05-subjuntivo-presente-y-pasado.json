@@ -1,0 +1,401 @@
+{
+ "modulo": "c1-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "C1 Advanced",
+  "orden": 6
+ },
+ "seccion": {
+  "slug": "subjuntivo-presente-y-pasado",
+  "nombre_corto": "S5",
+  "titulo": "Subjuntivo presente y pasado",
+  "descripcion": "They insisted that he leave early; It's vital that he not be late; I wish she were here.",
+  "orden": 5,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel C1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el subjuntivo presente (forma base para todas las personas, not + forma base, be, o should + infinitivo en inglés británico) tras verbos como insist, suggest, recommend, demand y adjetivos como essential, important, vital; y el subjuntivo pasado o pasado irreal (were para todas las personas, pasado simple, pasado perfecto) tras condicionales, I wish / if only, as if, would rather e it's time. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"They insisted that he ___ early.\", \"opciones\": [\"leave\", \"leaves\", \"left\"], \"correcta\": \"leave\", \"pista\": \"forma base\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "They insisted that he ___ early.",
+      "opciones": [
+       "leave",
+       "leaves",
+       "left"
+      ],
+      "correcta": "leave",
+      "pista": "forma base"
+     },
+     {
+      "frase": "It is vital that he ___ be late.",
+      "opciones": [
+       "not",
+       "doesn't",
+       "isn't"
+      ],
+      "correcta": "not",
+      "pista": "not + forma base"
+     },
+     {
+      "frase": "It is essential that she ___ informed.",
+      "opciones": [
+       "was",
+       "is",
+       "be"
+      ],
+      "correcta": "be",
+      "pista": "be"
+     },
+     {
+      "frase": "It is essential that she ___ be informed.",
+      "opciones": [
+       "should",
+       "would",
+       "will"
+      ],
+      "correcta": "should",
+      "pista": "should (BrE)"
+     },
+     {
+      "frase": "I suggest that he ___ a doctor.",
+      "opciones": [
+       "saw",
+       "see",
+       "sees"
+      ],
+      "correcta": "see",
+      "pista": "forma base"
+     },
+     {
+      "frase": "They demanded that the manager ___.",
+      "opciones": [
+       "resign",
+       "resigns",
+       "resigned"
+      ],
+      "correcta": "resign",
+      "pista": "forma base"
+     },
+     {
+      "frase": "I wish she ___ here.",
+      "opciones": [
+       "were",
+       "is",
+       "be"
+      ],
+      "correcta": "were",
+      "pista": "were"
+     },
+     {
+      "frase": "I'd rather he ___ here.",
+      "opciones": [
+       "stayed",
+       "stay",
+       "stays"
+      ],
+      "correcta": "stayed",
+      "pista": "pasado simple"
+     },
+     {
+      "frase": "He looks as if he had ___ up all night.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "been",
+      "pista": "pasado perfecto"
+     },
+     {
+      "frase": "If I ___ you, I'd accept.",
+      "opciones": [
+       "be",
+       "were",
+       "am"
+      ],
+      "correcta": "were",
+      "pista": "were"
+     },
+     {
+      "frase": "It's time she ___ a job.",
+      "opciones": [
+       "find",
+       "found",
+       "finds"
+      ],
+      "correcta": "found",
+      "pista": "pasado"
+     },
+     {
+      "frase": "It's important that everyone ___ on time.",
+      "opciones": [
+       "arrived",
+       "arrive",
+       "arrives"
+      ],
+      "correcta": "arrive",
+      "pista": "forma base"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Insistieron en que se fuera temprano\", \"en\": \"They insisted that he leave early\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Insistieron en que se fuera temprano",
+      "en": "They insisted that he leave early"
+     },
+     {
+      "es": "Es vital que no llegue tarde",
+      "en": "It is vital that he not be late"
+     },
+     {
+      "es": "Es esencial que esté informada",
+      "en": "It is essential that she be informed"
+     },
+     {
+      "es": "Sugiero que vea a un médico",
+      "en": "I suggest that he see a doctor"
+     },
+     {
+      "es": "Ojalá estuviera aquí",
+      "en": "I wish she were here"
+     },
+     {
+      "es": "Prefiero que se quede",
+      "en": "I'd rather he stayed here"
+     },
+     {
+      "es": "Parece que no ha dormido",
+      "en": "He looks as if he had been up all night"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Insistieron en que se fuera\", \"correcta\": \"They insisted that he leave.\", \"incorrecta\": \"They insisted that he leaves.\", \"motivo\": \"El subjuntivo presente usa la forma base, sin -s.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Insistieron en que se fuera",
+      "correcta": "They insisted that he leave.",
+      "incorrecta": "They insisted that he leaves.",
+      "motivo": "El subjuntivo presente usa la forma base, sin -s."
+     },
+     {
+      "pregunta": "Es vital que no llegue tarde",
+      "correcta": "It is vital that he not be late.",
+      "incorrecta": "It is vital that he doesn't be late.",
+      "motivo": "La negativa es not + forma base."
+     },
+     {
+      "pregunta": "Es esencial que esté informada",
+      "correcta": "It is essential that she be informed.",
+      "incorrecta": "It is essential that she is be informed.",
+      "motivo": "Con be se usa be para todas las personas."
+     },
+     {
+      "pregunta": "Ojalá estuviera aquí",
+      "correcta": "I wish she were here.",
+      "incorrecta": "I wish she is here.",
+      "motivo": "Tras wish va el pasado irreal: were."
+     },
+     {
+      "pregunta": "Prefiero que se quede",
+      "correcta": "I'd rather he stayed.",
+      "incorrecta": "I'd rather he stays.",
+      "motivo": "Would rather + otra persona va con pasado simple."
+     },
+     {
+      "pregunta": "Sugiero que vea a un médico",
+      "correcta": "I suggest that he see a doctor.",
+      "incorrecta": "I suggest that he to see a doctor.",
+      "motivo": "Tras suggest that: forma base sin to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Insistieron en que se fuera temprano.\", \"en\": [\"They insisted that he leave early.\", \"They insisted that he should leave early.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Insistieron en que se fuera temprano.",
+      "en": [
+       "They insisted that he leave early.",
+       "They insisted that he should leave early."
+      ]
+     },
+     {
+      "es": "Es vital que no llegue tarde.",
+      "en": [
+       "It is vital that he not be late.",
+       "It is vital that he should not be late.",
+       "It's vital that he not be late."
+      ]
+     },
+     {
+      "es": "Es esencial que ella esté informada.",
+      "en": [
+       "It is essential that she be informed.",
+       "It is essential that she should be informed.",
+       "It's essential that she be informed."
+      ]
+     },
+     {
+      "es": "Ojalá ella estuviera aquí.",
+      "en": [
+       "I wish she were here.",
+       "I wish she was here."
+      ]
+     },
+     {
+      "es": "Preferiría que él se quedara aquí.",
+      "en": [
+       "I'd rather he stayed here.",
+       "I would rather he stayed here."
+      ]
+     },
+     {
+      "es": "Parece como si hubiera estado despierto toda la noche.",
+      "en": [
+       "He looks as if he had been up all night.",
+       "He looks as though he had been up all night.",
+       "He looks as if he's been up all night."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Un modo poco visible",
+    "contenido": {
+     "parrafos": [
+      "En inglés el **subjuntivo** casi no se nota, pero existe: el **presente** usa la **forma base** para todas las personas, y el **pasado** usa **were** y otros tiempos pasados para lo **irreal**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Subjuntivo presente",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Forma base (todas las personas)",
+       "texto": "They insisted that he leave early."
+      },
+      {
+       "etiqueta": "not + forma base",
+       "texto": "It is vital that he not be late."
+      },
+      {
+       "etiqueta": "be",
+       "texto": "It is essential that she be informed."
+      },
+      {
+       "etiqueta": "should + infinitivo (BrE)",
+       "texto": "It is essential that she should be informed."
+      },
+      {
+       "etiqueta": "Tras",
+       "texto": "insist, suggest, recommend, demand · essential, important, vital"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Subjuntivo pasado / pasado irreal",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "were (todas las personas)",
+       "texto": "I wish she were here."
+      },
+      {
+       "etiqueta": "Pasado simple",
+       "texto": "I'd rather he stayed here."
+      },
+      {
+       "etiqueta": "Pasado perfecto",
+       "texto": "He looks as if he had been up all night."
+      },
+      {
+       "etiqueta": "Tras",
+       "texto": "condicionales, I wish / if only, as if, would rather, it's time"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Sin **-s** en la tercera persona: that he **leave**.",
+      "La negativa no lleva do: that he **not be**.",
+      "En el habla, **was** se oye en lugar de **were**, pero **If I were you** se mantiene."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la -s del presente",
+    "contenido": {
+     "texto": "En el subjuntivo, forma base.",
+     "pares": [
+      {
+       "es": "Exigen que dimita",
+       "mal": "They demand that he resigns.",
+       "bien": "They demand that he resign."
+      },
+      {
+       "es": "Es vital que no llegue",
+       "mal": "that he doesn't be late",
+       "bien": "that he not be late"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

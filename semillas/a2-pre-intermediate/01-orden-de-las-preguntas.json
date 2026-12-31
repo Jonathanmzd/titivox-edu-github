@@ -1,0 +1,373 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "orden-de-las-preguntas",
+  "nombre_corto": "S1",
+  "titulo": "Orden de las palabras en las preguntas",
+  "descripcion": "El orden de una pregunta: palabra de pregunta, auxiliar, sujeto y verbo principal (con do/does/did y con to be).",
+  "orden": 1,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el orden de las palabras en una pregunta: palabra de pregunta + auxiliar (do, does, did, is, have) + sujeto + verbo principal, y con to be: palabra de pregunta + am/is/are/was/were + sujeto. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"What time ___ he get up?\", \"opciones\": [\"does\", \"do\", \"is\"], \"correcta\": \"does\", \"pista\": \"he + verbo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "What time ___ he get up?",
+      "opciones": [
+       "does",
+       "do",
+       "is"
+      ],
+      "correcta": "does",
+      "pista": "he + verbo"
+     },
+     {
+      "frase": "How much ___ you pay for it?",
+      "opciones": [
+       "did",
+       "do",
+       "are"
+      ],
+      "correcta": "did",
+      "pista": "pasado"
+     },
+     {
+      "frase": "Where ___ she working?",
+      "opciones": [
+       "is",
+       "does",
+       "has"
+      ],
+      "correcta": "is",
+      "pista": "presente continuo"
+     },
+     {
+      "frase": "What car ___ you got?",
+      "opciones": [
+       "have",
+       "do",
+       "are"
+      ],
+      "correcta": "have",
+      "pista": "have got"
+     },
+     {
+      "frase": "___ Sharon from the US?",
+      "opciones": [
+       "Is",
+       "Does",
+       "Do"
+      ],
+      "correcta": "Is",
+      "pista": "con to be"
+     },
+     {
+      "frase": "How old ___ you?",
+      "opciones": [
+       "are",
+       "do",
+       "did"
+      ],
+      "correcta": "are",
+      "pista": "con to be"
+     },
+     {
+      "frase": "Where ___ you yesterday?",
+      "opciones": [
+       "were",
+       "did",
+       "was"
+      ],
+      "correcta": "were",
+      "pista": "to be en pasado"
+     },
+     {
+      "frase": "When ___ she born?",
+      "opciones": [
+       "was",
+       "did",
+       "were"
+      ],
+      "correcta": "was",
+      "pista": "to be en pasado"
+     },
+     {
+      "frase": "___ you like pizza?",
+      "opciones": [
+       "Do",
+       "Does",
+       "Are"
+      ],
+      "correcta": "Do",
+      "pista": "you + verbo"
+     },
+     {
+      "frase": "What time ___ they arrive?",
+      "opciones": [
+       "did",
+       "were",
+       "does"
+      ],
+      "correcta": "did",
+      "pista": "pasado"
+     },
+     {
+      "frase": "How often ___ he go to the gym?",
+      "opciones": [
+       "does",
+       "is",
+       "do"
+      ],
+      "correcta": "does",
+      "pista": "he + verbo"
+     },
+     {
+      "frase": "Why ___ she late?",
+      "opciones": [
+       "is",
+       "does",
+       "do"
+      ],
+      "correcta": "is",
+      "pista": "con to be"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Te gusta la pizza?\", \"en\": \"Do you like pizza\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Te gusta la pizza?",
+      "en": "Do you like pizza"
+     },
+     {
+      "es": "¿A qué hora se levanta él?",
+      "en": "What time does he get up"
+     },
+     {
+      "es": "¿Cuánto pagaste por eso?",
+      "en": "How much did you pay for it"
+     },
+     {
+      "es": "¿Dónde está trabajando ella?",
+      "en": "Where is she working"
+     },
+     {
+      "es": "¿Qué coche tienes?",
+      "en": "What car have you got"
+     },
+     {
+      "es": "¿Cuándo nació ella?",
+      "en": "When was she born"
+     },
+     {
+      "es": "¿Dónde estabas ayer?",
+      "en": "Where were you yesterday"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"¿A qué hora se levanta?\", \"correcta\": \"What time does he get up?\", \"incorrecta\": \"What time he gets up?\", \"motivo\": \"En una pregunta el auxiliar va antes del sujeto: What time does he get up?\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "¿A qué hora se levanta?",
+      "correcta": "What time does he get up?",
+      "incorrecta": "What time he gets up?",
+      "motivo": "En una pregunta el auxiliar va antes del sujeto: What time does he get up?"
+     },
+     {
+      "pregunta": "¿Cuánto pagaste?",
+      "correcta": "How much did you pay?",
+      "incorrecta": "How much you paid?",
+      "motivo": "En una pregunta hace falta did antes del sujeto y el verbo vuelve al infinitivo."
+     },
+     {
+      "pregunta": "¿Dónde está trabajando?",
+      "correcta": "Where is she working?",
+      "incorrecta": "Where she is working?",
+      "motivo": "El verbo to be va antes del sujeto: Where is she working?"
+     },
+     {
+      "pregunta": "¿Cuándo nació?",
+      "correcta": "When was she born?",
+      "incorrecta": "When she was born?",
+      "motivo": "En la pregunta, was va antes del sujeto."
+     },
+     {
+      "pregunta": "¿Te gusta la pizza?",
+      "correcta": "Do you like pizza?",
+      "incorrecta": "You do like pizza?",
+      "motivo": "En la pregunta el auxiliar va primero: Do you like pizza?"
+     },
+     {
+      "pregunta": "¿Cuántos años tienes?",
+      "correcta": "How old are you?",
+      "incorrecta": "How old you are?",
+      "motivo": "En la pregunta, are va antes del sujeto: How old are you?"
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿A qué hora se levanta él?\", \"en\": [\"What time does he get up?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿A qué hora se levanta él?",
+      "en": [
+       "What time does he get up?"
+      ]
+     },
+     {
+      "es": "¿Cuánto pagaste por eso?",
+      "en": [
+       "How much did you pay for it?"
+      ]
+     },
+     {
+      "es": "¿Dónde está trabajando ella?",
+      "en": [
+       "Where is she working?"
+      ]
+     },
+     {
+      "es": "¿Qué coche tienes?",
+      "en": [
+       "What car have you got?",
+       "What car do you have?"
+      ]
+     },
+     {
+      "es": "¿Cuándo nació ella?",
+      "en": [
+       "When was she born?"
+      ]
+     },
+     {
+      "es": "¿Dónde estabas ayer?",
+      "en": [
+       "Where were you yesterday?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Siempre el mismo orden",
+    "contenido": {
+     "parrafos": [
+      "Una pregunta tiene un orden fijo. Si lo respetas, casi cualquier pregunta sale bien."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con un auxiliar (do, does, did, is, have…)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden",
+       "texto": "palabra de pregunta + auxiliar + sujeto + verbo principal"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "Do you like pizza?  ·  What time does he get up?  ·  How much did you pay for it?  ·  Where is she working?  ·  What car have you got?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con to be",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden",
+       "texto": "palabra de pregunta + am/is/are/was/were + sujeto + resto"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "Is Sharon from the US?  ·  How old are you?  ·  Where were you yesterday?  ·  When was she born?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El **auxiliar va antes del sujeto**: What time **does he** get up?, no What time he gets up?",
+      "Después de **do, does o did** el verbo va en **infinitivo**.",
+      "Con **to be** no hace falta do: **Where were you**?"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el orden de la afirmación",
+    "contenido": {
+     "texto": "En una pregunta el sujeto no va antes del verbo.",
+     "pares": [
+      {
+       "es": "¿Dónde está trabajando?",
+       "mal": "Where she is working?",
+       "bien": "Where is she working?"
+      },
+      {
+       "es": "¿Cuándo nació?",
+       "mal": "When she was born?",
+       "bien": "When was she born?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

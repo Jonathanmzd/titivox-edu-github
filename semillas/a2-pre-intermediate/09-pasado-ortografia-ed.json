@@ -1,0 +1,368 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "pasado-ortografia-ed",
+  "nombre_corto": "S9",
+  "titulo": "Pasado: ortografía de -ed",
+  "descripcion": "Cómo se escribe el pasado regular: -ed, -d, -ied y la consonante doble.",
+  "orden": 9,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la ortografía del pasado regular con -ed: +ed (waited), +d después de -e (loved), consonante+y → -ied (hurried), vocal+y → +ed (stayed) y consonante doble (planned, dropped). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She ___ to be on time.\", \"opciones\": [\"hurried\", \"hurryed\", \"hurriied\"], \"correcta\": \"hurried\", \"pista\": \"hurry\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She ___ to be on time.",
+      "opciones": [
+       "hurried",
+       "hurryed",
+       "hurriied"
+      ],
+      "correcta": "hurried",
+      "pista": "hurry"
+     },
+     {
+      "frase": "He ___ the document.",
+      "opciones": [
+       "copied",
+       "copyed",
+       "copiied"
+      ],
+      "correcta": "copied",
+      "pista": "copy"
+     },
+     {
+      "frase": "We ___ a trip.",
+      "opciones": [
+       "planned",
+       "planed",
+       "plannd"
+      ],
+      "correcta": "planned",
+      "pista": "plan"
+     },
+     {
+      "frase": "She ___ her keys.",
+      "opciones": [
+       "dropped",
+       "droped",
+       "dropt"
+      ],
+      "correcta": "dropped",
+      "pista": "drop"
+     },
+     {
+      "frase": "They ___ the party.",
+      "opciones": [
+       "loved",
+       "loveed",
+       "lovd"
+      ],
+      "correcta": "loved",
+      "pista": "love"
+     },
+     {
+      "frase": "I ___ for the bus.",
+      "opciones": [
+       "waited",
+       "waitted",
+       "waitd"
+      ],
+      "correcta": "waited",
+      "pista": "wait"
+     },
+     {
+      "frase": "We ___ at a hotel.",
+      "opciones": [
+       "stayed",
+       "stayd",
+       "staied"
+      ],
+      "correcta": "stayed",
+      "pista": "stay: vocal + y"
+     },
+     {
+      "frase": "He ___ last year.",
+      "opciones": [
+       "married",
+       "maryed",
+       "marryed"
+      ],
+      "correcta": "married",
+      "pista": "marry"
+     },
+     {
+      "frase": "She ___ over the fence.",
+      "opciones": [
+       "jumped",
+       "jumpped",
+       "jumpd"
+      ],
+      "correcta": "jumped",
+      "pista": "jump"
+     },
+     {
+      "frase": "I ___ a pen.",
+      "opciones": [
+       "used",
+       "useed",
+       "usd"
+      ],
+      "correcta": "used",
+      "pista": "use"
+     },
+     {
+      "frase": "The baby ___ all night.",
+      "opciones": [
+       "cried",
+       "cryed",
+       "criied"
+      ],
+      "correcta": "cried",
+      "pista": "cry"
+     },
+     {
+      "frase": "They ___ home.",
+      "opciones": [
+       "walked",
+       "walkd",
+       "walkked"
+      ],
+      "correcta": "walked",
+      "pista": "walk"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella se apuró para llegar a tiempo\", \"en\": \"She hurried to be on time\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella se apuró para llegar a tiempo",
+      "en": "She hurried to be on time"
+     },
+     {
+      "es": "Él copió el documento",
+      "en": "He copied the document"
+     },
+     {
+      "es": "Planeamos un viaje",
+      "en": "We planned a trip"
+     },
+     {
+      "es": "Ella dejó caer sus llaves",
+      "en": "She dropped her keys"
+     },
+     {
+      "es": "Esperé el autobús",
+      "en": "I waited for the bus"
+     },
+     {
+      "es": "Nos quedamos en un hotel",
+      "en": "We stayed at a hotel"
+     },
+     {
+      "es": "El bebé lloró toda la noche",
+      "en": "The baby cried all night"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella se apuró\", \"correcta\": \"She hurried.\", \"incorrecta\": \"She hurryed.\", \"motivo\": \"Consonante + y: se quita la y y se agrega -ied: hurried.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella se apuró",
+      "correcta": "She hurried.",
+      "incorrecta": "She hurryed.",
+      "motivo": "Consonante + y: se quita la y y se agrega -ied: hurried."
+     },
+     {
+      "pregunta": "Planeamos un viaje",
+      "correcta": "We planned a trip.",
+      "incorrecta": "We planed a trip.",
+      "motivo": "Consonante + vocal + consonante: se duplica la última: planned."
+     },
+     {
+      "pregunta": "Nos quedamos",
+      "correcta": "We stayed at a hotel.",
+      "incorrecta": "We staied at a hotel.",
+      "motivo": "Vocal + y: no cambia, sólo se agrega -ed: stayed."
+     },
+     {
+      "pregunta": "Les encantó la fiesta",
+      "correcta": "They loved the party.",
+      "incorrecta": "They loveed the party.",
+      "motivo": "Si el verbo ya termina en -e, sólo se agrega -d: loved."
+     },
+     {
+      "pregunta": "Dejó caer las llaves",
+      "correcta": "She dropped her keys.",
+      "incorrecta": "She droped her keys.",
+      "motivo": "Consonante + vocal + consonante: se duplica la última: dropped."
+     },
+     {
+      "pregunta": "Copió el documento",
+      "correcta": "He copied the document.",
+      "incorrecta": "He copyed the document.",
+      "motivo": "Consonante + y: se quita la y y se agrega -ied: copied."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella se apuró para llegar a tiempo.\", \"en\": [\"She hurried to be on time.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella se apuró para llegar a tiempo.",
+      "en": [
+       "She hurried to be on time."
+      ]
+     },
+     {
+      "es": "Él copió el documento.",
+      "en": [
+       "He copied the document."
+      ]
+     },
+     {
+      "es": "Planeamos un viaje.",
+      "en": [
+       "We planned a trip."
+      ]
+     },
+     {
+      "es": "Ella dejó caer sus llaves.",
+      "en": [
+       "She dropped her keys."
+      ]
+     },
+     {
+      "es": "Esperé el autobús.",
+      "en": [
+       "I waited for the bus."
+      ]
+     },
+     {
+      "es": "Nos quedamos en un hotel.",
+      "en": [
+       "We stayed at a hotel.",
+       "We stayed in a hotel."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "El pasado regular",
+    "contenido": {
+     "parrafos": [
+      "Casi todos los verbos hacen el pasado agregando **-ed**. A veces la ortografía cambia un poco."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se escribe",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Regla general: + ed",
+       "texto": "wait → waited  ·  walk → walked"
+      },
+      {
+       "etiqueta": "Termina en -e: + d",
+       "texto": "love → loved  ·  use → used"
+      },
+      {
+       "etiqueta": "consonante + y: -ied",
+       "texto": "hurry → hurried  ·  copy → copied"
+      },
+      {
+       "etiqueta": "vocal + y: + ed",
+       "texto": "stay → stayed  ·  play → played"
+      },
+      {
+       "etiqueta": "consonante + vocal + consonante: se duplica",
+       "texto": "plan → planned  ·  drop → dropped"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Vocal + y** no cambia: **stayed**, no staied.",
+      "**Consonante + y** cambia a **-ied**: hurried, copied.",
+      "Se duplica la consonante en verbos cortos acentuados: **planned**, **dropped**."
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la y y la consonante",
+    "contenido": {
+     "texto": "Consonante + y cambia; vocal + y no.",
+     "pares": [
+      {
+       "es": "Ella se apuró",
+       "mal": "She hurryed.",
+       "bien": "She hurried."
+      },
+      {
+       "es": "Nos quedamos",
+       "mal": "We staied.",
+       "bien": "We stayed."
+      }
+     ]
+    },
+    "orden": 4
+   }
+  ]
+ }
+}

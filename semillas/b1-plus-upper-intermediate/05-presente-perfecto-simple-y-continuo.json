@@ -1,0 +1,385 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "presente-perfecto-simple-y-continuo",
+  "nombre_corto": "S5",
+  "titulo": "Presente perfecto simple y continuo",
+  "descripcion": "Hechos recientes, experiencias y situaciones sin terminar frente a acciones que vienen durando.",
+  "orden": 5,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los usos del presente perfecto simple (hechos recientes con just/already/yet/recently, experiencias con ever/never/superlativo, situaciones sin terminar con how long/for/since) y del continuo (duración hasta ahora con resultado visible, acciones repetidas, con for/since/all/lately). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Have you finished ___?\", \"opciones\": [\"yet\", \"still\", \"already\"], \"correcta\": \"yet\", \"pista\": \"pregunta\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Have you finished ___?",
+      "opciones": [
+       "yet",
+       "still",
+       "already"
+      ],
+      "correcta": "yet",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "This is the best food I've ever ___.",
+      "opciones": [
+       "tried",
+       "been trying",
+       "try"
+      ],
+      "correcta": "tried",
+      "pista": "experiencia"
+     },
+     {
+      "frase": "I've seen this film three ___.",
+      "opciones": [
+       "times",
+       "hours",
+       "time"
+      ],
+      "correcta": "times",
+      "pista": "cuántas veces"
+     },
+     {
+      "frase": "We have been married ___ 20 years.",
+      "opciones": [
+       "during",
+       "for",
+       "since"
+      ],
+      "correcta": "for",
+      "pista": "periodo"
+     },
+     {
+      "frase": "Have you been ___? Your eyes are red.",
+      "opciones": [
+       "cry",
+       "cried",
+       "crying"
+      ],
+      "correcta": "crying",
+      "pista": "resultado visible"
+     },
+     {
+      "frase": "I've been ___ the bedroom. I'm dirty.",
+      "opciones": [
+       "painting",
+       "painted",
+       "paint"
+      ],
+      "correcta": "painting",
+      "pista": "resultado visible"
+     },
+     {
+      "frase": "She has been ___ you for days.",
+      "opciones": [
+       "called",
+       "call",
+       "calling"
+      ],
+      "correcta": "calling",
+      "pista": "acción repetida"
+     },
+     {
+      "frase": "We've been studying ___ you left.",
+      "opciones": [
+       "since",
+       "from",
+       "for"
+      ],
+      "correcta": "since",
+      "pista": "desde que"
+     },
+     {
+      "frase": "I've been trying to talk to you all ___.",
+      "opciones": [
+       "evening",
+       "the evenings",
+       "evenings"
+      ],
+      "correcta": "evening",
+      "pista": "all + tiempo"
+     },
+     {
+      "frase": "I haven't seen Ted ___. Maybe he's ill.",
+      "opciones": [
+       "ago",
+       "today",
+       "yesterday"
+      ],
+      "correcta": "today",
+      "pista": "periodo sin terminar"
+     },
+     {
+      "frase": "I've ___ in this house all my life.",
+      "opciones": [
+       "lived",
+       "live",
+       "been live"
+      ],
+      "correcta": "lived",
+      "pista": "toda la vida"
+     },
+     {
+      "frase": "She hasn't been sleeping well ___.",
+      "opciones": [
+       "lately",
+       "ago",
+       "yesterday"
+      ],
+      "correcta": "lately",
+      "pista": "últimamente"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella ha tenido un accidente\", \"en\": \"She has had an accident\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ha tenido un accidente",
+      "en": "She has had an accident"
+     },
+     {
+      "es": "¿Has terminado ya?",
+      "en": "Have you finished yet?"
+     },
+     {
+      "es": "He estado en Roma y Florencia",
+      "en": "I have been to Rome and Florence"
+     },
+     {
+      "es": "Llevamos veinte años casados",
+      "en": "We have been married for 20 years"
+     },
+     {
+      "es": "¿Has estado llorando?",
+      "en": "Have you been crying?"
+     },
+     {
+      "es": "Te ha estado llamando durante días",
+      "en": "She has been calling you for days"
+     },
+     {
+      "es": "No ha dormido bien últimamente",
+      "en": "She hasn't been sleeping well lately"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"He visto esta película tres veces\", \"correcta\": \"I've seen this film three times.\", \"incorrecta\": \"I've been seeing this film three times.\", \"motivo\": \"Con un número de veces se usa el perfecto simple.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "He visto esta película tres veces",
+      "correcta": "I've seen this film three times.",
+      "incorrecta": "I've been seeing this film three times.",
+      "motivo": "Con un número de veces se usa el perfecto simple."
+     },
+     {
+      "pregunta": "Nos conocemos hace años",
+      "correcta": "We've known each other for years.",
+      "incorrecta": "We've been knowing each other for years.",
+      "motivo": "Know es de estado: no va en continuo."
+     },
+     {
+      "pregunta": "¿Has estado llorando?",
+      "correcta": "Have you been crying?",
+      "incorrecta": "Are you crying since?",
+      "motivo": "Una acción reciente con resultado visible va en perfecto continuo."
+     },
+     {
+      "pregunta": "Llevo aquí todo el día",
+      "correcta": "I've been here all day.",
+      "incorrecta": "I am here all day long since.",
+      "motivo": "Una situación que sigue va en presente perfecto."
+     },
+     {
+      "pregunta": "Es la mejor comida que he probado",
+      "correcta": "It's the best food I've ever tried.",
+      "incorrecta": "It's the best food I ever try.",
+      "motivo": "Superlativo + ever va con presente perfecto."
+     },
+     {
+      "pregunta": "Llevo semanas estudiando",
+      "correcta": "I've been studying for weeks.",
+      "incorrecta": "I'm studying for weeks.",
+      "motivo": "Una acción que viene durando va en perfecto continuo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella ha tenido un accidente.\", \"en\": [\"She has had an accident.\", \"She's had an accident.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ha tenido un accidente.",
+      "en": [
+       "She has had an accident.",
+       "She's had an accident."
+      ]
+     },
+     {
+      "es": "¿Has terminado ya? Sí, ya terminé.",
+      "en": [
+       "Have you finished yet? Yes, I've already finished.",
+       "Have you finished yet? Yes, I have already finished."
+      ]
+     },
+     {
+      "es": "Es la mejor comida que he probado.",
+      "en": [
+       "This is the best food I've ever tried.",
+       "It's the best food I've ever tried.",
+       "It's the best food I have ever tried."
+      ]
+     },
+     {
+      "es": "¿Cuánto tiempo llevas aquí?",
+      "en": [
+       "How long have you been here?"
+      ]
+     },
+     {
+      "es": "¿Has estado llorando?",
+      "en": [
+       "Have you been crying?"
+      ]
+     },
+     {
+      "es": "Te ha estado llamando durante días.",
+      "en": [
+       "She has been calling you for days.",
+       "She's been calling you for days."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Resultado o actividad",
+    "contenido": {
+     "parrafos": [
+      "El **perfecto simple** mira el **resultado** o la experiencia. El **perfecto continuo** mira la **actividad** que viene durando, a menudo con un resultado que se nota."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente perfecto simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Hechos recientes",
+       "texto": "She's had an accident. · Have you finished yet?"
+      },
+      {
+       "etiqueta": "Experiencias",
+       "texto": "We've been to Rome. · This is the best food I've ever tried."
+      },
+      {
+       "etiqueta": "Situaciones sin terminar",
+       "texto": "How long have you been here? · We have been married for 20 years."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente perfecto continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Duración hasta ahora",
+       "texto": "We have been studying since you left this morning."
+      },
+      {
+       "etiqueta": "Con resultado visible",
+       "texto": "Have you been crying? (ojos rojos) · I have been painting. (sucio)"
+      },
+      {
+       "etiqueta": "Acción repetida",
+       "texto": "She has been calling you for days."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Palabras clave",
+    "contenido": {
+     "items": [
+      "Simple: **just, already, yet, recently, ever, never, before, three times**.",
+      "Continuo: **for, since, how long, all evening, lately**.",
+      "Verbos de estado (know, be, have = tener): siempre **simple**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: continuo con cantidades",
+    "contenido": {
+     "texto": "Si se cuentan resultados, va el simple.",
+     "pares": [
+      {
+       "es": "Lo he leído dos veces",
+       "mal": "I've been reading it twice.",
+       "bien": "I've read it twice."
+      },
+      {
+       "es": "Lo conozco hace años",
+       "mal": "I've been knowing him for years.",
+       "bien": "I've known him for years."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

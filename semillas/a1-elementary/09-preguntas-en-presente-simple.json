@@ -1,0 +1,401 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "preguntas-en-presente-simple",
+  "nombre_corto": "S9",
+  "titulo": "Preguntas en presente simple",
+  "descripcion": "Preguntas con to be (Where are you from?) y con do/does (What time does he get up?).",
+  "orden": 9,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las preguntas del presente simple: con to be (palabra de pregunta + am/is/are + sujeto) y con do/does (palabra de pregunta + do/does + sujeto + verbo). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Where ___ you from?\", \"opciones\": [\"is\", \"are\", \"do\"], \"correcta\": \"are\", \"pista\": \"con to be\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Where ___ you from?",
+      "opciones": [
+       "is",
+       "are",
+       "do"
+      ],
+      "correcta": "are",
+      "pista": "con to be"
+     },
+     {
+      "frase": "How old ___ she?",
+      "opciones": [
+       "is",
+       "are",
+       "does"
+      ],
+      "correcta": "is",
+      "pista": "con to be"
+     },
+     {
+      "frase": "What time ___ he get up?",
+      "opciones": [
+       "do",
+       "does",
+       "is"
+      ],
+      "correcta": "does",
+      "pista": "he + verbo"
+     },
+     {
+      "frase": "Where ___ they work?",
+      "opciones": [
+       "do",
+       "does",
+       "are"
+      ],
+      "correcta": "do",
+      "pista": "they + verbo"
+     },
+     {
+      "frase": "___ Sharon from the US?",
+      "opciones": [
+       "Is",
+       "Are",
+       "Does"
+      ],
+      "correcta": "Is",
+      "pista": "con to be"
+     },
+     {
+      "frase": "What ___ you do?",
+      "opciones": [
+       "do",
+       "does",
+       "are"
+      ],
+      "correcta": "do",
+      "pista": "you + verbo"
+     },
+     {
+      "frase": "How often ___ she go out?",
+      "opciones": [
+       "do",
+       "does",
+       "is"
+      ],
+      "correcta": "does",
+      "pista": "she + verbo"
+     },
+     {
+      "frase": "___ you like pizza?",
+      "opciones": [
+       "Do",
+       "Does",
+       "Are"
+      ],
+      "correcta": "Do",
+      "pista": "you + verbo"
+     },
+     {
+      "frase": "What ___ this?",
+      "opciones": [
+       "is",
+       "are",
+       "does"
+      ],
+      "correcta": "is",
+      "pista": "con to be"
+     },
+     {
+      "frase": "Where ___ he live?",
+      "opciones": [
+       "do",
+       "does",
+       "is"
+      ],
+      "correcta": "does",
+      "pista": "he + verbo"
+     },
+     {
+      "frase": "___ your parents at home?",
+      "opciones": [
+       "Is",
+       "Are",
+       "Do"
+      ],
+      "correcta": "Are",
+      "pista": "con to be"
+     },
+     {
+      "frase": "What time ___ the shops open?",
+      "opciones": [
+       "do",
+       "does",
+       "are"
+      ],
+      "correcta": "do",
+      "pista": "the shops = they"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Cuántos años tienes?\", \"en\": \"How old are you?\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Cuántos años tienes?",
+      "en": "How old are you?"
+     },
+     {
+      "es": "¿De dónde eres?",
+      "en": "Where are you from?"
+     },
+     {
+      "es": "¿A qué hora se levanta él?",
+      "en": "What time does he get up?"
+     },
+     {
+      "es": "¿Dónde trabajan ellos?",
+      "en": "Where do they work?"
+     },
+     {
+      "es": "¿Te gusta la pizza?",
+      "en": "Do you like pizza?"
+     },
+     {
+      "es": "¿Qué es esto?",
+      "en": "What is this?"
+     },
+     {
+      "es": "¿Con qué frecuencia salen?",
+      "en": "How often do they go out?"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"¿De dónde eres?\", \"correcta\": \"Where are you from?\", \"incorrecta\": \"Where do you from?\", \"motivo\": \"Con to be no se usa do: Where are you from?\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "¿De dónde eres?",
+      "correcta": "Where are you from?",
+      "incorrecta": "Where do you from?",
+      "motivo": "Con to be no se usa do: Where are you from?"
+     },
+     {
+      "pregunta": "¿A qué hora se levanta?",
+      "correcta": "What time does he get up?",
+      "incorrecta": "What time does he gets up?",
+      "motivo": "Después de does el verbo va en infinitivo, sin -s: get up."
+     },
+     {
+      "pregunta": "¿Cuántos años tiene ella?",
+      "correcta": "How old is she?",
+      "incorrecta": "How old does she?",
+      "motivo": "Con la edad se usa to be, no does: How old is she?"
+     },
+     {
+      "pregunta": "¿Dónde trabajan ellos?",
+      "correcta": "Where do they work?",
+      "incorrecta": "Where are they work?",
+      "motivo": "Con un verbo de acción se usa do, no to be: Where do they work?"
+     },
+     {
+      "pregunta": "¿Te gusta la pizza?",
+      "correcta": "Do you like pizza?",
+      "incorrecta": "Are you like pizza?",
+      "motivo": "Con like se usa do: Do you like pizza?"
+     },
+     {
+      "pregunta": "¿Qué haces?",
+      "correcta": "What do you do?",
+      "incorrecta": "What you do?",
+      "motivo": "En una pregunta hace falta do antes del sujeto: What do you do?"
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿De dónde eres?\", \"en\": [\"Where are you from?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿De dónde eres?",
+      "en": [
+       "Where are you from?"
+      ]
+     },
+     {
+      "es": "¿Cuántos años tiene ella?",
+      "en": [
+       "How old is she?"
+      ]
+     },
+     {
+      "es": "¿Dónde trabaja él?",
+      "en": [
+       "Where does he work?"
+      ]
+     },
+     {
+      "es": "¿A qué hora se levantan ellos?",
+      "en": [
+       "What time do they get up?"
+      ]
+     },
+     {
+      "es": "¿Te gusta el café?",
+      "en": [
+       "Do you like coffee?"
+      ]
+     },
+     {
+      "es": "¿Qué haces tú?",
+      "en": [
+       "What do you do?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos clases de preguntas",
+    "contenido": {
+     "parrafos": [
+      "Si el verbo es **to be**, se hace la pregunta con **am / is / are**. Con cualquier otro verbo, se usa **do / does**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con to be",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden",
+       "texto": "palabra de pregunta + am/is/are + sujeto + resto"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "Is Sharon from the US?  ·  How old are you?  ·  What is this?  ·  Where are you from?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con do / does",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden",
+       "texto": "palabra de pregunta + do/does + sujeto + verbo"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "Do you like pizza?  ·  Where do you work?  ·  What time does he get up?  ·  How often do they go out?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Palabras de pregunta",
+    "contenido": {
+     "items": [
+      {
+       "en": "What",
+       "es": "qué"
+      },
+      {
+       "en": "Where",
+       "es": "dónde"
+      },
+      {
+       "en": "What time",
+       "es": "a qué hora"
+      },
+      {
+       "en": "How often",
+       "es": "con qué frecuencia"
+      },
+      {
+       "en": "How old",
+       "es": "qué edad"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Do** va con I, you, we, they; **does** va con he, she, it.",
+      "Después de do o does el verbo va en **infinitivo**: What time does he **get up**?",
+      "Con la edad, el origen y las descripciones se usa **to be**: How old **is** she?"
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: do con to be",
+    "contenido": {
+     "texto": "Con to be no hace falta do.",
+     "pares": [
+      {
+       "es": "¿De dónde eres?",
+       "mal": "Where do you from?",
+       "bien": "Where are you from?"
+      },
+      {
+       "es": "¿Cuántos años tiene ella?",
+       "mal": "How old does she?",
+       "bien": "How old is she?"
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

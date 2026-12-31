@@ -1,0 +1,400 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "usos-de-get",
+  "nombre_corto": "S45",
+  "titulo": "Diferentes usos de get",
+  "descripcion": "Get significa recibir, obtener, comprar, traer, tomar, ponerse, empezar a ser y llegar.",
+  "orden": 45,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los usos de get: get + sustantivo (recibir, obtener, comprar, traer, tomar un transporte), get + adjetivo (ponerse, empezar a ser: get angry, it's getting dark) y get + lugar (llegar: get to the hospital, get home sin to). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We ___ lots of emails every day.\", \"opciones\": [\"get\", \"arrive\", \"become\"], \"correcta\": \"get\", \"pista\": \"recibir\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We ___ lots of emails every day.",
+      "opciones": [
+       "get",
+       "arrive",
+       "become"
+      ],
+      "correcta": "get",
+      "pista": "recibir"
+     },
+     {
+      "frase": "He got his driving ___ last week.",
+      "opciones": [
+       "license",
+       "angry",
+       "home"
+      ],
+      "correcta": "license",
+      "pista": "obtener"
+     },
+     {
+      "frase": "I'll go to the store to ___ some milk.",
+      "opciones": [
+       "get",
+       "arrive",
+       "become"
+      ],
+      "correcta": "get",
+      "pista": "comprar"
+     },
+     {
+      "frase": "Can you ___ me a glass of water?",
+      "opciones": [
+       "get",
+       "arrive",
+       "go"
+      ],
+      "correcta": "get",
+      "pista": "traer"
+     },
+     {
+      "frase": "We ___ the bus to go to school.",
+      "opciones": [
+       "get",
+       "arrive",
+       "become"
+      ],
+      "correcta": "get",
+      "pista": "tomar un transporte"
+     },
+     {
+      "frase": "Why did you get ___?",
+      "opciones": [
+       "angry",
+       "anger",
+       "angrily"
+      ],
+      "correcta": "angry",
+      "pista": "get + adjetivo"
+     },
+     {
+      "frase": "It's getting ___.",
+      "opciones": [
+       "dark",
+       "darkly",
+       "darkness"
+      ],
+      "correcta": "dark",
+      "pista": "get + adjetivo"
+     },
+     {
+      "frase": "When did they get ___?",
+      "opciones": [
+       "married",
+       "marry",
+       "marriage"
+      ],
+      "correcta": "married",
+      "pista": "get + adjetivo"
+     },
+     {
+      "frase": "What time did you get ___ the hospital?",
+      "opciones": [
+       "to",
+       "at",
+       "in"
+      ],
+      "correcta": "to",
+      "pista": "llegar a un lugar"
+     },
+     {
+      "frase": "She gets ___ work at eight.",
+      "opciones": [
+       "to",
+       "at",
+       "in"
+      ],
+      "correcta": "to",
+      "pista": "llegar a un lugar"
+     },
+     {
+      "frase": "Do you usually get ___ late?",
+      "opciones": [
+       "home",
+       "to home",
+       "at home"
+      ],
+      "correcta": "home",
+      "pista": "get home: sin to"
+     },
+     {
+      "frase": "It was difficult to get ___.",
+      "opciones": [
+       "here",
+       "to here",
+       "at here"
+      ],
+      "correcta": "here",
+      "pista": "get here: sin to"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Recibimos muchos correos cada día\", \"en\": \"We get lots of emails every day\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Recibimos muchos correos cada día",
+      "en": "We get lots of emails every day"
+     },
+     {
+      "es": "Él sacó su licencia de conducir la semana pasada",
+      "en": "He got his driving license last week"
+     },
+     {
+      "es": "Voy a la tienda a comprar leche",
+      "en": "I'll go to the store to get some milk"
+     },
+     {
+      "es": "¿Me traes un vaso de agua?",
+      "en": "Can you get me a glass of water"
+     },
+     {
+      "es": "Tomamos el autobús para ir a la escuela",
+      "en": "We get the bus to go to school"
+     },
+     {
+      "es": "¿A qué hora llegaste al hospital?",
+      "en": "What time did you get to the hospital"
+     },
+     {
+      "es": "¿Sueles llegar a casa tarde?",
+      "en": "Do you usually get home late"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Llegar a casa\", \"correcta\": \"Do you usually get home late?\", \"incorrecta\": \"Do you usually get to home late?\", \"motivo\": \"Con home, here y there no se usa to: get home.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Llegar a casa",
+      "correcta": "Do you usually get home late?",
+      "incorrecta": "Do you usually get to home late?",
+      "motivo": "Con home, here y there no se usa to: get home."
+     },
+     {
+      "pregunta": "Llegar al hospital",
+      "correcta": "What time did you get to the hospital?",
+      "incorrecta": "What time did you get the hospital?",
+      "motivo": "Para llegar a un lugar hace falta to: get to the hospital."
+     },
+     {
+      "pregunta": "Ponerse enojado",
+      "correcta": "Why did you get angry?",
+      "incorrecta": "Why did you get angrily?",
+      "motivo": "Después de get va un adjetivo, no un adverbio."
+     },
+     {
+      "pregunta": "Está oscureciendo",
+      "correcta": "It's getting dark.",
+      "incorrecta": "It's getting darkly.",
+      "motivo": "Después de get va un adjetivo: dark."
+     },
+     {
+      "pregunta": "Llegó aquí",
+      "correcta": "It was difficult to get here.",
+      "incorrecta": "It was difficult to get to here.",
+      "motivo": "Con here no se usa to: get here."
+     },
+     {
+      "pregunta": "Trae un vaso de agua",
+      "correcta": "Can you get me a glass of water?",
+      "incorrecta": "Can you get to me a glass of water?",
+      "motivo": "Con get + alguien + algo no se pone to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Recibimos muchos correos cada día.\", \"en\": [\"We get lots of emails every day.\", \"We get a lot of emails every day.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Recibimos muchos correos cada día.",
+      "en": [
+       "We get lots of emails every day.",
+       "We get a lot of emails every day."
+      ]
+     },
+     {
+      "es": "Él sacó su licencia de conducir la semana pasada.",
+      "en": [
+       "He got his driving license last week.",
+       "He got his driving licence last week."
+      ]
+     },
+     {
+      "es": "¿Me traes un vaso de agua?",
+      "en": [
+       "Can you get me a glass of water?"
+      ]
+     },
+     {
+      "es": "¿A qué hora llegaste al hospital?",
+      "en": [
+       "What time did you get to the hospital?"
+      ]
+     },
+     {
+      "es": "¿Sueles llegar a casa tarde?",
+      "en": [
+       "Do you usually get home late?"
+      ]
+     },
+     {
+      "es": "Está oscureciendo.",
+      "en": [
+       "It's getting dark.",
+       "It is getting dark."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Un verbo, muchos significados",
+    "contenido": {
+     "parrafos": [
+      "**Get** es uno de los verbos más usados del inglés. Su significado cambia según lo que le sigue: un **sustantivo**, un **adjetivo** o un **lugar**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Get + sustantivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "recibir",
+       "texto": "We get lots of emails every day."
+      },
+      {
+       "etiqueta": "obtener",
+       "texto": "He got his driving license last week."
+      },
+      {
+       "etiqueta": "comprar",
+       "texto": "I'll go to the store to get some milk."
+      },
+      {
+       "etiqueta": "traer",
+       "texto": "Can you get me a glass of water?"
+      },
+      {
+       "etiqueta": "tomar un transporte",
+       "texto": "We get the bus to go to school."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Get + adjetivo: empezar a ser",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "Why did you get angry?  ·  It's getting dark.  ·  When did they get married?  ·  After breakfast, I have a shower and get dressed."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Get + lugar: llegar",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "get to + lugar",
+       "texto": "What time did you get to the hospital?  ·  She gets to work at 8."
+      },
+      {
+       "etiqueta": "home, here, there: sin to",
+       "texto": "Do you usually get home late?  ·  It was difficult to get here."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Con **home, here y there** no se usa to: get **home**, no get to home.",
+      "**Get + adjetivo** significa «ponerse» o «empezar a ser».",
+      "**Get** puede ser «recibir», «comprar», «traer» o «llegar»: el contexto lo decide."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: get to home",
+    "contenido": {
+     "texto": "Home, here y there no llevan to.",
+     "pares": [
+      {
+       "es": "Llegar a casa",
+       "mal": "Do you usually get to home late?",
+       "bien": "Do you usually get home late?"
+      },
+      {
+       "es": "Está oscureciendo",
+       "mal": "It's getting darkly.",
+       "bien": "It's getting dark."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

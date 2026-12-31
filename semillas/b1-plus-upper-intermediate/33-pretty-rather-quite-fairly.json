@@ -1,0 +1,397 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "pretty-rather-quite-fairly",
+  "nombre_corto": "S33",
+  "titulo": "Pretty, rather, quite y fairly",
+  "descripcion": "Bastante: pretty (informal), rather (formal, a menudo negativo), quite y fairly (moderado).",
+  "orden": 33,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los intensificadores pretty (menos que very pero mucho, informal: pretty good, a pretty busy day), rather (más formal, con ideas negativas o positivas inesperadas: rather boring, rather a success, a rather dull morning, I rather think), quite (con adjetivos graduables = bastante; con no graduables = totalmente; quite like, quite a big company, quite a few) y fairly (moderado, aceptable: fairly well, a fairly quiet life). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The meal was ___ good.\", \"opciones\": [\"pretty much\", \"a pretty\", \"pretty\"], \"correcta\": \"pretty\", \"pista\": \"informal\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The meal was ___ good.",
+      "opciones": [
+       "pretty much",
+       "a pretty",
+       "pretty"
+      ],
+      "correcta": "pretty",
+      "pista": "informal"
+     },
+     {
+      "frase": "He had ___ busy day.",
+      "opciones": [
+       "pretty",
+       "a pretty",
+       "pretty a"
+      ],
+      "correcta": "a pretty",
+      "pista": "a + pretty + adjetivo"
+     },
+     {
+      "frase": "The lecture was ___ boring.",
+      "opciones": [
+       "rather a",
+       "a rather",
+       "rather"
+      ],
+      "correcta": "rather",
+      "pista": "idea negativa"
+     },
+     {
+      "frase": "We had ___ dull morning.",
+      "opciones": [
+       "rather the",
+       "a rather",
+       "rather"
+      ],
+      "correcta": "a rather",
+      "pista": "a + rather + adjetivo"
+     },
+     {
+      "frase": "I ___ think you should go.",
+      "opciones": [
+       "rather",
+       "fairly",
+       "pretty"
+      ],
+      "correcta": "rather",
+      "pista": "rather + verbo"
+     },
+     {
+      "frase": "The soup was ___ good.",
+      "opciones": [
+       "quite a",
+       "quite",
+       "a quite"
+      ],
+      "correcta": "quite",
+      "pista": "graduable"
+     },
+     {
+      "frase": "The experience was quite ___.",
+      "opciones": [
+       "nice",
+       "good",
+       "incredible"
+      ],
+      "correcta": "incredible",
+      "pista": "no graduable"
+     },
+     {
+      "frase": "I ___ like his new album.",
+      "opciones": [
+       "fairly",
+       "pretty",
+       "quite"
+      ],
+      "correcta": "quite",
+      "pista": "verbo de opinión"
+     },
+     {
+      "frase": "It's ___ big company.",
+      "opciones": [
+       "quite",
+       "a quite",
+       "quite a"
+      ],
+      "correcta": "quite a",
+      "pista": "quite a"
+     },
+     {
+      "frase": "Quite a ___ people turned up.",
+      "opciones": [
+       "lot of",
+       "many",
+       "few"
+      ],
+      "correcta": "few",
+      "pista": "quite a few"
+     },
+     {
+      "frase": "Joe did ___ well in the test.",
+      "opciones": [
+       "fairly a",
+       "a fairly",
+       "fairly"
+      ],
+      "correcta": "fairly",
+      "pista": "moderado"
+     },
+     {
+      "frase": "She had ___ quiet life.",
+      "opciones": [
+       "a fairly",
+       "fairly",
+       "fairly a"
+      ],
+      "correcta": "a fairly",
+      "pista": "a + fairly + adjetivo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"La comida estaba bastante buena\", \"en\": \"The meal was pretty good\"}}]"
+    },
+    "banco": [
+     {
+      "es": "La comida estaba bastante buena",
+      "en": "The meal was pretty good"
+     },
+     {
+      "es": "Ella cocina bastante bien",
+      "en": "She cooks pretty well"
+     },
+     {
+      "es": "La clase fue bastante aburrida",
+      "en": "The lecture was rather boring"
+     },
+     {
+      "es": "Su trabajo es bastante impresionante",
+      "en": "His work is rather impressive"
+     },
+     {
+      "es": "Me gusta bastante su nuevo álbum",
+      "en": "I quite like his new album"
+     },
+     {
+      "es": "Es una empresa bastante grande",
+      "en": "It's quite a big company"
+     },
+     {
+      "es": "Tenía una vida bastante tranquila",
+      "en": "She had a fairly quiet life"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Me gusta bastante\", \"correcta\": \"I quite like it.\", \"incorrecta\": \"I fairly like it.\", \"motivo\": \"Con verbos de opinión se usa quite.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Me gusta bastante",
+      "correcta": "I quite like it.",
+      "incorrecta": "I fairly like it.",
+      "motivo": "Con verbos de opinión se usa quite."
+     },
+     {
+      "pregunta": "Una empresa bastante grande",
+      "correcta": "It's quite a big company.",
+      "incorrecta": "It's a quite big company.",
+      "motivo": "El orden es quite a + adjetivo + sustantivo."
+     },
+     {
+      "pregunta": "Un día bastante ocupado",
+      "correcta": "He had a pretty busy day.",
+      "incorrecta": "He had pretty a busy day.",
+      "motivo": "El orden es a pretty + adjetivo + sustantivo."
+     },
+     {
+      "pregunta": "Bastantes personas vinieron",
+      "correcta": "Quite a few people came.",
+      "incorrecta": "Quite few people came.",
+      "motivo": "Para decir bastantes se usa quite a few."
+     },
+     {
+      "pregunta": "Una vida bastante tranquila",
+      "correcta": "She had a fairly quiet life.",
+      "incorrecta": "She had fairly a quiet life.",
+      "motivo": "El orden es a fairly + adjetivo + sustantivo."
+     },
+     {
+      "pregunta": "Fue increíble (totalmente)",
+      "correcta": "It was quite incredible.",
+      "incorrecta": "It was pretty much incredible.",
+      "motivo": "Con adjetivos extremos, quite significa totalmente."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"La comida estaba bastante buena.\", \"en\": [\"The meal was pretty good.\", \"The meal was quite good.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "La comida estaba bastante buena.",
+      "en": [
+       "The meal was pretty good.",
+       "The meal was quite good."
+      ]
+     },
+     {
+      "es": "Tuvo un día bastante ocupado.",
+      "en": [
+       "He had a pretty busy day.",
+       "She had a pretty busy day.",
+       "He had quite a busy day."
+      ]
+     },
+     {
+      "es": "La clase fue bastante aburrida.",
+      "en": [
+       "The lecture was rather boring.",
+       "The class was rather boring.",
+       "The lecture was quite boring."
+      ]
+     },
+     {
+      "es": "Me gusta bastante su nuevo álbum.",
+      "en": [
+       "I quite like his new album.",
+       "I quite like her new album."
+      ]
+     },
+     {
+      "es": "Es una empresa bastante grande.",
+      "en": [
+       "It's quite a big company.",
+       "It is quite a big company.",
+       "It's a fairly big company."
+      ]
+     },
+     {
+      "es": "Joe hizo el examen bastante bien.",
+      "en": [
+       "Joe did fairly well in the test.",
+       "Joe did quite well in the test.",
+       "Joe did pretty well in the test."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cuatro formas de bastante",
+    "contenido": {
+     "parrafos": [
+      "Las cuatro dicen **menos que very**, pero cada una tiene su tono: **pretty** es informal, **rather** es más formal, **quite** depende del adjetivo y **fairly** es moderado."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "pretty y rather",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "pretty · informal",
+       "texto": "The meal was pretty good. · She cooks pretty well. · He had a pretty busy day."
+      },
+      {
+       "etiqueta": "rather · ideas negativas",
+       "texto": "The lecture was rather boring."
+      },
+      {
+       "etiqueta": "rather · positivo inesperado",
+       "texto": "His work is rather impressive."
+      },
+      {
+       "etiqueta": "rather · formas",
+       "texto": "rather bland · rather a success · a rather dull morning · I rather think..."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "quite y fairly",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "quite + adjetivo graduable = bastante",
+       "texto": "The soup was quite good."
+      },
+      {
+       "etiqueta": "quite + adjetivo no graduable = totalmente",
+       "texto": "The experience was quite incredible."
+      },
+      {
+       "etiqueta": "quite · formas",
+       "texto": "I quite like... · quite a big company · quite a few people"
+      },
+      {
+       "etiqueta": "fairly · moderado, aceptable",
+       "texto": "Joe did fairly well in the test. · She had a fairly quiet life."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "El orden con sustantivo",
+    "contenido": {
+     "items": [
+      "**a pretty / a fairly / a rather** + adjetivo + sustantivo.",
+      "**quite a / rather a** + adjetivo + sustantivo."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el lugar del artículo",
+    "contenido": {
+     "texto": "Quite va antes de a; pretty y fairly, después.",
+     "pares": [
+      {
+       "es": "Una casa bastante grande",
+       "mal": "a quite big house",
+       "bien": "quite a big house"
+      },
+      {
+       "es": "Un día bastante ocupado",
+       "mal": "pretty a busy day",
+       "bien": "a pretty busy day"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "would-like-y-like",
+  "nombre_corto": "S26",
+  "titulo": "Would like y like",
+  "descripcion": "Querer algo (would like) frente a que algo te guste (like), y cómo se construye cada uno.",
+  "orden": 26,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la diferencia entre would like (querer: Would you like some cake? I'd like some tea) y like (gustar: Do you like cake? I like tea), y qué sigue a cada uno (to + infinitivo, o -ing). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ you like some cake?\", \"opciones\": [\"Would\", \"Do\", \"Are\"], \"correcta\": \"Would\", \"pista\": \"¿quieres?\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ you like some cake?",
+      "opciones": [
+       "Would",
+       "Do",
+       "Are"
+      ],
+      "correcta": "Would",
+      "pista": "¿quieres?"
+     },
+     {
+      "frase": "___ you like cake?",
+      "opciones": [
+       "Do",
+       "Would",
+       "Are"
+      ],
+      "correcta": "Do",
+      "pista": "¿te gusta?"
+     },
+     {
+      "frase": "I ___ some tea, please.",
+      "opciones": [
+       "would like",
+       "like",
+       "am liking"
+      ],
+      "correcta": "would like",
+      "pista": "quiero / quisiera"
+     },
+     {
+      "frase": "I ___ tea.",
+      "opciones": [
+       "like",
+       "would like",
+       "am like"
+      ],
+      "correcta": "like",
+      "pista": "me gusta"
+     },
+     {
+      "frase": "I'd like ___ watch TV.",
+      "opciones": [
+       "to",
+       "watching",
+       "watch"
+      ],
+      "correcta": "to",
+      "pista": "would like + to"
+     },
+     {
+      "frase": "I like ___ TV.",
+      "opciones": [
+       "watching",
+       "watch",
+       "to watching"
+      ],
+      "correcta": "watching",
+      "pista": "like + -ing"
+     },
+     {
+      "frase": "Would you like ___ go to the beach?",
+      "opciones": [
+       "to",
+       "going",
+       "go"
+      ],
+      "correcta": "to",
+      "pista": "would like + to"
+     },
+     {
+      "frase": "Do you like ___ to the beach?",
+      "opciones": [
+       "going",
+       "go",
+       "to going"
+      ],
+      "correcta": "going",
+      "pista": "like + -ing"
+     },
+     {
+      "frase": "I'd ___ a coffee.",
+      "opciones": [
+       "like",
+       "to like",
+       "liking"
+      ],
+      "correcta": "like",
+      "pista": "I'd = I would"
+     },
+     {
+      "frase": "She ___ football.",
+      "opciones": [
+       "likes",
+       "would like",
+       "is like"
+      ],
+      "correcta": "likes",
+      "pista": "le gusta"
+     },
+     {
+      "frase": "___ you like to dance?",
+      "opciones": [
+       "Would",
+       "Do",
+       "Are"
+      ],
+      "correcta": "Would",
+      "pista": "¿quieres?"
+     },
+     {
+      "frase": "He ___ a glass of water, please.",
+      "opciones": [
+       "would like",
+       "likes",
+       "is liking"
+      ],
+      "correcta": "would like",
+      "pista": "quiere / quisiera"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Quieres un poco de pastel?\", \"en\": \"Would you like some cake\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Quieres un poco de pastel?",
+      "en": "Would you like some cake"
+     },
+     {
+      "es": "¿Te gusta el pastel?",
+      "en": "Do you like cake"
+     },
+     {
+      "es": "Quisiera un poco de té",
+      "en": "I'd like some tea"
+     },
+     {
+      "es": "Me gusta el té",
+      "en": "I like tea"
+     },
+     {
+      "es": "Quiero ver la tele",
+      "en": "I'd like to watch TV"
+     },
+     {
+      "es": "Me gusta ver la tele",
+      "en": "I like watching TV"
+     },
+     {
+      "es": "¿Quieres ir a la playa?",
+      "en": "Would you like to go to the beach"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"¿Quieres pastel?\", \"correcta\": \"Would you like some cake?\", \"incorrecta\": \"Do you would like some cake?\", \"motivo\": \"Would like no usa do: la pregunta empieza con would.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "¿Quieres pastel?",
+      "correcta": "Would you like some cake?",
+      "incorrecta": "Do you would like some cake?",
+      "motivo": "Would like no usa do: la pregunta empieza con would."
+     },
+     {
+      "pregunta": "Quisiera té",
+      "correcta": "I'd like some tea.",
+      "incorrecta": "I'd like to some tea.",
+      "motivo": "Con un sustantivo no va to: I'd like some tea."
+     },
+     {
+      "pregunta": "Me gusta ver la tele",
+      "correcta": "I like watching TV.",
+      "incorrecta": "I like watch TV.",
+      "motivo": "Después de like va -ing o to + infinitivo, no el infinitivo solo."
+     },
+     {
+      "pregunta": "Quiero ver la tele",
+      "correcta": "I'd like to watch TV.",
+      "incorrecta": "I'd like watch TV.",
+      "motivo": "Después de would like va to + infinitivo."
+     },
+     {
+      "pregunta": "¿Te gusta el pastel?",
+      "correcta": "Do you like cake?",
+      "incorrecta": "Would you like cake?",
+      "motivo": "Para preguntar si algo te gusta se usa do you like; would like es para ofrecer o pedir."
+     },
+     {
+      "pregunta": "¿Quieres ir?",
+      "correcta": "Would you like to go?",
+      "incorrecta": "Would you like going?",
+      "motivo": "Después de would like va to + infinitivo, no -ing."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Quieres un poco de pastel?\", \"en\": [\"Would you like some cake?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Quieres un poco de pastel?",
+      "en": [
+       "Would you like some cake?"
+      ]
+     },
+     {
+      "es": "¿Te gusta el pastel?",
+      "en": [
+       "Do you like cake?"
+      ]
+     },
+     {
+      "es": "Quisiera un poco de té.",
+      "en": [
+       "I'd like some tea.",
+       "I would like some tea."
+      ]
+     },
+     {
+      "es": "Me gusta ver la tele.",
+      "en": [
+       "I like watching TV.",
+       "I like to watch TV."
+      ]
+     },
+     {
+      "es": "Quiero ver la tele.",
+      "en": [
+       "I'd like to watch TV.",
+       "I would like to watch TV."
+      ]
+     },
+     {
+      "es": "¿Quieres ir a la playa?",
+      "en": [
+       "Would you like to go to the beach?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Querer o que te guste",
+    "contenido": {
+     "parrafos": [
+      "**Would like** es **querer** (ofrecer, pedir). **Like** es que algo **te guste**. Se parecen, pero no son lo mismo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Would like: querer",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Would you like some cake?  (= Do you want some cake?)"
+      },
+      {
+       "etiqueta": "Pregunta con verbo",
+       "texto": "Would you like to go to the beach?"
+      },
+      {
+       "etiqueta": "Respuesta",
+       "texto": "I'd like some tea.  (= I want some tea.)"
+      },
+      {
+       "etiqueta": "Con verbo",
+       "texto": "I'd like to watch TV.  →  would like + to + infinitivo"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Like: que te guste",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Do you like cake?  (= Do you think cake is good?)"
+      },
+      {
+       "etiqueta": "Pregunta con verbo",
+       "texto": "Do you like going to the beach?  (= Do you enjoy it?)"
+      },
+      {
+       "etiqueta": "Respuesta",
+       "texto": "I like tea.  (= I think tea is good.)"
+      },
+      {
+       "etiqueta": "Con verbo",
+       "texto": "I like watching TV.  ·  I like to watch TV.  →  like + -ing o to + infinitivo"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**I'd** es **I would**: I'd like = I would like.",
+      "**Would like** va con **to + infinitivo**; **like** va con **-ing** o **to + infinitivo**.",
+      "En la pregunta **would** no usa do: **Would** you like…?"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: usar like para ofrecer",
+    "contenido": {
+     "texto": "Para ofrecer algo se dice Would you like…?",
+     "pares": [
+      {
+       "es": "¿Quieres pastel?",
+       "mal": "Do you would like some cake?",
+       "bien": "Would you like some cake?"
+      },
+      {
+       "es": "Quiero ver la tele",
+       "mal": "I'd like watch TV.",
+       "bien": "I'd like to watch TV."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

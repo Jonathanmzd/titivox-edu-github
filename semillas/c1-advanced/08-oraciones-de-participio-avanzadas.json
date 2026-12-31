@@ -1,0 +1,381 @@
+{
+ "modulo": "c1-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "C1 Advanced",
+  "orden": 6
+ },
+ "seccion": {
+  "slug": "oraciones-de-participio-avanzadas",
+  "nombre_corto": "S8",
+  "titulo": "Oraciones de participio avanzadas",
+  "descripcion": "Absolutas (The weather being mild...), with + sustantivo + participio, there being, comentarios y oraciones de resultado.",
+  "orden": 8,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel C1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las oraciones de participio avanzadas: las absolutas (sustantivo + participio, con su propio sujeto: The weather being mild, we ate outside; Time permitting...), with + sustantivo + participio para circunstancias que acompañan (With prices rising...), there being / there having been para la existencia o ausencia de algo, comentarios fijos (generally speaking, judging by) y oraciones de resultado (..., blocking every road). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The weather ___ mild, we ate outside.\", \"opciones\": [\"is\", \"being\", \"been\"], \"correcta\": \"being\", \"pista\": \"absoluta\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The weather ___ mild, we ate outside.",
+      "opciones": [
+       "is",
+       "being",
+       "been"
+      ],
+      "correcta": "being",
+      "pista": "absoluta"
+     },
+     {
+      "frase": "Nobody having ___, the proposal was approved.",
+      "opciones": [
+       "object",
+       "objecting",
+       "objected"
+      ],
+      "correcta": "objected",
+      "pista": "absoluta"
+     },
+     {
+      "frase": "Time ___, we'll visit the castle.",
+      "opciones": [
+       "permitted",
+       "permits",
+       "permitting"
+      ],
+      "correcta": "permitting",
+      "pista": "expresión fija"
+     },
+     {
+      "frase": "With prices ___, families are struggling.",
+      "opciones": [
+       "rise",
+       "rising",
+       "risen"
+      ],
+      "correcta": "rising",
+      "pista": "with + sustantivo + -ing"
+     },
+     {
+      "frase": "With the doors ___, nobody could enter.",
+      "opciones": [
+       "locked",
+       "lock",
+       "locking"
+      ],
+      "correcta": "locked",
+      "pista": "with + sustantivo + -ed"
+     },
+     {
+      "frase": "With everyone having ___, the house felt quiet.",
+      "opciones": [
+       "leave",
+       "left",
+       "leaving"
+      ],
+      "correcta": "left",
+      "pista": "with + having"
+     },
+     {
+      "frase": "There ___ no further questions, the speaker ended.",
+      "opciones": [
+       "is",
+       "been",
+       "being"
+      ],
+      "correcta": "being",
+      "pista": "there being"
+     },
+     {
+      "frase": "There having ___ several complaints, they investigated.",
+      "opciones": [
+       "be",
+       "been",
+       "being"
+      ],
+      "correcta": "been",
+      "pista": "there having been"
+     },
+     {
+      "frase": "Generally ___, the plan worked well.",
+      "opciones": [
+       "speak",
+       "speaking",
+       "spoken"
+      ],
+      "correcta": "speaking",
+      "pista": "comentario"
+     },
+     {
+      "frase": "___ by the figures, sales have improved.",
+      "opciones": [
+       "Judging",
+       "Judged",
+       "Judge"
+      ],
+      "correcta": "Judging",
+      "pista": "comentario"
+     },
+     {
+      "frase": "The storm brought down trees, ___ every road.",
+      "opciones": [
+       "blocked",
+       "blocking",
+       "block"
+      ],
+      "correcta": "blocking",
+      "pista": "resultado"
+     },
+     {
+      "frase": "The factory closed, ___ 200 people without work.",
+      "opciones": [
+       "left",
+       "leaving",
+       "leave"
+      ],
+      "correcta": "leaving",
+      "pista": "resultado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Como hacía buen tiempo comimos fuera\", \"en\": \"The weather being mild we ate outside\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Como hacía buen tiempo comimos fuera",
+      "en": "The weather being mild we ate outside"
+     },
+     {
+      "es": "Sin que nadie se opusiera se aprobó",
+      "en": "Nobody having objected it was approved"
+     },
+     {
+      "es": "Si da tiempo visitaremos el castillo",
+      "en": "Time permitting we'll visit the castle"
+     },
+     {
+      "es": "Con los precios subiendo",
+      "en": "With prices rising"
+     },
+     {
+      "es": "Con las puertas cerradas nadie entró",
+      "en": "With the doors locked nobody could enter"
+     },
+     {
+      "es": "En general el plan funcionó",
+      "en": "Generally speaking the plan worked well"
+     },
+     {
+      "es": "A juzgar por las cifras",
+      "en": "Judging by the figures"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Construida sobre terreno inestable, la casa se agrietó\", \"correcta\": \"Built on unstable ground, the house developed cracks.\", \"incorrecta\": \"Building it on unstable ground, the house developed cracks.\", \"motivo\": \"La casa recibe la acción: participio -ed.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Construida sobre terreno inestable, la casa se agrietó",
+      "correcta": "Built on unstable ground, the house developed cracks.",
+      "incorrecta": "Building it on unstable ground, the house developed cracks.",
+      "motivo": "La casa recibe la acción: participio -ed."
+     },
+     {
+      "pregunta": "Como hacía buen tiempo",
+      "correcta": "The weather being mild, we ate outside.",
+      "incorrecta": "The weather been mild, we ate outside.",
+      "motivo": "En la absoluta va being."
+     },
+     {
+      "pregunta": "Con las puertas cerradas",
+      "correcta": "With the doors locked, nobody could enter.",
+      "incorrecta": "With the doors locking, nobody could enter.",
+      "motivo": "Las puertas reciben la acción: locked."
+     },
+     {
+      "pregunta": "Al no haber más preguntas",
+      "correcta": "There being no further questions, he ended.",
+      "incorrecta": "There is no further questions, he ended.",
+      "motivo": "Para la existencia en una oración de participio: there being."
+     },
+     {
+      "pregunta": "En general",
+      "correcta": "Generally speaking, it worked.",
+      "incorrecta": "General speaking, it worked.",
+      "motivo": "La expresión fija es generally speaking."
+     },
+     {
+      "pregunta": "Dejando a 200 personas sin trabajo",
+      "correcta": "The factory closed, leaving 200 people without work.",
+      "incorrecta": "The factory closed, left 200 people without work.",
+      "motivo": "La oración de resultado va con -ing."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Como hacía buen tiempo, comimos fuera.\", \"en\": [\"The weather being mild, we ate outside.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Como hacía buen tiempo, comimos fuera.",
+      "en": [
+       "The weather being mild, we ate outside."
+      ]
+     },
+     {
+      "es": "Si el tiempo lo permite, visitaremos el castillo.",
+      "en": [
+       "Time permitting, we'll visit the castle.",
+       "Time permitting, we will visit the castle."
+      ]
+     },
+     {
+      "es": "Con los precios subiendo, las familias lo están pasando mal.",
+      "en": [
+       "With prices rising, families are struggling."
+      ]
+     },
+     {
+      "es": "Al no haber más preguntas, el orador terminó la presentación.",
+      "en": [
+       "There being no further questions, the speaker ended the presentation."
+      ]
+     },
+     {
+      "es": "En general, el plan funcionó bien.",
+      "en": [
+       "Generally speaking, the plan worked well."
+      ]
+     },
+     {
+      "es": "La fábrica cerró de repente, dejando a 200 personas sin trabajo.",
+      "en": [
+       "The factory closed unexpectedly, leaving 200 people without work.",
+       "The factory closed suddenly, leaving 200 people without work."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Participios con sujeto propio",
+    "contenido": {
+     "parrafos": [
+      "En C1 aparecen oraciones de participio que **tienen su propio sujeto** o que funcionan como **expresiones fijas**: la regla del mismo sujeto tiene excepciones."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Absolutas y with",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "1 · Absolutas: sustantivo + participio",
+       "texto": "The weather being mild, we ate outside. · Nobody having objected, the proposal was approved. · Time permitting, we'll visit the castle."
+      },
+      {
+       "etiqueta": "2 · with + sustantivo + participio",
+       "texto": "circunstancias que acompañan · With prices rising, families are struggling. · With the doors locked, nobody could enter."
+      },
+      {
+       "etiqueta": "3 · there being / there having been",
+       "texto": "existencia o ausencia · There being no further questions, the speaker ended. · There having been several complaints, the company launched an investigation."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Otros usos avanzados",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "4 · Comentarios",
+       "texto": "Generally speaking, the plan worked well. · Judging by the figures, sales have improved."
+      },
+      {
+       "etiqueta": "4 · Oraciones de resultado",
+       "texto": "The storm brought down trees, blocking every road. · The factory closed unexpectedly, leaving 200 people without work."
+      },
+      {
+       "etiqueta": "5 · El sujeto",
+       "texto": "Salvo en absolutas y expresiones fijas, el participio se refiere al sujeto principal. · Built on unstable ground, the house developed cracks. (no: Building it...)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "En la **absoluta**, el participio tiene **otro sujeto** delante: **The weather** being mild.",
+      "**With + sustantivo + participio** describe lo que **acompaña** a la acción."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: participio sin sujeto propio",
+    "contenido": {
+     "texto": "Si el sujeto es distinto, hay que nombrarlo.",
+     "pares": [
+      {
+       "es": "Como llovía, nos quedamos",
+       "mal": "Raining, we stayed in.",
+       "bien": "It being rainy, we stayed in."
+      },
+      {
+       "es": "Construida en terreno inestable",
+       "mal": "Building it on unstable ground, the house cracked.",
+       "bien": "Built on unstable ground, the house cracked."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

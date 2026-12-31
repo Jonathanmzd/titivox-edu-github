@@ -1,0 +1,381 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "oraciones-de-participio",
+  "nombre_corto": "S27",
+  "titulo": "Oraciones de participio",
+  "descripcion": "Walking quickly, I caught up. Not having eaten, I was hungry. Found in a bin, the briefcase...",
+  "orden": 27,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las oraciones de participio (adverbiales con -ing o -ed, más cortas, sobre todo escritas, para condición, razón, causa, resultado o tiempo): -ing para presente o pasado, having + participio para una acción anterior (a menudo causa) y -ed (participio) para reemplazar una pasiva o una relativa; el sujeto de la oración principal tiene que ser el mismo. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ quickly, I soon caught up with him.\", \"opciones\": [\"To walk\", \"Walking\", \"Walked\"], \"correcta\": \"Walking\", \"pista\": \"-ing\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ quickly, I soon caught up with him.",
+      "opciones": [
+       "To walk",
+       "Walking",
+       "Walked"
+      ],
+      "correcta": "Walking",
+      "pista": "-ing"
+     },
+     {
+      "frase": "___ to you, I always feel better.",
+      "opciones": [
+       "Talking",
+       "Having talk",
+       "Talked"
+      ],
+      "correcta": "Talking",
+      "pista": "-ing"
+     },
+     {
+      "frase": "Not having ___ for hours, I was desperate.",
+      "opciones": [
+       "eating",
+       "eaten",
+       "eat"
+      ],
+      "correcta": "eaten",
+      "pista": "anterior"
+     },
+     {
+      "frase": "Having been ___ for so long, he felt hopeless.",
+      "opciones": [
+       "unemployed",
+       "unemploy",
+       "unemploying"
+      ],
+      "correcta": "unemployed",
+      "pista": "anterior"
+     },
+     {
+      "frase": "___ in a litter bin, the briefcase had secret files.",
+      "opciones": [
+       "Find",
+       "Found",
+       "Finding"
+      ],
+      "correcta": "Found",
+      "pista": "pasiva"
+     },
+     {
+      "frase": "___ by the painting, John praised the artist.",
+      "opciones": [
+       "Impress",
+       "Impressed",
+       "Impressing"
+      ],
+      "correcta": "Impressed",
+      "pista": "pasiva"
+     },
+     {
+      "frase": "___ with soda, the cocktail tastes even better.",
+      "opciones": [
+       "Mixed",
+       "Mixing",
+       "Mix"
+      ],
+      "correcta": "Mixed",
+      "pista": "mismo sujeto"
+     },
+     {
+      "frase": "___ finished the report, she went home.",
+      "opciones": [
+       "Had",
+       "Having",
+       "Has"
+      ],
+      "correcta": "Having",
+      "pista": "anterior"
+     },
+     {
+      "frase": "___ written in 1890, the book is still popular.",
+      "opciones": [
+       "(nada)",
+       "Having",
+       "Being"
+      ],
+      "correcta": "(nada)",
+      "pista": "pasiva"
+     },
+     {
+      "frase": "Not ___ the answer, I kept quiet.",
+      "opciones": [
+       "knowing",
+       "known",
+       "know"
+      ],
+      "correcta": "knowing",
+      "pista": "razón"
+     },
+     {
+      "frase": "___ the door, she saw the mess.",
+      "opciones": [
+       "Opened",
+       "Open",
+       "Opening"
+      ],
+      "correcta": "Opening",
+      "pista": "tiempo"
+     },
+     {
+      "frase": "Built in 1900, the house ___ a lot of history.",
+      "opciones": [
+       "have",
+       "has",
+       "having"
+      ],
+      "correcta": "has",
+      "pista": "oración principal"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Caminando rápido lo alcancé\", \"en\": \"Walking quickly I soon caught up with him\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Caminando rápido lo alcancé",
+      "en": "Walking quickly I soon caught up with him"
+     },
+     {
+      "es": "Hablar contigo me hace sentir mejor",
+      "en": "Talking to you I always feel better"
+     },
+     {
+      "es": "Sin haber comido estaba desesperado",
+      "en": "Not having eaten I was desperate"
+     },
+     {
+      "es": "Encontrado en una papelera",
+      "en": "Found in a litter bin"
+     },
+     {
+      "es": "Impresionado por el cuadro elogió al artista",
+      "en": "Impressed by the painting he praised the artist"
+     },
+     {
+      "es": "Mezclado con soda sabe mejor",
+      "en": "Mixed with soda it tastes even better"
+     },
+     {
+      "es": "Tras terminar el informe se fue",
+      "en": "Having finished the report she left"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Mezclado con soda, el cóctel sabe mejor\", \"correcta\": \"Mixed with soda, the cocktail tastes better.\", \"incorrecta\": \"Mixing it with soda, the cocktail tastes better.\", \"motivo\": \"El sujeto es el cóctel, que recibe la acción: participio -ed.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Mezclado con soda, el cóctel sabe mejor",
+      "correcta": "Mixed with soda, the cocktail tastes better.",
+      "incorrecta": "Mixing it with soda, the cocktail tastes better.",
+      "motivo": "El sujeto es el cóctel, que recibe la acción: participio -ed."
+     },
+     {
+      "pregunta": "Sin haber comido",
+      "correcta": "Not having eaten, I was hungry.",
+      "incorrecta": "Having not eaten, I was hungry.",
+      "motivo": "La negativa va delante: not having eaten."
+     },
+     {
+      "pregunta": "Encontrado en una papelera",
+      "correcta": "Found in a bin, the case had secrets.",
+      "incorrecta": "Finding in a bin, the case had secrets.",
+      "motivo": "Si el sujeto recibe la acción, va el participio: found."
+     },
+     {
+      "pregunta": "Caminando rápido, lo alcancé",
+      "correcta": "Walking quickly, I caught up with him.",
+      "incorrecta": "Walked quickly, I caught up with him.",
+      "motivo": "Si el sujeto hace la acción, va -ing."
+     },
+     {
+      "pregunta": "Tras terminar, se fue",
+      "correcta": "Having finished, she went home.",
+      "incorrecta": "Had finished, she went home.",
+      "motivo": "Para una acción anterior: having + participio."
+     },
+     {
+      "pregunta": "Impresionado por el cuadro",
+      "correcta": "Impressed by the painting, John praised it.",
+      "incorrecta": "Impressing by the painting, John praised it.",
+      "motivo": "John recibe la impresión: impressed."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Caminando rápido, pronto lo alcancé.\", \"en\": [\"Walking quickly, I soon caught up with him.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Caminando rápido, pronto lo alcancé.",
+      "en": [
+       "Walking quickly, I soon caught up with him."
+      ]
+     },
+     {
+      "es": "Hablar contigo siempre me hace sentir mejor.",
+      "en": [
+       "Talking to you, I always feel better."
+      ]
+     },
+     {
+      "es": "Al no haber comido en horas, estaba desesperado por encontrar un restaurante.",
+      "en": [
+       "Not having eaten for hours, I was desperate to find a restaurant."
+      ]
+     },
+     {
+      "es": "Encontrado en una papelera, el maletín contenía información secreta.",
+      "en": [
+       "Found in a litter bin, the briefcase contained classified information.",
+       "Found in a bin, the briefcase contained secret information."
+      ]
+     },
+     {
+      "es": "Impresionado por el cuadro, John elogió al artista.",
+      "en": [
+       "Impressed by the painting, John praised the artist."
+      ]
+     },
+     {
+      "es": "Mezclado con soda, el cóctel sabe aún mejor.",
+      "en": [
+       "Mixed with soda, the cocktail tastes even better."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Decir más con menos",
+    "contenido": {
+     "parrafos": [
+      "Una **oración de participio** reemplaza una oración adverbial (because, when, after...) por un **-ing** o un **-ed**. Es más corta y se usa sobre todo por **escrito**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Las tres formas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "-ing · presente o pasado",
+       "texto": "Because I was walking quickly, I soon caught up with him. = Walking quickly, I soon caught up with him."
+      },
+      {
+       "etiqueta": "having + participio · acción anterior (a menudo causa)",
+       "texto": "Not having eaten for hours, I was desperate to find a restaurant. · Having been unemployed for so long, he felt..."
+      },
+      {
+       "etiqueta": "-ed · reemplaza una pasiva o una relativa",
+       "texto": "Found in a litter bin, the briefcase contained classified information. (= The briefcase, which was found in a litter bin, ...)"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "Talking to you, I always feel better.",
+       "es": "Hablar contigo siempre me hace sentir mejor."
+      },
+      {
+       "en": "Impressed by the painting, John praised the artist.",
+       "es": "Impresionado por el cuadro, John elogió al artista."
+      },
+      {
+       "en": "Mixed with soda, the cocktail tastes even better.",
+       "es": "Mezclado con soda, el cóctel sabe aún mejor."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El **sujeto** de la oración principal es el mismo que el del participio.",
+      "**-ing**: el sujeto hace la acción. **-ed**: la recibe.",
+      "La negativa va delante: **Not having...**"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el sujeto equivocado",
+    "contenido": {
+     "texto": "El participio describe al sujeto de la oración principal.",
+     "pares": [
+      {
+       "es": "Mezclado con soda",
+       "mal": "Mixing it with soda, the cocktail tastes better.",
+       "bien": "Mixed with soda, the cocktail tastes better."
+      },
+      {
+       "es": "Sin haber comido",
+       "mal": "Having not eaten",
+       "bien": "Not having eaten"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

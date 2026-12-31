@@ -1,0 +1,389 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "wish-would-rather-its-time",
+  "nombre_corto": "S12",
+  "titulo": "Wish, would rather e it's time",
+  "descripcion": "Deseos y lamentos, preferencias sobre otros y lo que ya debería hacerse: todos con un pasado que habla del presente.",
+  "orden": 12,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: I wish / if only (+ pasado simple: presente o futuro distinto; + pasado perfecto: lamentar el pasado; + would: algo que molesta), would rather/sooner (+ infinitivo sin to; + otro sujeto + pasado simple, sólo con sujeto distinto) e it's time (+ to-infinitivo, + for + persona + to, + sujeto + pasado simple para criticar o quejarse). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"If only I ___ a bit taller.\", \"opciones\": [\"am\", \"were\", \"would be\"], \"correcta\": \"were\", \"pista\": \"presente distinto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "If only I ___ a bit taller.",
+      "opciones": [
+       "am",
+       "were",
+       "would be"
+      ],
+      "correcta": "were",
+      "pista": "presente distinto"
+     },
+     {
+      "frase": "I wish I ___ quit my job.",
+      "opciones": [
+       "wouldn't",
+       "hadn't",
+       "didn't"
+      ],
+      "correcta": "hadn't",
+      "pista": "lamentar"
+     },
+     {
+      "frase": "I wish you would ___ biting your nails.",
+      "opciones": [
+       "stop",
+       "stopped",
+       "to stop"
+      ],
+      "correcta": "stop",
+      "pista": "molestia"
+     },
+     {
+      "frase": "I would rather ___ inside.",
+      "opciones": [
+       "sitting",
+       "sit",
+       "to sit"
+      ],
+      "correcta": "sit",
+      "pista": "mismo sujeto"
+     },
+     {
+      "frase": "I'd rather you ___ with me today.",
+      "opciones": [
+       "sit",
+       "sat",
+       "to sit"
+      ],
+      "correcta": "sat",
+      "pista": "otro sujeto"
+     },
+     {
+      "frase": "I'd rather ___ here.",
+      "opciones": [
+       "to wait",
+       "wait",
+       "I waited"
+      ],
+      "correcta": "wait",
+      "pista": "mismo sujeto"
+     },
+     {
+      "frase": "I'd rather you ___ come over.",
+      "opciones": [
+       "not",
+       "didn't",
+       "don't"
+      ],
+      "correcta": "didn't",
+      "pista": "negativa"
+     },
+     {
+      "frase": "Thanks, but I'd rather you ___.",
+      "opciones": [
+       "don't",
+       "didn't",
+       "not"
+      ],
+      "correcta": "didn't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "It's time ___ go to bed.",
+      "opciones": [
+       "that",
+       "for",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "+ to"
+     },
+     {
+      "frase": "It's time ___ you to go to the doctor.",
+      "opciones": [
+       "that",
+       "for",
+       "to"
+      ],
+      "correcta": "for",
+      "pista": "for + persona"
+     },
+     {
+      "frase": "It's time you ___ to the doctor.",
+      "opciones": [
+       "will go",
+       "go",
+       "went"
+      ],
+      "correcta": "went",
+      "pista": "+ pasado"
+     },
+     {
+      "frase": "It's time you ___ me what you owe me.",
+      "opciones": [
+       "will pay",
+       "paid",
+       "pay"
+      ],
+      "correcta": "paid",
+      "pista": "queja"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ojalá fuera más alto\", \"en\": \"If only I were taller\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ojalá fuera más alto",
+      "en": "If only I were taller"
+     },
+     {
+      "es": "Ojalá no hubiera dejado mi trabajo",
+      "en": "I wish I hadn't quit my job"
+     },
+     {
+      "es": "Ojalá dejaras de morderte las uñas",
+      "en": "I wish you would stop biting your nails"
+     },
+     {
+      "es": "Prefiero que te sientes conmigo",
+      "en": "I'd rather you sat with me"
+     },
+     {
+      "es": "Prefiero no venir",
+      "en": "I'd rather not come"
+     },
+     {
+      "es": "Ya es hora de que vayas al médico",
+      "en": "It's time you went to the doctor"
+     },
+     {
+      "es": "Es hora de irse a la cama",
+      "en": "It's time to go to bed"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Prefiero esperar aquí\", \"correcta\": \"I'd rather wait here.\", \"incorrecta\": \"I'd rather I waited here.\", \"motivo\": \"Con el mismo sujeto no se usa pasado: I'd rather wait.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Prefiero esperar aquí",
+      "correcta": "I'd rather wait here.",
+      "incorrecta": "I'd rather I waited here.",
+      "motivo": "Con el mismo sujeto no se usa pasado: I'd rather wait."
+     },
+     {
+      "pregunta": "Prefiero que te quedes",
+      "correcta": "I'd rather you stayed.",
+      "incorrecta": "I'd rather you stay.",
+      "motivo": "Con otro sujeto va el pasado simple."
+     },
+     {
+      "pregunta": "Ya es hora de que vayas",
+      "correcta": "It's time you went.",
+      "incorrecta": "It's time you go.",
+      "motivo": "It's time + sujeto va con pasado simple."
+     },
+     {
+      "pregunta": "Ojalá no hubiera dicho eso",
+      "correcta": "I wish I hadn't said that.",
+      "incorrecta": "I wish I didn't say that.",
+      "motivo": "Para lamentar el pasado: wish + pasado perfecto."
+     },
+     {
+      "pregunta": "Ojalá fuera más alto",
+      "correcta": "I wish I were taller.",
+      "incorrecta": "I wish I would be taller.",
+      "motivo": "No se usa wish + would sobre uno mismo."
+     },
+     {
+      "pregunta": "Es hora de irse",
+      "correcta": "It's time to go.",
+      "incorrecta": "It's time going.",
+      "motivo": "It's time va con to + verbo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ojalá pudiera estar contigo mañana.\", \"en\": [\"I wish I could be there for you tomorrow.\", \"I wish I could be with you tomorrow.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ojalá pudiera estar contigo mañana.",
+      "en": [
+       "I wish I could be there for you tomorrow.",
+       "I wish I could be with you tomorrow."
+      ]
+     },
+     {
+      "es": "Ojalá no hubiéramos gastado todo ese dinero.",
+      "en": [
+       "If only we hadn't wasted all that money.",
+       "I wish we hadn't wasted all that money."
+      ]
+     },
+     {
+      "es": "Prefiero que te sientes conmigo hoy.",
+      "en": [
+       "I'd rather you sat with me today.",
+       "I would rather you sat with me today."
+      ]
+     },
+     {
+      "es": "¿Prefieres que esperemos?",
+      "en": [
+       "Would you rather we waited?"
+      ]
+     },
+     {
+      "es": "Ya es hora de que vayas al médico.",
+      "en": [
+       "It's time you went to the doctor.",
+       "It's time for you to go to the doctor."
+      ]
+     },
+     {
+      "es": "Ya es hora de que me pagues lo que me debes.",
+      "en": [
+       "It's time you paid me what you owe me.",
+       "It is time you paid me what you owe me."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Un pasado que habla del presente",
+    "contenido": {
+     "parrafos": [
+      "Después de **I wish**, **would rather** + otra persona e **it's time** + sujeto, el **pasado simple** no habla del pasado: habla de **ahora** o del **futuro**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "I wish / if only",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "+ pasado simple",
+       "texto": "If only I were a bit taller. · I wish I could be there tomorrow."
+      },
+      {
+       "etiqueta": "+ pasado perfecto",
+       "texto": "I wish I hadn't quit my job two years ago."
+      },
+      {
+       "etiqueta": "+ would",
+       "texto": "I wish you would stop biting your nails!"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "would rather e it's time",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "would rather / sooner + infinitivo",
+       "texto": "I would rather sit inside. · I'd rather not have chicken again."
+      },
+      {
+       "etiqueta": "would rather + otro sujeto + pasado",
+       "texto": "I'd rather you sat with me today. · I'd rather you didn't come over."
+      },
+      {
+       "etiqueta": "it's time + to / for + persona + to",
+       "texto": "It's time to go to bed. · It's time for you to go to the doctor."
+      },
+      {
+       "etiqueta": "it's time + sujeto + pasado",
+       "texto": "It's time you went to the doctor. (crítica o queja)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Would rather + pasado** sólo con **otro sujeto**.",
+      "**Wish + would** nunca sobre uno mismo.",
+      "It's time **you did** = ya deberías haberlo hecho."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: presente después de estas expresiones",
+    "contenido": {
+     "texto": "Va el pasado simple.",
+     "pares": [
+      {
+       "es": "Prefiero que vengas",
+       "mal": "I'd rather you come.",
+       "bien": "I'd rather you came."
+      },
+      {
+       "es": "Ya es hora de que te vayas",
+       "mal": "It's time you go.",
+       "bien": "It's time you went."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

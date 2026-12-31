@@ -1,0 +1,685 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "verbo-to-be",
+  "nombre_corto": "S1",
+  "titulo": "Verbo to be",
+  "descripcion": "Presente del verbo to be (am, is, are): afirmaciones, negaciones, preguntas y respuestas cortas.",
+  "orden": 1,
+  "config": {
+   "validador": "to_be",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Usas el verbo to be en presente (am, is, are). El sujeto de cada frase es SIEMPRE uno de estos pronombres: {sujetos}. Tema: {tema}. Frases cortas, de vocabulario básico, distintas entre sí.",
+   "temas": [
+    "la familia",
+    "la escuela",
+    "los animales",
+    "la comida",
+    "la casa",
+    "los deportes",
+    "el trabajo",
+    "los amigos",
+    "la ciudad",
+    "el clima",
+    "los viajes",
+    "la música",
+    "la salud",
+    "la ropa"
+   ],
+   "sujetos": [
+    "I",
+    "he",
+    "she",
+    "it",
+    "we",
+    "you",
+    "they"
+   ]
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta: am, is o are.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} frases afirmativas cortas en inglés, de una sola oración, con el verbo to be (am, is o are). Una clave: \"frase\". Ejemplo: [{{\"frase\": \"She is a teacher.\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ a teacher."
+     },
+     {
+      "frase": "I ___ a student."
+     },
+     {
+      "frase": "I ___ a doctor."
+     },
+     {
+      "frase": "I ___ happy."
+     },
+     {
+      "frase": "I ___ tired."
+     },
+     {
+      "frase": "I ___ hungry."
+     },
+     {
+      "frase": "I ___ late."
+     },
+     {
+      "frase": "I ___ ready."
+     },
+     {
+      "frase": "I ___ from Colombia."
+     },
+     {
+      "frase": "I ___ at home."
+     },
+     {
+      "frase": "I ___ at school."
+     },
+     {
+      "frase": "I ___ 12 years old."
+     },
+     {
+      "frase": "I ___ my friend."
+     },
+     {
+      "frase": "I ___ in the kitchen."
+     },
+     {
+      "frase": "I ___ very kind."
+     },
+     {
+      "frase": "I ___ in the park."
+     },
+     {
+      "frase": "He ___ a teacher."
+     },
+     {
+      "frase": "He ___ a student."
+     },
+     {
+      "frase": "He ___ a doctor."
+     },
+     {
+      "frase": "He ___ happy."
+     },
+     {
+      "frase": "He ___ tired."
+     },
+     {
+      "frase": "He ___ hungry."
+     },
+     {
+      "frase": "He ___ late."
+     },
+     {
+      "frase": "He ___ ready."
+     },
+     {
+      "frase": "He ___ from Colombia."
+     },
+     {
+      "frase": "He ___ at home."
+     },
+     {
+      "frase": "He ___ at school."
+     },
+     {
+      "frase": "He ___ 12 years old."
+     },
+     {
+      "frase": "He ___ my friend."
+     },
+     {
+      "frase": "He ___ in the kitchen."
+     },
+     {
+      "frase": "He ___ very kind."
+     },
+     {
+      "frase": "He ___ in the park."
+     },
+     {
+      "frase": "She ___ a teacher."
+     },
+     {
+      "frase": "She ___ a student."
+     },
+     {
+      "frase": "She ___ a doctor."
+     },
+     {
+      "frase": "She ___ happy."
+     },
+     {
+      "frase": "She ___ tired."
+     },
+     {
+      "frase": "She ___ hungry."
+     },
+     {
+      "frase": "She ___ late."
+     },
+     {
+      "frase": "She ___ ready."
+     },
+     {
+      "frase": "She ___ from Colombia."
+     },
+     {
+      "frase": "She ___ at home."
+     },
+     {
+      "frase": "She ___ at school."
+     },
+     {
+      "frase": "She ___ 12 years old."
+     },
+     {
+      "frase": "She ___ my friend."
+     },
+     {
+      "frase": "She ___ in the kitchen."
+     },
+     {
+      "frase": "She ___ very kind."
+     },
+     {
+      "frase": "She ___ in the park."
+     },
+     {
+      "frase": "It ___ big."
+     },
+     {
+      "frase": "It ___ cold."
+     },
+     {
+      "frase": "It ___ a dog."
+     },
+     {
+      "frase": "It ___ my phone."
+     },
+     {
+      "frase": "It ___ very old."
+     },
+     {
+      "frase": "It ___ in the box."
+     },
+     {
+      "frase": "It ___ new."
+     },
+     {
+      "frase": "It ___ on the table."
+     },
+     {
+      "frase": "We ___ a teacher."
+     },
+     {
+      "frase": "We ___ a student."
+     },
+     {
+      "frase": "We ___ a doctor."
+     },
+     {
+      "frase": "We ___ happy."
+     },
+     {
+      "frase": "We ___ tired."
+     },
+     {
+      "frase": "We ___ hungry."
+     },
+     {
+      "frase": "We ___ late."
+     },
+     {
+      "frase": "We ___ ready."
+     },
+     {
+      "frase": "We ___ from Colombia."
+     },
+     {
+      "frase": "We ___ at home."
+     },
+     {
+      "frase": "We ___ at school."
+     },
+     {
+      "frase": "We ___ 12 years old."
+     },
+     {
+      "frase": "We ___ my friend."
+     },
+     {
+      "frase": "We ___ in the kitchen."
+     },
+     {
+      "frase": "We ___ very kind."
+     },
+     {
+      "frase": "We ___ in the park."
+     },
+     {
+      "frase": "You ___ a teacher."
+     },
+     {
+      "frase": "You ___ a student."
+     },
+     {
+      "frase": "You ___ a doctor."
+     },
+     {
+      "frase": "You ___ happy."
+     },
+     {
+      "frase": "You ___ tired."
+     },
+     {
+      "frase": "You ___ hungry."
+     },
+     {
+      "frase": "You ___ late."
+     },
+     {
+      "frase": "You ___ ready."
+     },
+     {
+      "frase": "You ___ from Colombia."
+     },
+     {
+      "frase": "You ___ at home."
+     },
+     {
+      "frase": "You ___ at school."
+     },
+     {
+      "frase": "You ___ 12 years old."
+     },
+     {
+      "frase": "You ___ my friend."
+     },
+     {
+      "frase": "You ___ in the kitchen."
+     },
+     {
+      "frase": "You ___ very kind."
+     },
+     {
+      "frase": "You ___ in the park."
+     },
+     {
+      "frase": "They ___ a teacher."
+     },
+     {
+      "frase": "They ___ a student."
+     },
+     {
+      "frase": "They ___ a doctor."
+     },
+     {
+      "frase": "They ___ happy."
+     },
+     {
+      "frase": "They ___ tired."
+     },
+     {
+      "frase": "They ___ hungry."
+     },
+     {
+      "frase": "They ___ late."
+     },
+     {
+      "frase": "They ___ ready."
+     },
+     {
+      "frase": "They ___ from Colombia."
+     },
+     {
+      "frase": "They ___ at home."
+     },
+     {
+      "frase": "They ___ at school."
+     },
+     {
+      "frase": "They ___ 12 years old."
+     },
+     {
+      "frase": "They ___ my friend."
+     },
+     {
+      "frase": "They ___ in the kitchen."
+     },
+     {
+      "frase": "They ___ very kind."
+     },
+     {
+      "frase": "They ___ in the park."
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 6 palabras en inglés. Mezcla afirmativas, negativas y preguntas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No estamos tristes\", \"en\": \"We aren't sad\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella es mi amiga",
+      "en": "She is my friend"
+     },
+     {
+      "es": "Ellos no están en casa",
+      "en": "They aren't at home"
+     },
+     {
+      "es": "¿Eres tú estudiante?",
+      "en": "Are you a student?"
+     },
+     {
+      "es": "No tengo hambre",
+      "en": "I'm not hungry"
+     },
+     {
+      "es": "Nosotros estamos felices",
+      "en": "We are happy"
+     },
+     {
+      "es": "¿Está él cansado?",
+      "en": "Is he tired?"
+     },
+     {
+      "es": "Él no es profesor",
+      "en": "He isn't a teacher"
+     },
+     {
+      "es": "Soy de Colombia",
+      "en": "I am from Colombia"
+     },
+     {
+      "es": "¿Son ellos tus primos?",
+      "en": "Are they your cousins?"
+     },
+     {
+      "es": "Es muy grande",
+      "en": "It is very big"
+     },
+     {
+      "es": "¿Estás listo?",
+      "en": "Are you ready?"
+     },
+     {
+      "es": "Ella no está cansada",
+      "en": "She isn't tired"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una respuesta es correcta y la otra es la trampa. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "instruccion": "Escribe {n} preguntas de sí o no en inglés que empiecen por Is o Are (nunca Am). Una clave: \"pregunta\". Ejemplo: [{{\"pregunta\": \"Is he a student?\"}}]",
+     "modo": "respuesta_corta"
+    },
+    "banco": [
+     {
+      "pregunta": "Are you happy?"
+     },
+     {
+      "pregunta": "Is he a student?"
+     },
+     {
+      "pregunta": "Is she a teacher?"
+     },
+     {
+      "pregunta": "Are they at home?"
+     },
+     {
+      "pregunta": "Are we late?"
+     },
+     {
+      "pregunta": "Is it cold?"
+     },
+     {
+      "pregunta": "Are you ready?"
+     },
+     {
+      "pregunta": "Is she tired?"
+     },
+     {
+      "pregunta": "Are they students?"
+     },
+     {
+      "pregunta": "Is he at school?"
+     },
+     {
+      "pregunta": "Are you hungry?"
+     },
+     {
+      "pregunta": "Is it new?"
+     },
+     {
+      "pregunta": "Are we friends?"
+     },
+     {
+      "pregunta": "Is he a doctor?"
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción. Mezcla afirmativas, negativas y preguntas. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella no es doctora.\", \"en\": [\"She is not a doctor.\", \"She isn't a doctor.\"]}}]",
+     "respuesta_corta_de": "error"
+    },
+    "banco": [
+     {
+      "es": "Nosotros somos estudiantes.",
+      "en": [
+       "We are students.",
+       "We're students."
+      ]
+     },
+     {
+      "es": "Él no está en la escuela.",
+      "en": [
+       "He is not at school.",
+       "He isn't at school.",
+       "He's not at school."
+      ]
+     },
+     {
+      "es": "¿Es ella tu hermana?",
+      "en": [
+       "Is she your sister?"
+      ]
+     },
+     {
+      "es": "Yo estoy cansado.",
+      "en": [
+       "I am tired.",
+       "I'm tired."
+      ]
+     },
+     {
+      "es": "Ellos no son médicos.",
+      "en": [
+       "They are not doctors.",
+       "They aren't doctors.",
+       "They're not doctors."
+      ]
+     },
+     {
+      "es": "¿Estás en casa?",
+      "en": [
+       "Are you at home?"
+      ]
+     },
+     {
+      "es": "Ella es de México.",
+      "en": [
+       "She is from Mexico.",
+       "She's from Mexico."
+      ]
+     },
+     {
+      "es": "Nosotros no estamos tarde.",
+      "en": [
+       "We are not late.",
+       "We aren't late.",
+       "We're not late."
+      ]
+     },
+     {
+      "es": "¿Es grande?",
+      "en": [
+       "Is it big?"
+      ]
+     },
+     {
+      "es": "Yo no soy profesora.",
+      "en": [
+       "I am not a teacher.",
+       "I'm not a teacher."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Qué es el verbo to be?",
+    "contenido": {
+     "parrafos": [
+      "Significa **ser** o **estar**. Cambia según quién habla: I **am**, she **is**, they **are**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "I → am",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativo",
+       "texto": "I am  ·  I'm"
+      },
+      {
+       "etiqueta": "Negativo",
+       "texto": "I am not  ·  I'm not"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Am I?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I am.  ·  No, I'm not."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "He · She · It → is",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativo",
+       "texto": "She is  ·  She's"
+      },
+      {
+       "etiqueta": "Negativo",
+       "texto": "She is not  ·  She isn't  ·  She's not"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Is she?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, she is.  ·  No, she isn't."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "You · We · They → are",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativo",
+       "texto": "They are  ·  They're"
+      },
+      {
+       "etiqueta": "Negativo",
+       "texto": "They are not  ·  They aren't  ·  They're not"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Are they?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, they are.  ·  No, they aren't."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "En la pregunta el verbo pasa al principio: She is → **Is** she?",
+      "La negación va después del verbo: is **not** = isn't, are **not** = aren't.",
+      "Con I se dice I'm not. No existe “I amn't”."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: respuesta corta afirmativa",
+    "contenido": {
+     "texto": "No se puede contraer el verbo cuando la respuesta es “yes”.",
+     "pares": [
+      {
+       "mal": "Are you happy? — Yes, I'm.",
+       "bien": "Are you happy? — Yes, I am."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

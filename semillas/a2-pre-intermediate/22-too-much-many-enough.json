@@ -1,0 +1,406 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "too-much-many-enough",
+  "nombre_corto": "S22",
+  "titulo": "Too, too much, too many y enough",
+  "descripcion": "Demasiado y suficiente: too + adjetivo, too much / too many + sustantivo, enough antes o después según el caso.",
+  "orden": 22,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: too (demasiado) + adjetivo, too much + incontable o después del verbo, too many + plural, y enough (suficiente): enough + sustantivo, adjetivo + enough, verbo + enough, y not enough. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"This cake is ___ sweet.\", \"opciones\": [\"too\", \"too much\", \"enough\", \"too many\"], \"correcta\": \"too\", \"pista\": \"demasiado + adjetivo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "This cake is ___ sweet.",
+      "opciones": [
+       "too",
+       "too much",
+       "enough",
+       "too many"
+      ],
+      "correcta": "too",
+      "pista": "demasiado + adjetivo"
+     },
+     {
+      "frase": "You have ___ free time.",
+      "opciones": [
+       "too much",
+       "too many",
+       "too",
+       "enough"
+      ],
+      "correcta": "too much",
+      "pista": "incontable"
+     },
+     {
+      "frase": "You eat ___ eggs.",
+      "opciones": [
+       "too many",
+       "too much",
+       "too",
+       "enough"
+      ],
+      "correcta": "too many",
+      "pista": "plural"
+     },
+     {
+      "frase": "They don't have ___ workers.",
+      "opciones": [
+       "enough",
+       "too",
+       "too many"
+      ],
+      "correcta": "enough",
+      "pista": "suficientes"
+     },
+     {
+      "frase": "She isn't old ___ to vote.",
+      "opciones": [
+       "enough",
+       "too",
+       "much"
+      ],
+      "correcta": "enough",
+      "pista": "adjetivo + enough"
+     },
+     {
+      "frase": "I earn ___ money.",
+      "opciones": [
+       "enough",
+       "too",
+       "too many"
+      ],
+      "correcta": "enough",
+      "pista": "enough + sustantivo"
+     },
+     {
+      "frase": "This place is big ___.",
+      "opciones": [
+       "enough",
+       "too",
+       "much"
+      ],
+      "correcta": "enough",
+      "pista": "adjetivo + enough"
+     },
+     {
+      "frase": "You work ___.",
+      "opciones": [
+       "too much",
+       "too many",
+       "too"
+      ],
+      "correcta": "too much",
+      "pista": "después del verbo"
+     },
+     {
+      "frase": "There were ___ people.",
+      "opciones": [
+       "too many",
+       "too much",
+       "too"
+      ],
+      "correcta": "too many",
+      "pista": "plural"
+     },
+     {
+      "frase": "I don't sleep ___.",
+      "opciones": [
+       "enough",
+       "too",
+       "many"
+      ],
+      "correcta": "enough",
+      "pista": "verbo + enough"
+     },
+     {
+      "frase": "You're clever ___ to see it.",
+      "opciones": [
+       "enough",
+       "too",
+       "very"
+      ],
+      "correcta": "enough",
+      "pista": "adjetivo + enough"
+     },
+     {
+      "frase": "We have ___ chairs.",
+      "opciones": [
+       "enough",
+       "too much",
+       "too"
+      ],
+      "correcta": "enough",
+      "pista": "enough + sustantivo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Este pastel es demasiado dulce\", \"en\": \"This cake is too sweet\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Este pastel es demasiado dulce",
+      "en": "This cake is too sweet"
+     },
+     {
+      "es": "Tienes demasiado tiempo libre",
+      "en": "You have too much free time"
+     },
+     {
+      "es": "Comes demasiados huevos",
+      "en": "You eat too many eggs"
+     },
+     {
+      "es": "No tienen suficientes trabajadores",
+      "en": "They don't have enough workers"
+     },
+     {
+      "es": "Ella no tiene edad suficiente para votar",
+      "en": "She isn't old enough to vote"
+     },
+     {
+      "es": "Este lugar es lo bastante grande",
+      "en": "This place is big enough"
+     },
+     {
+      "es": "Gano suficiente dinero",
+      "en": "I earn enough money"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Demasiado dulce\", \"correcta\": \"This cake is too sweet.\", \"incorrecta\": \"This cake is too much sweet.\", \"motivo\": \"Con un adjetivo se usa too, no too much.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Demasiado dulce",
+      "correcta": "This cake is too sweet.",
+      "incorrecta": "This cake is too much sweet.",
+      "motivo": "Con un adjetivo se usa too, no too much."
+     },
+     {
+      "pregunta": "Demasiado tiempo libre",
+      "correcta": "You have too much free time.",
+      "incorrecta": "You have too many free time.",
+      "motivo": "Free time no se cuenta: se usa too much."
+     },
+     {
+      "pregunta": "Demasiados huevos",
+      "correcta": "You eat too many eggs.",
+      "incorrecta": "You eat too much eggs.",
+      "motivo": "Eggs se cuenta: se usa too many."
+     },
+     {
+      "pregunta": "Edad suficiente",
+      "correcta": "She isn't old enough to vote.",
+      "incorrecta": "She isn't enough old to vote.",
+      "motivo": "Con un adjetivo, enough va después: old enough."
+     },
+     {
+      "pregunta": "Suficiente dinero",
+      "correcta": "I earn enough money.",
+      "incorrecta": "I earn money enough.",
+      "motivo": "Con un sustantivo, enough va antes: enough money."
+     },
+     {
+      "pregunta": "Lo bastante grande",
+      "correcta": "This place is big enough.",
+      "incorrecta": "This place is enough big.",
+      "motivo": "Con un adjetivo, enough va después: big enough."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Este pastel es demasiado dulce.\", \"en\": [\"This cake is too sweet.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Este pastel es demasiado dulce.",
+      "en": [
+       "This cake is too sweet."
+      ]
+     },
+     {
+      "es": "Tienes demasiado tiempo libre.",
+      "en": [
+       "You have too much free time."
+      ]
+     },
+     {
+      "es": "Comes demasiados huevos.",
+      "en": [
+       "You eat too many eggs."
+      ]
+     },
+     {
+      "es": "No tienen suficientes trabajadores.",
+      "en": [
+       "They don't have enough workers.",
+       "They do not have enough workers."
+      ]
+     },
+     {
+      "es": "Ella no tiene edad suficiente para votar.",
+      "en": [
+       "She isn't old enough to vote.",
+       "She is not old enough to vote."
+      ]
+     },
+     {
+      "es": "Este lugar es lo bastante grande.",
+      "en": [
+       "This place is big enough."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Demasiado o suficiente",
+    "contenido": {
+     "parrafos": [
+      "**Too** dice que hay **más de lo que quieres o necesitas**. **Enough** dice que hay **lo justo**. **Not enough** dice que hay **menos**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Demasiado",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "too + adjetivo",
+       "texto": "This cake is too sweet.  ·  You are too strict."
+      },
+      {
+       "etiqueta": "too much + incontable o después de un verbo",
+       "texto": "You have too much free time.  ·  You work too much."
+      },
+      {
+       "etiqueta": "too many + plural",
+       "texto": "You eat too many eggs.  ·  There were too many people."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Suficiente",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "enough + sustantivo",
+       "texto": "I earn enough money.  ·  We have enough chairs."
+      },
+      {
+       "etiqueta": "adjetivo + enough",
+       "texto": "This place is big enough.  ·  You're clever enough to see it."
+      },
+      {
+       "etiqueta": "verbo + enough",
+       "texto": "I think I sleep enough."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "No suficiente",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "not enough + sustantivo",
+       "texto": "They don't have enough workers."
+      },
+      {
+       "etiqueta": "not + adjetivo + enough",
+       "texto": "She isn't old enough to vote."
+      },
+      {
+       "etiqueta": "not + verbo + enough",
+       "texto": "I don't sleep enough."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Too** va antes del adjetivo; **enough** va **después** del adjetivo y **antes** del sustantivo.",
+      "**Too much** con lo que no se cuenta; **too many** con lo que sí.",
+      "**Too** no significa «muy»: significa «demasiado», y suele ser negativo."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: enough antes del adjetivo",
+    "contenido": {
+     "texto": "Con un adjetivo, enough va después.",
+     "pares": [
+      {
+       "es": "Edad suficiente",
+       "mal": "She isn't enough old to vote.",
+       "bien": "She isn't old enough to vote."
+      },
+      {
+       "es": "Demasiado dulce",
+       "mal": "This cake is too much sweet.",
+       "bien": "This cake is too sweet."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

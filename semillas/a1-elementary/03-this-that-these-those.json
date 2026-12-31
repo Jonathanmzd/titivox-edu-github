@@ -1,0 +1,409 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "this-that-these-those",
+  "nombre_corto": "S3",
+  "titulo": "This, that, these, those",
+  "descripcion": "Señalar cosas: this y these (aquí, cerca), that y those (allá, lejos), en singular y en plural.",
+  "orden": 3,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los demostrativos this, that, these y those: this (uno, aquí), that (uno, allá), these (varios, aquí), those (varios, allá). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ is a monster.\", \"opciones\": [\"This\", \"That\", \"These\", \"Those\"], \"correcta\": \"This\", \"pista\": \"aquí · uno\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ is a monster.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "This",
+      "pista": "aquí · uno"
+     },
+     {
+      "frase": "___ is a monster.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "That",
+      "pista": "allá · uno"
+     },
+     {
+      "frase": "___ are monsters.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "These",
+      "pista": "aquí · varios"
+     },
+     {
+      "frase": "___ are monsters.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "Those",
+      "pista": "allá · varios"
+     },
+     {
+      "frase": "___ is my phone.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "This",
+      "pista": "aquí · uno"
+     },
+     {
+      "frase": "___ are my keys.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "These",
+      "pista": "aquí · varios"
+     },
+     {
+      "frase": "___ is your house.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "That",
+      "pista": "allá · uno"
+     },
+     {
+      "frase": "___ are your friends.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "Those",
+      "pista": "allá · varios"
+     },
+     {
+      "frase": "___ is a good idea.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "This",
+      "pista": "aquí · uno"
+     },
+     {
+      "frase": "___ are cheap shoes.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "Those",
+      "pista": "allá · varios"
+     },
+     {
+      "frase": "___ is my teacher.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "That",
+      "pista": "allá · uno"
+     },
+     {
+      "frase": "___ are my books.",
+      "opciones": [
+       "This",
+       "That",
+       "These",
+       "Those"
+      ],
+      "correcta": "These",
+      "pista": "aquí · varios"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Este es mi libro\", \"en\": \"This is my book\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Este es mi libro",
+      "en": "This is my book"
+     },
+     {
+      "es": "Esas son mis llaves",
+      "en": "Those are my keys"
+     },
+     {
+      "es": "Eso es un monstruo",
+      "en": "That is a monster"
+     },
+     {
+      "es": "Estos son mis amigos",
+      "en": "These are my friends"
+     },
+     {
+      "es": "Aquel es mi coche",
+      "en": "That is my car"
+     },
+     {
+      "es": "Estas son manzanas",
+      "en": "These are apples"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Varias cosas, aquí cerca\", \"correcta\": \"These are my books.\", \"incorrecta\": \"This are my books.\", \"motivo\": \"These es plural y va con are; this es singular y va con is.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Varias cosas, aquí cerca",
+      "correcta": "These are my books.",
+      "incorrecta": "This are my books.",
+      "motivo": "These es plural y va con are; this es singular y va con is."
+     },
+     {
+      "pregunta": "Una cosa, aquí cerca",
+      "correcta": "This is my phone.",
+      "incorrecta": "These is my phone.",
+      "motivo": "This es singular y va con is; these es plural y va con are."
+     },
+     {
+      "pregunta": "Varias cosas, allá lejos",
+      "correcta": "Those are monsters.",
+      "incorrecta": "That are monsters.",
+      "motivo": "Those es plural y va con are; that es singular y va con is."
+     },
+     {
+      "pregunta": "Una cosa, allá lejos",
+      "correcta": "That is a monster.",
+      "incorrecta": "Those is a monster.",
+      "motivo": "That es singular y va con is; those es plural y va con are."
+     },
+     {
+      "pregunta": "Una cosa, aquí cerca",
+      "correcta": "This is my bag.",
+      "incorrecta": "This are my bag.",
+      "motivo": "This es singular: va con is, no con are."
+     },
+     {
+      "pregunta": "Varias cosas, allá lejos",
+      "correcta": "Those are my shoes.",
+      "incorrecta": "Those is my shoes.",
+      "motivo": "Those es plural: va con are, no con is."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Esto es un monstruo.\", \"en\": [\"This is a monster.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Esto es un monstruo.",
+      "en": [
+       "This is a monster."
+      ]
+     },
+     {
+      "es": "Esos son monstruos.",
+      "en": [
+       "Those are monsters."
+      ]
+     },
+     {
+      "es": "Aquellos son mis amigos.",
+      "en": [
+       "Those are my friends."
+      ]
+     },
+     {
+      "es": "Este es mi teléfono.",
+      "en": [
+       "This is my phone."
+      ]
+     },
+     {
+      "es": "Estas son mis llaves.",
+      "en": [
+       "These are my keys."
+      ]
+     },
+     {
+      "es": "Eso es una buena idea.",
+      "en": [
+       "That is a good idea.",
+       "That's a good idea."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Para qué sirven?",
+    "contenido": {
+     "parrafos": [
+      "**This**, **that**, **these** y **those** sirven para señalar cosas. Cambian según dos preguntas: ¿está cerca o lejos? y ¿es una o son varias?"
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Aquí, cerca (HERE)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Una cosa",
+       "texto": "This is a monster."
+      },
+      {
+       "etiqueta": "Varias cosas",
+       "texto": "These are monsters."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Allá, lejos (THERE)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Una cosa",
+       "texto": "That is a monster."
+      },
+      {
+       "etiqueta": "Varias cosas",
+       "texto": "Those are monsters."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Las cuatro formas",
+    "contenido": {
+     "items": [
+      {
+       "en": "This is a monster.",
+       "es": "Este es un monstruo."
+      },
+      {
+       "en": "That is a monster.",
+       "es": "Aquel es un monstruo."
+      },
+      {
+       "en": "These are monsters.",
+       "es": "Estos son monstruos."
+      },
+      {
+       "en": "Those are monsters.",
+       "es": "Aquellos son monstruos."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**This** y **that** son singular: van con **is**.",
+      "**These** y **those** son plural: van con **are**.",
+      "**This** y **these** señalan lo que está cerca; **that** y **those**, lo que está lejos.",
+      "Después de these y those, el sustantivo va en plural: these book ✗, these books ✓."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: no mezclar singular y plural",
+    "contenido": {
+     "texto": "El verbo tiene que coincidir con el demostrativo.",
+     "pares": [
+      {
+       "mal": "This are my books.",
+       "bien": "These are my books."
+      },
+      {
+       "mal": "That are monsters.",
+       "bien": "Those are monsters."
+      },
+      {
+       "mal": "These is my phone.",
+       "bien": "This is my phone."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

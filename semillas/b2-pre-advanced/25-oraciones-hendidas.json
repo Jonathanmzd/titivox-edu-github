@@ -1,0 +1,386 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "oraciones-hendidas",
+  "nombre_corto": "S25",
+  "titulo": "Oraciones hendidas (cleft sentences)",
+  "descripcion": "The person who..., It was Sheila who..., What I want is..., What she did was..., What happened was...",
+  "orden": 25,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las oraciones hendidas para enfatizar: the person who / the thing that / the place where / the day when / the reason why + ... + be; it + be + elemento + who/that; what / all (= the thing that) + ... + be; what + sujeto + do/does/did + be + (to) infinitivo (para una acción) y what happens/happened + is/was (that) (para toda una oración). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The person ___ hid the book was Sheila.\", \"opciones\": [\"who\", \"where\", \"which\"], \"correcta\": \"who\", \"pista\": \"persona\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The person ___ hid the book was Sheila.",
+      "opciones": [
+       "who",
+       "where",
+       "which"
+      ],
+      "correcta": "who",
+      "pista": "persona"
+     },
+     {
+      "frase": "The ___ Sheila hid the book was under the mattress.",
+      "opciones": [
+       "place which",
+       "place where",
+       "where place"
+      ],
+      "correcta": "place where",
+      "pista": "lugar"
+     },
+     {
+      "frase": "The day ___ I have to call is Monday.",
+      "opciones": [
+       "when",
+       "which day",
+       "where"
+      ],
+      "correcta": "when",
+      "pista": "día"
+     },
+     {
+      "frase": "The reason ___ I have to call is to make an appointment.",
+      "opciones": [
+       "for",
+       "why",
+       "because"
+      ],
+      "correcta": "why",
+      "pista": "razón"
+     },
+     {
+      "frase": "It was Sheila ___ hid the book.",
+      "opciones": [
+       "what",
+       "which",
+       "who"
+      ],
+      "correcta": "who",
+      "pista": "it + be + who"
+     },
+     {
+      "frase": "It was the book ___ Sheila hid.",
+      "opciones": [
+       "what",
+       "who",
+       "that"
+      ],
+      "correcta": "that",
+      "pista": "it + be + that"
+     },
+     {
+      "frase": "It's on Monday ___ I have to call.",
+      "opciones": [
+       "when it",
+       "that",
+       "which"
+      ],
+      "correcta": "that",
+      "pista": "it + be + that"
+     },
+     {
+      "frase": "___ I want is some of that cake.",
+      "opciones": [
+       "Which",
+       "What",
+       "That"
+      ],
+      "correcta": "What",
+      "pista": "lo que"
+     },
+     {
+      "frase": "All I want ___ some of that cake.",
+      "opciones": [
+       "is",
+       "it is",
+       "are"
+      ],
+      "correcta": "is",
+      "pista": "all = lo único"
+     },
+     {
+      "frase": "What you should do is ___ some money.",
+      "opciones": [
+       "saving",
+       "save",
+       "saved"
+      ],
+      "correcta": "save",
+      "pista": "acción"
+     },
+     {
+      "frase": "All he did was ___.",
+      "opciones": [
+       "screaming",
+       "screamed",
+       "scream"
+      ],
+      "correcta": "scream",
+      "pista": "acción con énfasis"
+     },
+     {
+      "frase": "What happened ___ that Sheila hid the book.",
+      "opciones": [
+       "was",
+       "is it",
+       "did"
+      ],
+      "correcta": "was",
+      "pista": "toda la oración"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Fue Sheila quien escondió el libro\", \"en\": \"It was Sheila who hid the book\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Fue Sheila quien escondió el libro",
+      "en": "It was Sheila who hid the book"
+     },
+     {
+      "es": "Lo que quiero es un poco de pastel",
+      "en": "What I want is some cake"
+     },
+     {
+      "es": "Lo único que quiero es dormir",
+      "en": "All I want is to sleep"
+     },
+     {
+      "es": "Lo que deberías hacer es ahorrar",
+      "en": "What you should do is save money"
+     },
+     {
+      "es": "Lo único que hizo fue gritar",
+      "en": "All he did was scream"
+     },
+     {
+      "es": "Es el lunes cuando tengo que llamar",
+      "en": "It's on Monday that I have to call"
+     },
+     {
+      "es": "Lo que pasa es que tiene miedo",
+      "en": "What happens is that he is afraid"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Lo que quiero es pastel\", \"correcta\": \"What I want is some cake.\", \"incorrecta\": \"That I want is some cake.\", \"motivo\": \"Lo que, al principio, se dice what.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Lo que quiero es pastel",
+      "correcta": "What I want is some cake.",
+      "incorrecta": "That I want is some cake.",
+      "motivo": "Lo que, al principio, se dice what."
+     },
+     {
+      "pregunta": "Fue Sheila quien lo escondió",
+      "correcta": "It was Sheila who hid it.",
+      "incorrecta": "Was Sheila who hid it.",
+      "motivo": "La oración hendida necesita it: It was Sheila who..."
+     },
+     {
+      "pregunta": "Lo que hizo fue esconder el libro",
+      "correcta": "What she did was hide the book.",
+      "incorrecta": "What she did was hid the book.",
+      "motivo": "Tras what ... did was va el verbo base (con o sin to)."
+     },
+     {
+      "pregunta": "Lo único que quiero es pastel",
+      "correcta": "All I want is some cake.",
+      "incorrecta": "All what I want is some cake.",
+      "motivo": "Se dice all I want, sin what."
+     },
+     {
+      "pregunta": "Lo que pasó fue que se fue",
+      "correcta": "What happened was that she left.",
+      "incorrecta": "What it happened was that she left.",
+      "motivo": "What es el sujeto de happened: no lleva it."
+     },
+     {
+      "pregunta": "El lugar donde lo escondió",
+      "correcta": "The place where she hid it was under the bed.",
+      "incorrecta": "The place which she hid it was under the bed.",
+      "motivo": "Para un lugar se usa where."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"La persona que escondió el libro debajo del colchón fue Sheila.\", \"en\": [\"The person who hid the book under the mattress was Sheila.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "La persona que escondió el libro debajo del colchón fue Sheila.",
+      "en": [
+       "The person who hid the book under the mattress was Sheila."
+      ]
+     },
+     {
+      "es": "Fue Sheila quien escondió el libro debajo del colchón.",
+      "en": [
+       "It was Sheila who hid the book under the mattress."
+      ]
+     },
+     {
+      "es": "Lo que quiero es un poco de ese pastel.",
+      "en": [
+       "What I want is some of that cake."
+      ]
+     },
+     {
+      "es": "Lo que deberías hacer es ahorrar algo de dinero.",
+      "en": [
+       "What you should do is save some money.",
+       "What you should do is to save some money."
+      ]
+     },
+     {
+      "es": "Lo único que hizo fue gritar.",
+      "en": [
+       "All he did was scream.",
+       "All he did was to scream."
+      ]
+     },
+     {
+      "es": "Lo que pasa es que tiene miedo de perder su inversión.",
+      "en": [
+       "What happens is that he is afraid of losing his investment.",
+       "What happens is he is afraid of losing his investment."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Partir la frase para enfatizar",
+    "contenido": {
+     "parrafos": [
+      "Una **oración hendida** parte una frase en dos para **destacar** una parte: la persona, la cosa, el lugar, el momento, la razón o la acción."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con un sustantivo o con it",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "the person who · the thing that",
+       "texto": "The person who hid the book was Sheila. · The thing Sheila hid was the book."
+      },
+      {
+       "etiqueta": "the place where · the day when · the reason why",
+       "texto": "The place where Sheila hid the book was under the mattress."
+      },
+      {
+       "etiqueta": "it + be + ... + who / that",
+       "texto": "It was Sheila who hid the book. · It was under the mattress that Sheila hid the book."
+      },
+      {
+       "etiqueta": "it + be + tiempo o propósito + that",
+       "texto": "It's on Monday that I have to call. · It's to schedule an appointment that I have to call."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con what y all",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "what / all = the thing(s) that",
+       "texto": "What Sheila hid was the book. · All I want is some of that cake. (más énfasis)"
+      },
+      {
+       "etiqueta": "what + sujeto + do + be + (to) infinitivo",
+       "texto": "What Sheila did was (to) hide the book. · What you should do is (to) save some money."
+      },
+      {
+       "etiqueta": "what happens / happened + is / was (that)",
+       "texto": "What happened was that Sheila hid the book."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**What** = lo que; **all** = lo único que.",
+      "Tras **what ... did was** va el verbo base, con o sin **to**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: that en vez de what",
+    "contenido": {
+     "texto": "Lo que, al principio, es what.",
+     "pares": [
+      {
+       "es": "Lo que necesito es tiempo",
+       "mal": "That I need is time.",
+       "bien": "What I need is time."
+      },
+      {
+       "es": "Lo único que quiero",
+       "mal": "All what I want",
+       "bien": "All I want"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

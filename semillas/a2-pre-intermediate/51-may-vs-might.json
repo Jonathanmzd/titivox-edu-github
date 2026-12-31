@@ -1,0 +1,389 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "may-vs-might",
+  "nombre_corto": "S51",
+  "titulo": "May y might",
+  "descripcion": "Posibilidad futura y presente (may / might) y permisos (may).",
+  "orden": 51,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: may y might para la posibilidad futura (They may win) y la suposición presente (They may be brothers), may not / might not, y may para dar, negar o pedir permiso (You may sit here. May I come in?). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"They ___ win the match.\", \"opciones\": [\"may\", \"mays\", \"may to\"], \"correcta\": \"may\", \"pista\": \"quizá ganen\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "They ___ win the match.",
+      "opciones": [
+       "may",
+       "mays",
+       "may to"
+      ],
+      "correcta": "may",
+      "pista": "quizá ganen"
+     },
+     {
+      "frase": "We ___ not arrive on time.",
+      "opciones": [
+       "might",
+       "mights",
+       "don't"
+      ],
+      "correcta": "might",
+      "pista": "quizá no lleguemos"
+     },
+     {
+      "frase": "I ___ come with you.",
+      "opciones": [
+       "might",
+       "mights",
+       "will"
+      ],
+      "correcta": "might",
+      "pista": "quizá vaya"
+     },
+     {
+      "frase": "They ___ be brothers.",
+      "opciones": [
+       "may",
+       "mays",
+       "are"
+      ],
+      "correcta": "may",
+      "pista": "suposición presente"
+     },
+     {
+      "frase": "He ___ not have a job.",
+      "opciones": [
+       "may",
+       "mays",
+       "doesn't"
+      ],
+      "correcta": "may",
+      "pista": "suposición presente"
+     },
+     {
+      "frase": "You ___ sit here.",
+      "opciones": [
+       "may",
+       "might",
+       "mays"
+      ],
+      "correcta": "may",
+      "pista": "das permiso"
+     },
+     {
+      "frase": "You ___ not use your phone.",
+      "opciones": [
+       "may",
+       "mights",
+       "doesn't"
+      ],
+      "correcta": "may",
+      "pista": "niegas permiso"
+     },
+     {
+      "frase": "___ I come in?",
+      "opciones": [
+       "May",
+       "Might",
+       "Do"
+      ],
+      "correcta": "May",
+      "pista": "pides permiso"
+     },
+     {
+      "frase": "We ___ go on holiday.",
+      "opciones": [
+       "may",
+       "mays",
+       "are"
+      ],
+      "correcta": "may",
+      "pista": "quizá vayamos"
+     },
+     {
+      "frase": "She ___ be at home.",
+      "opciones": [
+       "may",
+       "mays",
+       "does"
+      ],
+      "correcta": "may",
+      "pista": "suposición presente"
+     },
+     {
+      "frase": "It ___ rain tomorrow.",
+      "opciones": [
+       "might",
+       "mights",
+       "does"
+      ],
+      "correcta": "might",
+      "pista": "quizá llueva"
+     },
+     {
+      "frase": "___ I use your pen?",
+      "opciones": [
+       "May",
+       "Do",
+       "Might"
+      ],
+      "correcta": "May",
+      "pista": "pides permiso"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Quizá ganen el partido\", \"en\": \"They may win the match\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Quizá ganen el partido",
+      "en": "They may win the match"
+     },
+     {
+      "es": "Quizá no lleguemos a tiempo",
+      "en": "We might not arrive on time"
+     },
+     {
+      "es": "Quizá vaya contigo",
+      "en": "I might come with you"
+     },
+     {
+      "es": "Quizá sean hermanos",
+      "en": "They may be brothers"
+     },
+     {
+      "es": "Puedes sentarte aquí",
+      "en": "You may sit here"
+     },
+     {
+      "es": "No puedes usar tu teléfono",
+      "en": "You may not use your phone"
+     },
+     {
+      "es": "¿Puedo entrar?",
+      "en": "May I come in"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Quizá ganen\", \"correcta\": \"They may win the match.\", \"incorrecta\": \"They mays win the match.\", \"motivo\": \"May no cambia: no lleva -s con he, she ni it.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Quizá ganen",
+      "correcta": "They may win the match.",
+      "incorrecta": "They mays win the match.",
+      "motivo": "May no cambia: no lleva -s con he, she ni it."
+     },
+     {
+      "pregunta": "Quizá no lleguemos",
+      "correcta": "We might not arrive on time.",
+      "incorrecta": "We don't might arrive on time.",
+      "motivo": "Might ya tiene su negativa: might not, sin don't."
+     },
+     {
+      "pregunta": "Pide permiso",
+      "correcta": "May I come in?",
+      "incorrecta": "Do I may come in?",
+      "motivo": "May no usa do: la pregunta empieza con may."
+     },
+     {
+      "pregunta": "Quizá venga",
+      "correcta": "I might come with you.",
+      "incorrecta": "I might to come with you.",
+      "motivo": "Después de might el verbo va sin to."
+     },
+     {
+      "pregunta": "Quizá sean hermanos",
+      "correcta": "They may be brothers.",
+      "incorrecta": "They may are brothers.",
+      "motivo": "Después de may el verbo va en infinitivo: be."
+     },
+     {
+      "pregunta": "No puedes usar el teléfono",
+      "correcta": "You may not use your phone.",
+      "incorrecta": "You may don't use your phone.",
+      "motivo": "La negativa de may es may not."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Quizá ganen el partido.\", \"en\": [\"They may win the match.\", \"They might win the match.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Quizá ganen el partido.",
+      "en": [
+       "They may win the match.",
+       "They might win the match."
+      ]
+     },
+     {
+      "es": "Quizá no lleguemos a tiempo.",
+      "en": [
+       "We might not arrive on time.",
+       "We may not arrive on time."
+      ]
+     },
+     {
+      "es": "Quizá vaya contigo.",
+      "en": [
+       "I might come with you.",
+       "I may come with you."
+      ]
+     },
+     {
+      "es": "Quizá sean hermanos.",
+      "en": [
+       "They may be brothers.",
+       "They might be brothers."
+      ]
+     },
+     {
+      "es": "Puedes sentarte aquí.",
+      "en": [
+       "You may sit here."
+      ]
+     },
+     {
+      "es": "¿Puedo entrar?",
+      "en": [
+       "May I come in?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "May y might",
+    "contenido": {
+     "parrafos": [
+      "**May** y **might** hablan de **posibilidad**. **May** además sirve para **permisos**, más formales que can."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Posibilidad futura",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Quizá algo pase o no",
+       "texto": "They may / might win the match.  ·  We may not / might not arrive on time."
+      },
+      {
+       "etiqueta": "Quizá alguien haga algo",
+       "texto": "I may / might come with you.  ·  We may not / might not go on holiday."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Suposición en el presente",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Quizá algo es o no es verdad",
+       "texto": "They may / might be brothers.  ·  He may not / might not have a job."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sólo con may: permisos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Dar o negar permiso",
+       "texto": "You may sit here.  ·  You may not use your phone."
+      },
+      {
+       "etiqueta": "Pedir permiso",
+       "texto": "May I come in?"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**May** y **might** no cambian con he, she, it y el verbo va **sin to**.",
+      "La negativa es **may not** o **might not**; **no se usa do**.",
+      "**May** puede dar permiso; **might**, no."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: do con may o might",
+    "contenido": {
+     "texto": "Son verbos especiales: no necesitan ayuda.",
+     "pares": [
+      {
+       "es": "¿Puedo entrar?",
+       "mal": "Do I may come in?",
+       "bien": "May I come in?"
+      },
+      {
+       "es": "Quizá no lleguemos",
+       "mal": "We don't might arrive on time.",
+       "bien": "We might not arrive on time."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

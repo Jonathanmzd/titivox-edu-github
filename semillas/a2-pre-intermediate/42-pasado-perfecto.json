@@ -1,0 +1,383 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "pasado-perfecto",
+  "nombre_corto": "S42",
+  "titulo": "Pasado perfecto",
+  "descripcion": "Una acción anterior a otra del pasado: had + participio (I saw that someone had left a note).",
+  "orden": 42,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el pasado perfecto: had + participio pasado para una acción anterior a otra del pasado (I opened the door and I saw that someone had left a note), negativa (hadn't worked), pregunta (Had you worked?) y respuestas cortas (Yes, I had. / No, I hadn't.). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I saw that someone ___ left a note.\", \"opciones\": [\"had\", \"has\", \"have\"], \"correcta\": \"had\", \"pista\": \"antes de lo que vi\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I saw that someone ___ left a note.",
+      "opciones": [
+       "had",
+       "has",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "antes de lo que vi"
+     },
+     {
+      "frase": "She ___ worked there before.",
+      "opciones": [
+       "had",
+       "has",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "ella, antes"
+     },
+     {
+      "frase": "They ___ not worked.",
+      "opciones": [
+       "had",
+       "has",
+       "did"
+      ],
+      "correcta": "had",
+      "pista": "negativa"
+     },
+     {
+      "frase": "___ you worked there?",
+      "opciones": [
+       "Had",
+       "Have",
+       "Did"
+      ],
+      "correcta": "Had",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "Yes, I ___.",
+      "opciones": [
+       "had",
+       "have",
+       "did"
+      ],
+      "correcta": "had",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, she ___.",
+      "opciones": [
+       "hadn't",
+       "hasn't",
+       "didn't"
+      ],
+      "correcta": "hadn't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "When I arrived, the film had already ___.",
+      "opciones": [
+       "started",
+       "start",
+       "starting"
+      ],
+      "correcta": "started",
+      "pista": "participio"
+     },
+     {
+      "frase": "He had ___ his keys.",
+      "opciones": [
+       "lost",
+       "lose",
+       "losed"
+      ],
+      "correcta": "lost",
+      "pista": "participio de lose"
+     },
+     {
+      "frase": "I ___ eaten when she called.",
+      "opciones": [
+       "had",
+       "has",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "antes de la llamada"
+     },
+     {
+      "frase": "She said she ___ seen it.",
+      "opciones": [
+       "had",
+       "has",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "antes de decirlo"
+     },
+     {
+      "frase": "We ___ finished before they came.",
+      "opciones": [
+       "had",
+       "has",
+       "did"
+      ],
+      "correcta": "had",
+      "pista": "antes de que llegaran"
+     },
+     {
+      "frase": "I hadn't ___ him before.",
+      "opciones": [
+       "met",
+       "meet",
+       "meeted"
+      ],
+      "correcta": "met",
+      "pista": "participio de meet"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Vi que alguien había dejado una nota\", \"en\": \"I saw that someone had left a note\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Vi que alguien había dejado una nota",
+      "en": "I saw that someone had left a note"
+     },
+     {
+      "es": "Ella había trabajado allí antes",
+      "en": "She had worked there before"
+     },
+     {
+      "es": "Ellos no habían trabajado",
+      "en": "They hadn't worked"
+     },
+     {
+      "es": "¿Habías trabajado allí?",
+      "en": "Had you worked there"
+     },
+     {
+      "es": "Cuando llegué, la película ya había empezado",
+      "en": "When I arrived the film had already started"
+     },
+     {
+      "es": "Él había perdido sus llaves",
+      "en": "He had lost his keys"
+     },
+     {
+      "es": "Yo no lo había conocido antes",
+      "en": "I hadn't met him before"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Había dejado una nota\", \"correcta\": \"Someone had left a note.\", \"incorrecta\": \"Someone had leave a note.\", \"motivo\": \"El pasado perfecto lleva el participio: left, no leave.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Había dejado una nota",
+      "correcta": "Someone had left a note.",
+      "incorrecta": "Someone had leave a note.",
+      "motivo": "El pasado perfecto lleva el participio: left, no leave."
+     },
+     {
+      "pregunta": "Ella había trabajado",
+      "correcta": "She had worked.",
+      "incorrecta": "She has worked.",
+      "motivo": "Para algo anterior a otra cosa del pasado se usa had, no has."
+     },
+     {
+      "pregunta": "¿Habías trabajado?",
+      "correcta": "Had you worked there?",
+      "incorrecta": "Did you had worked there?",
+      "motivo": "La pregunta empieza con had, sin did."
+     },
+     {
+      "pregunta": "No habían trabajado",
+      "correcta": "They hadn't worked.",
+      "incorrecta": "They didn't had worked.",
+      "motivo": "Had ya tiene su negativa: hadn't, sin didn't."
+     },
+     {
+      "pregunta": "La película ya había empezado",
+      "correcta": "The film had already started.",
+      "incorrecta": "The film had already start.",
+      "motivo": "Después de had va el participio: started."
+     },
+     {
+      "pregunta": "Él había perdido las llaves",
+      "correcta": "He had lost his keys.",
+      "incorrecta": "He had losed his keys.",
+      "motivo": "Lose es irregular: su participio es lost."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Abrí la puerta y vi que alguien había dejado una nota.\", \"en\": [\"I opened the door and I saw that someone had left a note.\", \"I opened the door and saw that someone had left a note.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Abrí la puerta y vi que alguien había dejado una nota.",
+      "en": [
+       "I opened the door and I saw that someone had left a note.",
+       "I opened the door and saw that someone had left a note."
+      ]
+     },
+     {
+      "es": "Ella había trabajado allí antes.",
+      "en": [
+       "She had worked there before."
+      ]
+     },
+     {
+      "es": "Ellos no habían trabajado.",
+      "en": [
+       "They hadn't worked.",
+       "They had not worked."
+      ]
+     },
+     {
+      "es": "¿Habías trabajado allí?",
+      "en": [
+       "Had you worked there?"
+      ]
+     },
+     {
+      "es": "Cuando llegué, la película ya había empezado.",
+      "en": [
+       "When I arrived, the film had already started.",
+       "When I arrived, the movie had already started."
+      ]
+     },
+     {
+      "es": "Él había perdido sus llaves.",
+      "en": [
+       "He had lost his keys."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Antes del pasado",
+    "contenido": {
+     "parrafos": [
+      "El **pasado perfecto** se usa para una acción que ocurrió **antes de otra acción del pasado**. Se forma con **had + participio pasado**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I / you / he / she / it / we / they had worked  ·  'd worked"
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "had not worked  ·  hadn't worked"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Had you worked?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I had.  ·  No, I hadn't."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se usa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden de los hechos",
+       "texto": "I opened the door (pasado) and I saw that someone had left a note (antes)."
+      },
+      {
+       "etiqueta": "Línea de tiempo",
+       "texto": "antes en el pasado (had left)  →  pasado (opened, saw)  →  ahora"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Had** es igual para todas las personas.",
+      "El verbo principal va en **participio**: left, started, lost.",
+      "Se usa para la acción que pasó **primero**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: did con had",
+    "contenido": {
+     "texto": "Had ya hace sola la pregunta y la negativa.",
+     "pares": [
+      {
+       "es": "¿Habías trabajado?",
+       "mal": "Did you had worked there?",
+       "bien": "Had you worked there?"
+      },
+      {
+       "es": "No habían trabajado",
+       "mal": "They didn't had worked.",
+       "bien": "They hadn't worked."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

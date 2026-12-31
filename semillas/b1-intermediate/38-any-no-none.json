@@ -1,0 +1,389 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "any-no-none",
+  "nombre_corto": "S38",
+  "titulo": "Any, no y none",
+  "descripcion": "Any en negativas y preguntas (y 'cualquiera'), no + sustantivo y none solo.",
+  "orden": 38,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: any (en negativas y preguntas, anybody, anything, anywhere; y en afirmativas con el sentido de cualquiera), no + sustantivo y nobody/nothing/nowhere con verbo afirmativo, y none (sin sustantivo, o none of + sustantivo/pronombre). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I don't have ___ friends.\", \"opciones\": [\"any\", \"no\", \"none\"], \"correcta\": \"any\", \"pista\": \"negativa\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I don't have ___ friends.",
+      "opciones": [
+       "any",
+       "no",
+       "none"
+      ],
+      "correcta": "any",
+      "pista": "negativa"
+     },
+     {
+      "frase": "Is there any milk? No, there isn't ___.",
+      "opciones": [
+       "no",
+       "any",
+       "none"
+      ],
+      "correcta": "any",
+      "pista": "respuesta"
+     },
+     {
+      "frase": "I don't have ___ to ask for help.",
+      "opciones": [
+       "none",
+       "anybody",
+       "nobody"
+      ],
+      "correcta": "anybody",
+      "pista": "negativa"
+     },
+     {
+      "frase": "You can come ___ weekend.",
+      "opciones": [
+       "no",
+       "any",
+       "none"
+      ],
+      "correcta": "any",
+      "pista": "cualquiera"
+     },
+     {
+      "frase": "I have ___ friends.",
+      "opciones": [
+       "none",
+       "no",
+       "any"
+      ],
+      "correcta": "no",
+      "pista": "verbo afirmativo"
+     },
+     {
+      "frase": "I have ___ to help me.",
+      "opciones": [
+       "nobody",
+       "anybody",
+       "none"
+      ],
+      "correcta": "nobody",
+      "pista": "nadie"
+     },
+     {
+      "frase": "We went ___.",
+      "opciones": [
+       "anywhere",
+       "nowhere",
+       "none"
+      ],
+      "correcta": "nowhere",
+      "pista": "a ningún sitio"
+     },
+     {
+      "frase": "How many do you have? ___.",
+      "opciones": [
+       "No",
+       "None",
+       "Any"
+      ],
+      "correcta": "None",
+      "pista": "solo"
+     },
+     {
+      "frase": "___ of the students is from France.",
+      "opciones": [
+       "None",
+       "No",
+       "Any"
+      ],
+      "correcta": "None",
+      "pista": "ninguno de"
+     },
+     {
+      "frase": "We didn't go ___.",
+      "opciones": [
+       "nowhere",
+       "none",
+       "anywhere"
+      ],
+      "correcta": "anywhere",
+      "pista": "negativa"
+     },
+     {
+      "frase": "We use ___ fertilizer.",
+      "opciones": [
+       "none",
+       "no",
+       "any"
+      ],
+      "correcta": "no",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "___ idiot could use this phone.",
+      "opciones": [
+       "Any",
+       "None",
+       "No"
+      ],
+      "correcta": "Any",
+      "pista": "cualquiera"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No tengo amigos\", \"en\": \"I don't have any friends\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No tengo amigos",
+      "en": "I don't have any friends"
+     },
+     {
+      "es": "No tengo amigos",
+      "en": "I have no friends"
+     },
+     {
+      "es": "No tengo a nadie que me ayude",
+      "en": "I have nobody to help me"
+     },
+     {
+      "es": "Puedes venir cualquier fin de semana",
+      "en": "You can come any weekend"
+     },
+     {
+      "es": "No fuimos a ningún sitio",
+      "en": "We didn't go anywhere"
+     },
+     {
+      "es": "Pensé que tenía dinero pero no tengo nada",
+      "en": "I thought I had money but I have none"
+     },
+     {
+      "es": "Ninguno de ellos es de Francia",
+      "en": "None of them is from France"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No tengo amigos\", \"correcta\": \"I have no friends.\", \"incorrecta\": \"I don't have no friends.\", \"motivo\": \"No usa el verbo en afirmativa; con don't se usa any.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No tengo amigos",
+      "correcta": "I have no friends.",
+      "incorrecta": "I don't have no friends.",
+      "motivo": "No usa el verbo en afirmativa; con don't se usa any."
+     },
+     {
+      "pregunta": "¿Cuántos tienes? —Ninguno",
+      "correcta": "None.",
+      "incorrecta": "No.",
+      "motivo": "Sin sustantivo, para decir ninguno se usa none."
+     },
+     {
+      "pregunta": "No conozco a nadie",
+      "correcta": "I don't know anybody.",
+      "incorrecta": "I don't know nobody.",
+      "motivo": "Con verbo negativo va anybody; nobody va con verbo afirmativo."
+     },
+     {
+      "pregunta": "No fuimos a ninguna parte",
+      "correcta": "We went nowhere.",
+      "incorrecta": "We didn't go nowhere.",
+      "motivo": "Nowhere ya es negativo: el verbo va en afirmativa."
+     },
+     {
+      "pregunta": "Ningún estudiante",
+      "correcta": "None of the students came.",
+      "incorrecta": "None students came.",
+      "motivo": "None va con of + the + sustantivo; o se dice no students."
+     },
+     {
+      "pregunta": "Puedes venir cualquier día",
+      "correcta": "You can come any day.",
+      "incorrecta": "You can come no day.",
+      "motivo": "En afirmativa, any significa cualquiera."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"No tengo amigos.\", \"en\": [\"I don't have any friends.\", \"I have no friends.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "No tengo amigos.",
+      "en": [
+       "I don't have any friends.",
+       "I have no friends."
+      ]
+     },
+     {
+      "es": "¿Hay leche? No, no hay.",
+      "en": [
+       "Is there any milk? No, there isn't.",
+       "Is there any milk? No, there isn't any."
+      ]
+     },
+     {
+      "es": "No tengo a nadie que me ayude.",
+      "en": [
+       "I have nobody to help me.",
+       "I don't have anybody to help me.",
+       "I have no one to help me."
+      ]
+     },
+     {
+      "es": "Puedes venir cualquier fin de semana.",
+      "en": [
+       "You can come any weekend."
+      ]
+     },
+     {
+      "es": "No fuimos a ninguna parte.",
+      "en": [
+       "We didn't go anywhere.",
+       "We went nowhere."
+      ]
+     },
+     {
+      "es": "Ninguno de los estudiantes es de Francia.",
+      "en": [
+       "None of the students is from France.",
+       "None of the students are from France."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tres formas de decir nada",
+    "contenido": {
+     "parrafos": [
+      "**Any** va con verbo **negativo** o en preguntas. **No** y **none** van con verbo **afirmativo**, porque ellos ya niegan."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "any",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "any (+ sustantivo)",
+       "texto": "I don't have any friends. · Is there any milk? No, there isn't any."
+      },
+      {
+       "etiqueta": "anybody, anything, anywhere",
+       "texto": "I don't have anybody to ask. · We didn't go anywhere."
+      },
+      {
+       "etiqueta": "En afirmativa = cualquiera",
+       "texto": "You can come any weekend."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "no y none",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "no + sustantivo",
+       "texto": "I have no friends. · We use no fertilizer."
+      },
+      {
+       "etiqueta": "nobody, nothing, nowhere",
+       "texto": "I have nobody to help me. · We went nowhere."
+      },
+      {
+       "etiqueta": "none (solo)",
+       "texto": "'How many friends do you have?' 'None.'"
+      },
+      {
+       "etiqueta": "none of + sustantivo / pronombre",
+       "texto": "None of the students / None of them is/are from France."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Una sola negación por frase: **don't + any** o **no** con verbo afirmativo.",
+      "**None** nunca va directo con un sustantivo: **none of the** students."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: doble negación",
+    "contenido": {
+     "texto": "En inglés no se niega dos veces.",
+     "pares": [
+      {
+       "es": "No tengo nada",
+       "mal": "I don't have nothing.",
+       "bien": "I don't have anything."
+      },
+      {
+       "es": "No vino nadie",
+       "mal": "Nobody didn't come.",
+       "bien": "Nobody came."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

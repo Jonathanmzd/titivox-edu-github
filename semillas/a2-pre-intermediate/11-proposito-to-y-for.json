@@ -1,0 +1,378 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "proposito-to-y-for",
+  "nombre_corto": "S11",
+  "titulo": "Propósito: to y for",
+  "descripcion": "Decir para qué se hace algo (to + verbo) y para qué sirve algo (for + sustantivo o -ing).",
+  "orden": 11,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el propósito con to y for: to + infinitivo para decir por qué hacemos algo (I went to the shop to buy milk), for + sustantivo (for some milk), y for + -ing sólo para decir para qué se usa algo (used for protecting). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I went to the shop ___ buy some milk.\", \"opciones\": [\"to\", \"for\", \"for buying\"], \"correcta\": \"to\", \"pista\": \"por qué lo hago\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I went to the shop ___ buy some milk.",
+      "opciones": [
+       "to",
+       "for",
+       "for buying"
+      ],
+      "correcta": "to",
+      "pista": "por qué lo hago"
+     },
+     {
+      "frase": "I went to the shop ___ some milk.",
+      "opciones": [
+       "for",
+       "to",
+       "to buy"
+      ],
+      "correcta": "for",
+      "pista": "para + sustantivo"
+     },
+     {
+      "frase": "These gloves are used ___ protect your hands.",
+      "opciones": [
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "para qué sirve"
+     },
+     {
+      "frase": "These gloves are used ___ protection.",
+      "opciones": [
+       "for",
+       "to"
+      ],
+      "correcta": "for",
+      "pista": "para + sustantivo"
+     },
+     {
+      "frase": "These gloves are used ___ protecting your hands.",
+      "opciones": [
+       "for",
+       "to",
+       "to protecting"
+      ],
+      "correcta": "for",
+      "pista": "para qué se usa + -ing"
+     },
+     {
+      "frase": "She called ___ ask the time.",
+      "opciones": [
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "por qué lo hace"
+     },
+     {
+      "frase": "He went out ___ a coffee.",
+      "opciones": [
+       "for",
+       "to"
+      ],
+      "correcta": "for",
+      "pista": "para + sustantivo"
+     },
+     {
+      "frase": "I use a knife ___ cut bread.",
+      "opciones": [
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "para qué lo uso"
+     },
+     {
+      "frase": "I use a knife ___ cutting bread.",
+      "opciones": [
+       "for",
+       "to"
+      ],
+      "correcta": "for",
+      "pista": "para qué sirve + -ing"
+     },
+     {
+      "frase": "We went to the park ___ play.",
+      "opciones": [
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "por qué vamos"
+     },
+     {
+      "frase": "She went to the bank ___ money.",
+      "opciones": [
+       "for",
+       "to"
+      ],
+      "correcta": "for",
+      "pista": "para + sustantivo"
+     },
+     {
+      "frase": "A pen is used ___ writing.",
+      "opciones": [
+       "for",
+       "to"
+      ],
+      "correcta": "for",
+      "pista": "para qué sirve + -ing"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Fui a la tienda a comprar leche\", \"en\": \"I went to the shop to buy some milk\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Fui a la tienda a comprar leche",
+      "en": "I went to the shop to buy some milk"
+     },
+     {
+      "es": "Fui a la tienda por leche",
+      "en": "I went to the shop for some milk"
+     },
+     {
+      "es": "Estos guantes sirven para proteger las manos",
+      "en": "These gloves are used to protect your hands"
+     },
+     {
+      "es": "Estos guantes sirven para la protección",
+      "en": "These gloves are used for protection"
+     },
+     {
+      "es": "Usé un cuchillo para cortar pan",
+      "en": "I used a knife to cut bread"
+     },
+     {
+      "es": "Salió por un café",
+      "en": "He went out for a coffee"
+     },
+     {
+      "es": "Llamó para preguntar la hora",
+      "en": "She called to ask the time"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Fui a la tienda a comprar leche\", \"correcta\": \"I went to the shop to buy some milk.\", \"incorrecta\": \"I went to the shop for buying some milk.\", \"motivo\": \"Para decir por qué haces algo se usa to + infinitivo, no for + -ing.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Fui a la tienda a comprar leche",
+      "correcta": "I went to the shop to buy some milk.",
+      "incorrecta": "I went to the shop for buying some milk.",
+      "motivo": "Para decir por qué haces algo se usa to + infinitivo, no for + -ing."
+     },
+     {
+      "pregunta": "Fui por leche",
+      "correcta": "I went to the shop for some milk.",
+      "incorrecta": "I went to the shop to some milk.",
+      "motivo": "Con un sustantivo se usa for: for some milk."
+     },
+     {
+      "pregunta": "Sirven para proteger",
+      "correcta": "These gloves are used to protect your hands.",
+      "incorrecta": "These gloves are used for protect your hands.",
+      "motivo": "Después de for no va el infinitivo: for protecting o to protect."
+     },
+     {
+      "pregunta": "Sirven para proteger",
+      "correcta": "These gloves are used for protecting your hands.",
+      "incorrecta": "These gloves are used to protecting your hands.",
+      "motivo": "Después de to va el infinitivo, no -ing."
+     },
+     {
+      "pregunta": "Usé un cuchillo para cortar",
+      "correcta": "I use a knife to cut bread.",
+      "incorrecta": "I use a knife for cut bread.",
+      "motivo": "Para el propósito se usa to + infinitivo."
+     },
+     {
+      "pregunta": "Salió por un café",
+      "correcta": "He went out for a coffee.",
+      "incorrecta": "He went out to a coffee.",
+      "motivo": "Con un sustantivo se usa for."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Fui a la tienda a comprar leche.\", \"en\": [\"I went to the shop to buy some milk.\", \"I went to the store to buy some milk.\", \"I went to the shop to buy milk.\", \"I went to the store to buy milk.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Fui a la tienda a comprar leche.",
+      "en": [
+       "I went to the shop to buy some milk.",
+       "I went to the store to buy some milk.",
+       "I went to the shop to buy milk.",
+       "I went to the store to buy milk."
+      ]
+     },
+     {
+      "es": "Fui a la tienda por leche.",
+      "en": [
+       "I went to the shop for some milk.",
+       "I went to the store for some milk.",
+       "I went to the shop for milk.",
+       "I went to the store for milk."
+      ]
+     },
+     {
+      "es": "Estos guantes sirven para proteger las manos.",
+      "en": [
+       "These gloves are used to protect your hands.",
+       "These gloves are used for protecting your hands."
+      ]
+     },
+     {
+      "es": "Usé un cuchillo para cortar pan.",
+      "en": [
+       "I used a knife to cut bread."
+      ]
+     },
+     {
+      "es": "Salió por un café.",
+      "en": [
+       "He went out for a coffee."
+      ]
+     },
+     {
+      "es": "Llamó para preguntar la hora.",
+      "en": [
+       "She called to ask the time."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Para qué?",
+    "contenido": {
+     "parrafos": [
+      "En inglés hay dos formas de decir **para qué**: **to + verbo** y **for + sustantivo**. Con **for + -ing** se dice para qué **sirve** algo, no por qué lo haces."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Por qué hacemos algo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "to + infinitivo",
+       "texto": "I went to the shop to buy some milk."
+      },
+      {
+       "etiqueta": "for + sustantivo",
+       "texto": "I went to the shop for some milk."
+      },
+      {
+       "etiqueta": "for + -ing: no",
+       "texto": "I went to the shop for buying some milk. ✗"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Para qué sirve algo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "to + infinitivo",
+       "texto": "These gloves are used to protect your hands."
+      },
+      {
+       "etiqueta": "for + sustantivo",
+       "texto": "These gloves are used for protection."
+      },
+      {
+       "etiqueta": "for + -ing",
+       "texto": "These gloves are used for protecting your hands."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Para decir **por qué haces algo**: **to + verbo** o **for + sustantivo**.",
+      "**For + -ing** sólo sirve para decir **para qué se usa** una cosa.",
+      "Después de **to** va el verbo en infinitivo; después de **for**, un sustantivo o un -ing."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: for + -ing para una acción",
+    "contenido": {
+     "texto": "Si hablas de lo que haces, usa to + verbo.",
+     "pares": [
+      {
+       "es": "Fui a comprar leche",
+       "mal": "I went to the shop for buying some milk.",
+       "bien": "I went to the shop to buy some milk."
+      },
+      {
+       "es": "Sirven para proteger",
+       "mal": "These gloves are used for protect your hands.",
+       "bien": "These gloves are used to protect your hands."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

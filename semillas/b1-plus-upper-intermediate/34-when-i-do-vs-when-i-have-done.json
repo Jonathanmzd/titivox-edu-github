@@ -1,0 +1,382 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "when-i-do-vs-when-i-have-done",
+  "nombre_corto": "S34",
+  "titulo": "When I do vs when I have done",
+  "descripcion": "Oraciones de tiempo futuro con presente simple (durante o después) o presente perfecto (después).",
+  "orden": 34,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: en oraciones de tiempo futuro (when, until, as soon as, after...), el presente simple significa durante o después y el presente perfecto significa después, y sirve para recalcar que algo tiene que estar terminado; no se usa el perfecto si las dos acciones pasan a la vez. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I'll move out when I ___ a job.\", \"opciones\": [\"found\", \"find\", \"will find\"], \"correcta\": \"find\", \"pista\": \"presente\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I'll move out when I ___ a job.",
+      "opciones": [
+       "found",
+       "find",
+       "will find"
+      ],
+      "correcta": "find",
+      "pista": "presente"
+     },
+     {
+      "frase": "I'll move out when I've ___ a job.",
+      "opciones": [
+       "finding",
+       "found",
+       "find"
+      ],
+      "correcta": "found",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "We'll talk when we ___ dinner. (durante)",
+      "opciones": [
+       "have",
+       "'ve had",
+       "will have"
+      ],
+      "correcta": "have",
+      "pista": "durante"
+     },
+     {
+      "frase": "We'll talk when we've ___ dinner. (después)",
+      "opciones": [
+       "have",
+       "having",
+       "had"
+      ],
+      "correcta": "had",
+      "pista": "después"
+     },
+     {
+      "frase": "When I ___ Tom, I'll invite him.",
+      "opciones": [
+       "will call",
+       "call",
+       "have called"
+      ],
+      "correcta": "call",
+      "pista": "durante la llamada"
+     },
+     {
+      "frase": "You can't play until you've ___ all your homework.",
+      "opciones": [
+       "do",
+       "did",
+       "done"
+      ],
+      "correcta": "done",
+      "pista": "terminado"
+     },
+     {
+      "frase": "I'll call you as soon as I've ___.",
+      "opciones": [
+       "finish",
+       "finished",
+       "finishing"
+      ],
+      "correcta": "finished",
+      "pista": "después"
+     },
+     {
+      "frase": "After you ___ eaten, wash the dishes.",
+      "opciones": [
+       "will have",
+       "have",
+       "has"
+      ],
+      "correcta": "have",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "When I ___ 18, I'll get a driving licence.",
+      "opciones": [
+       "have been",
+       "will be",
+       "am"
+      ],
+      "correcta": "am",
+      "pista": "presente"
+     },
+     {
+      "frase": "Don't leave until you have ___ the work.",
+      "opciones": [
+       "finishing",
+       "finish",
+       "finished"
+      ],
+      "correcta": "finished",
+      "pista": "terminado"
+     },
+     {
+      "frase": "Once I've ___ the book, I'll lend it to you.",
+      "opciones": [
+       "reading",
+       "read",
+       "reads"
+      ],
+      "correcta": "read",
+      "pista": "después"
+     },
+     {
+      "frase": "I'll tell him when I ___ him tomorrow.",
+      "opciones": [
+       "will see",
+       "have seen",
+       "see"
+      ],
+      "correcta": "see",
+      "pista": "durante"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me mudaré cuando encuentre trabajo\", \"en\": \"I'll move out when I find a job\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me mudaré cuando encuentre trabajo",
+      "en": "I'll move out when I find a job"
+     },
+     {
+      "es": "Me mudaré cuando haya encontrado trabajo",
+      "en": "I'll move out when I've found a job"
+     },
+     {
+      "es": "Hablaremos cuando cenemos",
+      "en": "We'll talk when we have dinner"
+     },
+     {
+      "es": "Hablaremos cuando hayamos cenado",
+      "en": "We'll talk when we've had dinner"
+     },
+     {
+      "es": "Cuando llame a Tom lo invitaré",
+      "en": "When I call Tom I'll invite him"
+     },
+     {
+      "es": "No puedes jugar hasta que termines",
+      "en": "You can't play until you've finished"
+     },
+     {
+      "es": "Te llamaré en cuanto haya terminado",
+      "en": "I'll call you as soon as I've finished"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Cuando llame a Tom, lo invitaré\", \"correcta\": \"When I call Tom, I'll invite him.\", \"incorrecta\": \"When I've called Tom, I'll invite him.\", \"motivo\": \"Si lo invitas durante la llamada, no se usa el perfecto.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Cuando llame a Tom, lo invitaré",
+      "correcta": "When I call Tom, I'll invite him.",
+      "incorrecta": "When I've called Tom, I'll invite him.",
+      "motivo": "Si lo invitas durante la llamada, no se usa el perfecto."
+     },
+     {
+      "pregunta": "Me mudaré cuando encuentre trabajo",
+      "correcta": "I'll move out when I find a job.",
+      "incorrecta": "I'll move out when I will find a job.",
+      "motivo": "Después de when no se usa will."
+     },
+     {
+      "pregunta": "No puedes salir hasta que hayas terminado",
+      "correcta": "You can't go until you've finished.",
+      "incorrecta": "You can't go until you will finish.",
+      "motivo": "Después de until va presente o presente perfecto."
+     },
+     {
+      "pregunta": "Te llamo cuando haya terminado",
+      "correcta": "I'll call you when I've finished.",
+      "incorrecta": "I'll call you when I'll have finished.",
+      "motivo": "No va will en la oración de tiempo."
+     },
+     {
+      "pregunta": "Hablaremos después de cenar",
+      "correcta": "We'll talk when we've had dinner.",
+      "incorrecta": "We'll talk when we've have dinner.",
+      "motivo": "Presente perfecto: have + participio (had)."
+     },
+     {
+      "pregunta": "Cuando lo haya leído, te lo presto",
+      "correcta": "Once I've read it, I'll lend it to you.",
+      "incorrecta": "Once I'll read it, I'll lend it to you.",
+      "motivo": "Después de once va presente o presente perfecto."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me mudaré cuando encuentre trabajo.\", \"en\": [\"I'll move out when I find a job.\", \"I'll move out when I've found a job.\", \"I will move out when I find a job.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me mudaré cuando encuentre trabajo.",
+      "en": [
+       "I'll move out when I find a job.",
+       "I'll move out when I've found a job.",
+       "I will move out when I find a job."
+      ]
+     },
+     {
+      "es": "Hablaremos cuando hayamos cenado.",
+      "en": [
+       "We'll talk when we've had dinner.",
+       "We will talk when we have had dinner."
+      ]
+     },
+     {
+      "es": "Cuando llame a Tom, lo invitaré.",
+      "en": [
+       "When I call Tom, I'll invite him.",
+       "When I call Tom, I will invite him."
+      ]
+     },
+     {
+      "es": "No puedes jugar hasta que hayas hecho todos tus deberes.",
+      "en": [
+       "You can't play until you've done all your homework.",
+       "You can't play until you have done all your homework."
+      ]
+     },
+     {
+      "es": "Te llamaré en cuanto haya terminado.",
+      "en": [
+       "I'll call you as soon as I've finished.",
+       "I will call you as soon as I have finished."
+      ]
+     },
+     {
+      "es": "Cuando haya leído el libro, te lo prestaré.",
+      "en": [
+       "When I've read the book, I'll lend it to you.",
+       "Once I've read the book, I'll lend it to you."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Durante o después?",
+    "contenido": {
+     "parrafos": [
+      "En las oraciones de tiempo futuro va **presente**, nunca will. Pero se puede elegir entre **presente simple** y **presente perfecto**, y no siempre significan lo mismo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente simple y presente perfecto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente simple = durante o después",
+       "texto": "I'll move out when I find a job. (después de encontrarlo)"
+      },
+      {
+       "etiqueta": "Presente perfecto = después",
+       "texto": "I'll move out when I've found a job. (lo mismo)"
+      },
+      {
+       "etiqueta": "Distintos",
+       "texto": "We'll talk when we have dinner. (durante) · We'll talk when we've had dinner. (después)"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuándo no se puede o conviene",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "No se puede el perfecto si es a la vez",
+       "texto": "When I call Tom, I'll invite him. (durante la llamada)"
+      },
+      {
+       "etiqueta": "Mejor el perfecto para recalcar que termine",
+       "texto": "You can't play until you've done all your homework."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Nunca **will** después de when, until, as soon as, once, after.",
+      "**Presente perfecto** = una acción **terminada** antes de la otra."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el perfecto para acciones a la vez",
+    "contenido": {
+     "texto": "Si pasan al mismo tiempo, va el presente simple.",
+     "pares": [
+      {
+       "es": "Cuando lo llame, lo invito",
+       "mal": "When I've called him, I'll invite him.",
+       "bien": "When I call him, I'll invite him."
+      },
+      {
+       "es": "Cuando termine",
+       "mal": "when I'll have finished",
+       "bien": "when I've finished"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

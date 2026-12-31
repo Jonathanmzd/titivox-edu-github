@@ -1,0 +1,20 @@
+# Dependencias y salida de la compilación
+node_modules/
+dist/
+dev-dist/
+# Contenido compilado desde semillas/ (npm run contenido)
+apps/web/public/datos/
+
+# Secretos y respaldos: nunca van al repositorio
+.env
+.env.*
+*.pem
+secrets/
+backups/
+titivox-edu-avance-*.json
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

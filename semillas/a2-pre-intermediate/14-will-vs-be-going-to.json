@@ -1,0 +1,384 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "will-vs-be-going-to",
+  "nombre_corto": "S14",
+  "titulo": "Will y be going to",
+  "descripcion": "Predicciones y decisiones: will para lo que piensas o decides ahora; be going to para lo que ves venir y lo que planeas.",
+  "orden": 14,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la diferencia entre will (predicciones basadas en opinión, decisiones instantáneas) y be going to (predicciones basadas en lo que se ve, intenciones y planes). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Look at those clouds! It ___ rain.\", \"opciones\": [\"is going to\", \"will\"], \"correcta\": \"is going to\", \"pista\": \"lo ves venir\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Look at those clouds! It ___ rain.",
+      "opciones": [
+       "is going to",
+       "will"
+      ],
+      "correcta": "is going to",
+      "pista": "lo ves venir"
+     },
+     {
+      "frase": "I think he ___ love your present.",
+      "opciones": [
+       "will",
+       "is going to"
+      ],
+      "correcta": "will",
+      "pista": "tu opinión"
+     },
+     {
+      "frase": "We don't have milk. ~ Don't worry, I ___ buy some.",
+      "opciones": [
+       "will",
+       "am going to"
+      ],
+      "correcta": "will",
+      "pista": "decisión ahora mismo"
+     },
+     {
+      "frase": "I ___ have a drink after work.",
+      "opciones": [
+       "am going to",
+       "will"
+      ],
+      "correcta": "am going to",
+      "pista": "un plan"
+     },
+     {
+      "frase": "Stop! We ___ crash!",
+      "opciones": [
+       "are going to",
+       "will"
+      ],
+      "correcta": "are going to",
+      "pista": "lo ves venir"
+     },
+     {
+      "frase": "They ___ win their next match, I think.",
+      "opciones": [
+       "will",
+       "are going to"
+      ],
+      "correcta": "will",
+      "pista": "tu opinión"
+     },
+     {
+      "frase": "The phone is ringing. I ___ answer it.",
+      "opciones": [
+       "will",
+       "am going to"
+      ],
+      "correcta": "will",
+      "pista": "decisión ahora mismo"
+     },
+     {
+      "frase": "We ___ get married soon.",
+      "opciones": [
+       "are going to",
+       "will"
+      ],
+      "correcta": "are going to",
+      "pista": "un plan"
+     },
+     {
+      "frase": "She ___ pass the exam, I think.",
+      "opciones": [
+       "will",
+       "is going to"
+      ],
+      "correcta": "will",
+      "pista": "tu opinión"
+     },
+     {
+      "frase": "Look at him! He ___ fall.",
+      "opciones": [
+       "is going to",
+       "will"
+      ],
+      "correcta": "is going to",
+      "pista": "lo ves venir"
+     },
+     {
+      "frase": "I'm tired. I ___ go to bed.",
+      "opciones": [
+       "will",
+       "am going to"
+      ],
+      "correcta": "will",
+      "pista": "decisión ahora mismo"
+     },
+     {
+      "frase": "This summer we ___ visit Italy.",
+      "opciones": [
+       "are going to",
+       "will"
+      ],
+      "correcta": "are going to",
+      "pista": "un plan"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Va a llover\", \"en\": \"It is going to rain\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Va a llover",
+      "en": "It is going to rain"
+     },
+     {
+      "es": "Creo que te encantará tu regalo",
+      "en": "I think you will love your present"
+     },
+     {
+      "es": "No te preocupes, compraré leche",
+      "en": "Don't worry, I'll buy some milk"
+     },
+     {
+      "es": "Voy a tomar algo después del trabajo",
+      "en": "I'm going to have a drink after work"
+     },
+     {
+      "es": "¡Vamos a chocar!",
+      "en": "We are going to crash"
+     },
+     {
+      "es": "Nos vamos a casar pronto",
+      "en": "We are going to get married soon"
+     },
+     {
+      "es": "Ellos no ganarán su próximo partido",
+      "en": "They won't win their next match"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Mira esas nubes\", \"correcta\": \"Look at those clouds. It's going to rain.\", \"incorrecta\": \"Look at those clouds. It will rain.\", \"motivo\": \"Cuando ves señales de que algo va a pasar se usa be going to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Mira esas nubes",
+      "correcta": "Look at those clouds. It's going to rain.",
+      "incorrecta": "Look at those clouds. It will rain.",
+      "motivo": "Cuando ves señales de que algo va a pasar se usa be going to."
+     },
+     {
+      "pregunta": "Decisión ahora mismo",
+      "correcta": "Don't worry, I'll buy some milk.",
+      "incorrecta": "Don't worry, I'm going to buy some milk.",
+      "motivo": "Una decisión que tomas en el momento se dice con will."
+     },
+     {
+      "pregunta": "Él lo amará",
+      "correcta": "He will love it.",
+      "incorrecta": "He wills love it.",
+      "motivo": "Will no cambia: no lleva -s con he, she ni it."
+     },
+     {
+      "pregunta": "No ganarán",
+      "correcta": "They won't win.",
+      "incorrecta": "They don't will win.",
+      "motivo": "Will ya tiene su negativa: won't, sin don't."
+     },
+     {
+      "pregunta": "¿Va a pagar?",
+      "correcta": "Is he going to pay?",
+      "incorrecta": "Does he going to pay?",
+      "motivo": "La pregunta con be going to empieza con am, is o are."
+     },
+     {
+      "pregunta": "No pagaré",
+      "correcta": "I won't pay.",
+      "incorrecta": "I will not to pay.",
+      "motivo": "Después de will y won't el verbo va sin to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Mira esas nubes. Va a llover.\", \"en\": [\"Look at those clouds. It's going to rain.\", \"Look at those clouds. It is going to rain.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Mira esas nubes. Va a llover.",
+      "en": [
+       "Look at those clouds. It's going to rain.",
+       "Look at those clouds. It is going to rain."
+      ]
+     },
+     {
+      "es": "Creo que te encantará tu regalo.",
+      "en": [
+       "I think you will love your present.",
+       "I think you'll love your present."
+      ]
+     },
+     {
+      "es": "No te preocupes, compraré leche.",
+      "en": [
+       "Don't worry, I'll buy some milk.",
+       "Don't worry, I will buy some milk.",
+       "Don't worry, I'll buy milk."
+      ]
+     },
+     {
+      "es": "Voy a tomar algo después del trabajo.",
+      "en": [
+       "I'm going to have a drink after work.",
+       "I am going to have a drink after work."
+      ]
+     },
+     {
+      "es": "Nos vamos a casar pronto.",
+      "en": [
+       "We are going to get married soon.",
+       "We're going to get married soon."
+      ]
+     },
+     {
+      "es": "Ellos no ganarán su próximo partido.",
+      "en": [
+       "They won't win their next match.",
+       "They will not win their next match."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos futuros",
+    "contenido": {
+     "parrafos": [
+      "Los dos hablan del futuro, pero se usan en momentos distintos: **will** cuando piensas o decides **ahora**; **be going to** cuando **ves** que va a pasar o ya tienes un **plan**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "will",
+       "texto": "I will pay.  ·  I won't pay.  ·  Will you pay?"
+      },
+      {
+       "etiqueta": "be going to",
+       "texto": "He is going to pay.  ·  He isn't going to pay.  ·  Is he going to pay?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Predicciones",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "will: lo que piensas",
+       "texto": "He will love your present.  ·  They won't win their next match."
+      },
+      {
+       "etiqueta": "be going to: lo que ves",
+       "texto": "Stop! We're going to crash!  ·  Look at those clouds. It's going to rain."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Decisiones",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "will: decisión instantánea",
+       "texto": "“We don't have milk.” “Don't worry, I'll buy some milk after work.”"
+      },
+      {
+       "etiqueta": "be going to: intención o plan",
+       "texto": "I'm going to have a drink after work.  ·  We are going to get married soon."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Will** para lo que **piensas** o **decides en el momento**.",
+      "**Be going to** para lo que **ves venir** y para los **planes** ya pensados.",
+      "Después de will el verbo va sin to y sin -s."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will con señales",
+    "contenido": {
+     "texto": "Si ves pruebas, se usa be going to.",
+     "pares": [
+      {
+       "es": "Mira esas nubes",
+       "mal": "Look at those clouds. It will rain.",
+       "bien": "Look at those clouds. It's going to rain."
+      },
+      {
+       "es": "No ganarán",
+       "mal": "They don't will win.",
+       "bien": "They won't win."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

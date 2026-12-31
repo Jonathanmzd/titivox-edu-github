@@ -1,0 +1,401 @@
+{
+ "modulo": "c1-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "C1 Advanced",
+  "orden": 6
+ },
+ "seccion": {
+  "slug": "presente-simple-y-continuo-c1",
+  "nombre_corto": "S1",
+  "titulo": "Presente simple y continuo (C1)",
+  "descripcion": "Chistes y anécdotas, narraciones en directo, verbos performativos, titulares, y el continuo con verbos de estado y para sonar más cortés.",
+  "orden": 1,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel C1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los usos avanzados del presente simple (chistes, historias y anécdotas; comentarios en directo y demostraciones; verbos performativos como promise, admit, advise, apologise, deny, suggest, warn; titulares y resúmenes; verbos de comunicación hear, say, tell) y del presente continuo (fondo de una anécdota; verbos de estado como love, like, look con sentido temporal; verbos con significado de estado y de acción como taste, see, think, have; verbos mentales como regret, realise; cortesía con wondering; y always + -ing con frecuencia). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"So, I ___ into the room, and everyone looks at me!\", \"opciones\": [\"walked\", \"am walk\", \"walk\"], \"correcta\": \"walk\", \"pista\": \"anécdota\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "So, I ___ into the room, and everyone looks at me!",
+      "opciones": [
+       "walked",
+       "am walk",
+       "walk"
+      ],
+      "correcta": "walk",
+      "pista": "anécdota"
+     },
+     {
+      "frase": "So, I'm ___ at the bus stop when this guy starts singing.",
+      "opciones": [
+       "wait",
+       "waited",
+       "waiting"
+      ],
+      "correcta": "waiting",
+      "pista": "el fondo"
+     },
+     {
+      "frase": "Foden ___ the ball to Haland...",
+      "opciones": [
+       "is passing",
+       "passes",
+       "passed"
+      ],
+      "correcta": "passes",
+      "pista": "en directo"
+     },
+     {
+      "frase": "I ___ I'll help you.",
+      "opciones": [
+       "promised",
+       "promise",
+       "am promising"
+      ],
+      "correcta": "promise",
+      "pista": "performativo"
+     },
+     {
+      "frase": "I'm not ___ taking the books.",
+      "opciones": [
+       "denying",
+       "denied",
+       "deny"
+      ],
+      "correcta": "denying",
+      "pista": "performativo en negativa"
+     },
+     {
+      "frase": "Government ___ taxes again.",
+      "opciones": [
+       "cut",
+       "is cutting",
+       "cuts"
+      ],
+      "correcta": "cuts",
+      "pista": "titular"
+     },
+     {
+      "frase": "I ___ you're starting a new job.",
+      "opciones": [
+       "hear",
+       "am hearing",
+       "heard"
+      ],
+      "correcta": "hear",
+      "pista": "comunicación"
+     },
+     {
+      "frase": "I'm ___ working from home these days.",
+      "opciones": [
+       "loving",
+       "loved",
+       "love"
+      ],
+      "correcta": "loving",
+      "pista": "estado temporal"
+     },
+     {
+      "frase": "This soup ___ wonderful.",
+      "opciones": [
+       "taste",
+       "tastes",
+       "is tasting"
+      ],
+      "correcta": "tastes",
+      "pista": "tiene sabor"
+     },
+     {
+      "frase": "The chef ___ tasting the sauce.",
+      "opciones": [
+       "is",
+       "has",
+       "does"
+      ],
+      "correcta": "is",
+      "pista": "probar"
+     },
+     {
+      "frase": "I'm ___ if you could send me the file.",
+      "opciones": [
+       "wondered",
+       "wondering",
+       "wonder"
+      ],
+      "correcta": "wondering",
+      "pista": "cortesía"
+     },
+     {
+      "frase": "She's always ___ her skills.",
+      "opciones": [
+       "improves",
+       "improving",
+       "improve"
+      ],
+      "correcta": "improving",
+      "pista": "always + -ing"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Entro en la sala y todos me miran\", \"en\": \"I walk into the room and everyone looks at me\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Entro en la sala y todos me miran",
+      "en": "I walk into the room and everyone looks at me"
+     },
+     {
+      "es": "Estoy esperando el bus cuando este tipo canta",
+      "en": "I'm waiting at the bus stop when this guy sings"
+     },
+     {
+      "es": "Te prometo que te ayudaré",
+      "en": "I promise I'll help you"
+     },
+     {
+      "es": "El gobierno vuelve a bajar los impuestos",
+      "en": "Government cuts taxes again"
+     },
+     {
+      "es": "Me han dicho que empiezas un trabajo nuevo",
+      "en": "I hear you're starting a new job"
+     },
+     {
+      "es": "Me pregunto si podrías enviarme el archivo",
+      "en": "I'm wondering if you could send me the file"
+     },
+     {
+      "es": "Estoy empezando a arrepentirme",
+      "en": "I'm regretting dropping out of university"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Te prometo que te ayudo\", \"correcta\": \"I promise I'll help you.\", \"incorrecta\": \"I'm promising I'll help you.\", \"motivo\": \"Un verbo performativo (al decirlo se hace) va en presente simple.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Te prometo que te ayudo",
+      "correcta": "I promise I'll help you.",
+      "incorrecta": "I'm promising I'll help you.",
+      "motivo": "Un verbo performativo (al decirlo se hace) va en presente simple."
+     },
+     {
+      "pregunta": "Esta sopa sabe de maravilla",
+      "correcta": "This soup tastes wonderful.",
+      "incorrecta": "This soup is tasting wonderful.",
+      "motivo": "Taste como sabor es estado: presente simple."
+     },
+     {
+      "pregunta": "El chef está probando la salsa",
+      "correcta": "The chef is tasting the sauce.",
+      "incorrecta": "The chef tastes the sauce now.",
+      "motivo": "Taste como acción de probar va en continuo."
+     },
+     {
+      "pregunta": "Creo en ti",
+      "correcta": "I believe in you.",
+      "incorrecta": "I'm believing in you.",
+      "motivo": "Believe casi nunca va en continuo."
+     },
+     {
+      "pregunta": "Me dicen que buscas piso",
+      "correcta": "Laura tells me you're looking for a flat.",
+      "incorrecta": "Laura is telling me you're looking for a flat.",
+      "motivo": "Para pasar una noticia se usa el presente simple de tell, hear, say."
+     },
+     {
+      "pregunta": "Siempre está mejorando",
+      "correcta": "She's always improving her skills.",
+      "incorrecta": "She always improves her skills now.",
+      "motivo": "Always + continuo para algo que pasa una y otra vez."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Entonces entro en la sala y todos me miran.\", \"en\": [\"So, I walk into the room, and everyone looks at me!\", \"So I walk into the room and everyone looks at me.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Entonces entro en la sala y todos me miran.",
+      "en": [
+       "So, I walk into the room, and everyone looks at me!",
+       "So I walk into the room and everyone looks at me."
+      ]
+     },
+     {
+      "es": "Te prometo que te ayudaré.",
+      "en": [
+       "I promise I'll help you.",
+       "I promise I will help you."
+      ]
+     },
+     {
+      "es": "Me han dicho que empiezas un trabajo nuevo.",
+      "en": [
+       "I hear you're starting a new job.",
+       "I hear you are starting a new job."
+      ]
+     },
+     {
+      "es": "Me encanta trabajar desde casa estos días.",
+      "en": [
+       "I'm loving working from home these days.",
+       "I love working from home these days."
+      ]
+     },
+     {
+      "es": "Me preguntaba si podrías enviarme el archivo.",
+      "en": [
+       "I'm wondering if you could send me the file.",
+       "I was wondering if you could send me the file."
+      ]
+     },
+     {
+      "es": "El chef está probando la salsa.",
+      "en": [
+       "The chef is tasting the sauce."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Más allá de hábitos y ahora",
+    "contenido": {
+     "parrafos": [
+      "En C1, los dos presentes tienen usos que no son sólo hábito o acción en curso: **contar**, **narrar en directo**, **prometer al decirlo**, sonar **más suave** o hablar de un **estado temporal**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Chistes, historias y anécdotas",
+       "texto": "So, I walk into the room, and everyone looks at me!"
+      },
+      {
+       "etiqueta": "Comentarios en directo y demostraciones",
+       "texto": "Foden passes the ball to Haland and he controls it..."
+      },
+      {
+       "etiqueta": "Verbos performativos",
+       "texto": "I promise I'll help you. · admit, advise, agree, apologise, deny, guarantee, invite, recommend, suggest, thank, warn"
+      },
+      {
+       "etiqueta": "Titulares y resúmenes",
+       "texto": "Government cuts taxes again."
+      },
+      {
+       "etiqueta": "Verbos de comunicación",
+       "texto": "I hear you're starting a new job. · Laura tells me you're looking for an apartment."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Fondo de una anécdota",
+       "texto": "So, I'm waiting at the bus stop when this guy starts singing..."
+      },
+      {
+       "etiqueta": "Estados temporales",
+       "texto": "I'm loving working from home these days. (be, like, look, love, sound)"
+      },
+      {
+       "etiqueta": "Estado o acción",
+       "texto": "This soup tastes wonderful. · The chef is tasting the sauce. (appear, expect, feel, fit, have, see, think, weigh)"
+      },
+      {
+       "etiqueta": "Verbos mentales",
+       "texto": "I'm regretting dropping out of university. (= empiezo a arrepentirme)"
+      },
+      {
+       "etiqueta": "Cortesía y frecuencia",
+       "texto": "I'm wondering if you could send me the file. · She's always improving her skills."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Casi nunca en continuo",
+    "contenido": {
+     "items": [
+      "believe, consist of, doubt, own, belong, possess",
+      "agree, believe, know, prefer",
+      "Algunos performativos sí en negativa: I'm **not denying** taking the books."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: continuo para el sabor o la opinión",
+    "contenido": {
+     "texto": "Si es un estado, va en simple.",
+     "pares": [
+      {
+       "es": "Huele bien",
+       "mal": "It's smelling good.",
+       "bien": "It smells good."
+      },
+      {
+       "es": "Creo que tienes razón",
+       "mal": "I'm believing you're right.",
+       "bien": "I believe you're right."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

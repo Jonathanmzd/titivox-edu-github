@@ -1,0 +1,368 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "ortografia-del-ing",
+  "nombre_corto": "S25",
+  "titulo": "Ortografía del -ing",
+  "descripcion": "Cómo se escribe el verbo con -ing: -ing, quitar la e, duplicar la consonante y el caso de die y lie.",
+  "orden": 25,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la ortografía del -ing: +ing (working), consonante+e se quita (living, writing), consonante+vocal+consonante se duplica (running, swimming) y -ie pasa a -ying (dying, lying). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"He is ___ English.\", \"opciones\": [\"studying\", \"studing\", \"studdying\"], \"correcta\": \"studying\", \"pista\": \"study\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "He is ___ English.",
+      "opciones": [
+       "studying",
+       "studing",
+       "studdying"
+      ],
+      "correcta": "studying",
+      "pista": "study"
+     },
+     {
+      "frase": "They are ___ in Paris.",
+      "opciones": [
+       "living",
+       "liveing",
+       "livving"
+      ],
+      "correcta": "living",
+      "pista": "live"
+     },
+     {
+      "frase": "She is ___ a letter.",
+      "opciones": [
+       "writing",
+       "writeing",
+       "writting"
+      ],
+      "correcta": "writing",
+      "pista": "write"
+     },
+     {
+      "frase": "The dog is ___.",
+      "opciones": [
+       "running",
+       "runing",
+       "runnning"
+      ],
+      "correcta": "running",
+      "pista": "run"
+     },
+     {
+      "frase": "He is ___ in the sea.",
+      "opciones": [
+       "swimming",
+       "swiming",
+       "swimmming"
+      ],
+      "correcta": "swimming",
+      "pista": "swim"
+     },
+     {
+      "frase": "The fish is ___.",
+      "opciones": [
+       "dying",
+       "dieing",
+       "diing"
+      ],
+      "correcta": "dying",
+      "pista": "die"
+     },
+     {
+      "frase": "He is ___ to me.",
+      "opciones": [
+       "lying",
+       "lieing",
+       "liing"
+      ],
+      "correcta": "lying",
+      "pista": "lie"
+     },
+     {
+      "frase": "We are ___ hard.",
+      "opciones": [
+       "working",
+       "workking",
+       "workeing"
+      ],
+      "correcta": "working",
+      "pista": "work"
+     },
+     {
+      "frase": "I am ___ a cake.",
+      "opciones": [
+       "making",
+       "makeing",
+       "makking"
+      ],
+      "correcta": "making",
+      "pista": "make"
+     },
+     {
+      "frase": "She is ___ a book.",
+      "opciones": [
+       "reading",
+       "readding",
+       "readeing"
+      ],
+      "correcta": "reading",
+      "pista": "read"
+     },
+     {
+      "frase": "They are ___ the car.",
+      "opciones": [
+       "stopping",
+       "stoping",
+       "stopeing"
+      ],
+      "correcta": "stopping",
+      "pista": "stop"
+     },
+     {
+      "frase": "I am ___ a shower.",
+      "opciones": [
+       "having",
+       "haveing",
+       "havving"
+      ],
+      "correcta": "having",
+      "pista": "have"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Estoy trabajando\", \"en\": \"I am working\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Estoy trabajando",
+      "en": "I am working"
+     },
+     {
+      "es": "Ella está estudiando",
+      "en": "She is studying"
+     },
+     {
+      "es": "Ellos están viviendo en París",
+      "en": "They are living in Paris"
+     },
+     {
+      "es": "Él está escribiendo una carta",
+      "en": "He is writing a letter"
+     },
+     {
+      "es": "El perro está corriendo",
+      "en": "The dog is running"
+     },
+     {
+      "es": "Él está nadando",
+      "en": "He is swimming"
+     },
+     {
+      "es": "El pez se está muriendo",
+      "en": "The fish is dying"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Él está escribiendo\", \"correcta\": \"He is writing.\", \"incorrecta\": \"He is writeing.\", \"motivo\": \"Si el verbo termina en -e, se quita la e antes de -ing: writing.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Él está escribiendo",
+      "correcta": "He is writing.",
+      "incorrecta": "He is writeing.",
+      "motivo": "Si el verbo termina en -e, se quita la e antes de -ing: writing."
+     },
+     {
+      "pregunta": "Ellos están corriendo",
+      "correcta": "They are running.",
+      "incorrecta": "They are runing.",
+      "motivo": "Consonante + vocal + consonante: se duplica la última: running."
+     },
+     {
+      "pregunta": "El pez se está muriendo",
+      "correcta": "The fish is dying.",
+      "incorrecta": "The fish is dieing.",
+      "motivo": "Los verbos en -ie cambian a -ying: dying."
+     },
+     {
+      "pregunta": "Ella está estudiando",
+      "correcta": "She is studying.",
+      "incorrecta": "She is studing.",
+      "motivo": "Study + ing se escribe studying: la y se queda."
+     },
+     {
+      "pregunta": "Él está nadando",
+      "correcta": "He is swimming.",
+      "incorrecta": "He is swiming.",
+      "motivo": "Consonante + vocal + consonante: se duplica la última: swimming."
+     },
+     {
+      "pregunta": "Estoy haciendo la cena",
+      "correcta": "I am making dinner.",
+      "incorrecta": "I am makeing dinner.",
+      "motivo": "Si el verbo termina en -e, se quita la e antes de -ing: making."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Él está escribiendo una carta.\", \"en\": [\"He is writing a letter.\", \"He's writing a letter.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Él está escribiendo una carta.",
+      "en": [
+       "He is writing a letter.",
+       "He's writing a letter."
+      ]
+     },
+     {
+      "es": "El perro está corriendo.",
+      "en": [
+       "The dog is running.",
+       "The dog's running."
+      ]
+     },
+     {
+      "es": "Ella está estudiando.",
+      "en": [
+       "She is studying.",
+       "She's studying."
+      ]
+     },
+     {
+      "es": "Estamos viviendo en París.",
+      "en": [
+       "We are living in Paris.",
+       "We're living in Paris."
+      ]
+     },
+     {
+      "es": "El pez se está muriendo.",
+      "en": [
+       "The fish is dying."
+      ]
+     },
+     {
+      "es": "Él está nadando en el mar.",
+      "en": [
+       "He is swimming in the sea.",
+       "He's swimming in the sea."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Agregar -ing",
+    "contenido": {
+     "parrafos": [
+      "Para el presente continuo (y mucho más) el verbo lleva **-ing**. Casi siempre basta con agregarlo, pero a veces la ortografía cambia."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se escribe",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Regla general: + ing",
+       "texto": "work → working  ·  study → studying"
+      },
+      {
+       "etiqueta": "consonante + e: se quita la e",
+       "texto": "live → living  ·  write → writing"
+      },
+      {
+       "etiqueta": "consonante + vocal + consonante: se duplica",
+       "texto": "run → running  ·  swim → swimming"
+      },
+      {
+       "etiqueta": "-ie: se cambia por -ying",
+       "texto": "die → dying  ·  lie → lying"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Study** no pierde la y: **studying**.",
+      "**Die** y **lie** cambian: **dying**, **lying**.",
+      "Se duplica la consonante sólo si la sílaba es la acentuada y termina en consonante-vocal-consonante."
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la e y la consonante",
+    "contenido": {
+     "texto": "Se quita la e (live → living) y se duplica la consonante (run → running).",
+     "pares": [
+      {
+       "es": "Él está escribiendo",
+       "mal": "He is writeing.",
+       "bien": "He is writing."
+      },
+      {
+       "es": "Ellos están corriendo",
+       "mal": "They are runing.",
+       "bien": "They are running."
+      }
+     ]
+    },
+    "orden": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,377 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "estilo-indirecto",
+  "nombre_corto": "S43",
+  "titulo": "Estilo indirecto",
+  "descripcion": "Contar lo que alguien dijo: He said (that) he was exhausted. Cómo cambia cada tiempo verbal.",
+  "orden": 43,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el estilo indirecto: el tiempo retrocede un paso (presente simple → pasado simple, presente continuo → pasado continuo, pasado simple y presente perfecto → pasado perfecto, will → would, must → had to) con he said (that) / she told me (that). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"'I am exhausted.' → He said he ___ exhausted.\", \"opciones\": [\"was\", \"is\", \"were\"], \"correcta\": \"was\", \"pista\": \"am → was\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "'I am exhausted.' → He said he ___ exhausted.",
+      "opciones": [
+       "was",
+       "is",
+       "were"
+      ],
+      "correcta": "was",
+      "pista": "am → was"
+     },
+     {
+      "frase": "'I am studying.' → She told me she ___ studying.",
+      "opciones": [
+       "was",
+       "is",
+       "has been"
+      ],
+      "correcta": "was",
+      "pista": "am studying → was studying"
+     },
+     {
+      "frase": "'I loved the concert.' → He told me he ___ loved the concert.",
+      "opciones": [
+       "had",
+       "has",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "pasado → pasado perfecto"
+     },
+     {
+      "frase": "'I have never been to Rome.' → She said she ___ never been to Rome.",
+      "opciones": [
+       "had",
+       "has",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "presente perfecto → pasado perfecto"
+     },
+     {
+      "frase": "'I will help you.' → He said he ___ help me.",
+      "opciones": [
+       "would",
+       "will",
+       "can"
+      ],
+      "correcta": "would",
+      "pista": "will → would"
+     },
+     {
+      "frase": "'You must pay attention.' → She told me I ___ to pay attention.",
+      "opciones": [
+       "had",
+       "must",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "must → had to"
+     },
+     {
+      "frase": "'I like pizza.' → He said he ___ pizza.",
+      "opciones": [
+       "liked",
+       "likes",
+       "like"
+      ],
+      "correcta": "liked",
+      "pista": "presente → pasado"
+     },
+     {
+      "frase": "'I work here.' → She said she ___ there.",
+      "opciones": [
+       "worked",
+       "works",
+       "work"
+      ],
+      "correcta": "worked",
+      "pista": "presente → pasado"
+     },
+     {
+      "frase": "'I will come.' → He said he ___ come.",
+      "opciones": [
+       "would",
+       "will",
+       "must"
+      ],
+      "correcta": "would",
+      "pista": "will → would"
+     },
+     {
+      "frase": "'I am tired.' → She said she ___ tired.",
+      "opciones": [
+       "was",
+       "is",
+       "am"
+      ],
+      "correcta": "was",
+      "pista": "am → was"
+     },
+     {
+      "frase": "'We have finished.' → They said they ___ finished.",
+      "opciones": [
+       "had",
+       "have",
+       "has"
+      ],
+      "correcta": "had",
+      "pista": "have → had"
+     },
+     {
+      "frase": "'I went home.' → He said he ___ gone home.",
+      "opciones": [
+       "had",
+       "has",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "went → had gone"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Dijo que estaba agotado\", \"en\": \"He said he was exhausted\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Dijo que estaba agotado",
+      "en": "He said he was exhausted"
+     },
+     {
+      "es": "Me dijo que estaba estudiando",
+      "en": "She told me she was studying"
+     },
+     {
+      "es": "Me dijo que le había encantado el concierto",
+      "en": "He told me he had loved the concert"
+     },
+     {
+      "es": "Dijo que nunca había estado en Roma",
+      "en": "She said she had never been to Rome"
+     },
+     {
+      "es": "Dijo que me ayudaría",
+      "en": "He said he would help me"
+     },
+     {
+      "es": "Me dijo que tenía que prestar atención",
+      "en": "She told me I had to pay attention"
+     },
+     {
+      "es": "Dijo que le gustaba la pizza",
+      "en": "He said he liked pizza"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Dijo que estaba agotado\", \"correcta\": \"He said he was exhausted.\", \"incorrecta\": \"He said he is exhausted.\", \"motivo\": \"En el estilo indirecto el tiempo retrocede: am → was.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Dijo que estaba agotado",
+      "correcta": "He said he was exhausted.",
+      "incorrecta": "He said he is exhausted.",
+      "motivo": "En el estilo indirecto el tiempo retrocede: am → was."
+     },
+     {
+      "pregunta": "Dijo que me ayudaría",
+      "correcta": "He said he would help me.",
+      "incorrecta": "He said he will help me.",
+      "motivo": "En el estilo indirecto will pasa a would."
+     },
+     {
+      "pregunta": "Me dijo que tenía que prestar atención",
+      "correcta": "She told me I had to pay attention.",
+      "incorrecta": "She told me I must pay attention.",
+      "motivo": "En el estilo indirecto must pasa a had to."
+     },
+     {
+      "pregunta": "Me dijo que le había encantado",
+      "correcta": "He told me he had loved the concert.",
+      "incorrecta": "He told me he loved the concert.",
+      "motivo": "El pasado simple retrocede a pasado perfecto: had loved."
+     },
+     {
+      "pregunta": "Me dijo (con me)",
+      "correcta": "She told me she was studying.",
+      "incorrecta": "She said me she was studying.",
+      "motivo": "Con una persona se usa told me; said va sin persona."
+     },
+     {
+      "pregunta": "Dijo que nunca había estado",
+      "correcta": "She said she had never been to Rome.",
+      "incorrecta": "She said she has never been to Rome.",
+      "motivo": "El presente perfecto retrocede a pasado perfecto: had never been."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Dijo que estaba agotado.\", \"en\": [\"He said he was exhausted.\", \"He said that he was exhausted.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Dijo que estaba agotado.",
+      "en": [
+       "He said he was exhausted.",
+       "He said that he was exhausted."
+      ]
+     },
+     {
+      "es": "Me dijo que estaba estudiando.",
+      "en": [
+       "She told me she was studying.",
+       "She told me that she was studying."
+      ]
+     },
+     {
+      "es": "Me dijo que le había encantado el concierto.",
+      "en": [
+       "He told me he had loved the concert.",
+       "He told me that he had loved the concert."
+      ]
+     },
+     {
+      "es": "Dijo que nunca había estado en Roma.",
+      "en": [
+       "She said she had never been to Rome.",
+       "She said that she had never been to Rome."
+      ]
+     },
+     {
+      "es": "Dijo que me ayudaría.",
+      "en": [
+       "He said he would help me.",
+       "He said that he would help me."
+      ]
+     },
+     {
+      "es": "Me dijo que tenía que prestar atención.",
+      "en": [
+       "She told me I had to pay attention.",
+       "She told me that I had to pay attention."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Contar lo que otro dijo",
+    "contenido": {
+     "parrafos": [
+      "En el **estilo indirecto** se cuenta lo que alguien dijo sin repetir sus palabras. Se usa **said (that)** o **told me (that)**, y el **tiempo verbal retrocede un paso**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo cambia cada tiempo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "presente simple → pasado simple",
+       "texto": "'I am exhausted.'  →  He said (that) he was exhausted."
+      },
+      {
+       "etiqueta": "presente continuo → pasado continuo",
+       "texto": "'I am studying.'  →  She told me (that) she was studying."
+      },
+      {
+       "etiqueta": "pasado simple → pasado perfecto",
+       "texto": "'I loved the concert.'  →  He told me (that) he had loved the concert."
+      },
+      {
+       "etiqueta": "presente perfecto → pasado perfecto",
+       "texto": "'I have never been to Rome.'  →  She said (that) she had never been to Rome."
+      },
+      {
+       "etiqueta": "will → would",
+       "texto": "'I will help you.'  →  He said (that) he would help me."
+      },
+      {
+       "etiqueta": "must → had to",
+       "texto": "'You must pay attention.'  →  She told me (that) I had to pay attention."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Said** va sin persona; **told** va con persona: **told me**.",
+      "**That** es opcional: He said (that) he was tired.",
+      "También cambian los pronombres: **I** → he / she; **you** → I / he / she."
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: said me",
+    "contenido": {
+     "texto": "Con una persona se usa told, no said.",
+     "pares": [
+      {
+       "es": "Me dijo que estaba estudiando",
+       "mal": "She said me she was studying.",
+       "bien": "She told me she was studying."
+      },
+      {
+       "es": "Dijo que me ayudaría",
+       "mal": "He said he will help me.",
+       "bien": "He said he would help me."
+      }
+     ]
+    },
+    "orden": 4
+   }
+  ]
+ }
+}

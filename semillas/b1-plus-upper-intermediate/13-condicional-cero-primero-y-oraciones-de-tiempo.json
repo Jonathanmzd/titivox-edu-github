@@ -1,0 +1,391 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "condicional-cero-primero-y-oraciones-de-tiempo",
+  "nombre_corto": "S13",
+  "titulo": "Condicional cero, primero y oraciones de tiempo",
+  "descripcion": "Lo que pasa siempre, lo que puede pasar y when/as soon as/until + presente para el futuro.",
+  "orden": 13,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el condicional cero (if + presente, presente: lo que pasa en general; if puede cambiarse por when), el primer condicional (if + presente simple, continuo o perfecto, y futuro de cualquier tipo, imperativo o modal) y las oraciones de tiempo futuro (when, as soon as, until, once, before, after, while + presente, nunca will). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"If the food is out of date, I ___ eat it.\", \"opciones\": [\"won't\", \"don't\", \"wouldn't\"], \"correcta\": \"don't\", \"pista\": \"cero: presente\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "If the food is out of date, I ___ eat it.",
+      "opciones": [
+       "won't",
+       "don't",
+       "wouldn't"
+      ],
+      "correcta": "don't",
+      "pista": "cero: presente"
+     },
+     {
+      "frase": "If I have drunk, I ___ drive.",
+      "opciones": [
+       "wouldn't",
+       "don't",
+       "won't"
+      ],
+      "correcta": "don't",
+      "pista": "cero"
+     },
+     {
+      "frase": "If you are talking, I ___ concentrate.",
+      "opciones": [
+       "won't can",
+       "can't",
+       "couldn't"
+      ],
+      "correcta": "can't",
+      "pista": "cero"
+     },
+     {
+      "frase": "If you study, you ___ pass the exam.",
+      "opciones": [
+       "would",
+       "will",
+       "did"
+      ],
+      "correcta": "will",
+      "pista": "primero"
+     },
+     {
+      "frase": "If you ___ to class, the exam is going to be easy.",
+      "opciones": [
+       "came",
+       "will come",
+       "have come"
+      ],
+      "correcta": "have come",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "If we win, we'll be ___ soon.",
+      "opciones": [
+       "celebrate",
+       "celebrating",
+       "celebrated"
+      ],
+      "correcta": "celebrating",
+      "pista": "futuro continuo"
+     },
+     {
+      "frase": "When I ___ 69, I will retire.",
+      "opciones": [
+       "will be",
+       "was",
+       "am"
+      ],
+      "correcta": "am",
+      "pista": "después de when"
+     },
+     {
+      "frase": "As soon as you ___, call me.",
+      "opciones": [
+       "arrived",
+       "arrive",
+       "will arrive"
+      ],
+      "correcta": "arrive",
+      "pista": "as soon as"
+     },
+     {
+      "frase": "Until you all ___ finished, nobody can leave.",
+      "opciones": [
+       "have",
+       "had",
+       "will have"
+      ],
+      "correcta": "have",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "Once you ___ living together, there might be problems.",
+      "opciones": [
+       "were",
+       "will be",
+       "are"
+      ],
+      "correcta": "are",
+      "pista": "once"
+     },
+     {
+      "frase": "I'll help you if you ___ me.",
+      "opciones": [
+       "need",
+       "will need",
+       "needed"
+      ],
+      "correcta": "need",
+      "pista": "sin will"
+     },
+     {
+      "frase": "___ you are talking, I can't concentrate.",
+      "opciones": [
+       "When",
+       "Will",
+       "Until"
+      ],
+      "correcta": "When",
+      "pista": "if = when"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Si la comida está mala no la como\", \"en\": \"If the food is bad I don't eat it\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Si la comida está mala no la como",
+      "en": "If the food is bad I don't eat it"
+     },
+     {
+      "es": "Si he bebido no conduzco",
+      "en": "If I have drunk I don't drive"
+     },
+     {
+      "es": "Si estás hablando no puedo concentrarme",
+      "en": "If you are talking I can't concentrate"
+     },
+     {
+      "es": "Si estudias aprobarás el examen",
+      "en": "If you study you will pass the exam"
+     },
+     {
+      "es": "Cuando tenga 69 me jubilaré",
+      "en": "When I am 69 I will retire"
+     },
+     {
+      "es": "Llámame en cuanto llegues",
+      "en": "Call me as soon as you arrive"
+     },
+     {
+      "es": "Te ayudaré si me necesitas",
+      "en": "I'll help you if you need me"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Si he bebido, no conduzco\", \"correcta\": \"If I have drunk, I don't drive.\", \"incorrecta\": \"If I will drink, I don't drive.\", \"motivo\": \"En la condición puede ir presente perfecto, nunca will.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Si he bebido, no conduzco",
+      "correcta": "If I have drunk, I don't drive.",
+      "incorrecta": "If I will drink, I don't drive.",
+      "motivo": "En la condición puede ir presente perfecto, nunca will."
+     },
+     {
+      "pregunta": "Cuando tenga 69",
+      "correcta": "When I am 69, I will retire.",
+      "incorrecta": "When I will be 69, I will retire.",
+      "motivo": "Después de when se usa presente."
+     },
+     {
+      "pregunta": "Te ayudaré si me necesitas",
+      "correcta": "I'll help you if you need me.",
+      "incorrecta": "I'll help you if you will need me.",
+      "motivo": "Después de if no va will."
+     },
+     {
+      "pregunta": "Hasta que hayáis terminado",
+      "correcta": "Until you have all finished, nobody can leave.",
+      "incorrecta": "Until you will have finished, nobody can leave.",
+      "motivo": "Después de until va presente (simple o perfecto)."
+     },
+     {
+      "pregunta": "Si estás hablando, no me concentro",
+      "correcta": "If you are talking, I can't concentrate.",
+      "incorrecta": "If you are talking, I won't can concentrate.",
+      "motivo": "En el condicional cero el resultado va en presente."
+     },
+     {
+      "pregunta": "Me jubilaré cuando tenga 69",
+      "correcta": "I will retire when I am 69.",
+      "incorrecta": "I will retire, when I am 69.",
+      "motivo": "Si la oración principal va primero, no lleva coma."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Si la comida está caducada, no me la como.\", \"en\": [\"If the food is out of date, I don't eat it.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Si la comida está caducada, no me la como.",
+      "en": [
+       "If the food is out of date, I don't eat it."
+      ]
+     },
+     {
+      "es": "Si he bebido, no conduzco.",
+      "en": [
+       "If I have drunk, I don't drive.",
+       "If I've drunk, I don't drive."
+      ]
+     },
+     {
+      "es": "Si estás hablando, no puedo concentrarme.",
+      "en": [
+       "If you are talking, I can't concentrate.",
+       "When you are talking, I can't concentrate.",
+       "If you're talking, I can't concentrate."
+      ]
+     },
+     {
+      "es": "Si has venido a clase, el examen va a ser fácil.",
+      "en": [
+       "If you have come to class, the exam is going to be easy.",
+       "If you've come to class, the exam is going to be easy."
+      ]
+     },
+     {
+      "es": "Cuando tenga 69, me jubilaré.",
+      "en": [
+       "When I am 69, I will retire.",
+       "When I'm 69, I'll retire.",
+       "When I am 69, I'll retire."
+      ]
+     },
+     {
+      "es": "Llámame en cuanto llegues.",
+      "en": [
+       "Call me as soon as you arrive.",
+       "Call me as soon as you get there."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Lo general, lo posible y el tiempo",
+    "contenido": {
+     "parrafos": [
+      "El **condicional cero** habla de lo que pasa **siempre**. El **primero**, de lo que **puede pasar**. Las **oraciones de tiempo** funcionan como el primero: presente después de when, as soon as, until..."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Condicional cero",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Forma",
+       "texto": "if + presente (simple, continuo o perfecto), presente"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "If the food is out of date, I don't eat it. · If I have drunk, I don't drive."
+      },
+      {
+       "etiqueta": "if = when",
+       "texto": "When you are talking, I can't concentrate."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Primero y oraciones de tiempo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Primer condicional",
+       "texto": "if + presente, futuro / imperativo / modal · If you study, you will pass."
+      },
+      {
+       "etiqueta": "Con presente perfecto",
+       "texto": "If you have come to class, the exam is going to be easy."
+      },
+      {
+       "etiqueta": "Oraciones de tiempo",
+       "texto": "when, as soon as, until, once, before, after, while + presente"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "As soon as you arrive, call me. · Until you have all finished, nobody can leave."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Nunca will** después de if, when, as soon as, until...",
+      "La condición puede ir en presente **simple, continuo o perfecto**.",
+      "Coma sólo si la parte con if o when va **primero**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will en la condición",
+    "contenido": {
+     "texto": "En la parte de if o when va presente.",
+     "pares": [
+      {
+       "es": "Si me necesitas",
+       "mal": "if you will need me",
+       "bien": "if you need me"
+      },
+      {
+       "es": "Cuando tenga 69",
+       "mal": "when I will be 69",
+       "bien": "when I am 69"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

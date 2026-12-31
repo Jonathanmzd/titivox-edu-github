@@ -1,0 +1,409 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "no-longer-any-longer-anymore",
+  "nombre_corto": "S49",
+  "titulo": "No longer, any longer y anymore",
+  "descripcion": "Algo que dejó de pasar o de ser verdad: no longer (afirmativo), any longer y anymore (con negación).",
+  "orden": 49,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: no longer (con verbos afirmativos, en posición media: antes del verbo, después de to be o de un auxiliar), any longer y anymore (con verbos negativos, al final de la frase), y la diferencia entre anymore (tiempo) y any more (cantidad). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She ___ works here.\", \"opciones\": [\"no longer\", \"anymore\", \"any longer\"], \"correcta\": \"no longer\", \"pista\": \"afirmativo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She ___ works here.",
+      "opciones": [
+       "no longer",
+       "anymore",
+       "any longer"
+      ],
+      "correcta": "no longer",
+      "pista": "afirmativo"
+     },
+     {
+      "frase": "She doesn't work here ___.",
+      "opciones": [
+       "any longer",
+       "no longer",
+       "no more"
+      ],
+      "correcta": "any longer",
+      "pista": "con negación"
+     },
+     {
+      "frase": "She doesn't work here ___.",
+      "opciones": [
+       "anymore",
+       "no longer",
+       "any more"
+      ],
+      "correcta": "anymore",
+      "pista": "con negación"
+     },
+     {
+      "frase": "I ___ eat meat.",
+      "opciones": [
+       "no longer",
+       "anymore",
+       "any more"
+      ],
+      "correcta": "no longer",
+      "pista": "antes del verbo"
+     },
+     {
+      "frase": "We are ___ in school.",
+      "opciones": [
+       "no longer",
+       "any longer",
+       "anymore"
+      ],
+      "correcta": "no longer",
+      "pista": "después de to be"
+     },
+     {
+      "frase": "We can ___ be friends.",
+      "opciones": [
+       "no longer",
+       "anymore",
+       "any longer"
+      ],
+      "correcta": "no longer",
+      "pista": "después de un modal"
+     },
+     {
+      "frase": "I don't eat chicken ___.",
+      "opciones": [
+       "anymore",
+       "any more",
+       "no longer"
+      ],
+      "correcta": "anymore",
+      "pista": "tiempo"
+     },
+     {
+      "frase": "Do you want ___ chicken?",
+      "opciones": [
+       "any more",
+       "anymore",
+       "no longer"
+      ],
+      "correcta": "any more",
+      "pista": "cantidad"
+     },
+     {
+      "frase": "He doesn't live here ___.",
+      "opciones": [
+       "anymore",
+       "no longer",
+       "any more"
+      ],
+      "correcta": "anymore",
+      "pista": "con negación"
+     },
+     {
+      "frase": "They ___ live in Paris.",
+      "opciones": [
+       "no longer",
+       "anymore",
+       "any more"
+      ],
+      "correcta": "no longer",
+      "pista": "antes del verbo"
+     },
+     {
+      "frase": "I can't wait ___.",
+      "opciones": [
+       "any longer",
+       "no longer",
+       "no more"
+      ],
+      "correcta": "any longer",
+      "pista": "con negación"
+     },
+     {
+      "frase": "Would you like ___ tea?",
+      "opciones": [
+       "any more",
+       "anymore",
+       "no longer"
+      ],
+      "correcta": "any more",
+      "pista": "cantidad"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella ya no trabaja aquí\", \"en\": \"She no longer works here\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ya no trabaja aquí",
+      "en": "She no longer works here"
+     },
+     {
+      "es": "Ella ya no trabaja aquí",
+      "en": "She doesn't work here any longer"
+     },
+     {
+      "es": "Ella ya no trabaja aquí",
+      "en": "She doesn't work here anymore"
+     },
+     {
+      "es": "Ya no como carne",
+      "en": "I no longer eat meat"
+     },
+     {
+      "es": "Ya no estamos en la escuela",
+      "en": "We are no longer in school"
+     },
+     {
+      "es": "Ya no podemos ser amigos",
+      "en": "We can no longer be friends"
+     },
+     {
+      "es": "Ya no como pollo",
+      "en": "I don't eat chicken anymore"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ya no trabaja aquí\", \"correcta\": \"She no longer works here.\", \"incorrecta\": \"She doesn't no longer work here.\", \"motivo\": \"No longer ya es negativo: no se usa con doesn't.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ya no trabaja aquí",
+      "correcta": "She no longer works here.",
+      "incorrecta": "She doesn't no longer work here.",
+      "motivo": "No longer ya es negativo: no se usa con doesn't."
+     },
+     {
+      "pregunta": "Ya no trabaja aquí",
+      "correcta": "She doesn't work here anymore.",
+      "incorrecta": "She no longer doesn't work here.",
+      "motivo": "Con doesn't se usa anymore o any longer, no no longer."
+     },
+     {
+      "pregunta": "Ya no como carne",
+      "correcta": "I no longer eat meat.",
+      "incorrecta": "I eat no longer meat.",
+      "motivo": "No longer va antes del verbo, no después."
+     },
+     {
+      "pregunta": "Ya no estamos en la escuela",
+      "correcta": "We are no longer in school.",
+      "incorrecta": "We no longer are in school.",
+      "motivo": "Con to be, no longer va después del verbo."
+     },
+     {
+      "pregunta": "Ya no como pollo (tiempo)",
+      "correcta": "I don't eat chicken anymore.",
+      "incorrecta": "I don't eat chicken any more.",
+      "motivo": "Anymore (junto) habla de tiempo; any more (separado) habla de cantidad."
+     },
+     {
+      "pregunta": "¿Quieres más pollo? (cantidad)",
+      "correcta": "Do you want any more chicken?",
+      "incorrecta": "Do you want anymore chicken?",
+      "motivo": "Para la cantidad se escribe any more, separado."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella ya no trabaja aquí.\", \"en\": [\"She no longer works here.\", \"She doesn't work here any longer.\", \"She doesn't work here anymore.\", \"She does not work here anymore.\", \"She does not work here any longer.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ya no trabaja aquí.",
+      "en": [
+       "She no longer works here.",
+       "She doesn't work here any longer.",
+       "She doesn't work here anymore.",
+       "She does not work here anymore.",
+       "She does not work here any longer."
+      ]
+     },
+     {
+      "es": "Ya no como carne.",
+      "en": [
+       "I no longer eat meat.",
+       "I don't eat meat anymore.",
+       "I don't eat meat any longer."
+      ]
+     },
+     {
+      "es": "Ya no estamos en la escuela.",
+      "en": [
+       "We are no longer in school.",
+       "We aren't in school anymore.",
+       "We aren't in school any longer."
+      ]
+     },
+     {
+      "es": "Ya no podemos ser amigos.",
+      "en": [
+       "We can no longer be friends.",
+       "We can't be friends anymore.",
+       "We can't be friends any longer."
+      ]
+     },
+     {
+      "es": "Ya no como pollo.",
+      "en": [
+       "I don't eat chicken anymore.",
+       "I no longer eat chicken.",
+       "I don't eat chicken any longer."
+      ]
+     },
+     {
+      "es": "¿Quieres más pollo?",
+      "en": [
+       "Do you want any more chicken?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Algo que ya no es así",
+    "contenido": {
+     "parrafos": [
+      "**No longer**, **any longer** y **anymore** dicen que algo **ha dejado de pasar** o de ser verdad. Significan lo mismo, pero se usan con distintos tipos de verbo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "No longer: verbos afirmativos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Posición",
+       "texto": "en medio de la frase"
+      },
+      {
+       "etiqueta": "Antes del verbo",
+       "texto": "She no longer works here.  ·  I no longer eat meat."
+      },
+      {
+       "etiqueta": "Después de to be",
+       "texto": "We are no longer in school."
+      },
+      {
+       "etiqueta": "Después de un modal o auxiliar",
+       "texto": "We can no longer be friends."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Any longer y anymore: verbos negativos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Posición",
+       "texto": "al final de la frase"
+      },
+      {
+       "etiqueta": "Con doesn't, don't…",
+       "texto": "She doesn't work here any longer.  ·  She doesn't work here anymore."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Anymore y any more",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "anymore = tiempo",
+       "texto": "I don't eat chicken anymore."
+      },
+      {
+       "etiqueta": "any more = cantidad",
+       "texto": "Do you want any more chicken?"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**No longer** va con verbos **afirmativos**; **any longer / anymore** con verbos **negativos**.",
+      "No se juntan dos negaciones: **no** She doesn't no longer…",
+      "**Anymore** (tiempo) y **any more** (cantidad) se pronuncian casi igual."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: negación doble",
+    "contenido": {
+     "texto": "No longer ya niega; no hace falta doesn't.",
+     "pares": [
+      {
+       "es": "Ya no trabaja aquí",
+       "mal": "She doesn't no longer work here.",
+       "bien": "She no longer works here."
+      },
+      {
+       "es": "¿Quieres más pollo?",
+       "mal": "Do you want anymore chicken?",
+       "bien": "Do you want any more chicken?"
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

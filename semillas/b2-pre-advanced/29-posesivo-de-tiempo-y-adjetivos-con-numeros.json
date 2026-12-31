@@ -1,0 +1,388 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "posesivo-de-tiempo-y-adjetivos-con-numeros",
+  "nombre_corto": "S29",
+  "titulo": "Posesivo de tiempo y adjetivos con números",
+  "descripcion": "Two years' experience, one hour's drive, three hours' journey frente a a two-day journey, a five-minute walk.",
+  "orden": 29,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el posesivo 's con expresiones de tiempo (= of: two years' experience = an experience of two years, one hour's drive, three hours' journey) y los adjetivos compuestos con números (número + guion + sustantivo en singular: a three-hour flight, a two-day journey, a ten-page report), dos formas de decir lo mismo. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"You need two ___ experience to get the job.\", \"opciones\": [\"years'\", \"years\", \"year's\"], \"correcta\": \"years'\", \"pista\": \"plural en -s\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "You need two ___ experience to get the job.",
+      "opciones": [
+       "years'",
+       "years",
+       "year's"
+      ],
+      "correcta": "years'",
+      "pista": "plural en -s"
+     },
+     {
+      "frase": "He lives one ___ drive from the airport.",
+      "opciones": [
+       "hour's",
+       "hour",
+       "hours'"
+      ],
+      "correcta": "hour's",
+      "pista": "singular"
+     },
+     {
+      "frase": "The three ___ journey was amazing.",
+      "opciones": [
+       "hours",
+       "hours'",
+       "hour's"
+      ],
+      "correcta": "hours'",
+      "pista": "plural"
+     },
+     {
+      "frase": "We took a three-___ flight to Rome.",
+      "opciones": [
+       "hour",
+       "hours",
+       "hour's"
+      ],
+      "correcta": "hour",
+      "pista": "adjetivo: singular"
+     },
+     {
+      "frase": "It was a two-___ journey.",
+      "opciones": [
+       "day",
+       "day's",
+       "days"
+      ],
+      "correcta": "day",
+      "pista": "adjetivo: singular"
+     },
+     {
+      "frase": "I wrote a ten-___ report.",
+      "opciones": [
+       "page",
+       "pages",
+       "page's"
+      ],
+      "correcta": "page",
+      "pista": "adjetivo: singular"
+     },
+     {
+      "frase": "It's a five-___ walk.",
+      "opciones": [
+       "minute",
+       "minutes",
+       "minute's"
+      ],
+      "correcta": "minute",
+      "pista": "adjetivo: singular"
+     },
+     {
+      "frase": "They are on a ___ trip.",
+      "opciones": [
+       "two-day",
+       "two-days",
+       "two days'"
+      ],
+      "correcta": "two-day",
+      "pista": "con guion"
+     },
+     {
+      "frase": "a drive ___ one hour",
+      "opciones": [
+       "for",
+       "in",
+       "of"
+      ],
+      "correcta": "of",
+      "pista": "con of"
+     },
+     {
+      "frase": "an experience of two ___",
+      "opciones": [
+       "years",
+       "year's",
+       "year"
+      ],
+      "correcta": "years",
+      "pista": "sustantivo plural"
+     },
+     {
+      "frase": "It's a ___ drive.",
+      "opciones": [
+       "two hours'",
+       "two hours",
+       "two hour's"
+      ],
+      "correcta": "two hours'",
+      "pista": "posesivo plural"
+     },
+     {
+      "frase": "I need a week's ___.",
+      "opciones": [
+       "holiday",
+       "holidays'",
+       "holiday's"
+      ],
+      "correcta": "holiday",
+      "pista": "posesivo + sustantivo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Necesitas dos años de experiencia\", \"en\": \"You need two years' experience\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Necesitas dos años de experiencia",
+      "en": "You need two years' experience"
+     },
+     {
+      "es": "Vive a una hora en carro",
+      "en": "He lives one hour's drive away"
+     },
+     {
+      "es": "El viaje de tres horas fue increíble",
+      "en": "The three hours' journey was amazing"
+     },
+     {
+      "es": "Tomamos un vuelo de tres horas",
+      "en": "We took a three-hour flight"
+     },
+     {
+      "es": "Fue un viaje de dos días",
+      "en": "It was a two-day journey"
+     },
+     {
+      "es": "Un informe de diez páginas",
+      "en": "A ten-page report"
+     },
+     {
+      "es": "Necesito una semana de vacaciones",
+      "en": "I need a week's holiday"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Dos años de experiencia\", \"correcta\": \"two years' experience\", \"incorrecta\": \"two year's experience\", \"motivo\": \"Con un plural en -s, sólo apóstrofo: years'.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Dos años de experiencia",
+      "correcta": "two years' experience",
+      "incorrecta": "two year's experience",
+      "motivo": "Con un plural en -s, sólo apóstrofo: years'."
+     },
+     {
+      "pregunta": "Una hora en carro",
+      "correcta": "one hour's drive",
+      "incorrecta": "one hours' drive",
+      "motivo": "Con un singular: hour's."
+     },
+     {
+      "pregunta": "Un viaje de dos días",
+      "correcta": "a two-day trip",
+      "incorrecta": "a two-days trip",
+      "motivo": "Como adjetivo compuesto, el sustantivo va en singular."
+     },
+     {
+      "pregunta": "Un vuelo de tres horas",
+      "correcta": "a three-hour flight",
+      "incorrecta": "a three-hours flight",
+      "motivo": "Número + guion + sustantivo singular."
+     },
+     {
+      "pregunta": "Un paseo de cinco minutos",
+      "correcta": "It's a five-minute walk.",
+      "incorrecta": "It's a five minutes walk.",
+      "motivo": "Antes de un sustantivo va con guion y sin -s."
+     },
+     {
+      "pregunta": "Un viaje de tres horas",
+      "correcta": "a three hours' journey",
+      "incorrecta": "a three hours journey",
+      "motivo": "Con el posesivo hace falta el apóstrofo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Necesitas dos años de experiencia para conseguir un trabajo.\", \"en\": [\"You need two years' experience to get a job.\", \"You need two years of experience to get a job.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Necesitas dos años de experiencia para conseguir un trabajo.",
+      "en": [
+       "You need two years' experience to get a job.",
+       "You need two years of experience to get a job."
+      ]
+     },
+     {
+      "es": "Vive a una hora en carro del aeropuerto.",
+      "en": [
+       "He lives one hour's drive from the airport.",
+       "He lives an hour's drive from the airport."
+      ]
+     },
+     {
+      "es": "El viaje de tres horas al valle fue increíble.",
+      "en": [
+       "The three hours' journey to the valley was amazing.",
+       "The three-hour journey to the valley was amazing."
+      ]
+     },
+     {
+      "es": "Tomamos un vuelo de tres horas a Roma.",
+      "en": [
+       "We took a three-hour flight to Rome."
+      ]
+     },
+     {
+      "es": "Están de viaje dos días.",
+      "en": [
+       "They are on a two-day trip.",
+       "They're on a two-day trip."
+      ]
+     },
+     {
+      "es": "Es un paseo de cinco minutos.",
+      "en": [
+       "It's a five-minute walk.",
+       "It is a five-minute walk."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos formas de medir el tiempo",
+    "contenido": {
+     "parrafos": [
+      "Para decir **cuánto dura** algo hay dos estructuras: el **posesivo de tiempo** (two hours' walk) y el **adjetivo compuesto** (a two-hour walk)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Posesivo 's con tiempo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "'s = of",
+       "texto": "two years' experience = an experience of two years"
+      },
+      {
+       "etiqueta": "Singular → 's",
+       "texto": "one hour's drive = a drive of one hour"
+      },
+      {
+       "etiqueta": "Plural → '",
+       "texto": "three hours' journey = a journey of three hours"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "You need two years' experience. · He lives one hour's drive from the airport."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Adjetivo compuesto con número",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "número + guion + sustantivo singular",
+       "texto": "We took a three-hour flight to Rome."
+      },
+      {
+       "etiqueta": "Más ejemplos",
+       "texto": "a two-day journey · a ten-page report · a five-minute walk"
+      },
+      {
+       "etiqueta": "¡Singular!",
+       "texto": "They are on a two-day trip. (no two-days)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Posesivo: el sustantivo **puede ser plural** (two hours').",
+      "Adjetivo compuesto: **siempre singular** (two-hour)."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mezclar las dos formas",
+    "contenido": {
+     "texto": "Cada una tiene su ortografía.",
+     "pares": [
+      {
+       "es": "Un viaje de dos días",
+       "mal": "a two-days trip",
+       "bien": "a two-day trip"
+      },
+      {
+       "es": "Dos años de experiencia",
+       "mal": "two year's experience",
+       "bien": "two years' experience"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

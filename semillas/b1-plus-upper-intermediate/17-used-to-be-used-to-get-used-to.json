@@ -1,0 +1,383 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "used-to-be-used-to-get-used-to",
+  "nombre_corto": "S17",
+  "titulo": "Used to, be used to y get used to",
+  "descripcion": "Hábitos y estados pasados (used to + verbo) y estar o acostumbrarse a algo (+ -ing o sustantivo).",
+  "orden": 17,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: used to + infinitivo (acciones repetidas en el pasado y estados que ya no son), be used to + -ing/sustantivo (estar acostumbrado) y get used to + -ing/sustantivo (acostumbrarse); used to sólo es pasado (para el presente, usually). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"When I was a teenager, I used to ___ dancing.\", \"opciones\": [\"go\", \"went\", \"going\"], \"correcta\": \"go\", \"pista\": \"hábito pasado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "When I was a teenager, I used to ___ dancing.",
+      "opciones": [
+       "go",
+       "went",
+       "going"
+      ],
+      "correcta": "go",
+      "pista": "hábito pasado"
+     },
+     {
+      "frase": "As a child, I used to ___ about being a footballer.",
+      "opciones": [
+       "dream",
+       "dreamt",
+       "dreaming"
+      ],
+      "correcta": "dream",
+      "pista": "hábito pasado"
+     },
+     {
+      "frase": "He used to ___ blond as a child.",
+      "opciones": [
+       "be",
+       "been",
+       "being"
+      ],
+      "correcta": "be",
+      "pista": "estado pasado"
+     },
+     {
+      "frase": "I'm still not used to ___ on the left.",
+      "opciones": [
+       "drove",
+       "driving",
+       "drive"
+      ],
+      "correcta": "driving",
+      "pista": "be used to + -ing"
+     },
+     {
+      "frase": "It was hard at first, but now I'm used to ___.",
+      "opciones": [
+       "doing",
+       "do it",
+       "it"
+      ],
+      "correcta": "it",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "I'm still getting used to ___ night shifts.",
+      "opciones": [
+       "worked",
+       "working",
+       "work"
+      ],
+      "correcta": "working",
+      "pista": "get used to"
+     },
+     {
+      "frase": "You will get used to ___ on the left.",
+      "opciones": [
+       "drove",
+       "drive",
+       "driving"
+      ],
+      "correcta": "driving",
+      "pista": "get used to"
+     },
+     {
+      "frase": "He ___ use to play football.",
+      "opciones": [
+       "didn't",
+       "wasn't",
+       "doesn't"
+      ],
+      "correcta": "didn't",
+      "pista": "negativa"
+     },
+     {
+      "frase": "Did he ___ to play football?",
+      "opciones": [
+       "using",
+       "used",
+       "use"
+      ],
+      "correcta": "use",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "We ___ eat out on Saturday.",
+      "opciones": [
+       "are used",
+       "use to",
+       "usually"
+      ],
+      "correcta": "usually",
+      "pista": "presente"
+     },
+     {
+      "frase": "I used to ___ chocolate.",
+      "opciones": [
+       "loving",
+       "loved",
+       "love"
+      ],
+      "correcta": "love",
+      "pista": "estado pasado"
+     },
+     {
+      "frase": "She isn't used to ___ so early.",
+      "opciones": [
+       "get up",
+       "got up",
+       "getting up"
+      ],
+      "correcta": "getting up",
+      "pista": "+ -ing"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Cuando era adolescente solía ir a bailar\", \"en\": \"When I was a teenager I used to go dancing\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Cuando era adolescente solía ir a bailar",
+      "en": "When I was a teenager I used to go dancing"
+     },
+     {
+      "es": "Él era rubio de niño",
+      "en": "He used to be blond as a child"
+     },
+     {
+      "es": "Me encantaba el chocolate",
+      "en": "I used to love chocolate"
+     },
+     {
+      "es": "No estoy acostumbrado a conducir por la izquierda",
+      "en": "I'm not used to driving on the left"
+     },
+     {
+      "es": "Me estoy acostumbrando a trabajar de noche",
+      "en": "I'm getting used to working night shifts"
+     },
+     {
+      "es": "Él no solía jugar fútbol",
+      "en": "He didn't use to play football"
+     },
+     {
+      "es": "Normalmente comemos fuera los sábados",
+      "en": "We usually eat out on Saturday"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Normalmente comemos fuera\", \"correcta\": \"We usually eat out on Saturday.\", \"incorrecta\": \"We use to eat out on Saturday.\", \"motivo\": \"Used to es sólo pasado. Para el presente, usually.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Normalmente comemos fuera",
+      "correcta": "We usually eat out on Saturday.",
+      "incorrecta": "We use to eat out on Saturday.",
+      "motivo": "Used to es sólo pasado. Para el presente, usually."
+     },
+     {
+      "pregunta": "No estoy acostumbrado a conducir así",
+      "correcta": "I'm not used to driving like this.",
+      "incorrecta": "I'm not used to drive like this.",
+      "motivo": "Be used to va seguido de -ing."
+     },
+     {
+      "pregunta": "No solía jugar",
+      "correcta": "He didn't use to play.",
+      "incorrecta": "He didn't used to play.",
+      "motivo": "Con didn't se escribe use to."
+     },
+     {
+      "pregunta": "Te acostumbrarás a levantarte temprano",
+      "correcta": "You'll get used to getting up early.",
+      "incorrecta": "You'll get used to get up early.",
+      "motivo": "Get used to va seguido de -ing."
+     },
+     {
+      "pregunta": "Era rubio de niño",
+      "correcta": "He used to be blond.",
+      "incorrecta": "He was used to be blond.",
+      "motivo": "Un estado pasado: used to + verbo, sin be delante."
+     },
+     {
+      "pregunta": "Ahora estoy acostumbrado",
+      "correcta": "Now I'm used to it.",
+      "incorrecta": "Now I used to it.",
+      "motivo": "Para estar acostumbrado hace falta be: I'm used to it."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Cuando era adolescente, solía ir a bailar todos los fines de semana.\", \"en\": [\"When I was a teenager, I used to go dancing every weekend.\", \"When I was a teenager I used to go dancing every weekend.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Cuando era adolescente, solía ir a bailar todos los fines de semana.",
+      "en": [
+       "When I was a teenager, I used to go dancing every weekend.",
+       "When I was a teenager I used to go dancing every weekend."
+      ]
+     },
+     {
+      "es": "Él era rubio de niño.",
+      "en": [
+       "He used to be blond as a child.",
+       "He used to be blond when he was a child."
+      ]
+     },
+     {
+      "es": "Todavía no estoy acostumbrado a conducir por la izquierda.",
+      "en": [
+       "I'm still not used to driving on the left.",
+       "I am still not used to driving on the left."
+      ]
+     },
+     {
+      "es": "Al principio fue difícil, pero ahora estoy acostumbrado.",
+      "en": [
+       "At first it was hard, but now I'm used to it.",
+       "It was hard at first, but now I'm used to it."
+      ]
+     },
+     {
+      "es": "Me estoy acostumbrando a trabajar de noche.",
+      "en": [
+       "I'm getting used to working night shifts.",
+       "I'm getting used to working at night.",
+       "I'm getting used to working nights."
+      ]
+     },
+     {
+      "es": "¿Él solía jugar fútbol?",
+      "en": [
+       "Did he use to play football?",
+       "Did he use to play soccer?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Pasado o costumbre",
+    "contenido": {
+     "parrafos": [
+      "**Used to + verbo** habla del **pasado**. **Be used to** y **get used to** van con **-ing o un sustantivo** y hablan de **costumbre**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "used to + infinitivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Acciones repetidas en el pasado",
+       "texto": "When I was a teenager, I used to go dancing every weekend."
+      },
+      {
+       "etiqueta": "Estados que ya no son verdad",
+       "texto": "He used to be blond as a child. · I used to love chocolate."
+      },
+      {
+       "etiqueta": "Forma",
+       "texto": "He used to play. · He didn't use to play. · Did he use to play?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "be / get used to + -ing o sustantivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "be used to = estar acostumbrado",
+       "texto": "I'm still not used to driving on the left. · Now I'm used to it."
+      },
+      {
+       "etiqueta": "get used to = acostumbrarse",
+       "texto": "I'm still getting used to working night shifts. · You will get used to driving on the left."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Used to** es sólo pasado: para hoy, **usually**.",
+      "Con did/didn't se escribe **use to**.",
+      "Después de **be/get used to** va **-ing**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: use to en presente",
+    "contenido": {
+     "texto": "Para hábitos de hoy se usa usually.",
+     "pares": [
+      {
+       "es": "Normalmente como fuera",
+       "mal": "I use to eat out.",
+       "bien": "I usually eat out."
+      },
+      {
+       "es": "Estoy acostumbrado a madrugar",
+       "mal": "I'm used to get up early.",
+       "bien": "I'm used to getting up early."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

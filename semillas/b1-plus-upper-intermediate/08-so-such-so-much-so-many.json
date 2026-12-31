@@ -1,0 +1,393 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "so-such-so-much-so-many",
+  "nombre_corto": "S8",
+  "titulo": "So, such, so much y so many",
+  "descripcion": "So + adjetivo, such (a) + sustantivo, so much + incontable y so many + plural.",
+  "orden": 8,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: so + adjetivo/adverbio, such + (adjetivo) + incontable o plural, such a + (adjetivo) + singular, so much + incontable y so many + plural, con that para el resultado; nunca so + adjetivo + sustantivo. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"You are ___ stubborn!\", \"opciones\": [\"such a\", \"so\", \"such\"], \"correcta\": \"so\", \"pista\": \"+ adjetivo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "You are ___ stubborn!",
+      "opciones": [
+       "such a",
+       "so",
+       "such"
+      ],
+      "correcta": "so",
+      "pista": "+ adjetivo"
+     },
+     {
+      "frase": "We had ___ terrible weather!",
+      "opciones": [
+       "such",
+       "so",
+       "such a"
+      ],
+      "correcta": "such",
+      "pista": "+ incontable"
+     },
+     {
+      "frase": "It was ___ party! It was fun.",
+      "opciones": [
+       "so",
+       "such a",
+       "such"
+      ],
+      "correcta": "such a",
+      "pista": "+ singular"
+     },
+     {
+      "frase": "I didn't know she had ___ money.",
+      "opciones": [
+       "so many",
+       "so much",
+       "such a"
+      ],
+      "correcta": "so much",
+      "pista": "+ incontable"
+     },
+     {
+      "frase": "There were ___ fans at the concert.",
+      "opciones": [
+       "such a",
+       "so much",
+       "so many"
+      ],
+      "correcta": "so many",
+      "pista": "+ plural"
+     },
+     {
+      "frase": "He drives ___ slowly that it's dangerous.",
+      "opciones": [
+       "so",
+       "such",
+       "so much"
+      ],
+      "correcta": "so",
+      "pista": "+ adverbio"
+     },
+     {
+      "frase": "She said ___ nice things that we cried.",
+      "opciones": [
+       "such",
+       "such a",
+       "so"
+      ],
+      "correcta": "such",
+      "pista": "+ plural"
+     },
+     {
+      "frase": "He is ___ liar that no one trusts him.",
+      "opciones": [
+       "such a",
+       "so",
+       "such"
+      ],
+      "correcta": "such a",
+      "pista": "+ singular"
+     },
+     {
+      "frase": "We cooked ___ food that we threw half away.",
+      "opciones": [
+       "such",
+       "so much",
+       "so many"
+      ],
+      "correcta": "so much",
+      "pista": "+ incontable"
+     },
+     {
+      "frase": "He is ___ nice!",
+      "opciones": [
+       "such",
+       "such a",
+       "so"
+      ],
+      "correcta": "so",
+      "pista": "adjetivo solo"
+     },
+     {
+      "frase": "He is ___ nice person!",
+      "opciones": [
+       "such",
+       "such a",
+       "so"
+      ],
+      "correcta": "such a",
+      "pista": "adjetivo + sustantivo"
+     },
+     {
+      "frase": "Why do you drive ___ slowly?",
+      "opciones": [
+       "so much",
+       "such",
+       "so"
+      ],
+      "correcta": "so",
+      "pista": "+ adverbio"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Eres tan terco\", \"en\": \"You are so stubborn\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Eres tan terco",
+      "en": "You are so stubborn"
+     },
+     {
+      "es": "Tuvimos un tiempo tan malo",
+      "en": "We had such terrible weather"
+     },
+     {
+      "es": "No sabía que tenía tanto dinero",
+      "en": "I didn't know she had so much money"
+     },
+     {
+      "es": "Había tantos fans",
+      "en": "There were so many fans"
+     },
+     {
+      "es": "Es tan mentiroso que nadie confía en él",
+      "en": "He is such a liar that no one trusts him"
+     },
+     {
+      "es": "Es una persona tan agradable",
+      "en": "He is such a nice person"
+     },
+     {
+      "es": "¿Por qué conduces tan despacio?",
+      "en": "Why do you drive so slowly?"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Es una persona tan agradable\", \"correcta\": \"He is such a nice person!\", \"incorrecta\": \"He is so nice person!\", \"motivo\": \"Con adjetivo + sustantivo se usa such a.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Es una persona tan agradable",
+      "correcta": "He is such a nice person!",
+      "incorrecta": "He is so nice person!",
+      "motivo": "Con adjetivo + sustantivo se usa such a."
+     },
+     {
+      "pregunta": "Es tan agradable",
+      "correcta": "He is so nice!",
+      "incorrecta": "He is such nice!",
+      "motivo": "Con un adjetivo solo se usa so."
+     },
+     {
+      "pregunta": "Tanta comida",
+      "correcta": "We cooked so much food.",
+      "incorrecta": "We cooked so many food.",
+      "motivo": "Con incontables se usa so much."
+     },
+     {
+      "pregunta": "Tantos fans",
+      "correcta": "There were so many fans.",
+      "incorrecta": "There were so much fans.",
+      "motivo": "Con plurales se usa so many."
+     },
+     {
+      "pregunta": "Hizo un tiempo tan malo",
+      "correcta": "We had such terrible weather.",
+      "incorrecta": "We had such a terrible weather.",
+      "motivo": "Weather es incontable: such sin a."
+     },
+     {
+      "pregunta": "Fue una fiesta tan buena",
+      "correcta": "It was such a good party.",
+      "incorrecta": "It was so good party.",
+      "motivo": "Con un sustantivo singular se usa such a."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¡Eres tan terco!\", \"en\": [\"You are so stubborn!\", \"You're so stubborn!\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¡Eres tan terco!",
+      "en": [
+       "You are so stubborn!",
+       "You're so stubborn!"
+      ]
+     },
+     {
+      "es": "¡Tuvimos un tiempo tan malo!",
+      "en": [
+       "We had such terrible weather!",
+       "We had such bad weather!"
+      ]
+     },
+     {
+      "es": "No sabía que ella tenía tanto dinero.",
+      "en": [
+       "I didn't know she had so much money."
+      ]
+     },
+     {
+      "es": "Había tantos fans en el concierto.",
+      "en": [
+       "There were so many fans at the concert."
+      ]
+     },
+     {
+      "es": "Es tan mentiroso que nadie confía en él.",
+      "en": [
+       "He is such a liar that no one trusts him.",
+       "He's such a liar that nobody trusts him.",
+       "He's such a liar no one trusts him."
+      ]
+     },
+     {
+      "es": "¡Es una persona tan agradable!",
+      "en": [
+       "He is such a nice person!",
+       "He's such a nice person!",
+       "She's such a nice person!"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tan y tanto",
+    "contenido": {
+     "parrafos": [
+      "Todas intensifican. La que se usa depende de **qué va después**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Qué va después",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "so + adjetivo / adverbio",
+       "texto": "You are so stubborn! · He drives so slowly."
+      },
+      {
+       "etiqueta": "such + (adjetivo) + incontable / plural",
+       "texto": "We had such terrible weather! · She said such nice things."
+      },
+      {
+       "etiqueta": "such a + (adjetivo) + singular",
+       "texto": "It was such a party! · He is such a liar."
+      },
+      {
+       "etiqueta": "so much + incontable",
+       "texto": "I didn't know she had so much money."
+      },
+      {
+       "etiqueta": "so many + plural",
+       "texto": "There were so many fans at the concert."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Con that (resultado)",
+    "contenido": {
+     "items": [
+      {
+       "en": "He drives so slowly that it's dangerous.",
+       "es": "Conduce tan despacio que es peligroso."
+      },
+      {
+       "en": "We cook so much food that we have to throw half of it away.",
+       "es": "Cocinamos tanta comida que tiramos la mitad."
+      },
+      {
+       "en": "There were so many fans that we didn't really enjoy it.",
+       "es": "Había tantos fans que no lo disfrutamos."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Nunca** so + adjetivo + sustantivo.",
+      "**Such a** sólo con singulares contables."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: so con sustantivo",
+    "contenido": {
+     "texto": "Si hay sustantivo, va such.",
+     "pares": [
+      {
+       "es": "Una persona tan buena",
+       "mal": "so nice person",
+       "bien": "such a nice person"
+      },
+      {
+       "es": "Un día tan bonito",
+       "mal": "so beautiful day",
+       "bien": "such a beautiful day"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

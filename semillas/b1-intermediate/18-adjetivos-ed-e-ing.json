@@ -1,0 +1,397 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "adjetivos-ed-e-ing",
+  "nombre_corto": "S18",
+  "titulo": "Adjetivos en -ed y en -ing",
+  "descripcion": "Boring (lo que provoca el sentimiento) frente a bored (cómo me siento).",
+  "orden": 18,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los adjetivos en -ing (lo que provoca un sentimiento: boring, interesting, exciting) frente a los adjetivos en -ed (cómo se siente alguien: bored, interested, excited), con amaze, annoy, confuse, disappoint, embarrass, frighten, surprise, tire, worry, etc. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The film was so ___.\", \"opciones\": [\"bored\", \"bore\", \"boring\"], \"correcta\": \"boring\", \"pista\": \"provoca el sentimiento\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The film was so ___.",
+      "opciones": [
+       "bored",
+       "bore",
+       "boring"
+      ],
+      "correcta": "boring",
+      "pista": "provoca el sentimiento"
+     },
+     {
+      "frase": "I'm ___ in history.",
+      "opciones": [
+       "interested",
+       "interesting",
+       "interest"
+      ],
+      "correcta": "interested",
+      "pista": "cómo me siento"
+     },
+     {
+      "frase": "The news was ___.",
+      "opciones": [
+       "shock",
+       "shocked",
+       "shocking"
+      ],
+      "correcta": "shocking",
+      "pista": "provoca"
+     },
+     {
+      "frase": "She felt ___ after work.",
+      "opciones": [
+       "tire",
+       "tiring",
+       "tired"
+      ],
+      "correcta": "tired",
+      "pista": "cómo se siente"
+     },
+     {
+      "frase": "That was an ___ trip!",
+      "opciones": [
+       "amazed",
+       "amaze",
+       "amazing"
+      ],
+      "correcta": "amazing",
+      "pista": "provoca"
+     },
+     {
+      "frase": "I'm ___ about the exam.",
+      "opciones": [
+       "worry",
+       "worried",
+       "worrying"
+      ],
+      "correcta": "worried",
+      "pista": "cómo me siento"
+     },
+     {
+      "frase": "The instructions are very ___.",
+      "opciones": [
+       "confused",
+       "confuse",
+       "confusing"
+      ],
+      "correcta": "confusing",
+      "pista": "provoca"
+     },
+     {
+      "frase": "We were ___ by the result.",
+      "opciones": [
+       "disappointing",
+       "disappoint",
+       "disappointed"
+      ],
+      "correcta": "disappointed",
+      "pista": "cómo nos sentimos"
+     },
+     {
+      "frase": "It's an ___ situation.",
+      "opciones": [
+       "embarrassed",
+       "embarrass",
+       "embarrassing"
+      ],
+      "correcta": "embarrassing",
+      "pista": "provoca"
+     },
+     {
+      "frase": "The children were ___ of the dog.",
+      "opciones": [
+       "frightening",
+       "frightened",
+       "frighten"
+      ],
+      "correcta": "frightened",
+      "pista": "cómo se sienten"
+     },
+     {
+      "frase": "What a ___ day! I need to rest.",
+      "opciones": [
+       "tiring",
+       "tire",
+       "tired"
+      ],
+      "correcta": "tiring",
+      "pista": "provoca"
+     },
+     {
+      "frase": "He's very ___ about the trip.",
+      "opciones": [
+       "excited",
+       "excite",
+       "exciting"
+      ],
+      "correcta": "excited",
+      "pista": "cómo se siente"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"La película fue aburrida\", \"en\": \"The film was boring\"}}]"
+    },
+    "banco": [
+     {
+      "es": "La película fue aburrida",
+      "en": "The film was boring"
+     },
+     {
+      "es": "Estoy aburrido",
+      "en": "I am bored"
+     },
+     {
+      "es": "Me interesa la historia",
+      "en": "I'm interested in history"
+     },
+     {
+      "es": "Fue un viaje increíble",
+      "en": "It was an amazing trip"
+     },
+     {
+      "es": "Estoy preocupado por el examen",
+      "en": "I'm worried about the exam"
+     },
+     {
+      "es": "Las instrucciones son confusas",
+      "en": "The instructions are confusing"
+     },
+     {
+      "es": "Ella estaba cansada después del trabajo",
+      "en": "She was tired after work"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Estoy aburrido\", \"correcta\": \"I'm bored.\", \"incorrecta\": \"I'm boring.\", \"motivo\": \"Cómo me siento va con -ed. I'm boring significa soy aburrido.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Estoy aburrido",
+      "correcta": "I'm bored.",
+      "incorrecta": "I'm boring.",
+      "motivo": "Cómo me siento va con -ed. I'm boring significa soy aburrido."
+     },
+     {
+      "pregunta": "La clase es interesante",
+      "correcta": "The class is interesting.",
+      "incorrecta": "The class is interested.",
+      "motivo": "Lo que provoca el sentimiento va con -ing."
+     },
+     {
+      "pregunta": "Estoy emocionado",
+      "correcta": "I'm excited.",
+      "incorrecta": "I'm exciting.",
+      "motivo": "El sentimiento de una persona va con -ed."
+     },
+     {
+      "pregunta": "Fue vergonzoso",
+      "correcta": "It was embarrassing.",
+      "incorrecta": "It was embarrassed.",
+      "motivo": "La situación provoca vergüenza: -ing."
+     },
+     {
+      "pregunta": "Me interesa el arte",
+      "correcta": "I'm interested in art.",
+      "incorrecta": "I'm interesting in art.",
+      "motivo": "Cómo me siento: interested in."
+     },
+     {
+      "pregunta": "Estábamos decepcionados",
+      "correcta": "We were disappointed.",
+      "incorrecta": "We were disappointing.",
+      "motivo": "Cómo nos sentimos va con -ed."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"La película fue muy aburrida.\", \"en\": [\"The film was very boring.\", \"The movie was very boring.\", \"The film was so boring.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "La película fue muy aburrida.",
+      "en": [
+       "The film was very boring.",
+       "The movie was very boring.",
+       "The film was so boring."
+      ]
+     },
+     {
+      "es": "Estoy aburrido.",
+      "en": [
+       "I'm bored.",
+       "I am bored."
+      ]
+     },
+     {
+      "es": "Me interesa la historia.",
+      "en": [
+       "I'm interested in history.",
+       "I am interested in history."
+      ]
+     },
+     {
+      "es": "Fue un viaje increíble.",
+      "en": [
+       "It was an amazing trip."
+      ]
+     },
+     {
+      "es": "Estoy preocupado por el examen.",
+      "en": [
+       "I'm worried about the exam.",
+       "I am worried about the exam."
+      ]
+     },
+     {
+      "es": "Las noticias fueron impactantes.",
+      "en": [
+       "The news was shocking."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Quién siente y qué lo provoca?",
+    "contenido": {
+     "parrafos": [
+      "Con **-ing** se describe **lo que provoca** el sentimiento. Con **-ed** se dice **cómo se siente** alguien."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Verbo → -ing → -ed",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "bore",
+       "texto": "boring · bored"
+      },
+      {
+       "etiqueta": "interest",
+       "texto": "interesting · interested"
+      },
+      {
+       "etiqueta": "excite",
+       "texto": "exciting · excited"
+      },
+      {
+       "etiqueta": "tire",
+       "texto": "tiring · tired"
+      },
+      {
+       "etiqueta": "worry",
+       "texto": "worrying · worried"
+      },
+      {
+       "etiqueta": "terrify",
+       "texto": "terrifying · terrified"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Los dos juntos",
+    "contenido": {
+     "items": [
+      {
+       "en": "The film was boring, so I was bored.",
+       "es": "La película era aburrida, así que me aburrí."
+      },
+      {
+       "en": "The trip was exciting. We were so excited!",
+       "es": "El viaje fue emocionante. ¡Estábamos muy emocionados!"
+      },
+      {
+       "en": "The news was shocking. Everyone was shocked.",
+       "es": "La noticia fue impactante. Todos quedaron impactados."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Más pares",
+    "contenido": {
+     "items": [
+      "amazing / amazed · amusing / amused · annoying / annoyed",
+      "confusing / confused · depressing / depressed · disappointing / disappointed",
+      "embarrassing / embarrassed · frightening / frightened · surprising / surprised"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: decir que uno es aburrido",
+    "contenido": {
+     "texto": "I'm boring = soy aburrido; I'm bored = estoy aburrido.",
+     "pares": [
+      {
+       "es": "Estoy aburrido",
+       "mal": "I'm boring.",
+       "bien": "I'm bored."
+      },
+      {
+       "es": "Estoy interesado",
+       "mal": "I'm interesting.",
+       "bien": "I'm interested."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

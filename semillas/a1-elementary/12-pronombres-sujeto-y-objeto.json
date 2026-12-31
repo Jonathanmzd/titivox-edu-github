@@ -1,0 +1,408 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "pronombres-sujeto-y-objeto",
+  "nombre_corto": "S12",
+  "titulo": "Pronombres sujeto y objeto",
+  "descripcion": "Cuándo usar I, he, she… (antes del verbo) y me, him, her… (después del verbo o de una preposición).",
+  "orden": 12,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los pronombres sujeto (I, you, he, she, it, we, they: antes del verbo) y los pronombres objeto (me, you, him, her, it, us, them: después del verbo o de una preposición). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ work in an office.\", \"opciones\": [\"I\", \"me\", \"my\", \"mine\"], \"correcta\": \"I\", \"pista\": \"yo, antes del verbo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ work in an office.",
+      "opciones": [
+       "I",
+       "me",
+       "my",
+       "mine"
+      ],
+      "correcta": "I",
+      "pista": "yo, antes del verbo"
+     },
+     {
+      "frase": "He calls ___ every day.",
+      "opciones": [
+       "I",
+       "me",
+       "my",
+       "mine"
+      ],
+      "correcta": "me",
+      "pista": "a mí, después del verbo"
+     },
+     {
+      "frase": "___ is a nice car.",
+      "opciones": [
+       "It",
+       "Its",
+       "Him",
+       "Her"
+      ],
+      "correcta": "It",
+      "pista": "antes del verbo"
+     },
+     {
+      "frase": "I see ___ every day.",
+      "opciones": [
+       "she",
+       "her",
+       "hers",
+       "he"
+      ],
+      "correcta": "her",
+      "pista": "a ella, después del verbo"
+     },
+     {
+      "frase": "Give it to ___ after class.",
+      "opciones": [
+       "he",
+       "him",
+       "his",
+       "her"
+      ],
+      "correcta": "him",
+      "pista": "a él, después de to"
+     },
+     {
+      "frase": "Can you take ___ with you?",
+      "opciones": [
+       "we",
+       "us",
+       "our",
+       "they"
+      ],
+      "correcta": "us",
+      "pista": "a nosotros"
+     },
+     {
+      "frase": "Speak to ___. They're nice.",
+      "opciones": [
+       "they",
+       "them",
+       "their",
+       "us"
+      ],
+      "correcta": "them",
+      "pista": "a ellos, después de to"
+     },
+     {
+      "frase": "___ speak English.",
+      "opciones": [
+       "We",
+       "Us",
+       "Our",
+       "They"
+      ],
+      "correcta": "We",
+      "pista": "nosotros, antes del verbo"
+     },
+     {
+      "frase": "Do you like ___ or not?",
+      "opciones": [
+       "it",
+       "its",
+       "he",
+       "they"
+      ],
+      "correcta": "it",
+      "pista": "después del verbo"
+     },
+     {
+      "frase": "I like ___ a lot.",
+      "opciones": [
+       "you",
+       "your",
+       "yours",
+       "I"
+      ],
+      "correcta": "you",
+      "pista": "a ti, después del verbo"
+     },
+     {
+      "frase": "___ lives in a house.",
+      "opciones": [
+       "He",
+       "Him",
+       "His",
+       "Her"
+      ],
+      "correcta": "He",
+      "pista": "antes del verbo"
+     },
+     {
+      "frase": "Can I visit ___ this summer?",
+      "opciones": [
+       "you",
+       "your",
+       "yours",
+       "we"
+      ],
+      "correcta": "you",
+      "pista": "a ti, después del verbo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Yo trabajo en una oficina\", \"en\": \"I work in an office\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Yo trabajo en una oficina",
+      "en": "I work in an office"
+     },
+     {
+      "es": "Él me llama todos los días",
+      "en": "He calls me every day"
+     },
+     {
+      "es": "Ella tiene dos hijas",
+      "en": "She has two daughters"
+     },
+     {
+      "es": "Yo la veo todos los días",
+      "en": "I see her every day"
+     },
+     {
+      "es": "Dáselo a él después de clase",
+      "en": "Give it to him after class"
+     },
+     {
+      "es": "¿Puedes llevarnos contigo?",
+      "en": "Can you take us with you"
+     },
+     {
+      "es": "Habla con ellos",
+      "en": "Speak to them"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Él me llama\", \"correcta\": \"He calls me every day.\", \"incorrecta\": \"He calls I every day.\", \"motivo\": \"Después del verbo va el pronombre objeto: me, no I.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Él me llama",
+      "correcta": "He calls me every day.",
+      "incorrecta": "He calls I every day.",
+      "motivo": "Después del verbo va el pronombre objeto: me, no I."
+     },
+     {
+      "pregunta": "Yo la veo",
+      "correcta": "I see her every day.",
+      "incorrecta": "I see she every day.",
+      "motivo": "Después del verbo va el pronombre objeto: her, no she."
+     },
+     {
+      "pregunta": "Habla con ellos",
+      "correcta": "Speak to them.",
+      "incorrecta": "Speak to they.",
+      "motivo": "Después de una preposición (to) va el pronombre objeto: them."
+     },
+     {
+      "pregunta": "¿Puedes llevarnos?",
+      "correcta": "Can you take us with you?",
+      "incorrecta": "Can you take we with you?",
+      "motivo": "Después del verbo va el pronombre objeto: us, no we."
+     },
+     {
+      "pregunta": "Ella tiene dos hijas",
+      "correcta": "She has two daughters.",
+      "incorrecta": "Her has two daughters.",
+      "motivo": "Antes del verbo va el pronombre sujeto: she, no her."
+     },
+     {
+      "pregunta": "Dáselo a él",
+      "correcta": "Give it to him.",
+      "incorrecta": "Give it to he.",
+      "motivo": "Después de una preposición (to) va el pronombre objeto: him."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Él me llama todos los días.\", \"en\": [\"He calls me every day.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Él me llama todos los días.",
+      "en": [
+       "He calls me every day."
+      ]
+     },
+     {
+      "es": "Yo la veo todos los días.",
+      "en": [
+       "I see her every day."
+      ]
+     },
+     {
+      "es": "Dáselo a él.",
+      "en": [
+       "Give it to him."
+      ]
+     },
+     {
+      "es": "¿Puedes llevarnos contigo?",
+      "en": [
+       "Can you take us with you?"
+      ]
+     },
+     {
+      "es": "Habla con ellos.",
+      "en": [
+       "Speak to them."
+      ]
+     },
+     {
+      "es": "Nosotros hablamos inglés.",
+      "en": [
+       "We speak English."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos formas para cada persona",
+    "contenido": {
+     "parrafos": [
+      "El **pronombre sujeto** va **antes del verbo** y hace la acción: **I** work. El **pronombre objeto** va **después del verbo o de una preposición** y la recibe: he calls **me**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sujeto → objeto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I",
+       "texto": "me  ·  He calls me every day."
+      },
+      {
+       "etiqueta": "you",
+       "texto": "you  ·  I like you a lot."
+      },
+      {
+       "etiqueta": "he",
+       "texto": "him  ·  Give it to him."
+      },
+      {
+       "etiqueta": "she",
+       "texto": "her  ·  I see her every day."
+      },
+      {
+       "etiqueta": "it",
+       "texto": "it  ·  Do you like it or not?"
+      },
+      {
+       "etiqueta": "we",
+       "texto": "us  ·  Can you take us with you?"
+      },
+      {
+       "etiqueta": "they",
+       "texto": "them  ·  Speak to them."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Con el pronombre sujeto",
+    "contenido": {
+     "items": [
+      {
+       "en": "I work in an office.",
+       "es": "Yo trabajo en una oficina."
+      },
+      {
+       "en": "She has two daughters.",
+       "es": "Ella tiene dos hijas."
+      },
+      {
+       "en": "We speak English.",
+       "es": "Nosotros hablamos inglés."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**You** e **it** no cambian: son iguales como sujeto y como objeto.",
+      "Después de una preposición (to, with, for…) siempre va el pronombre objeto: with **us**, to **them**.",
+      "**Her** puede ser objeto (I see her) o posesivo (her sister): mira si después hay un sustantivo."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: usar el sujeto después del verbo",
+    "contenido": {
+     "texto": "Después del verbo se usa el pronombre objeto.",
+     "pares": [
+      {
+       "es": "Él me llama",
+       "mal": "He calls I every day.",
+       "bien": "He calls me every day."
+      },
+      {
+       "es": "Habla con ellos",
+       "mal": "Speak to they.",
+       "bien": "Speak to them."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

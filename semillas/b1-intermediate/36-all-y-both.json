@@ -1,0 +1,399 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "all-y-both",
+  "nombre_corto": "S36",
+  "titulo": "All y both",
+  "descripcion": "All (todos) y both (los dos): con sustantivo, con of, con pronombre y en medio de la frase.",
+  "orden": 36,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: all y both: all + sustantivo (en general), all (of) the/my + sustantivo, both (of the) + sustantivo, all/both of + us/you/them, verbo + us/them + all/both, y su posición en medio (antes del verbo, después de be y del auxiliar). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ plants need water.\", \"opciones\": [\"All of\", \"Both\", \"All\"], \"correcta\": \"All\", \"pista\": \"en general\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ plants need water.",
+      "opciones": [
+       "All of",
+       "Both",
+       "All"
+      ],
+      "correcta": "All",
+      "pista": "en general"
+     },
+     {
+      "frase": "All ___ the plants in the garden died.",
+      "opciones": [
+       "from",
+       "(nada)",
+       "of"
+      ],
+      "correcta": "of",
+      "pista": "esas plantas"
+     },
+     {
+      "frase": "___ students passed the exam.",
+      "opciones": [
+       "Both",
+       "Both of",
+       "All of"
+      ],
+      "correcta": "Both",
+      "pista": "los dos"
+     },
+     {
+      "frase": "All of ___ were at the party.",
+      "opciones": [
+       "their",
+       "they",
+       "them"
+      ],
+      "correcta": "them",
+      "pista": "pronombre"
+     },
+     {
+      "frase": "He asked ___ all to stay.",
+      "opciones": [
+       "us",
+       "we",
+       "our"
+      ],
+      "correcta": "us",
+      "pista": "verbo + pronombre"
+     },
+     {
+      "frase": "They ___ went to the event.",
+      "opciones": [
+       "of all",
+       "all",
+       "all of"
+      ],
+      "correcta": "all",
+      "pista": "antes del verbo"
+     },
+     {
+      "frase": "We were ___ happy.",
+      "opciones": [
+       "both of",
+       "all of",
+       "both"
+      ],
+      "correcta": "both",
+      "pista": "después de be"
+     },
+     {
+      "frase": "They have all ___ arrested.",
+      "opciones": [
+       "be",
+       "been",
+       "being"
+      ],
+      "correcta": "been",
+      "pista": "después del auxiliar"
+     },
+     {
+      "frase": "Have they ___ finished?",
+      "opciones": [
+       "both",
+       "both of",
+       "of both"
+      ],
+      "correcta": "both",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "You ate them ___!",
+      "opciones": [
+       "of all",
+       "all",
+       "all of"
+      ],
+      "correcta": "all",
+      "pista": "al final"
+     },
+     {
+      "frase": "Both of ___ like football.",
+      "opciones": [
+       "us",
+       "our",
+       "we"
+      ],
+      "correcta": "us",
+      "pista": "pronombre"
+     },
+     {
+      "frase": "___ the students were from Spain.",
+      "opciones": [
+       "All",
+       "All of them",
+       "Every"
+      ],
+      "correcta": "All",
+      "pista": "all the"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Todas las plantas necesitan agua\", \"en\": \"All plants need water\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Todas las plantas necesitan agua",
+      "en": "All plants need water"
+     },
+     {
+      "es": "Todas las plantas del jardín murieron",
+      "en": "All the plants in the garden died"
+     },
+     {
+      "es": "Los dos estudiantes aprobaron",
+      "en": "Both students passed the exam"
+     },
+     {
+      "es": "Todos ellos estaban en la fiesta",
+      "en": "All of them were at the party"
+     },
+     {
+      "es": "Nos pidió a todos que nos quedáramos",
+      "en": "He asked us all to stay"
+     },
+     {
+      "es": "Ellos fueron todos al evento",
+      "en": "They all went to the event"
+     },
+     {
+      "es": "Los dos estábamos contentos",
+      "en": "We were both happy"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Todos los estudiantes\", \"correcta\": \"All the students passed.\", \"incorrecta\": \"All of students passed.\", \"motivo\": \"Con of hace falta the/my: all of the students.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Todos los estudiantes",
+      "correcta": "All the students passed.",
+      "incorrecta": "All of students passed.",
+      "motivo": "Con of hace falta the/my: all of the students."
+     },
+     {
+      "pregunta": "Todos nosotros",
+      "correcta": "All of us came.",
+      "incorrecta": "All us came.",
+      "motivo": "Con pronombre se usa of: all of us."
+     },
+     {
+      "pregunta": "Los dos estudiantes",
+      "correcta": "Both students passed.",
+      "incorrecta": "The both students passed.",
+      "motivo": "Both va antes de the, no después: both (of) the students."
+     },
+     {
+      "pregunta": "Los dos nosotros",
+      "correcta": "Both of us agreed.",
+      "incorrecta": "Both of we agreed.",
+      "motivo": "Después de of va el pronombre objeto: us, them."
+     },
+     {
+      "pregunta": "Ellos todos fueron",
+      "correcta": "They all went.",
+      "incorrecta": "They went all.",
+      "motivo": "All va antes del verbo principal."
+     },
+     {
+      "pregunta": "Estábamos los dos contentos",
+      "correcta": "We were both happy.",
+      "incorrecta": "We both were happy.",
+      "motivo": "Con be como verbo principal, both va después de be."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Todas las plantas necesitan agua.\", \"en\": [\"All plants need water.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Todas las plantas necesitan agua.",
+      "en": [
+       "All plants need water."
+      ]
+     },
+     {
+      "es": "Todas las plantas del jardín murieron.",
+      "en": [
+       "All the plants in the garden died.",
+       "All of the plants in the garden died."
+      ]
+     },
+     {
+      "es": "Los dos estudiantes aprobaron el examen.",
+      "en": [
+       "Both students passed the exam.",
+       "Both of the students passed the exam.",
+       "Both the students passed the exam."
+      ]
+     },
+     {
+      "es": "Todos ellos estaban en la fiesta.",
+      "en": [
+       "All of them were at the party.",
+       "They were all at the party."
+      ]
+     },
+     {
+      "es": "Nos pidió a todos que nos quedáramos.",
+      "en": [
+       "He asked all of us to stay.",
+       "He asked us all to stay."
+      ]
+     },
+     {
+      "es": "Los dos estábamos contentos.",
+      "en": [
+       "We were both happy.",
+       "Both of us were happy."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Todos y los dos",
+    "contenido": {
+     "parrafos": [
+      "**All** habla de **todos** (tres o más, o en general) y **both** de **los dos**. Su lugar en la frase cambia según lo que acompañan."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con sustantivo y pronombre",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "all + sustantivo",
+       "texto": "All plants need water. (en general)"
+      },
+      {
+       "etiqueta": "all (of) the / my + sustantivo",
+       "texto": "All (of) the plants in the garden died."
+      },
+      {
+       "etiqueta": "both (of the) + sustantivo",
+       "texto": "Both (of the) students passed."
+      },
+      {
+       "etiqueta": "all / both of + us, you, them",
+       "texto": "All of them were at the party."
+      },
+      {
+       "etiqueta": "verbo + us / them + all / both",
+       "texto": "He asked us all to stay. · You ate them all!"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "En medio de la frase",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Antes del verbo",
+       "texto": "They all went to the event."
+      },
+      {
+       "etiqueta": "Después de be",
+       "texto": "We were both happy."
+      },
+      {
+       "etiqueta": "Después del auxiliar",
+       "texto": "They have all been arrested."
+      },
+      {
+       "etiqueta": "Después del sujeto en preguntas",
+       "texto": "Have they both finished?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Errores comunes",
+    "contenido": {
+     "items": [
+      "**All of students** ✗ → All of **the** students.",
+      "**The both students** ✗ → **Both (of the)** students.",
+      "**All us** ✗ → All **of** us.",
+      "**Both of we** ✗ → Both of **us**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: of sin the",
+    "contenido": {
+     "texto": "All of / both of necesitan the, my o un pronombre.",
+     "pares": [
+      {
+       "es": "Todos los estudiantes",
+       "mal": "all of students",
+       "bien": "all of the students"
+      },
+      {
+       "es": "Nosotros dos",
+       "mal": "both of we",
+       "bien": "both of us"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

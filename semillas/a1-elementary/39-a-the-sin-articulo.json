@@ -1,0 +1,436 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "a-the-sin-articulo",
+  "nombre_corto": "S39",
+  "titulo": "A, the y sin artículo",
+  "descripcion": "Cuándo usar a/an, the o ningún artículo: primera y segunda mención, cosas únicas, comidas, idiomas, fechas.",
+  "orden": 39,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los artículos a/an (primera mención, profesiones, descripciones), the (segunda mención, cosas específicas o únicas, lugares comunes, superlativos, instrumentos) y la ausencia de artículo (sentido general, comidas, años, idiomas, next/last). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I saw ___ old woman in the park.\", \"opciones\": [\"a\", \"an\", \"the\", \"nada\"], \"correcta\": \"an\", \"pista\": \"primera mención\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I saw ___ old woman in the park.",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "an",
+      "pista": "primera mención"
+     },
+     {
+      "frase": "Paula is ___ teacher.",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "a",
+      "pista": "una profesión"
+     },
+     {
+      "frase": "Paris is ___ interesting city.",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "an",
+      "pista": "una descripción"
+     },
+     {
+      "frase": "I saw a man and a dog. ___ man was old.",
+      "opciones": [
+       "A",
+       "The",
+       "nada"
+      ],
+      "correcta": "The",
+      "pista": "segunda mención"
+     },
+     {
+      "frase": "___ moon looks beautiful today.",
+      "opciones": [
+       "A",
+       "The",
+       "nada"
+      ],
+      "correcta": "The",
+      "pista": "sólo hay una"
+     },
+     {
+      "frase": "He is ___ best student in the class.",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "the",
+      "pista": "superlativo"
+     },
+     {
+      "frase": "My daughter plays ___ violin.",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "the",
+      "pista": "instrumento musical"
+     },
+     {
+      "frase": "What time do you have ___ breakfast?",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "nada",
+      "pista": "una comida"
+     },
+     {
+      "frase": "He doesn't speak ___ English.",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "nada",
+      "pista": "un idioma"
+     },
+     {
+      "frase": "We went to the theater ___ last week.",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "nada",
+      "pista": "last"
+     },
+     {
+      "frase": "I don't like ___ children.",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "nada",
+      "pista": "niños en general"
+     },
+     {
+      "frase": "The children are in ___ garden.",
+      "opciones": [
+       "a",
+       "an",
+       "the",
+       "nada"
+      ],
+      "correcta": "the",
+      "pista": "un jardín conocido"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Vi a una anciana y a un perro\", \"en\": \"I saw an old woman and a dog\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Vi a una anciana y a un perro",
+      "en": "I saw an old woman and a dog"
+     },
+     {
+      "es": "Paula es profesora",
+      "en": "Paula is a teacher"
+     },
+     {
+      "es": "París es una ciudad interesante",
+      "en": "Paris is an interesting city"
+     },
+     {
+      "es": "El hombre era viejo",
+      "en": "The man was old"
+     },
+     {
+      "es": "La luna se ve hermosa",
+      "en": "The moon looks beautiful"
+     },
+     {
+      "es": "Mi hija toca el violín",
+      "en": "My daughter plays the violin"
+     },
+     {
+      "es": "Él es el mejor estudiante",
+      "en": "He is the best student"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Paula es profesora\", \"correcta\": \"Paula is a teacher.\", \"incorrecta\": \"Paula is teacher.\", \"motivo\": \"Con una profesión hace falta a o an.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Paula es profesora",
+      "correcta": "Paula is a teacher.",
+      "incorrecta": "Paula is teacher.",
+      "motivo": "Con una profesión hace falta a o an."
+     },
+     {
+      "pregunta": "Toca el violín",
+      "correcta": "My daughter plays the violin.",
+      "incorrecta": "My daughter plays violin.",
+      "motivo": "Con instrumentos musicales se usa the."
+     },
+     {
+      "pregunta": "¿A qué hora desayunas?",
+      "correcta": "What time do you have breakfast?",
+      "incorrecta": "What time do you have the breakfast?",
+      "motivo": "Con las comidas no se usa artículo."
+     },
+     {
+      "pregunta": "No habla inglés",
+      "correcta": "He doesn't speak English.",
+      "incorrecta": "He doesn't speak the English.",
+      "motivo": "Con los idiomas no se usa artículo."
+     },
+     {
+      "pregunta": "La semana pasada",
+      "correcta": "We went to the theater last week.",
+      "incorrecta": "We went to the theater the last week.",
+      "motivo": "Con last y next no se usa artículo."
+     },
+     {
+      "pregunta": "Los niños en general",
+      "correcta": "I don't like children.",
+      "incorrecta": "I don't like the children.",
+      "motivo": "En sentido general no se usa artículo; the children serían unos niños concretos."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Paula es profesora.\", \"en\": [\"Paula is a teacher.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Paula es profesora.",
+      "en": [
+       "Paula is a teacher."
+      ]
+     },
+     {
+      "es": "París es una ciudad interesante.",
+      "en": [
+       "Paris is an interesting city."
+      ]
+     },
+     {
+      "es": "La luna se ve hermosa hoy.",
+      "en": [
+       "The moon looks beautiful today."
+      ]
+     },
+     {
+      "es": "Mi hija toca el violín.",
+      "en": [
+       "My daughter plays the violin."
+      ]
+     },
+     {
+      "es": "¿A qué hora desayunas?",
+      "en": [
+       "What time do you have breakfast?"
+      ]
+     },
+     {
+      "es": "Él no habla inglés.",
+      "en": [
+       "He doesn't speak English.",
+       "He does not speak English."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tres opciones",
+    "contenido": {
+     "parrafos": [
+      "Antes de un sustantivo hay tres opciones: **a / an**, **the** o **ningún artículo**. Cada una tiene sus usos."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "A / an",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Primera mención",
+       "texto": "I saw an old woman and a dog in the park."
+      },
+      {
+       "etiqueta": "Profesiones",
+       "texto": "Paula is a teacher."
+      },
+      {
+       "etiqueta": "Descripciones",
+       "texto": "Paris is an interesting city."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "The",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Segunda mención",
+       "texto": "I saw a man and a dog. The man was old."
+      },
+      {
+       "etiqueta": "Cosas específicas",
+       "texto": "The children are in the garden."
+      },
+      {
+       "etiqueta": "Sólo hay una",
+       "texto": "The moon looks beautiful today."
+      },
+      {
+       "etiqueta": "Lugares comunes",
+       "texto": "We are going to the park."
+      },
+      {
+       "etiqueta": "Superlativos",
+       "texto": "He is the best student in the class."
+      },
+      {
+       "etiqueta": "Instrumentos musicales",
+       "texto": "My daughter plays the violin."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sin artículo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sentido general",
+       "texto": "I don't like children."
+      },
+      {
+       "etiqueta": "Comidas",
+       "texto": "What time do you have breakfast?"
+      },
+      {
+       "etiqueta": "Años, meses, días",
+       "texto": "2005 was a great year."
+      },
+      {
+       "etiqueta": "TV",
+       "texto": "There's a good film on TV."
+      },
+      {
+       "etiqueta": "Idiomas y materias",
+       "texto": "He doesn't speak English. I study biology."
+      },
+      {
+       "etiqueta": "Next y last",
+       "texto": "We went to the theater last week."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**A / an** la primera vez; **the** cuando ya se habló de ello.",
+      "Con **comidas, idiomas, materias y años** no hay artículo.",
+      "Con **instrumentos** y **superlativos** va **the**."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: the con idiomas y comidas",
+    "contenido": {
+     "texto": "Con idiomas y comidas no se pone artículo.",
+     "pares": [
+      {
+       "es": "No habla inglés",
+       "mal": "He doesn't speak the English.",
+       "bien": "He doesn't speak English."
+      },
+      {
+       "es": "¿A qué hora desayunas?",
+       "mal": "What time do you have the breakfast?",
+       "bien": "What time do you have breakfast?"
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

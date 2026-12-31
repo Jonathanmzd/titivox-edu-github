@@ -1,0 +1,368 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "oraciones-de-relativo",
+  "nombre_corto": "S16",
+  "titulo": "Oraciones de relativo: who, which, where",
+  "descripcion": "Decir cuál persona, cosa o lugar: the man who saved my life, a car which costs a fortune, the place where I met my husband.",
+  "orden": 16,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las oraciones de relativo defining: who / that para personas, which / that para cosas y animales, y where para lugares. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"That's the man ___ saved my life.\", \"opciones\": [\"who\", \"which\", \"where\"], \"correcta\": \"who\", \"pista\": \"una persona\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "That's the man ___ saved my life.",
+      "opciones": [
+       "who",
+       "which",
+       "where"
+      ],
+      "correcta": "who",
+      "pista": "una persona"
+     },
+     {
+      "frase": "He has a car ___ costs a fortune.",
+      "opciones": [
+       "which",
+       "who",
+       "where"
+      ],
+      "correcta": "which",
+      "pista": "una cosa"
+     },
+     {
+      "frase": "That's the place ___ I met my husband.",
+      "opciones": [
+       "where",
+       "who",
+       "which"
+      ],
+      "correcta": "where",
+      "pista": "un lugar"
+     },
+     {
+      "frase": "She is the woman ___ lives next door.",
+      "opciones": [
+       "who",
+       "which",
+       "where"
+      ],
+      "correcta": "who",
+      "pista": "una persona"
+     },
+     {
+      "frase": "This is the book ___ I like best.",
+      "opciones": [
+       "which",
+       "who",
+       "where"
+      ],
+      "correcta": "which",
+      "pista": "una cosa"
+     },
+     {
+      "frase": "The restaurant ___ we had dinner was great.",
+      "opciones": [
+       "where",
+       "who",
+       "which"
+      ],
+      "correcta": "where",
+      "pista": "un lugar"
+     },
+     {
+      "frase": "I know a girl ___ speaks five languages.",
+      "opciones": [
+       "who",
+       "which",
+       "where"
+      ],
+      "correcta": "who",
+      "pista": "una persona"
+     },
+     {
+      "frase": "The phone ___ is on the table is mine.",
+      "opciones": [
+       "which",
+       "who",
+       "where"
+      ],
+      "correcta": "which",
+      "pista": "una cosa"
+     },
+     {
+      "frase": "That's the shop ___ I bought my shoes.",
+      "opciones": [
+       "where",
+       "who",
+       "which"
+      ],
+      "correcta": "where",
+      "pista": "un lugar"
+     },
+     {
+      "frase": "The teacher ___ teaches us is kind.",
+      "opciones": [
+       "who",
+       "which",
+       "where"
+      ],
+      "correcta": "who",
+      "pista": "una persona"
+     },
+     {
+      "frase": "It's a film ___ makes you laugh.",
+      "opciones": [
+       "which",
+       "who",
+       "where"
+      ],
+      "correcta": "which",
+      "pista": "una cosa"
+     },
+     {
+      "frase": "The city ___ I was born is small.",
+      "opciones": [
+       "where",
+       "which",
+       "who"
+      ],
+      "correcta": "where",
+      "pista": "un lugar"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ese es el hombre que me salvó la vida\", \"en\": \"That's the man who saved my life\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ese es el hombre que me salvó la vida",
+      "en": "That's the man who saved my life"
+     },
+     {
+      "es": "Él tiene un coche que cuesta una fortuna",
+      "en": "He has a car which costs a fortune"
+     },
+     {
+      "es": "Ese es el lugar donde conocí a mi esposo",
+      "en": "That's the place where I met my husband"
+     },
+     {
+      "es": "Ella es la mujer que vive al lado",
+      "en": "She is the woman who lives next door"
+     },
+     {
+      "es": "Conozco a una chica que habla cinco idiomas",
+      "en": "I know a girl who speaks five languages"
+     },
+     {
+      "es": "La ciudad donde nací es pequeña",
+      "en": "The city where I was born is small"
+     },
+     {
+      "es": "Es una película que te hace reír",
+      "en": "It's a film which makes you laugh"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"El hombre que me salvó\", \"correcta\": \"That's the man who saved my life.\", \"incorrecta\": \"That's the man which saved my life.\", \"motivo\": \"Para personas se usa who (o that), no which.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "El hombre que me salvó",
+      "correcta": "That's the man who saved my life.",
+      "incorrecta": "That's the man which saved my life.",
+      "motivo": "Para personas se usa who (o that), no which."
+     },
+     {
+      "pregunta": "Un coche que cuesta mucho",
+      "correcta": "He has a car which costs a fortune.",
+      "incorrecta": "He has a car who costs a fortune.",
+      "motivo": "Para cosas se usa which (o that), no who."
+     },
+     {
+      "pregunta": "El lugar donde nos conocimos",
+      "correcta": "That's the place where I met my husband.",
+      "incorrecta": "That's the place who I met my husband.",
+      "motivo": "Para lugares se usa where."
+     },
+     {
+      "pregunta": "La mujer que vive al lado",
+      "correcta": "She is the woman who lives next door.",
+      "incorrecta": "She is the woman where lives next door.",
+      "motivo": "Para personas se usa who, no where."
+     },
+     {
+      "pregunta": "El restaurante donde cenamos",
+      "correcta": "The restaurant where we had dinner was great.",
+      "incorrecta": "The restaurant which we had dinner was great.",
+      "motivo": "Para un lugar donde algo ocurre se usa where."
+     },
+     {
+      "pregunta": "La ciudad donde nací",
+      "correcta": "The city where I was born is small.",
+      "incorrecta": "The city who I was born is small.",
+      "motivo": "Para lugares se usa where."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ese es el hombre que me salvó la vida.\", \"en\": [\"That's the man who saved my life.\", \"That is the man who saved my life.\", \"That's the man that saved my life.\", \"That is the man that saved my life.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ese es el hombre que me salvó la vida.",
+      "en": [
+       "That's the man who saved my life.",
+       "That is the man who saved my life.",
+       "That's the man that saved my life.",
+       "That is the man that saved my life."
+      ]
+     },
+     {
+      "es": "Él tiene un coche que cuesta una fortuna.",
+      "en": [
+       "He has a car which costs a fortune.",
+       "He has a car that costs a fortune."
+      ]
+     },
+     {
+      "es": "Ese es el lugar donde conocí a mi esposo.",
+      "en": [
+       "That's the place where I met my husband.",
+       "That is the place where I met my husband."
+      ]
+     },
+     {
+      "es": "Ella es la mujer que vive al lado.",
+      "en": [
+       "She is the woman who lives next door.",
+       "She's the woman who lives next door.",
+       "She is the woman that lives next door.",
+       "She's the woman that lives next door."
+      ]
+     },
+     {
+      "es": "Conozco a una chica que habla cinco idiomas.",
+      "en": [
+       "I know a girl who speaks five languages.",
+       "I know a girl that speaks five languages."
+      ]
+     },
+     {
+      "es": "La ciudad donde nací es pequeña.",
+      "en": [
+       "The city where I was born is small."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Cuál? ¿Quién? ¿Dónde?",
+    "contenido": {
+     "parrafos": [
+      "Una **oración de relativo** dice **cuál** persona, cosa o lugar quieres decir. Empieza con **who**, **which** o **where**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuál usar",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Personas: who / that",
+       "texto": "That's the man who saved my life."
+      },
+      {
+       "etiqueta": "Cosas y animales: which / that",
+       "texto": "He has a car which costs a fortune."
+      },
+      {
+       "etiqueta": "Lugares: where",
+       "texto": "That's the place where I met my husband."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Who** es sólo para **personas**; **which** para **cosas y animales**.",
+      "**That** sirve para personas y para cosas.",
+      "**Where** va con un lugar: the city **where** I was born."
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: which con personas",
+    "contenido": {
+     "texto": "Para personas se usa who, no which.",
+     "pares": [
+      {
+       "es": "El hombre que me salvó",
+       "mal": "That's the man which saved my life.",
+       "bien": "That's the man who saved my life."
+      },
+      {
+       "es": "El lugar donde nos conocimos",
+       "mal": "That's the place who I met my husband.",
+       "bien": "That's the place where I met my husband."
+      }
+     ]
+    },
+    "orden": 4
+   }
+  ]
+ }
+}

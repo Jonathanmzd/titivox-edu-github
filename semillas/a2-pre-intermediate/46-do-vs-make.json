@@ -1,0 +1,378 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "do-vs-make",
+  "nombre_corto": "S46",
+  "titulo": "Do y make",
+  "descripcion": "Cuándo se dice do (tareas, trabajo, deporte) y cuándo make (crear, preparar, decidir, ganar dinero).",
+  "orden": 46,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las expresiones con do (homework, work, business, the dishes, yoga, exercise, well, your best) y con make (lunch, a cake, a plan, a decision, a mistake, a phone call, a joke, friends, money). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I need to ___ my homework.\", \"opciones\": [\"do\", \"make\"], \"correcta\": \"do\", \"pista\": \"estudio y trabajo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I need to ___ my homework.",
+      "opciones": [
+       "do",
+       "make"
+      ],
+      "correcta": "do",
+      "pista": "estudio y trabajo"
+     },
+     {
+      "frase": "She wants to ___ a cake.",
+      "opciones": [
+       "make",
+       "do"
+      ],
+      "correcta": "make",
+      "pista": "preparar comida"
+     },
+     {
+      "frase": "He ___ the dishes every night.",
+      "opciones": [
+       "does",
+       "makes"
+      ],
+      "correcta": "does",
+      "pista": "tareas de casa"
+     },
+     {
+      "frase": "I ___ yoga on Mondays.",
+      "opciones": [
+       "do",
+       "make"
+      ],
+      "correcta": "do",
+      "pista": "deporte"
+     },
+     {
+      "frase": "We should ___ a plan.",
+      "opciones": [
+       "make",
+       "do"
+      ],
+      "correcta": "make",
+      "pista": "decisiones y planes"
+     },
+     {
+      "frase": "He ___ a mistake.",
+      "opciones": [
+       "made",
+       "did"
+      ],
+      "correcta": "made",
+      "pista": "un error"
+     },
+     {
+      "frase": "Can I ___ a phone call?",
+      "opciones": [
+       "make",
+       "do"
+      ],
+      "correcta": "make",
+      "pista": "una llamada"
+     },
+     {
+      "frase": "She ___ her best.",
+      "opciones": [
+       "did",
+       "made"
+      ],
+      "correcta": "did",
+      "pista": "your best"
+     },
+     {
+      "frase": "They ___ friends easily.",
+      "opciones": [
+       "make",
+       "do"
+      ],
+      "correcta": "make",
+      "pista": "relaciones"
+     },
+     {
+      "frase": "I have to ___ the laundry.",
+      "opciones": [
+       "do",
+       "make"
+      ],
+      "correcta": "do",
+      "pista": "tareas repetitivas"
+     },
+     {
+      "frase": "He ___ a lot of money.",
+      "opciones": [
+       "makes",
+       "does"
+      ],
+      "correcta": "makes",
+      "pista": "dinero"
+     },
+     {
+      "frase": "Let's ___ a decision.",
+      "opciones": [
+       "make",
+       "do"
+      ],
+      "correcta": "make",
+      "pista": "decisiones"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Necesito hacer mi tarea\", \"en\": \"I need to do my homework\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Necesito hacer mi tarea",
+      "en": "I need to do my homework"
+     },
+     {
+      "es": "Ella quiere hacer un pastel",
+      "en": "She wants to make a cake"
+     },
+     {
+      "es": "Él lava los platos todas las noches",
+      "en": "He does the dishes every night"
+     },
+     {
+      "es": "Hago yoga los lunes",
+      "en": "I do yoga on Mondays"
+     },
+     {
+      "es": "Deberíamos hacer un plan",
+      "en": "We should make a plan"
+     },
+     {
+      "es": "Él cometió un error",
+      "en": "He made a mistake"
+     },
+     {
+      "es": "¿Puedo hacer una llamada?",
+      "en": "Can I make a phone call"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Hacer la tarea\", \"correcta\": \"I do my homework.\", \"incorrecta\": \"I make my homework.\", \"motivo\": \"Con tarea y trabajo se usa do: do homework.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Hacer la tarea",
+      "correcta": "I do my homework.",
+      "incorrecta": "I make my homework.",
+      "motivo": "Con tarea y trabajo se usa do: do homework."
+     },
+     {
+      "pregunta": "Hacer un pastel",
+      "correcta": "She makes a cake.",
+      "incorrecta": "She does a cake.",
+      "motivo": "Para preparar comida se usa make: make a cake."
+     },
+     {
+      "pregunta": "Lavar los platos",
+      "correcta": "He does the dishes.",
+      "incorrecta": "He makes the dishes.",
+      "motivo": "Las tareas de casa llevan do: do the dishes."
+     },
+     {
+      "pregunta": "Cometer un error",
+      "correcta": "He made a mistake.",
+      "incorrecta": "He did a mistake.",
+      "motivo": "Un error se hace con make: make a mistake."
+     },
+     {
+      "pregunta": "Tomar una decisión",
+      "correcta": "We made a decision.",
+      "incorrecta": "We did a decision.",
+      "motivo": "Una decisión se hace con make: make a decision."
+     },
+     {
+      "pregunta": "Hacer yoga",
+      "correcta": "I do yoga.",
+      "incorrecta": "I make yoga.",
+      "motivo": "Los deportes y el ejercicio llevan do: do yoga."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Necesito hacer mi tarea.\", \"en\": [\"I need to do my homework.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Necesito hacer mi tarea.",
+      "en": [
+       "I need to do my homework."
+      ]
+     },
+     {
+      "es": "Ella quiere hacer un pastel.",
+      "en": [
+       "She wants to make a cake."
+      ]
+     },
+     {
+      "es": "Él lava los platos todas las noches.",
+      "en": [
+       "He does the dishes every night.",
+       "He washes the dishes every night."
+      ]
+     },
+     {
+      "es": "Hago yoga los lunes.",
+      "en": [
+       "I do yoga on Mondays."
+      ]
+     },
+     {
+      "es": "Él cometió un error.",
+      "en": [
+       "He made a mistake."
+      ]
+     },
+     {
+      "es": "¿Puedo hacer una llamada?",
+      "en": [
+       "Can I make a phone call?",
+       "Can I make a call?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Do o make",
+    "contenido": {
+     "parrafos": [
+      "En español casi todo es «hacer»; en inglés hay que elegir. Con **do** se hacen **tareas y actividades**; con **make** se **crea o produce** algo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Do",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Estudio y trabajo",
+       "texto": "do homework  ·  do work  ·  do business  ·  do an assignment  ·  do a course"
+      },
+      {
+       "etiqueta": "Cosas buenas o malas",
+       "texto": "do well  ·  do badly  ·  do your best  ·  do something, nothing"
+      },
+      {
+       "etiqueta": "Deporte y cuidado personal",
+       "texto": "do exercise  ·  do yoga  ·  do pilates  ·  do karate  ·  do your hair  ·  do your nails"
+      },
+      {
+       "etiqueta": "Tareas de casa",
+       "texto": "do the dishes  ·  do the laundry  ·  do the shopping  ·  do the ironing  ·  do housework"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Make",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Preparar comida y bebida",
+       "texto": "make lunch  ·  make a cake  ·  make coffee  ·  make a sandwich"
+      },
+      {
+       "etiqueta": "Citas y decisiones",
+       "texto": "make an appointment  ·  make plans  ·  make a list  ·  make a choice  ·  make a decision  ·  make a mistake"
+      },
+      {
+       "etiqueta": "Hablar, sonidos, relaciones",
+       "texto": "make a promise  ·  make a phone call  ·  make a joke  ·  make a suggestion  ·  make an excuse  ·  make a noise  ·  make friends"
+      },
+      {
+       "etiqueta": "Dinero",
+       "texto": "make a lot of money  ·  make $10 an hour  ·  make a living"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Do** para tareas, trabajo, deporte y quehaceres; **make** para crear, preparar y decidir.",
+      "**Make a mistake**, **make a decision**, **make friends**: hay que aprenderlas.",
+      "**Do your best**, **do the dishes**: también."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: do a mistake",
+    "contenido": {
+     "texto": "Un error y una decisión se hacen con make.",
+     "pares": [
+      {
+       "es": "Cometer un error",
+       "mal": "He did a mistake.",
+       "bien": "He made a mistake."
+      },
+      {
+       "es": "Hacer la tarea",
+       "mal": "I make my homework.",
+       "bien": "I do my homework."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

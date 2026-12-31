@@ -1,0 +1,426 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "pronombres-y-posesivos",
+  "nombre_corto": "S4",
+  "titulo": "Pronombres y adjetivos posesivos",
+  "descripcion": "Quién hace la acción (I, you, he…) y de quién es algo (my, your, his…).",
+  "orden": 4,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los pronombres personales sujeto (I, you, he, she, it, we, they) y los adjetivos posesivos (my, your, his, her, its, our, their). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ am a student.\", \"opciones\": [\"I\", \"my\", \"he\", \"she\"], \"correcta\": \"I\", \"pista\": \"yo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ am a student.",
+      "opciones": [
+       "I",
+       "my",
+       "he",
+       "she"
+      ],
+      "correcta": "I",
+      "pista": "yo"
+     },
+     {
+      "frase": "This is ___ brother.",
+      "opciones": [
+       "I",
+       "my",
+       "me",
+       "mine"
+      ],
+      "correcta": "my",
+      "pista": "de mí"
+     },
+     {
+      "frase": "___ is a teacher.",
+      "opciones": [
+       "She",
+       "Her",
+       "He",
+       "His"
+      ],
+      "correcta": "She",
+      "pista": "ella"
+     },
+     {
+      "frase": "That is ___ house.",
+      "opciones": [
+       "he",
+       "his",
+       "her",
+       "its"
+      ],
+      "correcta": "his",
+      "pista": "de él"
+     },
+     {
+      "frase": "I know ___ sister.",
+      "opciones": [
+       "she",
+       "her",
+       "his",
+       "their"
+      ],
+      "correcta": "her",
+      "pista": "de ella"
+     },
+     {
+      "frase": "We love ___ parents.",
+      "opciones": [
+       "we",
+       "our",
+       "us",
+       "their"
+      ],
+      "correcta": "our",
+      "pista": "de nosotros"
+     },
+     {
+      "frase": "They have ___ nice house.",
+      "opciones": [
+       "they",
+       "their",
+       "them",
+       "his"
+      ],
+      "correcta": "their",
+      "pista": "de ellos"
+     },
+     {
+      "frase": "___ are Australian.",
+      "opciones": [
+       "You",
+       "Your",
+       "He",
+       "She"
+      ],
+      "correcta": "You",
+      "pista": "tú"
+     },
+     {
+      "frase": "The dog has ___ bone.",
+      "opciones": [
+       "it",
+       "its",
+       "his",
+       "their"
+      ],
+      "correcta": "its",
+      "pista": "del perro"
+     },
+     {
+      "frase": "Give me ___ book.",
+      "opciones": [
+       "you",
+       "your",
+       "my",
+       "her"
+      ],
+      "correcta": "your",
+      "pista": "de ti"
+     },
+     {
+      "frase": "___ love English.",
+      "opciones": [
+       "We",
+       "Our",
+       "They",
+       "She"
+      ],
+      "correcta": "We",
+      "pista": "nosotros"
+     },
+     {
+      "frase": "This is ___ teacher.",
+      "opciones": [
+       "they",
+       "their",
+       "them",
+       "our"
+      ],
+      "correcta": "their",
+      "pista": "de ellos"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Mi hermano juega al fútbol\", \"en\": \"My brother plays football\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Mi hermano juega al fútbol",
+      "en": "My brother plays football"
+     },
+     {
+      "es": "Ella ama a su madre",
+      "en": "She loves her mother"
+     },
+     {
+      "es": "Nosotros amamos a nuestros padres",
+      "en": "We love our parents"
+     },
+     {
+      "es": "Ellos tienen una casa bonita",
+      "en": "They have a nice house"
+     },
+     {
+      "es": "Él es muy alto",
+      "en": "He is very tall"
+     },
+     {
+      "es": "Esta es tu casa",
+      "en": "This is your house"
+     },
+     {
+      "es": "Conozco a su hermana",
+      "en": "I know her sister"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella tiene su libro (de ella)\", \"correcta\": \"She has her book.\", \"incorrecta\": \"She has she book.\", \"motivo\": \"Antes de un sustantivo va un adjetivo posesivo (her), no un pronombre sujeto (she).\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella tiene su libro (de ella)",
+      "correcta": "She has her book.",
+      "incorrecta": "She has she book.",
+      "motivo": "Antes de un sustantivo va un adjetivo posesivo (her), no un pronombre sujeto (she)."
+     },
+     {
+      "pregunta": "El perro y su hueso",
+      "correcta": "The dog likes its bone.",
+      "incorrecta": "The dog likes it's bone.",
+      "motivo": "its (sin apóstrofo) es el posesivo; it's significa it is."
+     },
+     {
+      "pregunta": "Anna es ella: su hermano",
+      "correcta": "Anna loves her brother.",
+      "incorrecta": "Anna loves his brother.",
+      "motivo": "El posesivo depende de quién posee: Anna es mujer, así que her."
+     },
+     {
+      "pregunta": "Tom es él: su hermana",
+      "correcta": "Tom loves his sister.",
+      "incorrecta": "Tom loves her sister.",
+      "motivo": "El posesivo depende de quién posee: Tom es hombre, así que his."
+     },
+     {
+      "pregunta": "Ellos y su casa",
+      "correcta": "They have their house.",
+      "incorrecta": "They have there house.",
+      "motivo": "their (de ellos) no es there (allí): se pronuncian igual y se escriben distinto."
+     },
+     {
+      "pregunta": "Nosotros y nuestros padres",
+      "correcta": "We love our parents.",
+      "incorrecta": "We love we parents.",
+      "motivo": "Antes de un sustantivo va el posesivo (our), no el pronombre (we)."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Mi hermano es alto.\", \"en\": [\"My brother is tall.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Mi hermano es alto.",
+      "en": [
+       "My brother is tall."
+      ]
+     },
+     {
+      "es": "Ella ama a su madre.",
+      "en": [
+       "She loves her mother."
+      ]
+     },
+     {
+      "es": "Nosotros amamos nuestra casa.",
+      "en": [
+       "We love our house."
+      ]
+     },
+     {
+      "es": "Ellos tienen un perro.",
+      "en": [
+       "They have a dog."
+      ]
+     },
+     {
+      "es": "Tu libro es interesante.",
+      "en": [
+       "Your book is interesting."
+      ]
+     },
+     {
+      "es": "El perro ama su hueso.",
+      "en": [
+       "The dog loves its bone."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos listas que van en pareja",
+    "contenido": {
+     "parrafos": [
+      "Los **pronombres sujeto** dicen quién hace la acción: **I** play football. Los **adjetivos posesivos** dicen de quién es algo y van antes del sustantivo: **my** brother."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pronombre → posesivo (singular)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I",
+       "texto": "my  ·  This is my brother."
+      },
+      {
+       "etiqueta": "you",
+       "texto": "your  ·  Give me your book."
+      },
+      {
+       "etiqueta": "he",
+       "texto": "his  ·  That's his house."
+      },
+      {
+       "etiqueta": "she",
+       "texto": "her  ·  I know her sister."
+      },
+      {
+       "etiqueta": "it",
+       "texto": "its  ·  It has its advantages."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pronombre → posesivo (plural)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "we",
+       "texto": "our  ·  We love our parents."
+      },
+      {
+       "etiqueta": "you",
+       "texto": "your  ·  I like your cars."
+      },
+      {
+       "etiqueta": "they",
+       "texto": "their  ·  This is their teacher."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Con el pronombre sujeto",
+    "contenido": {
+     "items": [
+      {
+       "en": "I play football.",
+       "es": "Yo juego al fútbol."
+      },
+      {
+       "en": "You are Australian.",
+       "es": "Tú eres australiano."
+      },
+      {
+       "en": "She is a teacher.",
+       "es": "Ella es profesora."
+      },
+      {
+       "en": "They have a nice house.",
+       "es": "Ellos tienen una casa bonita."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El posesivo va **antes del sustantivo** y no cambia aunque el sustantivo sea plural: my brother, my brothers.",
+      "**His** es de él, **her** es de ella: lo decide quien posee, no lo poseído.",
+      "**Its** (sin apóstrofo) es el posesivo de it; **it's** significa it is.",
+      "**Your** sirve para tú y para ustedes; **their** es de ellos y se escribe distinto de **there**."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: its y it's",
+    "contenido": {
+     "texto": "Se pronuncian igual y significan cosas distintas.",
+     "pares": [
+      {
+       "es": "El perro y su hueso",
+       "mal": "The dog likes it's bone.",
+       "bien": "The dog likes its bone."
+      },
+      {
+       "es": "Ellos y su casa",
+       "mal": "They have there house.",
+       "bien": "They have their house."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

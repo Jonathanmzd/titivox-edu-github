@@ -1,0 +1,390 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "repaso-presente-simple-y-continuo",
+  "nombre_corto": "S20",
+  "titulo": "Repaso: presente simple y continuo",
+  "descripcion": "Todos los usos de los dos presentes, con sus palabras clave y los verbos de estado.",
+  "orden": 20,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: repaso del presente simple (hábitos, estados, futuro después de if/when/as soon as, horarios) y del presente continuo (acciones en curso, temporales, planes con hora), con always, never, now, these days, Look!, Listen! y los verbos de estado. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I never ___ to the library.\", \"opciones\": [\"go\", \"am going\", \"goes\"], \"correcta\": \"go\", \"pista\": \"never: hábito\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I never ___ to the library.",
+      "opciones": [
+       "go",
+       "am going",
+       "goes"
+      ],
+      "correcta": "go",
+      "pista": "never: hábito"
+     },
+     {
+      "frase": "Listen! The neighbours ___.",
+      "opciones": [
+       "are arguing",
+       "argues",
+       "argue"
+      ],
+      "correcta": "are arguing",
+      "pista": "Listen!: ahora"
+     },
+     {
+      "frase": "I'll call you as soon as I ___.",
+      "opciones": [
+       "am arriving",
+       "will arrive",
+       "arrive"
+      ],
+      "correcta": "arrive",
+      "pista": "después de as soon as"
+     },
+     {
+      "frase": "I ___ the bus this week.",
+      "opciones": [
+       "'m taking",
+       "take",
+       "takes"
+      ],
+      "correcta": "'m taking",
+      "pista": "temporal"
+     },
+     {
+      "frase": "What time ___ the movie start?",
+      "opciones": [
+       "is",
+       "do",
+       "does"
+      ],
+      "correcta": "does",
+      "pista": "horario"
+     },
+     {
+      "frase": "She ___ as a nurse.",
+      "opciones": [
+       "works",
+       "work",
+       "is working"
+      ],
+      "correcta": "works",
+      "pista": "trabajo habitual"
+     },
+     {
+      "frase": "I'm not ___ these days. I'm injured.",
+      "opciones": [
+       "train",
+       "training",
+       "trained"
+      ],
+      "correcta": "training",
+      "pista": "temporal"
+     },
+     {
+      "frase": "I ___ two brothers.",
+      "opciones": [
+       "am having",
+       "has",
+       "have"
+      ],
+      "correcta": "have",
+      "pista": "posesión"
+     },
+     {
+      "frase": "When I ___ 67, I will retire.",
+      "opciones": [
+       "'m being",
+       "will be",
+       "am"
+      ],
+      "correcta": "am",
+      "pista": "después de when"
+     },
+     {
+      "frase": "What ___ you doing?",
+      "opciones": [
+       "do",
+       "does",
+       "are"
+      ],
+      "correcta": "are",
+      "pista": "ahora"
+     },
+     {
+      "frase": "We ___ married next week.",
+      "opciones": [
+       "get",
+       "are getting",
+       "gets"
+      ],
+      "correcta": "are getting",
+      "pista": "plan con fecha"
+     },
+     {
+      "frase": "I ___ soup. It's my favourite.",
+      "opciones": [
+       "am liking",
+       "like",
+       "likes"
+      ],
+      "correcta": "like",
+      "pista": "verbo de estado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Nunca voy a la biblioteca\", \"en\": \"I never go to the library\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Nunca voy a la biblioteca",
+      "en": "I never go to the library"
+     },
+     {
+      "es": "Los vecinos están discutiendo",
+      "en": "The neighbours are arguing"
+     },
+     {
+      "es": "Te llamo en cuanto llegue",
+      "en": "I'll call you as soon as I arrive"
+     },
+     {
+      "es": "Esta semana tomo el bus",
+      "en": "I'm taking the bus this week"
+     },
+     {
+      "es": "Ella trabaja de enfermera",
+      "en": "She works as a nurse"
+     },
+     {
+      "es": "¿Qué estás haciendo?",
+      "en": "What are you doing?"
+     },
+     {
+      "es": "Me caso la semana que viene",
+      "en": "I'm getting married next week"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Te llamo cuando llegue\", \"correcta\": \"I'll call you when I arrive.\", \"incorrecta\": \"I'll call you when I will arrive.\", \"motivo\": \"Después de when o as soon as se usa presente, no will.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Te llamo cuando llegue",
+      "correcta": "I'll call you when I arrive.",
+      "incorrecta": "I'll call you when I will arrive.",
+      "motivo": "Después de when o as soon as se usa presente, no will."
+     },
+     {
+      "pregunta": "¡Escucha! Están discutiendo",
+      "correcta": "Listen! They're arguing.",
+      "incorrecta": "Listen! They argue.",
+      "motivo": "Con Listen! o Look! algo pasa ahora: presente continuo."
+     },
+     {
+      "pregunta": "No tomo café",
+      "correcta": "I don't drink coffee.",
+      "incorrecta": "I'm not drinking coffee ever.",
+      "motivo": "Un hábito o preferencia va en presente simple."
+     },
+     {
+      "pregunta": "Tengo dos hermanos",
+      "correcta": "I have two brothers.",
+      "incorrecta": "I'm having two brothers.",
+      "motivo": "Have de posesión no va en continuo."
+     },
+     {
+      "pregunta": "Mi carro está en el taller, voy en bus",
+      "correcta": "I'm taking the bus this week.",
+      "incorrecta": "I take the bus this week.",
+      "motivo": "Una situación temporal va en presente continuo."
+     },
+     {
+      "pregunta": "¿A qué hora empieza la película?",
+      "correcta": "What time does the movie start?",
+      "incorrecta": "What time is the movie start?",
+      "motivo": "Un horario va en presente simple con does."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Nunca voy a la biblioteca.\", \"en\": [\"I never go to the library.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Nunca voy a la biblioteca.",
+      "en": [
+       "I never go to the library."
+      ]
+     },
+     {
+      "es": "¡Escucha! Los vecinos están discutiendo.",
+      "en": [
+       "Listen! The neighbours are arguing.",
+       "Listen! The neighbors are arguing."
+      ]
+     },
+     {
+      "es": "Te llamaré en cuanto llegue.",
+      "en": [
+       "I'll call you as soon as I arrive.",
+       "I will call you as soon as I arrive.",
+       "I'll call you as soon as I get there."
+      ]
+     },
+     {
+      "es": "Esta semana estoy tomando el bus.",
+      "en": [
+       "I'm taking the bus this week.",
+       "This week I'm taking the bus."
+      ]
+     },
+     {
+      "es": "¿A qué hora empieza la película esta noche?",
+      "en": [
+       "What time does the movie start tonight?",
+       "What time does the film start tonight?"
+      ]
+     },
+     {
+      "es": "Me caso la semana que viene.",
+      "en": [
+       "I'm getting married next week.",
+       "I am getting married next week."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Repaso de los dos presentes",
+    "contenido": {
+     "parrafos": [
+      "Un repaso de nivel B1: además de hábitos y acciones en curso, el presente simple sirve para el **futuro** después de **if, when, as soon as**, y el continuo para **planes con fecha**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Hábitos",
+       "texto": "I wash my hair every day. · I never go to the library."
+      },
+      {
+       "etiqueta": "Estados permanentes",
+       "texto": "I don't drink coffee. · Water boils at 100 degrees."
+      },
+      {
+       "etiqueta": "Futuro tras if, when, as soon as",
+       "texto": "I'll call you as soon as I arrive."
+      },
+      {
+       "etiqueta": "Horarios",
+       "texto": "The train leaves at 7 a.m."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "En curso",
+       "texto": "I'm watching a new series now. · Listen! The neighbours are arguing."
+      },
+      {
+       "etiqueta": "Temporal",
+       "texto": "I'm taking the bus this week."
+      },
+      {
+       "etiqueta": "Planes con fecha",
+       "texto": "I'm seeing the dentist at 6."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Palabras clave",
+    "contenido": {
+     "items": [
+      "Simple: **always, never, usually, often, hardly ever, once a week**.",
+      "Continuo: **now, these days, this week, at present, Look!, Listen!**",
+      "Los **verbos de estado** (like, need, know, have = tener) nunca van en continuo."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will después de when",
+    "contenido": {
+     "texto": "En la oración de tiempo va el presente simple.",
+     "pares": [
+      {
+       "es": "Cuando tenga 67",
+       "mal": "When I will be 67, I will retire.",
+       "bien": "When I am 67, I will retire."
+      },
+      {
+       "es": "Mientras estés allí",
+       "mal": "while you will be there",
+       "bien": "while you are there"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

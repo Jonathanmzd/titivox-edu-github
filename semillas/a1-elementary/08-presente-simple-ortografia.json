@@ -1,0 +1,392 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "presente-simple-ortografia",
+  "nombre_corto": "S8",
+  "titulo": "Presente simple: ortografía",
+  "descripcion": "Cómo se escribe el verbo con he, she e it: -s, -es, -ies, y los casos especiales do, go y have.",
+  "orden": 8,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la ortografía del presente simple con he/she/it: +s, +es (después de -s, -ch, -sh, -z, -o), consonante+y → -ies, y el irregular have → has. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"He ___ football.\", \"opciones\": [\"plays\", \"playes\", \"plaies\"], \"correcta\": \"plays\", \"pista\": \"play → he\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "He ___ football.",
+      "opciones": [
+       "plays",
+       "playes",
+       "plaies"
+      ],
+      "correcta": "plays",
+      "pista": "play → he"
+     },
+     {
+      "frase": "She ___ TV every night.",
+      "opciones": [
+       "watchs",
+       "watches",
+       "watchies"
+      ],
+      "correcta": "watches",
+      "pista": "watch → she"
+     },
+     {
+      "frase": "He ___ English.",
+      "opciones": [
+       "studys",
+       "studies",
+       "studyes"
+      ],
+      "correcta": "studies",
+      "pista": "study → he"
+     },
+     {
+      "frase": "She ___ to work by bus.",
+      "opciones": [
+       "gos",
+       "goes",
+       "goies"
+      ],
+      "correcta": "goes",
+      "pista": "go → she"
+     },
+     {
+      "frase": "He ___ a new car.",
+      "opciones": [
+       "haves",
+       "has",
+       "havs"
+      ],
+      "correcta": "has",
+      "pista": "have → he"
+     },
+     {
+      "frase": "She ___ her family.",
+      "opciones": [
+       "misses",
+       "miss",
+       "missies"
+      ],
+      "correcta": "misses",
+      "pista": "miss → she"
+     },
+     {
+      "frase": "He ___ to be a doctor.",
+      "opciones": [
+       "tries",
+       "trys",
+       "tryes"
+      ],
+      "correcta": "tries",
+      "pista": "try → he"
+     },
+     {
+      "frase": "She ___ her homework.",
+      "opciones": [
+       "dos",
+       "does",
+       "do"
+      ],
+      "correcta": "does",
+      "pista": "do → she"
+     },
+     {
+      "frase": "He ___ his teeth.",
+      "opciones": [
+       "brushes",
+       "brushs",
+       "brushies"
+      ],
+      "correcta": "brushes",
+      "pista": "brush → he"
+     },
+     {
+      "frase": "She ___ the piano.",
+      "opciones": [
+       "plays",
+       "playes",
+       "plaies"
+      ],
+      "correcta": "plays",
+      "pista": "play → she"
+     },
+     {
+      "frase": "He ___ coffee.",
+      "opciones": [
+       "drinks",
+       "drinkes",
+       "drinkies"
+      ],
+      "correcta": "drinks",
+      "pista": "drink → he"
+     },
+     {
+      "frase": "It ___ a lot in autumn.",
+      "opciones": [
+       "rains",
+       "raines",
+       "rainies"
+      ],
+      "correcta": "rains",
+      "pista": "rain → it"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella mira la televisión\", \"en\": \"She watches TV\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella mira la televisión",
+      "en": "She watches TV"
+     },
+     {
+      "es": "Él estudia inglés",
+      "en": "He studies English"
+     },
+     {
+      "es": "Ella va al trabajo en autobús",
+      "en": "She goes to work by bus"
+     },
+     {
+      "es": "Él tiene un coche",
+      "en": "He has a car"
+     },
+     {
+      "es": "Ella juega al tenis",
+      "en": "She plays tennis"
+     },
+     {
+      "es": "El hotel no tiene spa",
+      "en": "The hotel doesn't have a spa"
+     },
+     {
+      "es": "¿Suzan trabaja en tu oficina?",
+      "en": "Does Suzan work in your office?"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella mira la tele\", \"correcta\": \"She watches TV.\", \"incorrecta\": \"She watchs TV.\", \"motivo\": \"Después de -ch se agrega -es: watches.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella mira la tele",
+      "correcta": "She watches TV.",
+      "incorrecta": "She watchs TV.",
+      "motivo": "Después de -ch se agrega -es: watches."
+     },
+     {
+      "pregunta": "Él estudia",
+      "correcta": "He studies English.",
+      "incorrecta": "He studys English.",
+      "motivo": "Consonante + y: se quita la y y se agrega -ies: studies."
+     },
+     {
+      "pregunta": "Ella va a la escuela",
+      "correcta": "She goes to school.",
+      "incorrecta": "She gos to school.",
+      "motivo": "Los verbos terminados en -o agregan -es: goes."
+     },
+     {
+      "pregunta": "Él tiene un coche",
+      "correcta": "He has a car.",
+      "incorrecta": "He haves a car.",
+      "motivo": "Have es irregular: con he, she e it es has."
+     },
+     {
+      "pregunta": "El hotel no tiene spa",
+      "correcta": "The hotel doesn't have a spa.",
+      "incorrecta": "The hotel doesn't has a spa.",
+      "motivo": "Después de doesn't el verbo va en infinitivo: have."
+     },
+     {
+      "pregunta": "¿Suzan trabaja aquí?",
+      "correcta": "Does Suzan work here?",
+      "incorrecta": "Does Suzan works here?",
+      "motivo": "Después de does el verbo va en infinitivo, sin -s: work."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Él mira la televisión.\", \"en\": [\"He watches TV.\", \"He watches television.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Él mira la televisión.",
+      "en": [
+       "He watches TV.",
+       "He watches television."
+      ]
+     },
+     {
+      "es": "Ella estudia mucho.",
+      "en": [
+       "She studies a lot."
+      ]
+     },
+     {
+      "es": "Él va a la escuela.",
+      "en": [
+       "He goes to school."
+      ]
+     },
+     {
+      "es": "Ella tiene un perro.",
+      "en": [
+       "She has a dog."
+      ]
+     },
+     {
+      "es": "Él no tiene un coche.",
+      "en": [
+       "He doesn't have a car.",
+       "He does not have a car."
+      ]
+     },
+     {
+      "es": "¿Ella trabaja aquí?",
+      "en": [
+       "Does she work here?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Con he, she, it el verbo cambia",
+    "contenido": {
+     "parrafos": [
+      "En el presente simple, con **he, she, it** el verbo lleva **-s**. A veces esa -s se escribe distinto según cómo termina el verbo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se escribe",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Regla general: + s",
+       "texto": "play → plays  ·  work → works"
+      },
+      {
+       "etiqueta": "-s, -ch, -sh, -z: + es",
+       "texto": "watch → watches  ·  miss → misses"
+      },
+      {
+       "etiqueta": "consonante + y: -ies",
+       "texto": "study → studies  ·  try → tries"
+      },
+      {
+       "etiqueta": "-o: + es",
+       "texto": "do → does  ·  go → goes"
+      },
+      {
+       "etiqueta": "irregular",
+       "texto": "have → has"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "She watches TV.",
+       "es": "Ella mira la televisión."
+      },
+      {
+       "en": "He studies English.",
+       "es": "Él estudia inglés."
+      },
+      {
+       "en": "She goes to work by bus.",
+       "es": "Ella va al trabajo en autobús."
+      },
+      {
+       "en": "He has a car.",
+       "es": "Él tiene un coche."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "En **preguntas y negativas** se usa **does / doesn't + infinitivo**, y el verbo **no** lleva -s.",
+      "**Have** es irregular: **has**, no haves.",
+      "Vocal + y sólo agrega -s: plays, no plaies."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la -s cuando ya hay does",
+    "contenido": {
+     "texto": "Con does o doesn't el verbo queda en infinitivo.",
+     "pares": [
+      {
+       "mal": "The hotel doesn't has a spa.",
+       "bien": "The hotel doesn't have a spa."
+      },
+      {
+       "mal": "Does Suzan works in your office?",
+       "bien": "Does Suzan work in your office?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "both-either-neither",
+  "nombre_corto": "S37",
+  "titulo": "Both, either y neither",
+  "descripcion": "Los dos (both), uno u otro (either) y ninguno de los dos (neither).",
+  "orden": 37,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: both (los dos: both a and b, both of the, both of them), either (uno u otro: either a or b, either + singular, either of the + plural) y neither (ninguno de los dos: neither a nor b, neither + singular, neither of them) con verbo afirmativo. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ Jane and Margaret passed the exam.\", \"opciones\": [\"Either\", \"Neither\", \"Both\"], \"correcta\": \"Both\", \"pista\": \"las dos\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ Jane and Margaret passed the exam.",
+      "opciones": [
+       "Either",
+       "Neither",
+       "Both"
+      ],
+      "correcta": "Both",
+      "pista": "las dos"
+     },
+     {
+      "frase": "Either Sue ___ her sister has been here.",
+      "opciones": [
+       "nor",
+       "or",
+       "and"
+      ],
+      "correcta": "or",
+      "pista": "either... or"
+     },
+     {
+      "frase": "Neither Sue ___ her sister has been here.",
+      "opciones": [
+       "or",
+       "and",
+       "nor"
+      ],
+      "correcta": "nor",
+      "pista": "neither... nor"
+     },
+     {
+      "frase": "You can fish from ___ side of the river.",
+      "opciones": [
+       "either",
+       "neither",
+       "both"
+      ],
+      "correcta": "either",
+      "pista": "cualquiera de los dos"
+     },
+     {
+      "frase": "___ candidate is a good option.",
+      "opciones": [
+       "Either of",
+       "Neither",
+       "Both"
+      ],
+      "correcta": "Neither",
+      "pista": "ninguno · singular"
+     },
+     {
+      "frase": "Neither ___ the candidates is good.",
+      "opciones": [
+       "(nada)",
+       "of",
+       "from"
+      ],
+      "correcta": "of",
+      "pista": "neither of the"
+     },
+     {
+      "frase": "I like neither of ___.",
+      "opciones": [
+       "their",
+       "they",
+       "them"
+      ],
+      "correcta": "them",
+      "pista": "pronombre"
+     },
+     {
+      "frase": "Both ___ them passed the exam.",
+      "opciones": [
+       "from",
+       "of",
+       "(nada)"
+      ],
+      "correcta": "of",
+      "pista": "both of"
+     },
+     {
+      "frase": "They ___ passed. They were both happy.",
+      "opciones": [
+       "both",
+       "either",
+       "neither"
+      ],
+      "correcta": "both",
+      "pista": "los dos"
+     },
+     {
+      "frase": "Either of the cars ___ a good purchase.",
+      "opciones": [
+       "is",
+       "are",
+       "be"
+      ],
+      "correcta": "is",
+      "pista": "either of + singular"
+     },
+     {
+      "frase": "Choose one. Either of ___ is OK.",
+      "opciones": [
+       "they",
+       "them",
+       "it"
+      ],
+      "correcta": "them",
+      "pista": "pronombre"
+     },
+     {
+      "frase": "___ of my parents speaks English.",
+      "opciones": [
+       "Both",
+       "None",
+       "Neither"
+      ],
+      "correcta": "Neither",
+      "pista": "ninguno de dos"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Jane y Margaret aprobaron el examen\", \"en\": \"Both Jane and Margaret passed the exam\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Jane y Margaret aprobaron el examen",
+      "en": "Both Jane and Margaret passed the exam"
+     },
+     {
+      "es": "Sue o su hermana ha estado aquí",
+      "en": "Either Sue or her sister has been here"
+     },
+     {
+      "es": "Ni Sue ni su hermana han estado aquí",
+      "en": "Neither Sue nor her sister has been here"
+     },
+     {
+      "es": "Puedes pescar desde cualquier lado",
+      "en": "You can fish from either side"
+     },
+     {
+      "es": "Ninguno de los candidatos es bueno",
+      "en": "Neither of the candidates is good"
+     },
+     {
+      "es": "No me gusta ninguno de los dos",
+      "en": "I like neither of them"
+     },
+     {
+      "es": "Los dos aprobaron",
+      "en": "Both of them passed"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ni Sue ni su hermana\", \"correcta\": \"Neither Sue nor her sister came.\", \"incorrecta\": \"Neither Sue or her sister came.\", \"motivo\": \"Neither va con nor; either va con or.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ni Sue ni su hermana",
+      "correcta": "Neither Sue nor her sister came.",
+      "incorrecta": "Neither Sue or her sister came.",
+      "motivo": "Neither va con nor; either va con or."
+     },
+     {
+      "pregunta": "Ninguno de los dos es bueno",
+      "correcta": "Neither of them is good.",
+      "incorrecta": "Neither of them isn't good.",
+      "motivo": "Neither ya es negativo: el verbo va en afirmativa."
+     },
+     {
+      "pregunta": "Cualquiera de los dos lados",
+      "correcta": "You can sit on either side.",
+      "incorrecta": "You can sit on either sides.",
+      "motivo": "Either va con un sustantivo singular."
+     },
+     {
+      "pregunta": "Los dos aprobaron",
+      "correcta": "Both of them passed.",
+      "incorrecta": "Both of they passed.",
+      "motivo": "Después de of va them."
+     },
+     {
+      "pregunta": "No me gusta ninguno",
+      "correcta": "I like neither of them.",
+      "incorrecta": "I don't like neither of them.",
+      "motivo": "Neither ya niega: no se usa con don't."
+     },
+     {
+      "pregunta": "Tanto Jane como Margaret",
+      "correcta": "Both Jane and Margaret passed.",
+      "incorrecta": "Both Jane or Margaret passed.",
+      "motivo": "Both va con and."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Tanto Jane como Margaret aprobaron el examen.\", \"en\": [\"Both Jane and Margaret passed the exam.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Tanto Jane como Margaret aprobaron el examen.",
+      "en": [
+       "Both Jane and Margaret passed the exam."
+      ]
+     },
+     {
+      "es": "O Sue o su hermana ha estado aquí.",
+      "en": [
+       "Either Sue or her sister has been here."
+      ]
+     },
+     {
+      "es": "Ni Sue ni su hermana han estado aquí.",
+      "en": [
+       "Neither Sue nor her sister has been here.",
+       "Neither Sue nor her sister have been here."
+      ]
+     },
+     {
+      "es": "Puedes pescar desde cualquier lado del río.",
+      "en": [
+       "You can fish from either side of the river."
+      ]
+     },
+     {
+      "es": "Ninguno de los candidatos es una buena opción.",
+      "en": [
+       "Neither of the candidates is a good option.",
+       "Neither candidate is a good option."
+      ]
+     },
+     {
+      "es": "No me gusta ninguno de los dos.",
+      "en": [
+       "I like neither of them.",
+       "I don't like either of them."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Entre dos",
+    "contenido": {
+     "parrafos": [
+      "Las tres palabras hablan de **dos** cosas o personas: **both** = las dos, **either** = una u otra, **neither** = ninguna de las dos."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "both · las dos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "both a and b",
+       "texto": "Both Jane and Margaret passed the exam."
+      },
+      {
+       "etiqueta": "both (of the) + sustantivo",
+       "texto": "Both (of the) students passed."
+      },
+      {
+       "etiqueta": "both of + pronombre",
+       "texto": "Both of them passed."
+      },
+      {
+       "etiqueta": "En medio",
+       "texto": "They both passed it."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "either · una u otra / neither · ninguna",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "either a or b",
+       "texto": "Either Sue or her sister has been here."
+      },
+      {
+       "etiqueta": "either + singular",
+       "texto": "You can fish from either side."
+      },
+      {
+       "etiqueta": "neither a nor b",
+       "texto": "Neither Sue nor her sister has been here."
+      },
+      {
+       "etiqueta": "neither (of the) ...",
+       "texto": "Neither candidate / Neither of the candidates is a good option."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Pares fijos: **both... and**, **either... or**, **neither... nor**.",
+      "**Neither** ya es negativo: el verbo va en **afirmativa**.",
+      "**Either / neither + sustantivo** singular; **either / neither of the** + plural."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: doble negación con neither",
+    "contenido": {
+     "texto": "Neither no se combina con not.",
+     "pares": [
+      {
+       "es": "Ninguno de los dos vino",
+       "mal": "Neither of them didn't come.",
+       "bien": "Neither of them came."
+      },
+      {
+       "es": "Ni uno ni otro",
+       "mal": "neither Sue or Ann",
+       "bien": "neither Sue nor Ann"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

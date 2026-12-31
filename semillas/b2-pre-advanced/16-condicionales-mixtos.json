@@ -1,0 +1,388 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "condicionales-mixtos",
+  "nombre_corto": "S16",
+  "titulo": "Condicionales mixtos",
+  "descripcion": "Una condición pasada con resultado presente, o una condición presente con resultado pasado.",
+  "orden": 16,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los condicionales mixtos: condición en pasado perfecto (3.er condicional) con resultado presente would/could/might + infinitivo (If I had won the lottery, I would be rich), y condición en pasado simple o continuo (2.º condicional) con resultado pasado would/could/might have + participio (If I were a man, they would have given me the job). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"If I had won the lottery, I ___ be rich.\", \"opciones\": [\"will\", \"would\", \"had\"], \"correcta\": \"would\", \"pista\": \"resultado presente\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "If I had won the lottery, I ___ be rich.",
+      "opciones": [
+       "will",
+       "would",
+       "had"
+      ],
+      "correcta": "would",
+      "pista": "resultado presente"
+     },
+     {
+      "frase": "If I had studied medicine, I ___ be a doctor now.",
+      "opciones": [
+       "would",
+       "would have",
+       "will"
+      ],
+      "correcta": "would",
+      "pista": "resultado presente"
+     },
+     {
+      "frase": "If I were a man, they would have ___ me the job.",
+      "opciones": [
+       "gave",
+       "given",
+       "give"
+      ],
+      "correcta": "given",
+      "pista": "resultado pasado"
+     },
+     {
+      "frase": "If she ___ so shy, she would have spoken to him.",
+      "opciones": [
+       "weren't",
+       "hadn't been",
+       "isn't"
+      ],
+      "correcta": "weren't",
+      "pista": "condición presente"
+     },
+     {
+      "frase": "If he ___ taken the job, he'd be living in Paris.",
+      "opciones": [
+       "has",
+       "had",
+       "would have"
+      ],
+      "correcta": "had",
+      "pista": "condición pasada"
+     },
+     {
+      "frase": "If I ___ tired, I would have gone to the party.",
+      "opciones": [
+       "weren't",
+       "hadn't been",
+       "am not"
+      ],
+      "correcta": "weren't",
+      "pista": "condición presente"
+     },
+     {
+      "frase": "If you had listened, you ___ know what to do.",
+      "opciones": [
+       "will",
+       "would",
+       "would have"
+      ],
+      "correcta": "would",
+      "pista": "resultado presente"
+     },
+     {
+      "frase": "If she spoke English, she ___ have got the job.",
+      "opciones": [
+       "will",
+       "had",
+       "would"
+      ],
+      "correcta": "would",
+      "pista": "resultado pasado"
+     },
+     {
+      "frase": "If I ___ the train, I'd be at home now.",
+      "opciones": [
+       "didn't miss",
+       "hadn't missed",
+       "don't miss"
+      ],
+      "correcta": "hadn't missed",
+      "pista": "condición pasada"
+     },
+     {
+      "frase": "If he were more careful, he wouldn't ___ crashed.",
+      "opciones": [
+       "has",
+       "have",
+       "had"
+      ],
+      "correcta": "have",
+      "pista": "resultado pasado"
+     },
+     {
+      "frase": "If they had left earlier, they ___ be here now.",
+      "opciones": [
+       "would",
+       "had",
+       "will"
+      ],
+      "correcta": "would",
+      "pista": "resultado presente"
+     },
+     {
+      "frase": "If I ___ afraid of flying, I'd have gone with you.",
+      "opciones": [
+       "hadn't been",
+       "weren't",
+       "am not"
+      ],
+      "correcta": "weren't",
+      "pista": "condición presente"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Si hubiera ganado sería rico\", \"en\": \"If I had won I would be rich\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Si hubiera ganado sería rico",
+      "en": "If I had won I would be rich"
+     },
+     {
+      "es": "Si hubiera estudiado medicina sería médico",
+      "en": "If I had studied medicine I'd be a doctor"
+     },
+     {
+      "es": "Si fuera hombre me lo habrían dado",
+      "en": "If I were a man they'd have given it"
+     },
+     {
+      "es": "Si no fuera tan tímida le habría hablado",
+      "en": "If she weren't so shy she'd have spoken"
+     },
+     {
+      "es": "Si no hubiera perdido el tren estaría en casa",
+      "en": "If I hadn't missed the train I'd be home"
+     },
+     {
+      "es": "Si hablara inglés habría conseguido el trabajo",
+      "en": "If she spoke English she'd have got the job"
+     },
+     {
+      "es": "Si hubieran salido antes estarían aquí",
+      "en": "If they had left earlier they'd be here"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Si hubiera ganado, ahora sería rico\", \"correcta\": \"If I had won, I would be rich now.\", \"incorrecta\": \"If I won, I would have been rich now.\", \"motivo\": \"Condición pasada (had won) y resultado presente (would be).\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Si hubiera ganado, ahora sería rico",
+      "correcta": "If I had won, I would be rich now.",
+      "incorrecta": "If I won, I would have been rich now.",
+      "motivo": "Condición pasada (had won) y resultado presente (would be)."
+     },
+     {
+      "pregunta": "Si fuera hombre, me habrían dado el trabajo",
+      "correcta": "If I were a man, they'd have given me the job.",
+      "incorrecta": "If I had been a man, they'd give me the job yesterday.",
+      "motivo": "Condición presente (were) y resultado pasado (would have given)."
+     },
+     {
+      "pregunta": "Si no hubiera perdido el tren, estaría en casa",
+      "correcta": "If I hadn't missed the train, I'd be home.",
+      "incorrecta": "If I didn't miss the train, I'd be home.",
+      "motivo": "La condición es pasada: hadn't missed."
+     },
+     {
+      "pregunta": "Si no tuviera miedo a volar, habría ido",
+      "correcta": "If I weren't afraid of flying, I'd have gone.",
+      "incorrecta": "If I weren't afraid of flying, I'd go yesterday.",
+      "motivo": "El resultado es pasado: would have gone."
+     },
+     {
+      "pregunta": "Si hubiera estudiado, sería médico",
+      "correcta": "If I had studied, I would be a doctor.",
+      "incorrecta": "If I would have studied, I would be a doctor.",
+      "motivo": "En la condición no va would."
+     },
+     {
+      "pregunta": "Si fuera más cuidadoso, no habría chocado",
+      "correcta": "If he were careful, he wouldn't have crashed.",
+      "incorrecta": "If he were careful, he wouldn't have crash.",
+      "motivo": "Después de have va el participio: crashed."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Si hubiera ganado la lotería, sería rico.\", \"en\": [\"If I had won the lottery, I would be rich.\", \"If I'd won the lottery, I'd be rich.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Si hubiera ganado la lotería, sería rico.",
+      "en": [
+       "If I had won the lottery, I would be rich.",
+       "If I'd won the lottery, I'd be rich."
+      ]
+     },
+     {
+      "es": "Si hubiera estudiado medicina, ahora sería médico.",
+      "en": [
+       "If I had studied medicine, I would be a doctor now.",
+       "If I'd studied medicine, I'd be a doctor now."
+      ]
+     },
+     {
+      "es": "Si fuera hombre, me habrían dado el trabajo.",
+      "en": [
+       "If I were a man, they would have given me the job.",
+       "If I was a man, they would have given me the job.",
+       "If I were a man, they'd have given me the job."
+      ]
+     },
+     {
+      "es": "Si no hubiera perdido el tren, ahora estaría en casa.",
+      "en": [
+       "If I hadn't missed the train, I would be at home now.",
+       "If I hadn't missed the train, I'd be home now.",
+       "If I hadn't missed the train, I'd be at home now."
+      ]
+     },
+     {
+      "es": "Si no tuviera miedo a volar, habría ido contigo.",
+      "en": [
+       "If I weren't afraid of flying, I would have gone with you.",
+       "If I weren't afraid of flying, I'd have gone with you."
+      ]
+     },
+     {
+      "es": "Si hubieran salido antes, estarían aquí ahora.",
+      "en": [
+       "If they had left earlier, they would be here now.",
+       "If they'd left earlier, they'd be here now."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cruzar el pasado y el presente",
+    "contenido": {
+     "parrafos": [
+      "Los **mixtos** combinan una parte del **tercer** condicional con una del **segundo**: una causa en un tiempo y su efecto en otro."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Condición pasada, resultado presente",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Condición (3.º)",
+       "texto": "pasado perfecto (simple o continuo) · If I had won the lottery,"
+      },
+      {
+       "etiqueta": "Resultado (2.º)",
+       "texto": "would / could / might + infinitivo · I would be rich."
+      },
+      {
+       "etiqueta": "Qué pasó",
+       "texto": "No gané la lotería, así que ahora no soy rico."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Condición presente, resultado pasado",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Condición (2.º)",
+       "texto": "pasado (simple o continuo) · If I were a man,"
+      },
+      {
+       "etiqueta": "Resultado (3.º)",
+       "texto": "would / could / might + have + participio · they would have given me the job."
+      },
+      {
+       "etiqueta": "Qué pasó",
+       "texto": "Soy mujer, y por eso no me dieron el trabajo."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Pregúntate **cuándo** es la causa y **cuándo** el efecto.",
+      "Pistas: **now** o **today** suelen indicar resultado presente.",
+      "Nunca would en la parte con if."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: resultado pasado con now",
+    "contenido": {
+     "texto": "Si el efecto es ahora, va would + verbo.",
+     "pares": [
+      {
+       "es": "Ahora sería rico",
+       "mal": "I would have been rich now.",
+       "bien": "I would be rich now."
+      },
+      {
+       "es": "Estaría en casa ahora",
+       "mal": "I would have been home now.",
+       "bien": "I would be home now."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

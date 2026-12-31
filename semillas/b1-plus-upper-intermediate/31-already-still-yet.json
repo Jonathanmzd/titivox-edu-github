@@ -1,0 +1,389 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "already-still-yet",
+  "nombre_corto": "S31",
+  "titulo": "Already, still y yet",
+  "descripcion": "Ya (antes de lo esperado), todavía (sigue igual) y todavía no / ya en preguntas.",
+  "orden": 31,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: already (algo pasa antes de lo esperado; en preguntas y afirmativas), still (algo continúa o no ha cambiado; a menudo muestra sorpresa o enfado, sobre todo en negativas: still hasn't) y yet (en negativas: lo esperado no ha pasado; en preguntas: si ha pasado lo que se espera). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I am ___ home.\", \"opciones\": [\"still yet\", \"yet\", \"already\"], \"correcta\": \"already\", \"pista\": \"antes de lo esperado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I am ___ home.",
+      "opciones": [
+       "still yet",
+       "yet",
+       "already"
+      ],
+      "correcta": "already",
+      "pista": "antes de lo esperado"
+     },
+     {
+      "frase": "No thanks. I've ___ eaten.",
+      "opciones": [
+       "yet",
+       "already",
+       "still"
+      ],
+      "correcta": "already",
+      "pista": "ya"
+     },
+     {
+      "frase": "Is it ___ raining?",
+      "opciones": [
+       "already",
+       "yet",
+       "still"
+      ],
+      "correcta": "still",
+      "pista": "continúa"
+     },
+     {
+      "frase": "She is ___ living with her parents.",
+      "opciones": [
+       "already",
+       "still",
+       "yet"
+      ],
+      "correcta": "still",
+      "pista": "sigue"
+     },
+     {
+      "frase": "She hasn't called ___.",
+      "opciones": [
+       "yet",
+       "still",
+       "already"
+      ],
+      "correcta": "yet",
+      "pista": "negativa"
+     },
+     {
+      "frase": "I haven't finished my homework ___.",
+      "opciones": [
+       "still",
+       "already",
+       "yet"
+      ],
+      "correcta": "yet",
+      "pista": "todavía no"
+     },
+     {
+      "frase": "Is she here ___?",
+      "opciones": [
+       "still",
+       "already",
+       "yet"
+      ],
+      "correcta": "yet",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "I'm ___ waiting!",
+      "opciones": [
+       "already",
+       "yet",
+       "still"
+      ],
+      "correcta": "still",
+      "pista": "enfado"
+     },
+     {
+      "frase": "I ___ can't understand why you lost.",
+      "opciones": [
+       "yet",
+       "already",
+       "still"
+      ],
+      "correcta": "still",
+      "pista": "sorpresa"
+     },
+     {
+      "frase": "It's 6 o'clock, and it's ___ dark.",
+      "opciones": [
+       "still yet",
+       "already",
+       "yet"
+      ],
+      "correcta": "already",
+      "pista": "antes de lo esperado"
+     },
+     {
+      "frase": "It isn't dark ___.",
+      "opciones": [
+       "still",
+       "already",
+       "yet"
+      ],
+      "correcta": "yet",
+      "pista": "negativa"
+     },
+     {
+      "frase": "Have you ___ finished? That was fast!",
+      "opciones": [
+       "still",
+       "already",
+       "yet"
+      ],
+      "correcta": "already",
+      "pista": "sorpresa"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ya estoy en casa\", \"en\": \"I am already home\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ya estoy en casa",
+      "en": "I am already home"
+     },
+     {
+      "es": "Ya he comido",
+      "en": "I've already eaten"
+     },
+     {
+      "es": "¿Todavía está lloviendo?",
+      "en": "Is it still raining?"
+     },
+     {
+      "es": "Todavía vive con sus padres",
+      "en": "She is still living with her parents"
+     },
+     {
+      "es": "Todavía no ha llamado",
+      "en": "She hasn't called yet"
+     },
+     {
+      "es": "¿Ya está aquí?",
+      "en": "Is she here yet?"
+     },
+     {
+      "es": "Sigo esperando",
+      "en": "I'm still waiting"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Todavía no ha oscurecido\", \"correcta\": \"It isn't dark yet.\", \"incorrecta\": \"It isn't already dark.\", \"motivo\": \"En negativas se usa yet, no already.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Todavía no ha oscurecido",
+      "correcta": "It isn't dark yet.",
+      "incorrecta": "It isn't already dark.",
+      "motivo": "En negativas se usa yet, no already."
+     },
+     {
+      "pregunta": "Todavía no ha llamado (me molesta)",
+      "correcta": "She still hasn't called.",
+      "incorrecta": "She hasn't still called.",
+      "motivo": "Still va antes del auxiliar negativo: still hasn't."
+     },
+     {
+      "pregunta": "¿Ya terminaste? ¡Qué rápido!",
+      "correcta": "Have you already finished?",
+      "incorrecta": "Have you finished still?",
+      "motivo": "Para algo antes de lo esperado se usa already."
+     },
+     {
+      "pregunta": "¿Ha terminado ya? (quiero saber)",
+      "correcta": "Have you finished yet?",
+      "incorrecta": "Have you finished still?",
+      "motivo": "En preguntas sobre algo esperado se usa yet, al final."
+     },
+     {
+      "pregunta": "Todavía está en la cama",
+      "correcta": "He was still in bed.",
+      "incorrecta": "He was yet in bed.",
+      "motivo": "Para algo que continúa se usa still."
+     },
+     {
+      "pregunta": "Todavía no he terminado",
+      "correcta": "I haven't finished yet.",
+      "incorrecta": "I haven't yet finished it already.",
+      "motivo": "En negativa, yet va al final."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ya estoy en casa.\", \"en\": [\"I am already home.\", \"I'm already home.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ya estoy en casa.",
+      "en": [
+       "I am already home.",
+       "I'm already home."
+      ]
+     },
+     {
+      "es": "—¿Quieres comer? —No, gracias. Ya comí.",
+      "en": [
+       "No thanks. I've already eaten.",
+       "No, thanks. I've already eaten.",
+       "No thanks, I've already eaten."
+      ]
+     },
+     {
+      "es": "¿Todavía está lloviendo?",
+      "en": [
+       "Is it still raining?"
+      ]
+     },
+     {
+      "es": "Todavía no ha llamado.",
+      "en": [
+       "She hasn't called yet.",
+       "He hasn't called yet.",
+       "She still hasn't called."
+      ]
+     },
+     {
+      "es": "Todavía no he terminado mis deberes.",
+      "en": [
+       "I haven't finished my homework yet."
+      ]
+     },
+     {
+      "es": "Todavía no he encontrado mi cartera.",
+      "en": [
+       "I still haven't found my wallet."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Ya y todavía",
+    "contenido": {
+     "parrafos": [
+      "**Already** = algo pasa **antes** de lo esperado. **Still** = algo **sigue** igual. **Yet** = lo esperado **todavía no** pasa, o se pregunta si ya pasó."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "already",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Antes de lo esperado",
+       "texto": "I am already home. (esperabas que llegara más tarde)"
+      },
+      {
+       "etiqueta": "En preguntas y afirmativas",
+       "texto": "It's 6 o'clock, and it's already dark. · Is it already dark?"
+      },
+      {
+       "etiqueta": "Pero en negativas, yet",
+       "texto": "It isn't dark yet. (no: It isn't already dark)"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "still y yet",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "still · continúa",
+       "texto": "Is it still raining? · He was still in bed."
+      },
+      {
+       "etiqueta": "still · sorpresa o enfado",
+       "texto": "I'm still waiting! · I still haven't found my wallet."
+      },
+      {
+       "etiqueta": "yet · negativas",
+       "texto": "She hasn't called yet. · He is not here yet."
+      },
+      {
+       "etiqueta": "yet · preguntas",
+       "texto": "Is she here yet? · Has he called yet?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Comparar",
+    "contenido": {
+     "items": [
+      "**She still hasn't called** = me sorprende o me molesta.",
+      "**She hasn't called yet** = está bien, ya llamará.",
+      "**Have you already finished?** = qué rápido. **Have you finished yet?** = quiero saber."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: already en negativas",
+    "contenido": {
+     "texto": "En negativas va yet.",
+     "pares": [
+      {
+       "es": "Todavía no oscurece",
+       "mal": "It isn't already dark.",
+       "bien": "It isn't dark yet."
+      },
+      {
+       "es": "Todavía no ha llegado",
+       "mal": "He hasn't arrived already.",
+       "bien": "He hasn't arrived yet."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "would-rather-y-prefer",
+  "nombre_corto": "S22",
+  "titulo": "Would rather y prefer",
+  "descripcion": "Would rather/sooner + verbo, + sujeto + pasado; prefer/would prefer + to, + -ing, rather than e instead of.",
+  "orden": 22,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: would rather/sooner + infinitivo sin to (than / or para las opciones), + sujeto + pasado simple (presente o futuro) o + pasado perfecto (pasado), y prefer / would prefer + to + infinitivo (preferencia concreta), + objeto + to, prefer + -ing (preferencia general), con rather than, instead of y to. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I would rather ___ tea.\", \"opciones\": [\"have\", \"having\", \"to have\"], \"correcta\": \"have\", \"pista\": \"+ infinitivo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I would rather ___ tea.",
+      "opciones": [
+       "have",
+       "having",
+       "to have"
+      ],
+      "correcta": "have",
+      "pista": "+ infinitivo"
+     },
+     {
+      "frase": "I'd rather have tea ___ coffee.",
+      "opciones": [
+       "to",
+       "of",
+       "than"
+      ],
+      "correcta": "than",
+      "pista": "comparar"
+     },
+     {
+      "frase": "Would you rather have tea ___ coffee?",
+      "opciones": [
+       "to",
+       "or",
+       "than"
+      ],
+      "correcta": "or",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "I'd rather she ___ a taxi tonight.",
+      "opciones": [
+       "took",
+       "takes",
+       "take"
+      ],
+      "correcta": "took",
+      "pista": "+ pasado"
+     },
+     {
+      "frase": "I'd rather she ___ a taxi last night.",
+      "opciones": [
+       "took",
+       "had taken",
+       "takes"
+      ],
+      "correcta": "had taken",
+      "pista": "pasado"
+     },
+     {
+      "frase": "I'd prefer ___ a taxi tonight.",
+      "opciones": [
+       "to take",
+       "taking",
+       "take"
+      ],
+      "correcta": "to take",
+      "pista": "would prefer"
+     },
+     {
+      "frase": "I'd prefer her ___ a taxi.",
+      "opciones": [
+       "to take",
+       "taking",
+       "take"
+      ],
+      "correcta": "to take",
+      "pista": "+ objeto + to"
+     },
+     {
+      "frase": "I'd prefer to be early ___ be too late.",
+      "opciones": [
+       "instead",
+       "than",
+       "rather than"
+      ],
+      "correcta": "rather than",
+      "pista": "rather than"
+     },
+     {
+      "frase": "I prefer to go with Dad instead of ___ here.",
+      "opciones": [
+       "stay",
+       "to stay",
+       "staying"
+      ],
+      "correcta": "staying",
+      "pista": "instead of + -ing"
+     },
+     {
+      "frase": "I prefer running ___ cycling.",
+      "opciones": [
+       "to",
+       "of",
+       "than"
+      ],
+      "correcta": "to",
+      "pista": "prefer A to B"
+     },
+     {
+      "frase": "I'd sooner ___ at home.",
+      "opciones": [
+       "stay",
+       "staying",
+       "to stay"
+      ],
+      "correcta": "stay",
+      "pista": "would sooner"
+     },
+     {
+      "frase": "I ___ reading to watching TV.",
+      "opciones": [
+       "would rather",
+       "prefer",
+       "rather"
+      ],
+      "correcta": "prefer",
+      "pista": "preferencia general"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Prefiero tomar té\", \"en\": \"I would rather have tea\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Prefiero tomar té",
+      "en": "I would rather have tea"
+     },
+     {
+      "es": "Prefiero té que café",
+      "en": "I'd rather have tea than coffee"
+     },
+     {
+      "es": "Prefiero que tome un taxi esta noche",
+      "en": "I'd rather she took a taxi tonight"
+     },
+     {
+      "es": "Preferiría que hubiera tomado un taxi",
+      "en": "I'd rather she had taken a taxi"
+     },
+     {
+      "es": "Preferiría tomar un taxi",
+      "en": "I'd prefer to take a taxi"
+     },
+     {
+      "es": "Prefiero correr a ir en bici",
+      "en": "I prefer running to cycling"
+     },
+     {
+      "es": "Prefiero ir con papá",
+      "en": "I prefer to go with Dad"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Prefiero té que café\", \"correcta\": \"I'd rather have tea than coffee.\", \"incorrecta\": \"I'd rather have tea to coffee.\", \"motivo\": \"Con would rather las opciones se unen con than.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Prefiero té que café",
+      "correcta": "I'd rather have tea than coffee.",
+      "incorrecta": "I'd rather have tea to coffee.",
+      "motivo": "Con would rather las opciones se unen con than."
+     },
+     {
+      "pregunta": "Prefiero correr a montar en bici",
+      "correcta": "I prefer running to cycling.",
+      "incorrecta": "I prefer running than cycling.",
+      "motivo": "Con prefer + -ing las opciones se unen con to."
+     },
+     {
+      "pregunta": "Preferiría que tomara un taxi",
+      "correcta": "I'd rather she took a taxi.",
+      "incorrecta": "I'd rather she takes a taxi.",
+      "motivo": "Would rather + otra persona va con pasado simple."
+     },
+     {
+      "pregunta": "Preferiría que lo hubieras dicho",
+      "correcta": "I'd rather you had told me.",
+      "incorrecta": "I'd rather you told me yesterday.",
+      "motivo": "Para el pasado, would rather + pasado perfecto."
+     },
+     {
+      "pregunta": "Preferiría tomar un taxi",
+      "correcta": "I'd prefer to take a taxi.",
+      "incorrecta": "I'd prefer take a taxi.",
+      "motivo": "Would prefer va con to + verbo."
+     },
+     {
+      "pregunta": "Prefiero quedarme en casa",
+      "correcta": "I'd rather stay at home.",
+      "incorrecta": "I'd rather to stay at home.",
+      "motivo": "Would rather va sin to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Prefiero tomar té que café.\", \"en\": [\"I'd rather have tea than coffee.\", \"I would rather have tea than coffee.\", \"I'd sooner have tea than coffee.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Prefiero tomar té que café.",
+      "en": [
+       "I'd rather have tea than coffee.",
+       "I would rather have tea than coffee.",
+       "I'd sooner have tea than coffee."
+      ]
+     },
+     {
+      "es": "¿Prefieres té o café?",
+      "en": [
+       "Would you rather have tea or coffee?",
+       "Would you prefer tea or coffee?"
+      ]
+     },
+     {
+      "es": "Preferiría que ella tomara un taxi esta noche.",
+      "en": [
+       "I'd rather she took a taxi tonight.",
+       "I would rather she took a taxi tonight.",
+       "I'd prefer her to take a taxi tonight."
+      ]
+     },
+     {
+      "es": "Preferiría haber llegado temprano que tarde.",
+      "en": [
+       "I'd prefer to be too early rather than be too late.",
+       "I would prefer to be too early rather than too late."
+      ]
+     },
+     {
+      "es": "Prefiero correr a montar en bicicleta.",
+      "en": [
+       "I prefer running to cycling."
+      ]
+     },
+     {
+      "es": "Prefiero ir con papá en vez de quedarme aquí.",
+      "en": [
+       "I prefer to go with Dad instead of staying here."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos maneras de preferir",
+    "contenido": {
+     "parrafos": [
+      "**Would rather / would sooner** van con el **verbo sin to**. **Prefer / would prefer** van con **to + verbo** o con **-ing**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "would rather / would sooner",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "+ infinitivo",
+       "texto": "I would rather / sooner have tea."
+      },
+      {
+       "etiqueta": "Opciones",
+       "texto": "I'd rather have tea than coffee. · Would you rather have tea or coffee?"
+      },
+      {
+       "etiqueta": "+ sujeto + pasado simple (presente o futuro)",
+       "texto": "I would rather she took a taxi tonight."
+      },
+      {
+       "etiqueta": "+ sujeto + pasado perfecto (pasado)",
+       "texto": "I'd rather she had taken a taxi last night."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "prefer / would prefer",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "would prefer + to (preferencia concreta)",
+       "texto": "I (would) prefer to take a taxi tonight."
+      },
+      {
+       "etiqueta": "+ objeto + to",
+       "texto": "I (would) prefer her to take a taxi tonight."
+      },
+      {
+       "etiqueta": "rather than · instead of",
+       "texto": "I would prefer to be too early rather than be too late. · I prefer to go with Dad instead of staying here."
+      },
+      {
+       "etiqueta": "prefer + -ing (general)",
+       "texto": "I prefer running to cycling."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Would rather ... than**; **prefer ... to**.",
+      "Would prefer = prefer, más educado.",
+      "**Instead of** va seguido de **-ing**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mezclar las dos",
+    "contenido": {
+     "texto": "Cada una tiene su forma.",
+     "pares": [
+      {
+       "es": "Prefiero quedarme",
+       "mal": "I'd rather to stay.",
+       "bien": "I'd rather stay."
+      },
+      {
+       "es": "Prefiero correr que nadar",
+       "mal": "I prefer running than swimming.",
+       "bien": "I prefer running to swimming."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "phrasal-verbs-b1",
+  "nombre_corto": "S48",
+  "titulo": "Phrasal verbs B1",
+  "descripcion": "Los 90 phrasal verbs más útiles del nivel B1: break down, carry on, find out, give up, look after...",
+  "orden": 48,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los phrasal verbs del nivel B1 con su significado: be over, break down, bring up, carry on, find out, get along, get on, give up, go off, hang up, keep on, look after, look forward to, look up, pick up, put off, run out of, set up, show up, take off, turn down, turn up, wake up, work out, etc. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The car broke ___ in the middle of the road.\", \"opciones\": [\"out\", \"up\", \"down\"], \"correcta\": \"down\", \"pista\": \"dejar de funcionar\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The car broke ___ in the middle of the road.",
+      "opciones": [
+       "out",
+       "up",
+       "down"
+      ],
+      "correcta": "down",
+      "pista": "dejar de funcionar"
+     },
+     {
+      "frase": "I'm going to give ___ smoking.",
+      "opciones": [
+       "up",
+       "out",
+       "in"
+      ],
+      "correcta": "up",
+      "pista": "dejar"
+     },
+     {
+      "frase": "He couldn't find ___ who his parents were.",
+      "opciones": [
+       "off",
+       "up",
+       "out"
+      ],
+      "correcta": "out",
+      "pista": "descubrir"
+     },
+     {
+      "frase": "Her mother is old, and she looks ___ her.",
+      "opciones": [
+       "after",
+       "up",
+       "for"
+      ],
+      "correcta": "after",
+      "pista": "cuidar"
+     },
+     {
+      "frase": "I'm really looking ___ to the party.",
+      "opciones": [
+       "forward",
+       "after",
+       "up"
+      ],
+      "correcta": "forward",
+      "pista": "tener ganas"
+     },
+     {
+      "frase": "I'll pick you ___ at the station.",
+      "opciones": [
+       "up",
+       "off",
+       "on"
+      ],
+      "correcta": "up",
+      "pista": "recoger"
+     },
+     {
+      "frase": "They put ___ the decision until Tuesday.",
+      "opciones": [
+       "off",
+       "out",
+       "on"
+      ],
+      "correcta": "off",
+      "pista": "aplazar"
+     },
+     {
+      "frase": "We've run ___ of milk.",
+      "opciones": [
+       "down",
+       "off",
+       "out"
+      ],
+      "correcta": "out",
+      "pista": "quedarse sin"
+     },
+     {
+      "frase": "Our flight took ___ at 8 a.m.",
+      "opciones": [
+       "on",
+       "off",
+       "up"
+      ],
+      "correcta": "off",
+      "pista": "despegar"
+     },
+     {
+      "frase": "Can you turn ___ the music? It's too loud.",
+      "opciones": [
+       "up",
+       "on",
+       "down"
+      ],
+      "correcta": "down",
+      "pista": "bajar el volumen"
+     },
+     {
+      "frase": "He doesn't get ___ with his father.",
+      "opciones": [
+       "over",
+       "along",
+       "up"
+      ],
+      "correcta": "along",
+      "pista": "llevarse bien"
+     },
+     {
+      "frase": "Come ___, we'll be late!",
+      "opciones": [
+       "up",
+       "in",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "date prisa"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"El carro se averió\", \"en\": \"The car broke down\"}}]"
+    },
+    "banco": [
+     {
+      "es": "El carro se averió",
+      "en": "The car broke down"
+     },
+     {
+      "es": "Voy a dejar de fumar",
+      "en": "I'm going to give up smoking"
+     },
+     {
+      "es": "Ella cuida a su madre",
+      "en": "She looks after her mother"
+     },
+     {
+      "es": "Te recojo en la estación",
+      "en": "I'll pick you up at the station"
+     },
+     {
+      "es": "Nos quedamos sin leche",
+      "en": "We've run out of milk"
+     },
+     {
+      "es": "Él no se lleva bien con su padre",
+      "en": "He doesn't get along with his father"
+     },
+     {
+      "es": "Despertaron con su música",
+      "en": "They woke me up with their music"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Te recojo\", \"correcta\": \"I'll pick you up.\", \"incorrecta\": \"I'll pick up you.\", \"motivo\": \"Con un pronombre, el phrasal separable lo pone en medio: pick you up.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Te recojo",
+      "correcta": "I'll pick you up.",
+      "incorrecta": "I'll pick up you.",
+      "motivo": "Con un pronombre, el phrasal separable lo pone en medio: pick you up."
+     },
+     {
+      "pregunta": "Voy a dejar de fumar",
+      "correcta": "I'm going to give up smoking.",
+      "incorrecta": "I'm going to give up to smoke.",
+      "motivo": "Después de give up va el verbo con -ing."
+     },
+     {
+      "pregunta": "Tengo ganas de verte",
+      "correcta": "I'm looking forward to seeing you.",
+      "incorrecta": "I'm looking forward to see you.",
+      "motivo": "En look forward to, to es preposición: va -ing."
+     },
+     {
+      "pregunta": "Nos quedamos sin leche",
+      "correcta": "We've run out of milk.",
+      "incorrecta": "We've run out milk.",
+      "motivo": "Run out necesita of antes de lo que se acaba."
+     },
+     {
+      "pregunta": "Apaga la música",
+      "correcta": "Turn off the music.",
+      "incorrecta": "Turn out the music.",
+      "motivo": "Para apagar un aparato se dice turn off."
+     },
+     {
+      "pregunta": "Bájale el volumen",
+      "correcta": "Turn it down, please.",
+      "incorrecta": "Turn down it, please.",
+      "motivo": "Con un pronombre (it) va en medio: turn it down."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"El carro se averió en medio de la carretera.\", \"en\": [\"The car broke down in the middle of the road.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "El carro se averió en medio de la carretera.",
+      "en": [
+       "The car broke down in the middle of the road."
+      ]
+     },
+     {
+      "es": "Voy a dejar de fumar.",
+      "en": [
+       "I'm going to give up smoking.",
+       "I am going to give up smoking."
+      ]
+     },
+     {
+      "es": "Ella cuida a su madre.",
+      "en": [
+       "She looks after her mother.",
+       "She takes care of her mother."
+      ]
+     },
+     {
+      "es": "Te recojo en la estación.",
+      "en": [
+       "I'll pick you up at the station.",
+       "I will pick you up at the station."
+      ]
+     },
+     {
+      "es": "Nos quedamos sin leche.",
+      "en": [
+       "We've run out of milk.",
+       "We have run out of milk.",
+       "We ran out of milk."
+      ]
+     },
+     {
+      "es": "Tengo muchas ganas de ir a la fiesta.",
+      "en": [
+       "I'm really looking forward to the party.",
+       "I'm looking forward to the party."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Verbo + partícula",
+    "contenido": {
+     "parrafos": [
+      "Un **phrasal verb** es un verbo con una partícula (up, down, off, out...) que **cambia el significado**. Se aprenden como palabras nuevas."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Los más usados (1)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "break down",
+       "texto": "dejar de funcionar · The car broke down."
+      },
+      {
+       "etiqueta": "bring up",
+       "texto": "criar · She had to bring up her son alone."
+      },
+      {
+       "etiqueta": "carry on",
+       "texto": "continuar · He moved to Brighton to carry on his work."
+      },
+      {
+       "etiqueta": "find out",
+       "texto": "descubrir · He couldn't find out who they were."
+      },
+      {
+       "etiqueta": "get along (with)",
+       "texto": "llevarse bien · He doesn't get along with his father."
+      },
+      {
+       "etiqueta": "give up",
+       "texto": "dejar, rendirse · I'm going to give up smoking."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Los más usados (2)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "look after",
+       "texto": "cuidar · She looks after her mother."
+      },
+      {
+       "etiqueta": "look forward to",
+       "texto": "tener ganas de · I'm looking forward to the party."
+      },
+      {
+       "etiqueta": "look up",
+       "texto": "buscar información · I looked up his name."
+      },
+      {
+       "etiqueta": "pick up",
+       "texto": "recoger · I'll pick you up at the station."
+      },
+      {
+       "etiqueta": "put off",
+       "texto": "aplazar · They put off the decision."
+      },
+      {
+       "etiqueta": "run out of",
+       "texto": "quedarse sin · We've run out of milk."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Los más usados (3)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "set up",
+       "texto": "montar un negocio · He set up a business."
+      },
+      {
+       "etiqueta": "show up",
+       "texto": "aparecer · He didn't show up."
+      },
+      {
+       "etiqueta": "take off",
+       "texto": "despegar / quitarse · The plane took off. · Take off your shoes."
+      },
+      {
+       "etiqueta": "turn up / down",
+       "texto": "subir / bajar el volumen"
+      },
+      {
+       "etiqueta": "turn on / off",
+       "texto": "encender / apagar"
+      },
+      {
+       "etiqueta": "wake up · work out",
+       "texto": "despertarse · hacer ejercicio"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el pronombre al final",
+    "contenido": {
+     "texto": "Con un pronombre, va entre el verbo y la partícula.",
+     "pares": [
+      {
+       "es": "Recógelo",
+       "mal": "Pick up it.",
+       "bien": "Pick it up."
+      },
+      {
+       "es": "Apágala",
+       "mal": "Turn off it.",
+       "bien": "Turn it off."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

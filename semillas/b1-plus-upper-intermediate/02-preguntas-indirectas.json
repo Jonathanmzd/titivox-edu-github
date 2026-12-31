@@ -1,0 +1,383 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "preguntas-indirectas",
+  "nombre_corto": "S2",
+  "titulo": "Preguntas indirectas",
+  "descripcion": "Could you tell me where it is? Después de la expresión, el orden de una afirmación y sin auxiliar.",
+  "orden": 2,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las preguntas indirectas: una expresión (Could you tell me, Do you know, I'm wondering, I don't know, I'd like to know) + palabra interrogativa (o if/whether) + sujeto + verbo, sin inversión ni do/does/did. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Could you tell me who ___?\", \"opciones\": [\"called you did\", \"did you call\", \"you called\"], \"correcta\": \"you called\", \"pista\": \"sujeto + verbo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Could you tell me who ___?",
+      "opciones": [
+       "called you did",
+       "did you call",
+       "you called"
+      ],
+      "correcta": "you called",
+      "pista": "sujeto + verbo"
+     },
+     {
+      "frase": "Do you know what time ___?",
+      "opciones": [
+       "is it",
+       "it is",
+       "it does"
+      ],
+      "correcta": "it is",
+      "pista": "sujeto + verbo"
+     },
+     {
+      "frase": "I'm wondering ___ he will come.",
+      "opciones": [
+       "does",
+       "that",
+       "if"
+      ],
+      "correcta": "if",
+      "pista": "sí / no"
+     },
+     {
+      "frase": "I don't know where ___.",
+      "opciones": [
+       "she lives",
+       "lives she",
+       "does she live"
+      ],
+      "correcta": "she lives",
+      "pista": "sin does"
+     },
+     {
+      "frase": "I'd like to know how much ___.",
+      "opciones": [
+       "does it cost",
+       "it costs",
+       "costs it"
+      ],
+      "correcta": "it costs",
+      "pista": "sin does"
+     },
+     {
+      "frase": "Can you tell me ___ the bank is?",
+      "opciones": [
+       "where",
+       "where does",
+       "is where"
+      ],
+      "correcta": "where",
+      "pista": "dónde"
+     },
+     {
+      "frase": "Do you know ___ she is married?",
+      "opciones": [
+       "whether",
+       "does",
+       "that"
+      ],
+      "correcta": "whether",
+      "pista": "sí / no"
+     },
+     {
+      "frase": "I wonder why ___ late.",
+      "opciones": [
+       "did he",
+       "was he",
+       "he was"
+      ],
+      "correcta": "he was",
+      "pista": "sin inversión"
+     },
+     {
+      "frase": "Could you tell me when ___?",
+      "opciones": [
+       "the train leaves",
+       "leaves the train",
+       "does the train leave"
+      ],
+      "correcta": "the train leaves",
+      "pista": "sin does"
+     },
+     {
+      "frase": "Do you know if ___ any milk?",
+      "opciones": [
+       "there is",
+       "is there",
+       "there does"
+      ],
+      "correcta": "there is",
+      "pista": "sin inversión"
+     },
+     {
+      "frase": "I don't know what ___.",
+      "opciones": [
+       "he wants",
+       "wants he",
+       "does he want"
+      ],
+      "correcta": "he wants",
+      "pista": "sin does"
+     },
+     {
+      "frase": "Do you remember where ___ the keys?",
+      "opciones": [
+       "put you",
+       "you put",
+       "did you put"
+      ],
+      "correcta": "you put",
+      "pista": "sin did"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Sabes qué hora es?\", \"en\": \"Do you know what time it is?\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Sabes qué hora es?",
+      "en": "Do you know what time it is?"
+     },
+     {
+      "es": "¿Podrías decirme a quién llamaste?",
+      "en": "Could you tell me who you called?"
+     },
+     {
+      "es": "Me pregunto si vendrá",
+      "en": "I'm wondering if he will come"
+     },
+     {
+      "es": "No sé dónde vive ella",
+      "en": "I don't know where she lives"
+     },
+     {
+      "es": "Quisiera saber cuánto cuesta",
+      "en": "I'd like to know how much it costs"
+     },
+     {
+      "es": "¿Sabes si está casada?",
+      "en": "Do you know whether she is married?"
+     },
+     {
+      "es": "¿Me dices dónde está el banco?",
+      "en": "Can you tell me where the bank is?"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"¿Sabes qué hora es?\", \"correcta\": \"Do you know what time it is?\", \"incorrecta\": \"Do you know what time is it?\", \"motivo\": \"En la pregunta indirecta va sujeto + verbo: it is.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "¿Sabes qué hora es?",
+      "correcta": "Do you know what time it is?",
+      "incorrecta": "Do you know what time is it?",
+      "motivo": "En la pregunta indirecta va sujeto + verbo: it is."
+     },
+     {
+      "pregunta": "No sé dónde vive",
+      "correcta": "I don't know where she lives.",
+      "incorrecta": "I don't know where does she live.",
+      "motivo": "La pregunta indirecta no lleva does."
+     },
+     {
+      "pregunta": "¿Sabes si vendrá?",
+      "correcta": "Do you know if he will come?",
+      "incorrecta": "Do you know will he come?",
+      "motivo": "Sin palabra interrogativa se usa if o whether."
+     },
+     {
+      "pregunta": "¿Me dices cuánto cuesta?",
+      "correcta": "Can you tell me how much it costs?",
+      "incorrecta": "Can you tell me how much does it cost?",
+      "motivo": "Sin auxiliar: how much it costs."
+     },
+     {
+      "pregunta": "¿Recuerdas dónde pusiste las llaves?",
+      "correcta": "Do you remember where you put the keys?",
+      "incorrecta": "Do you remember where did you put the keys?",
+      "motivo": "En la pregunta indirecta no va did."
+     },
+     {
+      "pregunta": "Me pregunto por qué llegó tarde",
+      "correcta": "I wonder why he was late.",
+      "incorrecta": "I wonder why was he late.",
+      "motivo": "Después de la expresión, el orden es sujeto + verbo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Sabes qué hora es?\", \"en\": [\"Do you know what time it is?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Sabes qué hora es?",
+      "en": [
+       "Do you know what time it is?"
+      ]
+     },
+     {
+      "es": "¿Podrías decirme dónde está el banco?",
+      "en": [
+       "Could you tell me where the bank is?",
+       "Can you tell me where the bank is?"
+      ]
+     },
+     {
+      "es": "No sé dónde vive ella.",
+      "en": [
+       "I don't know where she lives."
+      ]
+     },
+     {
+      "es": "Me pregunto si vendrá.",
+      "en": [
+       "I'm wondering if he will come.",
+       "I'm wondering whether he will come.",
+       "I wonder if he will come.",
+       "I wonder if he'll come."
+      ]
+     },
+     {
+      "es": "Quisiera saber cuánto cuesta.",
+      "en": [
+       "I'd like to know how much it costs.",
+       "I would like to know how much it costs."
+      ]
+     },
+     {
+      "es": "¿Sabes si está casada?",
+      "en": [
+       "Do you know if she is married?",
+       "Do you know whether she is married?",
+       "Do you know if she's married?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Preguntar con más cortesía",
+    "contenido": {
+     "parrafos": [
+      "Las preguntas **indirectas** empiezan con una expresión y son más **educadas**. Después de la expresión, la pregunta toma el **orden de una afirmación**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Directa → indirecta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Who did you call?",
+       "texto": "Could you tell me who you called?"
+      },
+      {
+       "etiqueta": "What time is it?",
+       "texto": "Do you know what time it is?"
+      },
+      {
+       "etiqueta": "Will he come?",
+       "texto": "I'm wondering if/whether he will come."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Expresiones",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Para preguntar",
+       "texto": "Could you tell me... · Do you know... · Can you tell me..."
+      },
+      {
+       "etiqueta": "Para decir",
+       "texto": "I'm wondering... · I don't know... · I'd like to know..."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Sin inversión**: what time **it is**, no what time is it.",
+      "**Sin do/does/did**: where she **lives**.",
+      "Si no hay palabra interrogativa, se usa **if** o **whether**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: dejar el orden de la pregunta",
+    "contenido": {
+     "texto": "Después de la expresión va sujeto + verbo.",
+     "pares": [
+      {
+       "es": "¿Sabes dónde está?",
+       "mal": "Do you know where is it?",
+       "bien": "Do you know where it is?"
+      },
+      {
+       "es": "No sé qué quiere",
+       "mal": "I don't know what does he want.",
+       "bien": "I don't know what he wants."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

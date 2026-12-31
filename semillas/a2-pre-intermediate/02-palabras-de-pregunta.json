@@ -1,0 +1,441 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "palabras-de-pregunta",
+  "nombre_corto": "S2",
+  "titulo": "Palabras de pregunta",
+  "descripcion": "Which, whose, what kind, how many, how much, how long, how far, how often y how old: qué pregunta cada una.",
+  "orden": 2,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las palabras de pregunta: who, where, when, why, how, what, which (elegir), whose (de quién), what time, what kind (descripción), how many / how much (cantidad), how long (duración), how often, how far (distancia) y how old. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ car is better?\", \"opciones\": [\"Which\", \"What\", \"Whose\", \"Who\"], \"correcta\": \"Which\", \"pista\": \"elegir entre varias\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ car is better?",
+      "opciones": [
+       "Which",
+       "What",
+       "Whose",
+       "Who"
+      ],
+      "correcta": "Which",
+      "pista": "elegir entre varias"
+     },
+     {
+      "frase": "___ book is this?",
+      "opciones": [
+       "Whose",
+       "Who",
+       "Which",
+       "What"
+      ],
+      "correcta": "Whose",
+      "pista": "de quién es"
+     },
+     {
+      "frase": "___ beds are there?",
+      "opciones": [
+       "How many",
+       "How much",
+       "How long",
+       "How far"
+      ],
+      "correcta": "How many",
+      "pista": "cantidad contable"
+     },
+     {
+      "frase": "___ tea is there?",
+      "opciones": [
+       "How much",
+       "How many",
+       "How long",
+       "How far"
+      ],
+      "correcta": "How much",
+      "pista": "cantidad incontable"
+     },
+     {
+      "frase": "___ did you stay?",
+      "opciones": [
+       "How long",
+       "How far",
+       "How often",
+       "How old"
+      ],
+      "correcta": "How long",
+      "pista": "duración"
+     },
+     {
+      "frase": "___ is the town?",
+      "opciones": [
+       "How far",
+       "How long",
+       "How old",
+       "How many"
+      ],
+      "correcta": "How far",
+      "pista": "distancia"
+     },
+     {
+      "frase": "___ of car is it?",
+      "opciones": [
+       "What kind",
+       "Which",
+       "Whose",
+       "How"
+      ],
+      "correcta": "What kind",
+      "pista": "descripción"
+     },
+     {
+      "frase": "___ do you go? Every day.",
+      "opciones": [
+       "How often",
+       "How long",
+       "How far",
+       "How much"
+      ],
+      "correcta": "How often",
+      "pista": "frecuencia"
+     },
+     {
+      "frase": "___ is your sister? She's 27.",
+      "opciones": [
+       "How old",
+       "How long",
+       "How much",
+       "How far"
+      ],
+      "correcta": "How old",
+      "pista": "edad"
+     },
+     {
+      "frase": "___ did he call? At seven.",
+      "opciones": [
+       "What time",
+       "When",
+       "Which",
+       "How"
+      ],
+      "correcta": "What time",
+      "pista": "la hora"
+     },
+     {
+      "frase": "___ are you doing? Nothing.",
+      "opciones": [
+       "What",
+       "Which",
+       "Who",
+       "Whose"
+      ],
+      "correcta": "What",
+      "pista": "una acción"
+     },
+     {
+      "frase": "___ did you leave? Because I was tired.",
+      "opciones": [
+       "Why",
+       "How",
+       "When",
+       "What"
+      ],
+      "correcta": "Why",
+      "pista": "la razón"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Cuántas camas hay?\", \"en\": \"How many beds are there\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Cuántas camas hay?",
+      "en": "How many beds are there"
+     },
+     {
+      "es": "¿Cuánto té hay?",
+      "en": "How much tea is there"
+     },
+     {
+      "es": "¿Cuánto tiempo te quedaste?",
+      "en": "How long did you stay"
+     },
+     {
+      "es": "¿A qué distancia está el pueblo?",
+      "en": "How far is the town"
+     },
+     {
+      "es": "¿De quién es este libro?",
+      "en": "Whose book is this"
+     },
+     {
+      "es": "¿Qué coche es mejor?",
+      "en": "Which car is better"
+     },
+     {
+      "es": "¿Qué tipo de coche es?",
+      "en": "What kind of car is it"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"¿Cuántas camas?\", \"correcta\": \"How many beds are there?\", \"incorrecta\": \"How much beds are there?\", \"motivo\": \"Beds se cuenta: se usa how many.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "¿Cuántas camas?",
+      "correcta": "How many beds are there?",
+      "incorrecta": "How much beds are there?",
+      "motivo": "Beds se cuenta: se usa how many."
+     },
+     {
+      "pregunta": "¿Cuánto té?",
+      "correcta": "How much tea is there?",
+      "incorrecta": "How many tea is there?",
+      "motivo": "Tea no se cuenta: se usa how much."
+     },
+     {
+      "pregunta": "¿Cuánto tiempo te quedaste?",
+      "correcta": "How long did you stay?",
+      "incorrecta": "How far did you stay?",
+      "motivo": "La duración se pregunta con how long; how far es la distancia."
+     },
+     {
+      "pregunta": "¿De quién es este libro?",
+      "correcta": "Whose book is this?",
+      "incorrecta": "Who's book is this?",
+      "motivo": "Whose pregunta de quién es algo; who's significa who is."
+     },
+     {
+      "pregunta": "¿A qué distancia está?",
+      "correcta": "How far is the town?",
+      "incorrecta": "How long is the town?",
+      "motivo": "La distancia se pregunta con how far."
+     },
+     {
+      "pregunta": "¿Qué tipo de coche es?",
+      "correcta": "What kind of car is it?",
+      "incorrecta": "How kind of car is it?",
+      "motivo": "Qué tipo de se dice what kind of."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Cuántas camas hay?\", \"en\": [\"How many beds are there?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Cuántas camas hay?",
+      "en": [
+       "How many beds are there?"
+      ]
+     },
+     {
+      "es": "¿Cuánto té hay?",
+      "en": [
+       "How much tea is there?"
+      ]
+     },
+     {
+      "es": "¿Cuánto tiempo te quedaste?",
+      "en": [
+       "How long did you stay?"
+      ]
+     },
+     {
+      "es": "¿A qué distancia está el pueblo?",
+      "en": [
+       "How far is the town?"
+      ]
+     },
+     {
+      "es": "¿De quién es este libro?",
+      "en": [
+       "Whose book is this?"
+      ]
+     },
+     {
+      "es": "¿Qué tipo de coche es?",
+      "en": [
+       "What kind of car is it?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Qué quieres saber",
+    "contenido": {
+     "parrafos": [
+      "Cada palabra de pregunta busca una información distinta. Con ellas pides personas, lugares, momentos, razones, cantidades y más."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Quién, dónde, cuándo y por qué",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Who",
+       "texto": "persona  ·  Who's that man?"
+      },
+      {
+       "etiqueta": "Where",
+       "texto": "lugar  ·  Where do you live?"
+      },
+      {
+       "etiqueta": "When",
+       "texto": "tiempo  ·  When did you arrive?"
+      },
+      {
+       "etiqueta": "Why",
+       "texto": "razón  ·  Why did you leave?"
+      },
+      {
+       "etiqueta": "How",
+       "texto": "manera  ·  How did you go?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Qué, cuál y de quién",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "What",
+       "texto": "cosa o acción  ·  What are you doing?"
+      },
+      {
+       "etiqueta": "Which",
+       "texto": "elegir  ·  Which car is better?"
+      },
+      {
+       "etiqueta": "Whose",
+       "texto": "posesión  ·  Whose book is this?"
+      },
+      {
+       "etiqueta": "What kind",
+       "texto": "descripción  ·  What kind of car is it?"
+      },
+      {
+       "etiqueta": "What time",
+       "texto": "la hora  ·  What time did he call?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuánto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "How many",
+       "texto": "contables  ·  How many beds are there?"
+      },
+      {
+       "etiqueta": "How much",
+       "texto": "incontables  ·  How much tea is there?"
+      },
+      {
+       "etiqueta": "How long",
+       "texto": "duración  ·  How long did you stay?"
+      },
+      {
+       "etiqueta": "How often",
+       "texto": "frecuencia  ·  How often do you go?"
+      },
+      {
+       "etiqueta": "How far",
+       "texto": "distancia  ·  How far is the town?"
+      },
+      {
+       "etiqueta": "How old",
+       "texto": "edad  ·  How old is your sister?"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**How many** + algo que se cuenta; **how much** + algo que no.",
+      "**Which** elige entre pocas opciones; **what** pregunta en general.",
+      "**Whose** es «de quién»; **who's** es «who is»."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: who's y whose",
+    "contenido": {
+     "texto": "Se pronuncian igual, pero no significan lo mismo.",
+     "pares": [
+      {
+       "es": "¿De quién es este libro?",
+       "mal": "Who's book is this?",
+       "bien": "Whose book is this?"
+      },
+      {
+       "es": "¿Cuántas camas?",
+       "mal": "How much beds are there?",
+       "bien": "How many beds are there?"
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

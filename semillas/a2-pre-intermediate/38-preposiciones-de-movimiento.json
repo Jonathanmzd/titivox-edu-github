@@ -1,0 +1,442 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "preposiciones-de-movimiento",
+  "nombre_corto": "S38",
+  "titulo": "Preposiciones de movimiento",
+  "descripcion": "Hacia dónde y por dónde se mueve algo: to, from, into, out of, on, off, up, down, along, through, across, towards, over, under, around y past.",
+  "orden": 38,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las preposiciones de movimiento: to, from, into, out of, on, off, up, down, along, through, across, towards, over, under, around y past. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I took them ___ the beach.\", \"opciones\": [\"to\", \"from\", \"into\", \"past\"], \"correcta\": \"to\", \"pista\": \"destino\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I took them ___ the beach.",
+      "opciones": [
+       "to",
+       "from",
+       "into",
+       "past"
+      ],
+      "correcta": "to",
+      "pista": "destino"
+     },
+     {
+      "frase": "She comes ___ Japan.",
+      "opciones": [
+       "from",
+       "to",
+       "into",
+       "past"
+      ],
+      "correcta": "from",
+      "pista": "origen"
+     },
+     {
+      "frase": "I walked quickly ___ the room.",
+      "opciones": [
+       "into",
+       "out of",
+       "off",
+       "through"
+      ],
+      "correcta": "into",
+      "pista": "hacia dentro"
+     },
+     {
+      "frase": "I saw them get ___ a taxi.",
+      "opciones": [
+       "out of",
+       "into",
+       "on",
+       "across"
+      ],
+      "correcta": "out of",
+      "pista": "hacia fuera"
+     },
+     {
+      "frase": "I was late and got ___ the first bus.",
+      "opciones": [
+       "on",
+       "off",
+       "into",
+       "over"
+      ],
+      "correcta": "on",
+      "pista": "subir a un transporte"
+     },
+     {
+      "frase": "The cat jumped ___ the table.",
+      "opciones": [
+       "off",
+       "on",
+       "into",
+       "up"
+      ],
+      "correcta": "off",
+      "pista": "bajar de una superficie"
+     },
+     {
+      "frase": "They all went ___ the hill.",
+      "opciones": [
+       "up",
+       "down",
+       "across",
+       "along"
+      ],
+      "correcta": "up",
+      "pista": "hacia arriba"
+     },
+     {
+      "frase": "I rode my bike ___ the mountain.",
+      "opciones": [
+       "down",
+       "up",
+       "across",
+       "past"
+      ],
+      "correcta": "down",
+      "pista": "hacia abajo"
+     },
+     {
+      "frase": "We walked quietly ___ the beach.",
+      "opciones": [
+       "along",
+       "across",
+       "through",
+       "over"
+      ],
+      "correcta": "along",
+      "pista": "a lo largo"
+     },
+     {
+      "frase": "They drove ___ the tunnel.",
+      "opciones": [
+       "through",
+       "across",
+       "along",
+       "under"
+      ],
+      "correcta": "through",
+      "pista": "a través"
+     },
+     {
+      "frase": "Jessica swam ___ the river.",
+      "opciones": [
+       "across",
+       "along",
+       "through",
+       "past"
+      ],
+      "correcta": "across",
+      "pista": "de un lado al otro"
+     },
+     {
+      "frase": "He walked ___ us without seeing us.",
+      "opciones": [
+       "past",
+       "towards",
+       "across",
+       "over"
+      ],
+      "correcta": "past",
+      "pista": "pasando de largo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Los llevé a la playa\", \"en\": \"I took them to the beach\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Los llevé a la playa",
+      "en": "I took them to the beach"
+     },
+     {
+      "es": "Ella viene de Japón",
+      "en": "She comes from Japan"
+     },
+     {
+      "es": "Entré rápido a la habitación",
+      "en": "I walked quickly into the room"
+     },
+     {
+      "es": "Los vi bajar de un taxi",
+      "en": "I saw them get out of a taxi"
+     },
+     {
+      "es": "El gato saltó de la mesa",
+      "en": "The cat jumped off the table"
+     },
+     {
+      "es": "Fuimos en bicicleta montaña abajo",
+      "en": "We rode our bikes down the mountain"
+     },
+     {
+      "es": "Jessica nadó a través del río",
+      "en": "Jessica swam across the river"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Subí al autobús\", \"correcta\": \"I got on the bus.\", \"incorrecta\": \"I got in the bus.\", \"motivo\": \"Con el transporte público se usa on: get on the bus.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Subí al autobús",
+      "correcta": "I got on the bus.",
+      "incorrecta": "I got in the bus.",
+      "motivo": "Con el transporte público se usa on: get on the bus."
+     },
+     {
+      "pregunta": "Subí al coche",
+      "correcta": "I got into the car.",
+      "incorrecta": "I got on the car.",
+      "motivo": "Con un coche se usa into: get into the car."
+     },
+     {
+      "pregunta": "Bajé del taxi",
+      "correcta": "They got out of a taxi.",
+      "incorrecta": "They got off a taxi.",
+      "motivo": "De un coche o taxi se sale con out of: get out of."
+     },
+     {
+      "pregunta": "Bajó de la bici",
+      "correcta": "He fell off his bike.",
+      "incorrecta": "He fell out of his bike.",
+      "motivo": "De una superficie o bici se cae con off: fall off."
+     },
+     {
+      "pregunta": "Cruzó el río nadando",
+      "correcta": "She swam across the river.",
+      "incorrecta": "She swam along the river.",
+      "motivo": "Cruzar de un lado al otro se dice across."
+     },
+     {
+      "pregunta": "Pasó de largo",
+      "correcta": "He walked past us.",
+      "incorrecta": "He walked passed us.",
+      "motivo": "Past es la preposición; passed es el pasado de pass."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Los llevé a la playa.\", \"en\": [\"I took them to the beach.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Los llevé a la playa.",
+      "en": [
+       "I took them to the beach."
+      ]
+     },
+     {
+      "es": "Ella viene de Japón.",
+      "en": [
+       "She comes from Japan."
+      ]
+     },
+     {
+      "es": "Entré rápido a la habitación.",
+      "en": [
+       "I walked quickly into the room."
+      ]
+     },
+     {
+      "es": "Los vi bajar de un taxi.",
+      "en": [
+       "I saw them get out of a taxi."
+      ]
+     },
+     {
+      "es": "El gato saltó de la mesa.",
+      "en": [
+       "The cat jumped off the table."
+      ]
+     },
+     {
+      "es": "Jessica nadó a través del río.",
+      "en": [
+       "Jessica swam across the river.",
+       "Jessica swam over the river."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Hacia dónde",
+    "contenido": {
+     "parrafos": [
+      "Las **preposiciones de movimiento** dicen **hacia dónde** o **por dónde** se mueve algo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Origen y destino",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "to",
+       "texto": "I took them to the beach.  ·  I'd like to go to the cinema."
+      },
+      {
+       "etiqueta": "from",
+       "texto": "She comes from Japan.  ·  I ran from home to the gym."
+      },
+      {
+       "etiqueta": "into",
+       "texto": "I walked quickly into the room.  ·  Get into the car."
+      },
+      {
+       "etiqueta": "out of",
+       "texto": "I saw them get out of a taxi.  ·  They cut out of the room."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sobre y bajo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "on",
+       "texto": "I got on the first bus.  ·  Put the money on the table."
+      },
+      {
+       "etiqueta": "off",
+       "texto": "The cat jumped off the table.  ·  He fell off his bike."
+      },
+      {
+       "etiqueta": "up",
+       "texto": "They all went up the hill.  ·  He ran up the stairs."
+      },
+      {
+       "etiqueta": "down",
+       "texto": "I rode my bike down the mountain.  ·  We went down the stairs."
+      },
+      {
+       "etiqueta": "over",
+       "texto": "He jumped over the fence.  ·  We flew over the mountains."
+      },
+      {
+       "etiqueta": "under",
+       "texto": "We drove under the bridge."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Por dónde",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "along",
+       "texto": "We walked quietly along the beach."
+      },
+      {
+       "etiqueta": "through",
+       "texto": "They drove through the tunnel."
+      },
+      {
+       "etiqueta": "across",
+       "texto": "Jessica swam across the river."
+      },
+      {
+       "etiqueta": "towards",
+       "texto": "He walked towards me.  ·  We ran towards the sea."
+      },
+      {
+       "etiqueta": "around",
+       "texto": "I went around the corner.  ·  The moon goes around the earth."
+      },
+      {
+       "etiqueta": "past",
+       "texto": "He walked past us without seeing us.  ·  The police drove past our building."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Get on** el autobús o el tren; **get into** el coche o el taxi.",
+      "**Past** es la preposición («junto a, de largo»); **passed** es el pasado de pass.",
+      "**Across** cruza de un lado al otro; **along** sigue la longitud; **through** atraviesa."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: past y passed",
+    "contenido": {
+     "texto": "Se pronuncian igual y se escriben distinto.",
+     "pares": [
+      {
+       "es": "Pasó de largo",
+       "mal": "He walked passed us.",
+       "bien": "He walked past us."
+      },
+      {
+       "es": "Subí al autobús",
+       "mal": "I got in the bus.",
+       "bien": "I got on the bus."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

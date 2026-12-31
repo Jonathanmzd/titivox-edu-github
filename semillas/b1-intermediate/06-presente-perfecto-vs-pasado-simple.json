@@ -1,0 +1,383 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "presente-perfecto-vs-pasado-simple",
+  "nombre_corto": "S6",
+  "titulo": "Presente perfecto vs pasado simple",
+  "descripcion": "No decir cuándo (presente perfecto) frente a decir o preguntar cuándo pasó (pasado simple).",
+  "orden": 6,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la diferencia entre presente perfecto (sin decir cuándo, experiencia, tiempo sin terminar) y pasado simple (cuándo pasó, detalles, tiempo terminado). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ my essay. It's done now.\", \"opciones\": [\"'ve finished\", \"finished\", \"finish\"], \"correcta\": \"'ve finished\", \"pista\": \"relevante ahora\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ my essay. It's done now.",
+      "opciones": [
+       "'ve finished",
+       "finished",
+       "finish"
+      ],
+      "correcta": "'ve finished",
+      "pista": "relevante ahora"
+     },
+     {
+      "frase": "When ___ you finish your essay?",
+      "opciones": [
+       "do",
+       "did",
+       "have"
+      ],
+      "correcta": "did",
+      "pista": "se pregunta cuándo"
+     },
+     {
+      "frase": "I ___ to work yesterday.",
+      "opciones": [
+       "don't go",
+       "didn't go",
+       "haven't gone"
+      ],
+      "correcta": "didn't go",
+      "pista": "yesterday"
+     },
+     {
+      "frase": "He ___ left. He's not here now.",
+      "opciones": [
+       "is",
+       "did",
+       "has"
+      ],
+      "correcta": "has",
+      "pista": "sin decir cuándo"
+     },
+     {
+      "frase": "I've broken my arm. I ___ in the park.",
+      "opciones": [
+       "fall",
+       "have fallen",
+       "fell"
+      ],
+      "correcta": "fell",
+      "pista": "el detalle"
+     },
+     {
+      "frase": "He ___ in Japan for years. He still lives there.",
+      "opciones": [
+       "lives",
+       "has lived",
+       "lived"
+      ],
+      "correcta": "has lived",
+      "pista": "sigue"
+     },
+     {
+      "frase": "He ___ in Japan for years, but now he's back.",
+      "opciones": [
+       "lived",
+       "has lived",
+       "lives"
+      ],
+      "correcta": "lived",
+      "pista": "terminado"
+     },
+     {
+      "frase": "They ___ a lot. They love it.",
+      "opciones": [
+       "travelled",
+       "travel",
+       "have travelled"
+      ],
+      "correcta": "have travelled",
+      "pista": "experiencia"
+     },
+     {
+      "frase": "How ___ it happen?",
+      "opciones": [
+       "have",
+       "has",
+       "did"
+      ],
+      "correcta": "did",
+      "pista": "detalle del pasado"
+     },
+     {
+      "frase": "She ___ two gold medals in 2016.",
+      "opciones": [
+       "won",
+       "wins",
+       "has won"
+      ],
+      "correcta": "won",
+      "pista": "fecha concreta"
+     },
+     {
+      "frase": "I ___ him last week.",
+      "opciones": [
+       "see",
+       "have seen",
+       "saw"
+      ],
+      "correcta": "saw",
+      "pista": "last week"
+     },
+     {
+      "frase": "Have you ever ___ sushi?",
+      "opciones": [
+       "eaten",
+       "eat",
+       "ate"
+      ],
+      "correcta": "eaten",
+      "pista": "experiencia"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"He terminado mi ensayo\", \"en\": \"I have finished my essay\"}}]"
+    },
+    "banco": [
+     {
+      "es": "He terminado mi ensayo",
+      "en": "I have finished my essay"
+     },
+     {
+      "es": "¿Cuándo terminaste tu ensayo?",
+      "en": "When did you finish your essay?"
+     },
+     {
+      "es": "Ayer no fui al trabajo",
+      "en": "I didn't go to work yesterday"
+     },
+     {
+      "es": "Él se ha ido",
+      "en": "He has left"
+     },
+     {
+      "es": "Me caí en el parque",
+      "en": "I fell in the park"
+     },
+     {
+      "es": "Ella ha ganado dos medallas",
+      "en": "She has won two gold medals"
+     },
+     {
+      "es": "Lo vi la semana pasada",
+      "en": "I saw him last week"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ayer no fui al trabajo\", \"correcta\": \"I didn't go to work yesterday.\", \"incorrecta\": \"I haven't gone to work yesterday.\", \"motivo\": \"Con yesterday (tiempo terminado) se usa pasado simple.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ayer no fui al trabajo",
+      "correcta": "I didn't go to work yesterday.",
+      "incorrecta": "I haven't gone to work yesterday.",
+      "motivo": "Con yesterday (tiempo terminado) se usa pasado simple."
+     },
+     {
+      "pregunta": "¿Cuándo lo terminaste?",
+      "correcta": "When did you finish it?",
+      "incorrecta": "When have you finished it?",
+      "motivo": "Para preguntar cuándo se usa pasado simple."
+     },
+     {
+      "pregunta": "Me he roto el brazo",
+      "correcta": "I've broken my arm.",
+      "incorrecta": "I broke my arm now.",
+      "motivo": "Sin decir cuándo y con efecto en el presente: presente perfecto."
+     },
+     {
+      "pregunta": "Ella ganó dos medallas en 2016",
+      "correcta": "She won two gold medals in 2016.",
+      "incorrecta": "She has won two gold medals in 2016.",
+      "motivo": "Con una fecha concreta se usa pasado simple."
+     },
+     {
+      "pregunta": "¿Cuánto tiempo estuvieron casados?",
+      "correcta": "How long were you married?",
+      "incorrecta": "How long have you been married?",
+      "motivo": "Si ya no están casados, el tiempo terminó: pasado simple."
+     },
+     {
+      "pregunta": "¿Cómo pasó?",
+      "correcta": "How did it happen?",
+      "incorrecta": "How has it happened?",
+      "motivo": "Los detalles de algo pasado van en pasado simple."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"He terminado mi ensayo.\", \"en\": [\"I have finished my essay.\", \"I've finished my essay.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "He terminado mi ensayo.",
+      "en": [
+       "I have finished my essay.",
+       "I've finished my essay."
+      ]
+     },
+     {
+      "es": "¿Cuándo terminaste tu ensayo?",
+      "en": [
+       "When did you finish your essay?"
+      ]
+     },
+     {
+      "es": "Ayer no fui al trabajo.",
+      "en": [
+       "I didn't go to work yesterday.",
+       "I did not go to work yesterday."
+      ]
+     },
+     {
+      "es": "Me he roto el brazo.",
+      "en": [
+       "I have broken my arm.",
+       "I've broken my arm."
+      ]
+     },
+     {
+      "es": "Me caí en el parque.",
+      "en": [
+       "I fell in the park.",
+       "I fell over in the park."
+      ]
+     },
+     {
+      "es": "Lo vi la semana pasada.",
+      "en": [
+       "I saw him last week."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Importa cuándo?",
+    "contenido": {
+     "parrafos": [
+      "Si **no decimos cuándo** y el hecho importa ahora, va el **presente perfecto**. Si **decimos o preguntamos cuándo**, o damos detalles, va el **pasado simple**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Uno al lado del otro",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sin cuándo · con cuándo",
+       "texto": "I've finished my essay. · When did you finish it?"
+      },
+      {
+       "etiqueta": "Experiencia · detalles",
+       "texto": "She has won two medals. · She got the first one in Tokyo."
+      },
+      {
+       "etiqueta": "Tiempo sin terminar · terminado",
+       "texto": "He has lived in Japan for years. · He lived in Japan for years."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Una conversación típica",
+    "contenido": {
+     "items": [
+      {
+       "en": "I've broken my arm.",
+       "es": "Me he roto el brazo."
+      },
+      {
+       "en": "How did it happen?",
+       "es": "¿Cómo pasó?"
+      },
+      {
+       "en": "I fell in the park.",
+       "es": "Me caí en el parque."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Palabras de cada tiempo",
+    "contenido": {
+     "items": [
+      "Pasado simple: **yesterday, last week, in 2016, ago, when...?**",
+      "Presente perfecto: **ever, never, just, already, yet, today, this week, for, since**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: perfecto con fecha",
+    "contenido": {
+     "texto": "Con un momento terminado va el pasado.",
+     "pares": [
+      {
+       "es": "Lo vi ayer",
+       "mal": "I have seen him yesterday.",
+       "bien": "I saw him yesterday."
+      },
+      {
+       "es": "¿Cuándo llegaste?",
+       "mal": "When have you arrived?",
+       "bien": "When did you arrive?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

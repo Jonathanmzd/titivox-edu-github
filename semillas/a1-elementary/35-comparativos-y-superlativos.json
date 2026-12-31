@@ -1,0 +1,389 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "comparativos-y-superlativos",
+  "nombre_corto": "S35",
+  "titulo": "Comparativos y superlativos",
+  "descripcion": "Comparar dos cosas (older) y decir cuál es la que más (the oldest): la forma de cada uno y sus irregulares.",
+  "orden": 35,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los comparativos (older, more famous, better) y los superlativos (the oldest, the most famous, the best): -er/-est, duplicar consonante, -ier/-iest, more/most e irregulares. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"He is the ___ in the class.\", \"opciones\": [\"oldest\", \"most old\", \"older\"], \"correcta\": \"oldest\", \"pista\": \"el más viejo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "He is the ___ in the class.",
+      "opciones": [
+       "oldest",
+       "most old",
+       "older"
+      ],
+      "correcta": "oldest",
+      "pista": "el más viejo"
+     },
+     {
+      "frase": "This is the ___ shop.",
+      "opciones": [
+       "cheapest",
+       "most cheap",
+       "cheaper"
+      ],
+      "correcta": "cheapest",
+      "pista": "el más barato"
+     },
+     {
+      "frase": "It is the ___ day of the year.",
+      "opciones": [
+       "hottest",
+       "hotest",
+       "most hot"
+      ],
+      "correcta": "hottest",
+      "pista": "hot: se duplica la t"
+     },
+     {
+      "frase": "Everest is the ___ mountain.",
+      "opciones": [
+       "highest",
+       "higher",
+       "most high"
+      ],
+      "correcta": "highest",
+      "pista": "el más alto"
+     },
+     {
+      "frase": "He is the ___ person here.",
+      "opciones": [
+       "happiest",
+       "most happy",
+       "happyest"
+      ],
+      "correcta": "happiest",
+      "pista": "happy → -iest"
+     },
+     {
+      "frase": "This is the ___ street in town.",
+      "opciones": [
+       "noisiest",
+       "most noisy",
+       "noisyest"
+      ],
+      "correcta": "noisiest",
+      "pista": "noisy → -iest"
+     },
+     {
+      "frase": "She is the ___ singer.",
+      "opciones": [
+       "most famous",
+       "famousest",
+       "more famous"
+      ],
+      "correcta": "most famous",
+      "pista": "famous: dos sílabas"
+     },
+     {
+      "frase": "He is the ___ player.",
+      "opciones": [
+       "best",
+       "goodest",
+       "most good"
+      ],
+      "correcta": "best",
+      "pista": "good: irregular"
+     },
+     {
+      "frase": "That was the ___ day.",
+      "opciones": [
+       "worst",
+       "baddest",
+       "most bad"
+      ],
+      "correcta": "worst",
+      "pista": "bad: irregular"
+     },
+     {
+      "frase": "She is ___ than me.",
+      "opciones": [
+       "taller",
+       "tallest",
+       "the tallest"
+      ],
+      "correcta": "taller",
+      "pista": "comparativo: dos cosas"
+     },
+     {
+      "frase": "He is the ___ of all.",
+      "opciones": [
+       "tallest",
+       "taller",
+       "more tall"
+      ],
+      "correcta": "tallest",
+      "pista": "superlativo: de todos"
+     },
+     {
+      "frase": "This is the ___ book.",
+      "opciones": [
+       "most generous",
+       "generousest",
+       "more generous"
+      ],
+      "correcta": "most generous",
+      "pista": "generous: tres sílabas"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Él es el más viejo de la clase\", \"en\": \"He is the oldest in the class\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Él es el más viejo de la clase",
+      "en": "He is the oldest in the class"
+     },
+     {
+      "es": "Esta es la tienda más barata",
+      "en": "This is the cheapest shop"
+     },
+     {
+      "es": "Es el día más caluroso",
+      "en": "It is the hottest day"
+     },
+     {
+      "es": "El Everest es la montaña más alta",
+      "en": "Everest is the highest mountain"
+     },
+     {
+      "es": "Ella es la cantante más famosa",
+      "en": "She is the most famous singer"
+     },
+     {
+      "es": "Él es el mejor jugador",
+      "en": "He is the best player"
+     },
+     {
+      "es": "Fue el peor día",
+      "en": "It was the worst day"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"El más viejo\", \"correcta\": \"He is the oldest.\", \"incorrecta\": \"He is the most old.\", \"motivo\": \"Los adjetivos cortos forman el superlativo con -est, no con most.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "El más viejo",
+      "correcta": "He is the oldest.",
+      "incorrecta": "He is the most old.",
+      "motivo": "Los adjetivos cortos forman el superlativo con -est, no con most."
+     },
+     {
+      "pregunta": "El más caluroso",
+      "correcta": "It is the hottest day.",
+      "incorrecta": "It is the hotest day.",
+      "motivo": "Consonante + vocal + consonante: se duplica la última letra: hottest."
+     },
+     {
+      "pregunta": "El más feliz",
+      "correcta": "He is the happiest.",
+      "incorrecta": "He is the most happy.",
+      "motivo": "Los adjetivos de dos sílabas en -y cambian la y por -iest: happiest."
+     },
+     {
+      "pregunta": "La más famosa",
+      "correcta": "She is the most famous.",
+      "incorrecta": "She is the famousest.",
+      "motivo": "Los adjetivos largos usan most, no -est."
+     },
+     {
+      "pregunta": "El mejor",
+      "correcta": "He is the best player.",
+      "incorrecta": "He is the goodest player.",
+      "motivo": "Good es irregular: su superlativo es best."
+     },
+     {
+      "pregunta": "El peor",
+      "correcta": "It was the worst day.",
+      "incorrecta": "It was the baddest day.",
+      "motivo": "Bad es irregular: su superlativo es worst."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Él es el más viejo de la clase.\", \"en\": [\"He is the oldest in the class.\", \"He's the oldest in the class.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Él es el más viejo de la clase.",
+      "en": [
+       "He is the oldest in the class.",
+       "He's the oldest in the class."
+      ]
+     },
+     {
+      "es": "Esta es la tienda más barata.",
+      "en": [
+       "This is the cheapest shop.",
+       "This is the cheapest store."
+      ]
+     },
+     {
+      "es": "Es el día más caluroso.",
+      "en": [
+       "It is the hottest day.",
+       "It's the hottest day."
+      ]
+     },
+     {
+      "es": "Ella es la cantante más famosa.",
+      "en": [
+       "She is the most famous singer.",
+       "She's the most famous singer."
+      ]
+     },
+     {
+      "es": "Él es el mejor jugador.",
+      "en": [
+       "He is the best player.",
+       "He's the best player."
+      ]
+     },
+     {
+      "es": "Fue el peor día.",
+      "en": [
+       "It was the worst day."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Más y el más",
+    "contenido": {
+     "parrafos": [
+      "El **comparativo** compara **dos** cosas (**older**). El **superlativo** dice cuál es la que **más** tiene una cualidad (**the oldest**). El superlativo lleva **the**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se forman",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "1 sílaba: -er / -est",
+       "texto": "old → older → the oldest  ·  cheap → cheaper → the cheapest"
+      },
+      {
+       "etiqueta": "consonante-vocal-consonante: se duplica",
+       "texto": "hot → hotter → the hottest  ·  big → bigger → the biggest"
+      },
+      {
+       "etiqueta": "2 sílabas en -y: -ier / -iest",
+       "texto": "happy → happier → the happiest  ·  noisy → noisier → the noisiest"
+      },
+      {
+       "etiqueta": "2 o más sílabas: more / most",
+       "texto": "famous → more famous → the most famous"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Irregulares",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "good",
+       "texto": "better → the best"
+      },
+      {
+       "etiqueta": "bad",
+       "texto": "worse → the worst"
+      },
+      {
+       "etiqueta": "far",
+       "texto": "farther / further → the farthest / the furthest"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El superlativo siempre lleva **the**: **the** oldest, **the** most famous.",
+      "**-er / more** comparan dos cosas; **-est / most** eligen entre varias.",
+      "Con los adverbios se usa more/most: more **slowly**, no slowlier."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: most con un adjetivo corto",
+    "contenido": {
+     "texto": "Los adjetivos cortos usan -est, no most.",
+     "pares": [
+      {
+       "es": "El más viejo",
+       "mal": "He is the most old.",
+       "bien": "He is the oldest."
+      },
+      {
+       "es": "El mejor",
+       "mal": "He is the goodest player.",
+       "bien": "He is the best player."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

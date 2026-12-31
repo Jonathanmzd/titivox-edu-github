@@ -1,0 +1,389 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "so-am-i-so-do-i",
+  "nombre_corto": "S39",
+  "titulo": "So am I, so do I, so will he",
+  "descripcion": "Decir «yo también»: so + auxiliar + sujeto, con el mismo auxiliar de la frase anterior.",
+  "orden": 39,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la respuesta «yo también» en afirmativa: so + auxiliar + sujeto (I'm tired. So am I. / I like studying. So do I. / He can swim. So can she.), usando el mismo auxiliar o, si no hay, do/does/did. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I am tired! ~ So ___ I.\", \"opciones\": [\"am\", \"do\", \"did\", \"will\"], \"correcta\": \"am\", \"pista\": \"am → so am\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I am tired! ~ So ___ I.",
+      "opciones": [
+       "am",
+       "do",
+       "did",
+       "will"
+      ],
+      "correcta": "am",
+      "pista": "am → so am"
+     },
+     {
+      "frase": "I like studying. ~ So ___ I.",
+      "opciones": [
+       "do",
+       "am",
+       "did",
+       "does"
+      ],
+      "correcta": "do",
+      "pista": "presente simple → so do"
+     },
+     {
+      "frase": "John loves music. ~ So ___ Mary.",
+      "opciones": [
+       "does",
+       "do",
+       "is",
+       "did"
+      ],
+      "correcta": "does",
+      "pista": "he/she → so does"
+     },
+     {
+      "frase": "I was at the office. ~ So ___ I.",
+      "opciones": [
+       "was",
+       "did",
+       "am",
+       "were"
+      ],
+      "correcta": "was",
+      "pista": "was → so was"
+     },
+     {
+      "frase": "You were late. ~ So ___ you.",
+      "opciones": [
+       "were",
+       "did",
+       "was",
+       "are"
+      ],
+      "correcta": "were",
+      "pista": "were → so were"
+     },
+     {
+      "frase": "I went to bed very late. ~ So ___ I.",
+      "opciones": [
+       "did",
+       "went",
+       "was",
+       "do"
+      ],
+      "correcta": "did",
+      "pista": "pasado simple → so did"
+     },
+     {
+      "frase": "Sally has found a job. ~ So ___ Rachel.",
+      "opciones": [
+       "has",
+       "does",
+       "did",
+       "have"
+      ],
+      "correcta": "has",
+      "pista": "has → so has"
+     },
+     {
+      "frase": "I will be late. ~ So ___ I.",
+      "opciones": [
+       "will",
+       "do",
+       "am",
+       "would"
+      ],
+      "correcta": "will",
+      "pista": "will → so will"
+     },
+     {
+      "frase": "Tom can speak French. ~ So ___ Mary.",
+      "opciones": [
+       "can",
+       "does",
+       "is",
+       "do"
+      ],
+      "correcta": "can",
+      "pista": "can → so can"
+     },
+     {
+      "frase": "You should go home. ~ So ___ you.",
+      "opciones": [
+       "should",
+       "do",
+       "must",
+       "did"
+      ],
+      "correcta": "should",
+      "pista": "should → so should"
+     },
+     {
+      "frase": "I'm hungry. ~ So ___ I.",
+      "opciones": [
+       "am",
+       "do",
+       "have",
+       "will"
+      ],
+      "correcta": "am",
+      "pista": "am → so am"
+     },
+     {
+      "frase": "She likes pizza. ~ So ___ he.",
+      "opciones": [
+       "does",
+       "do",
+       "is",
+       "likes"
+      ],
+      "correcta": "does",
+      "pista": "presente simple → so does"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Estoy cansado. Yo también\", \"en\": \"I am tired So am I\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Estoy cansado. Yo también",
+      "en": "I am tired So am I"
+     },
+     {
+      "es": "Me gusta estudiar. A mí también",
+      "en": "I like studying So do I"
+     },
+     {
+      "es": "A John le encanta la música. A Mary también",
+      "en": "John loves music So does Mary"
+     },
+     {
+      "es": "Yo estaba en la oficina. Yo también",
+      "en": "I was at the office So was I"
+     },
+     {
+      "es": "Tú llegaste tarde. Tú también",
+      "en": "You were late So were you"
+     },
+     {
+      "es": "Me acosté muy tarde. Yo también",
+      "en": "I went to bed very late So did I"
+     },
+     {
+      "es": "Tom habla francés. Mary también",
+      "en": "Tom can speak French So can Mary"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Estoy cansado. Yo también\", \"correcta\": \"I am tired. So am I.\", \"incorrecta\": \"I am tired. So do I.\", \"motivo\": \"Se repite el auxiliar de la frase: am → so am.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Estoy cansado. Yo también",
+      "correcta": "I am tired. So am I.",
+      "incorrecta": "I am tired. So do I.",
+      "motivo": "Se repite el auxiliar de la frase: am → so am."
+     },
+     {
+      "pregunta": "Me gusta. A mí también",
+      "correcta": "I like studying. So do I.",
+      "incorrecta": "I like studying. So like I.",
+      "motivo": "Si el verbo no es un auxiliar, se usa do, does o did."
+     },
+     {
+      "pregunta": "John ama la música. Mary también",
+      "correcta": "John loves music. So does Mary.",
+      "incorrecta": "John loves music. So do Mary.",
+      "motivo": "Con Mary (she) se usa does."
+     },
+     {
+      "pregunta": "Fui tarde. Yo también",
+      "correcta": "I went late. So did I.",
+      "incorrecta": "I went late. So went I.",
+      "motivo": "En pasado simple se usa did, no el verbo."
+     },
+     {
+      "pregunta": "Yo también (orden)",
+      "correcta": "So am I.",
+      "incorrecta": "So I am.",
+      "motivo": "El orden es so + auxiliar + sujeto: So am I."
+     },
+     {
+      "pregunta": "Puede hablar francés. Ella también",
+      "correcta": "Tom can speak French. So can Mary.",
+      "incorrecta": "Tom can speak French. So does Mary.",
+      "motivo": "Se repite el modal: can → so can."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Estoy cansado. Yo también.\", \"en\": [\"I am tired. So am I.\", \"I'm tired. So am I.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Estoy cansado. Yo también.",
+      "en": [
+       "I am tired. So am I.",
+       "I'm tired. So am I."
+      ]
+     },
+     {
+      "es": "Me gusta estudiar. A mí también.",
+      "en": [
+       "I like studying. So do I."
+      ]
+     },
+     {
+      "es": "A John le encanta la música. A Mary también.",
+      "en": [
+       "John loves music. So does Mary."
+      ]
+     },
+     {
+      "es": "Yo estaba en la oficina. Yo también.",
+      "en": [
+       "I was at the office. So was I."
+      ]
+     },
+     {
+      "es": "Me acosté muy tarde. Yo también.",
+      "en": [
+       "I went to bed very late. So did I."
+      ]
+     },
+     {
+      "es": "Tom puede hablar francés. Mary también.",
+      "en": [
+       "Tom can speak French. So can Mary."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Yo también",
+    "contenido": {
+     "parrafos": [
+      "Para decir que **tú también** o **alguien más también** hace o es lo mismo, se usa **so + auxiliar + sujeto**: I am tired. **So am I.**"
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La fórmula",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden",
+       "texto": "so + verbo auxiliar + sujeto"
+      },
+      {
+       "etiqueta": "Significado",
+       "texto": "So am I = I am tired too."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuál auxiliar",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "to be",
+       "texto": "I am tired!  →  So am I.  ·  I was at the office.  →  So was I.  ·  You were late.  →  So were you."
+      },
+      {
+       "etiqueta": "do / does / did",
+       "texto": "I like studying.  →  So do I.  ·  John loves music.  →  So does Mary.  ·  I went to bed late.  →  So did I."
+      },
+      {
+       "etiqueta": "have / will / modales",
+       "texto": "Sally has found a job.  →  So has Rachel.  ·  I will be late.  →  So will I.  ·  Tom can speak French.  →  So can Mary.  ·  You should go home.  →  So should you."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Se **repite el auxiliar** de la frase. Si no hay auxiliar (like, love, went), se usa **do, does o did**.",
+      "El sujeto va **después** del auxiliar: So am **I**, no So I am.",
+      "Sirve para frases **afirmativas**; para las negativas se usa neither."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el orden",
+    "contenido": {
+     "texto": "El auxiliar va antes del sujeto.",
+     "pares": [
+      {
+       "es": "Yo también",
+       "mal": "So I am.",
+       "bien": "So am I."
+      },
+      {
+       "es": "A mí también me gusta",
+       "mal": "I like studying. So like I.",
+       "bien": "I like studying. So do I."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

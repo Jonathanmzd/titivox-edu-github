@@ -1,0 +1,584 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "verbos-irregulares-pasado",
+  "nombre_corto": "S22",
+  "titulo": "Verbos irregulares en pasado",
+  "descripcion": "Los 45 verbos irregulares más comunes de A1: be, go, buy, eat, see, write… y su forma en pasado.",
+  "orden": 22,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los verbos irregulares del pasado: go → went, buy → bought, eat → ate, give → gave, see → saw, write → wrote, win → won y otros; no se forman con -ed. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Yesterday I ___ to work by bus.\", \"opciones\": [\"went\", \"goed\", \"gone\"], \"correcta\": \"went\", \"pista\": \"go\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Yesterday I ___ to work by bus.",
+      "opciones": [
+       "went",
+       "goed",
+       "gone"
+      ],
+      "correcta": "went",
+      "pista": "go"
+     },
+     {
+      "frase": "He ___ a new car last week.",
+      "opciones": [
+       "bought",
+       "buyed",
+       "buy"
+      ],
+      "correcta": "bought",
+      "pista": "buy"
+     },
+     {
+      "frase": "We ___ paella by the beach.",
+      "opciones": [
+       "ate",
+       "eated",
+       "eaten"
+      ],
+      "correcta": "ate",
+      "pista": "eat"
+     },
+     {
+      "frase": "She ___ me a jacket.",
+      "opciones": [
+       "gave",
+       "gived",
+       "given"
+      ],
+      "correcta": "gave",
+      "pista": "give"
+     },
+     {
+      "frase": "I ___ the keys in the house.",
+      "opciones": [
+       "forgot",
+       "forgetted",
+       "forget"
+      ],
+      "correcta": "forgot",
+      "pista": "forget"
+     },
+     {
+      "frase": "We ___ a very strange man.",
+      "opciones": [
+       "saw",
+       "seed",
+       "seen"
+      ],
+      "correcta": "saw",
+      "pista": "see"
+     },
+     {
+      "frase": "They ___ the match.",
+      "opciones": [
+       "won",
+       "winned",
+       "win"
+      ],
+      "correcta": "won",
+      "pista": "win"
+     },
+     {
+      "frase": "I ___ a letter to the manager.",
+      "opciones": [
+       "wrote",
+       "writed",
+       "written"
+      ],
+      "correcta": "wrote",
+      "pista": "write"
+     },
+     {
+      "frase": "He ___ his wallet at the airport.",
+      "opciones": [
+       "lost",
+       "losed",
+       "loose"
+      ],
+      "correcta": "lost",
+      "pista": "lose"
+     },
+     {
+      "frase": "She ___ for the drinks.",
+      "opciones": [
+       "paid",
+       "payed",
+       "pay"
+      ],
+      "correcta": "paid",
+      "pista": "pay"
+     },
+     {
+      "frase": "We ___ to Zurich last summer.",
+      "opciones": [
+       "flew",
+       "flied",
+       "flown"
+      ],
+      "correcta": "flew",
+      "pista": "fly"
+     },
+     {
+      "frase": "I only ___ four hours last night.",
+      "opciones": [
+       "slept",
+       "sleeped",
+       "sleep"
+      ],
+      "correcta": "slept",
+      "pista": "sleep"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Fui al trabajo en autobús\", \"en\": \"I went to work by bus\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Fui al trabajo en autobús",
+      "en": "I went to work by bus"
+     },
+     {
+      "es": "Él compró un coche nuevo",
+      "en": "He bought a new car"
+     },
+     {
+      "es": "Comimos paella",
+      "en": "We ate paella"
+     },
+     {
+      "es": "Ella me dio una chaqueta",
+      "en": "She gave me a jacket"
+     },
+     {
+      "es": "Vimos a un hombre extraño",
+      "en": "We saw a strange man"
+     },
+     {
+      "es": "Ellos ganaron el partido",
+      "en": "They won the match"
+     },
+     {
+      "es": "Escribí una carta",
+      "en": "I wrote a letter"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Fui al trabajo\", \"correcta\": \"I went to work.\", \"incorrecta\": \"I goed to work.\", \"motivo\": \"Go es irregular: su pasado es went, no goed.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Fui al trabajo",
+      "correcta": "I went to work.",
+      "incorrecta": "I goed to work.",
+      "motivo": "Go es irregular: su pasado es went, no goed."
+     },
+     {
+      "pregunta": "Él compró un coche",
+      "correcta": "He bought a car.",
+      "incorrecta": "He buyed a car.",
+      "motivo": "Buy es irregular: su pasado es bought, no buyed."
+     },
+     {
+      "pregunta": "Comimos paella",
+      "correcta": "We ate paella.",
+      "incorrecta": "We eated paella.",
+      "motivo": "Eat es irregular: su pasado es ate, no eated."
+     },
+     {
+      "pregunta": "Ella me dio una chaqueta",
+      "correcta": "She gave me a jacket.",
+      "incorrecta": "She gived me a jacket.",
+      "motivo": "Give es irregular: su pasado es gave, no gived."
+     },
+     {
+      "pregunta": "Ellos ganaron",
+      "correcta": "They won the match.",
+      "incorrecta": "They winned the match.",
+      "motivo": "Win es irregular: su pasado es won, no winned."
+     },
+     {
+      "pregunta": "Vi a un hombre",
+      "correcta": "I saw a man.",
+      "incorrecta": "I seed a man.",
+      "motivo": "See es irregular: su pasado es saw, no seed."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Fui al trabajo en autobús ayer.\", \"en\": [\"I went to work by bus yesterday.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Fui al trabajo en autobús ayer.",
+      "en": [
+       "I went to work by bus yesterday."
+      ]
+     },
+     {
+      "es": "Él compró un coche nuevo.",
+      "en": [
+       "He bought a new car."
+      ]
+     },
+     {
+      "es": "Comimos paella.",
+      "en": [
+       "We ate paella."
+      ]
+     },
+     {
+      "es": "Ella me dio una chaqueta.",
+      "en": [
+       "She gave me a jacket."
+      ]
+     },
+     {
+      "es": "Ellos ganaron el partido.",
+      "en": [
+       "They won the match."
+      ]
+     },
+     {
+      "es": "Escribí una carta.",
+      "en": [
+       "I wrote a letter."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Verbos que no siguen la regla",
+    "contenido": {
+     "parrafos": [
+      "Los verbos **irregulares** no hacen el pasado con **-ed**: **go** → **went**, no goed. Hay que aprender cada uno."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Be a eat",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "be",
+       "texto": "was / were"
+      },
+      {
+       "etiqueta": "begin",
+       "texto": "began"
+      },
+      {
+       "etiqueta": "break",
+       "texto": "broke"
+      },
+      {
+       "etiqueta": "bring",
+       "texto": "brought"
+      },
+      {
+       "etiqueta": "buy",
+       "texto": "bought"
+      },
+      {
+       "etiqueta": "do",
+       "texto": "did"
+      },
+      {
+       "etiqueta": "drink",
+       "texto": "drank"
+      },
+      {
+       "etiqueta": "drive",
+       "texto": "drove"
+      },
+      {
+       "etiqueta": "eat",
+       "texto": "ate"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Find a lose",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "find",
+       "texto": "found"
+      },
+      {
+       "etiqueta": "fly",
+       "texto": "flew"
+      },
+      {
+       "etiqueta": "forget",
+       "texto": "forgot"
+      },
+      {
+       "etiqueta": "get",
+       "texto": "got"
+      },
+      {
+       "etiqueta": "give",
+       "texto": "gave"
+      },
+      {
+       "etiqueta": "go",
+       "texto": "went"
+      },
+      {
+       "etiqueta": "have",
+       "texto": "had"
+      },
+      {
+       "etiqueta": "know",
+       "texto": "knew"
+      },
+      {
+       "etiqueta": "lose",
+       "texto": "lost"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Make a send",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "make",
+       "texto": "made"
+      },
+      {
+       "etiqueta": "meet",
+       "texto": "met"
+      },
+      {
+       "etiqueta": "pay",
+       "texto": "paid"
+      },
+      {
+       "etiqueta": "put",
+       "texto": "put"
+      },
+      {
+       "etiqueta": "read",
+       "texto": "read"
+      },
+      {
+       "etiqueta": "run",
+       "texto": "ran"
+      },
+      {
+       "etiqueta": "say",
+       "texto": "said"
+      },
+      {
+       "etiqueta": "see",
+       "texto": "saw"
+      },
+      {
+       "etiqueta": "sell",
+       "texto": "sold"
+      },
+      {
+       "etiqueta": "send",
+       "texto": "sent"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sing a tell",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "sing",
+       "texto": "sang"
+      },
+      {
+       "etiqueta": "sit",
+       "texto": "sat"
+      },
+      {
+       "etiqueta": "sleep",
+       "texto": "slept"
+      },
+      {
+       "etiqueta": "speak",
+       "texto": "spoke"
+      },
+      {
+       "etiqueta": "spend",
+       "texto": "spent"
+      },
+      {
+       "etiqueta": "swim",
+       "texto": "swam"
+      },
+      {
+       "etiqueta": "take",
+       "texto": "took"
+      },
+      {
+       "etiqueta": "teach",
+       "texto": "taught"
+      },
+      {
+       "etiqueta": "tell",
+       "texto": "told"
+      }
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Think a write",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "think",
+       "texto": "thought"
+      },
+      {
+       "etiqueta": "understand",
+       "texto": "understood"
+      },
+      {
+       "etiqueta": "wear",
+       "texto": "wore"
+      },
+      {
+       "etiqueta": "win",
+       "texto": "won"
+      },
+      {
+       "etiqueta": "write",
+       "texto": "wrote"
+      }
+     ]
+    },
+    "orden": 6
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "En una frase",
+    "contenido": {
+     "items": [
+      {
+       "en": "We were at home all day yesterday.",
+       "es": "Estuvimos en casa todo el día de ayer."
+      },
+      {
+       "en": "I broke my arm in an accident.",
+       "es": "Me rompí el brazo en un accidente."
+      },
+      {
+       "en": "He drank a lot of water after the match.",
+       "es": "Bebió mucha agua después del partido."
+      },
+      {
+       "en": "I finally found the keys.",
+       "es": "Por fin encontré las llaves."
+      },
+      {
+       "en": "We flew to Zurich last summer.",
+       "es": "Volamos a Zúrich el verano pasado."
+      },
+      {
+       "en": "She taught me how to play the drums.",
+       "es": "Me enseñó a tocar la batería."
+      }
+     ]
+    },
+    "orden": 7
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Put**, **read** y otros no cambian al escribirse; **read** en pasado se pronuncia /red/.",
+      "No se agrega -ed a un irregular: **went**, no goed; **bought**, no buyed.",
+      "En negativas y preguntas con **did** el verbo vuelve al infinitivo: Did you **go**?"
+     ]
+    },
+    "orden": 8
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: regularizar un irregular",
+    "contenido": {
+     "texto": "Si el verbo es irregular, no lleva -ed.",
+     "pares": [
+      {
+       "es": "Fui al trabajo",
+       "mal": "I goed to work.",
+       "bien": "I went to work."
+      },
+      {
+       "es": "Él compró un coche",
+       "mal": "He buyed a car.",
+       "bien": "He bought a car."
+      }
+     ]
+    },
+    "orden": 9
+   }
+  ]
+ }
+}

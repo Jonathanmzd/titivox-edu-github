@@ -1,0 +1,387 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "pronombres-genericos",
+  "nombre_corto": "S3",
+  "titulo": "Pronombres genéricos",
+  "descripcion": "You, we, one para la gente en general; they para un grupo o para una persona sin decir si es hombre o mujer.",
+  "orden": 3,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los pronombres genéricos: you, we y one (más formal, sobre todo en posesivo one's) para hablar de la gente en general, siendo coherente con el mismo pronombre; they para un grupo de personas (el gobierno, los vecinos) y they/their para una persona sin especificar su género (everyone, every student). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"You never know what the future ___.\", \"opciones\": [\"hold\", \"holds\", \"holding\"], \"correcta\": \"holds\", \"pista\": \"gente en general\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "You never know what the future ___.",
+      "opciones": [
+       "hold",
+       "holds",
+       "holding"
+      ],
+      "correcta": "holds",
+      "pista": "gente en general"
+     },
+     {
+      "frase": "One never ___ what the future holds.",
+      "opciones": [
+       "know",
+       "knows",
+       "knowing"
+      ],
+      "correcta": "knows",
+      "pista": "one + -s"
+     },
+     {
+      "frase": "Poverty eats up ___ dignity.",
+      "opciones": [
+       "one's",
+       "ones",
+       "one"
+      ],
+      "correcta": "one's",
+      "pista": "posesivo formal"
+     },
+     {
+      "frase": "You never know what the future will bring ___.",
+      "opciones": [
+       "one",
+       "us",
+       "you"
+      ],
+      "correcta": "you",
+      "pista": "mismo pronombre"
+     },
+     {
+      "frase": "We never know what the future will bring ___.",
+      "opciones": [
+       "them",
+       "you",
+       "us"
+      ],
+      "correcta": "us",
+      "pista": "mismo pronombre"
+     },
+     {
+      "frase": "___ are going to raise the taxes.",
+      "opciones": [
+       "They",
+       "One",
+       "We"
+      ],
+      "correcta": "They",
+      "pista": "el gobierno"
+     },
+     {
+      "frase": "They don't like strangers in this ___.",
+      "opciones": [
+       "villagers",
+       "village",
+       "place's"
+      ],
+      "correcta": "village",
+      "pista": "los vecinos"
+     },
+     {
+      "frase": "Every student said ___ name aloud.",
+      "opciones": [
+       "his",
+       "their",
+       "its"
+      ],
+      "correcta": "their",
+      "pista": "persona sin género"
+     },
+     {
+      "frase": "Everyone accepted, didn't ___?",
+      "opciones": [
+       "they",
+       "it",
+       "he"
+      ],
+      "correcta": "they",
+      "pista": "coletilla"
+     },
+     {
+      "frase": "If someone calls, tell ___ I'm out.",
+      "opciones": [
+       "him",
+       "them",
+       "it"
+      ],
+      "correcta": "them",
+      "pista": "persona sin género"
+     },
+     {
+      "frase": "___ should always keep one's promises.",
+      "opciones": [
+       "You",
+       "One",
+       "They"
+      ],
+      "correcta": "One",
+      "pista": "formal"
+     },
+     {
+      "frase": "Somebody left ___ umbrella here.",
+      "opciones": [
+       "his or",
+       "their",
+       "its"
+      ],
+      "correcta": "their",
+      "pista": "persona sin género"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Nunca se sabe lo que depara el futuro\", \"en\": \"You never know what the future holds\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Nunca se sabe lo que depara el futuro",
+      "en": "You never know what the future holds"
+     },
+     {
+      "es": "Uno nunca sabe lo que pasará",
+      "en": "One never knows what will happen"
+     },
+     {
+      "es": "Van a subir los impuestos",
+      "en": "They are going to raise the taxes"
+     },
+     {
+      "es": "Aquí no les gustan los extraños",
+      "en": "They don't like strangers here"
+     },
+     {
+      "es": "Cada estudiante dijo su nombre",
+      "en": "Every student said their name"
+     },
+     {
+      "es": "Todos aceptaron ¿verdad?",
+      "en": "Everyone accepted didn't they?"
+     },
+     {
+      "es": "Alguien dejó su paraguas aquí",
+      "en": "Somebody left their umbrella here"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Nunca se sabe lo que traerá el futuro\", \"correcta\": \"You never know what the future will bring you.\", \"incorrecta\": \"You never know what the future will bring us.\", \"motivo\": \"Hay que usar el mismo pronombre en toda la frase.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Nunca se sabe lo que traerá el futuro",
+      "correcta": "You never know what the future will bring you.",
+      "incorrecta": "You never know what the future will bring us.",
+      "motivo": "Hay que usar el mismo pronombre en toda la frase."
+     },
+     {
+      "pregunta": "Uno nunca sabe",
+      "correcta": "One never knows.",
+      "incorrecta": "One never know.",
+      "motivo": "One va con el verbo en tercera persona: knows."
+     },
+     {
+      "pregunta": "Cada estudiante dijo su nombre",
+      "correcta": "Every student said their name.",
+      "incorrecta": "Every student said its name.",
+      "motivo": "Para una persona sin decir el género se usa their."
+     },
+     {
+      "pregunta": "Todos aceptaron, ¿no?",
+      "correcta": "Everyone accepted, didn't they?",
+      "incorrecta": "Everyone accepted, didn't he?",
+      "motivo": "Con everyone la coletilla usa they."
+     },
+     {
+      "pregunta": "La pobreza acaba con la dignidad",
+      "correcta": "Poverty eats up one's dignity.",
+      "incorrecta": "Poverty eats up ones dignity.",
+      "motivo": "El posesivo de one lleva apóstrofo: one's."
+     },
+     {
+      "pregunta": "Dicen que van a subir los impuestos",
+      "correcta": "They are going to raise taxes.",
+      "incorrecta": "Them are going to raise taxes.",
+      "motivo": "Como sujeto se usa they."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Nunca se sabe lo que depara el futuro.\", \"en\": [\"You never know what the future holds.\", \"We never know what the future holds.\", \"One never knows what the future holds.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Nunca se sabe lo que depara el futuro.",
+      "en": [
+       "You never know what the future holds.",
+       "We never know what the future holds.",
+       "One never knows what the future holds."
+      ]
+     },
+     {
+      "es": "Van a subir los impuestos.",
+      "en": [
+       "They are going to raise the taxes.",
+       "They're going to raise taxes.",
+       "They are going to raise taxes."
+      ]
+     },
+     {
+      "es": "En este pueblo no les gustan los extraños.",
+      "en": [
+       "They don't like strangers in this village."
+      ]
+     },
+     {
+      "es": "Cada estudiante dijo su nombre en voz alta.",
+      "en": [
+       "Every student said their name aloud.",
+       "Every student said their name out loud."
+      ]
+     },
+     {
+      "es": "Todos aceptaron, ¿no?",
+      "en": [
+       "Everyone accepted, didn't they?",
+       "Everybody accepted, didn't they?"
+      ]
+     },
+     {
+      "es": "Si alguien llama, dile que no estoy.",
+      "en": [
+       "If someone calls, tell them I'm out.",
+       "If anyone calls, tell them I'm not in.",
+       "If somebody calls, tell them I'm out."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Hablar de la gente en general",
+    "contenido": {
+     "parrafos": [
+      "En español usamos **se** o **uno**. En inglés se usa **you**, **we** u **one**, y **they** para un grupo o una persona cuyo género no se dice."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La gente en general",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "you · we · one",
+       "texto": "You / We never know what the future holds. · One never knows..."
+      },
+      {
+       "etiqueta": "one es formal",
+       "texto": "Se usa poco, salvo el posesivo: Poverty eats up one's dignity."
+      },
+      {
+       "etiqueta": "Sé coherente",
+       "texto": "You never know what the future will bring you. (no ...bring us)"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "they",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Un grupo de personas",
+       "texto": "They are going to raise the taxes. (= el gobierno)"
+      },
+      {
+       "etiqueta": "Otro grupo",
+       "texto": "They don't like strangers in this village. (= los vecinos)"
+      },
+      {
+       "etiqueta": "Una persona sin decir el género",
+       "texto": "Every student said their name aloud. · Everyone accepted, didn't they?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**One** va con verbo en tercera persona: one **knows**.",
+      "**They/their** para he or she es informal pero muy común, incluso por escrito."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mezclar pronombres",
+    "contenido": {
+     "texto": "Hay que mantener el mismo pronombre.",
+     "pares": [
+      {
+       "es": "Nunca sabes lo que te traerá",
+       "mal": "We never know what it will bring you.",
+       "bien": "We never know what it will bring us."
+      },
+      {
+       "es": "Cada uno con su libro",
+       "mal": "Everyone has its book.",
+       "bien": "Everyone has their book."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

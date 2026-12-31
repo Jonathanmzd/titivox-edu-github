@@ -1,0 +1,398 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "there-vs-it",
+  "nombre_corto": "S5",
+  "titulo": "There vs it",
+  "descripcion": "There + be para decir que algo existe; it para tiempo, clima, distancia, lo ya mencionado y frases con it + adjetivo.",
+  "orden": 5,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: there + be + sustantivo (algo existe) en distintos tiempos y estructuras (there seems to be, there tends to be, there is sure to be, there are likely to be, there used to be, there is no point/use + -ing, there is no need + to); it para hora, tiempo, temperatura y distancia, algo ya mencionado, it + be/seem + adjetivo + to, it + be + adjetivo/sustantivo + that, it takes + to, y oraciones hendidas (It was Peter who...). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ will be a storm on Saturday.\", \"opciones\": [\"It\", \"There\", \"They\"], \"correcta\": \"There\", \"pista\": \"algo existe\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ will be a storm on Saturday.",
+      "opciones": [
+       "It",
+       "There",
+       "They"
+      ],
+      "correcta": "There",
+      "pista": "algo existe"
+     },
+     {
+      "frase": "___'s 5 o'clock. I have to go.",
+      "opciones": [
+       "There",
+       "It",
+       "This"
+      ],
+      "correcta": "It",
+      "pista": "la hora"
+     },
+     {
+      "frase": "There ___ been some tension.",
+      "opciones": [
+       "have",
+       "has",
+       "is"
+      ],
+      "correcta": "has",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "There seems ___ be no possible solution.",
+      "opciones": [
+       "that",
+       "for",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "seem to be"
+     },
+     {
+      "frase": "There used to ___ a library here.",
+      "opciones": [
+       "being",
+       "be",
+       "been"
+      ],
+      "correcta": "be",
+      "pista": "used to be"
+     },
+     {
+      "frase": "There is no point ___ hating anyone.",
+      "opciones": [
+       "in",
+       "to",
+       "for"
+      ],
+      "correcta": "in",
+      "pista": "no point in + -ing"
+     },
+     {
+      "frase": "There is no need ___ panic.",
+      "opciones": [
+       "for",
+       "to",
+       "in"
+      ],
+      "correcta": "to",
+      "pista": "no need to"
+     },
+     {
+      "frase": "It's ___ two miles from the hotel.",
+      "opciones": [
+       "it",
+       "there",
+       "only"
+      ],
+      "correcta": "only",
+      "pista": "distancia"
+     },
+     {
+      "frase": "I like your new song. ___ sounds great!",
+      "opciones": [
+       "This it",
+       "It",
+       "There"
+      ],
+      "correcta": "It",
+      "pista": "ya mencionado"
+     },
+     {
+      "frase": "It seems impossible ___ get out of here.",
+      "opciones": [
+       "that",
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "it + adjetivo + to"
+     },
+     {
+      "frase": "It's strange ___ they aren't here yet.",
+      "opciones": [
+       "for",
+       "that",
+       "to"
+      ],
+      "correcta": "that",
+      "pista": "it + adjetivo + that"
+     },
+     {
+      "frase": "It ___ me 20 minutes to get to work.",
+      "opciones": [
+       "takes",
+       "is",
+       "has"
+      ],
+      "correcta": "takes",
+      "pista": "it takes"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Habrá una tormenta el sábado\", \"en\": \"There will be a storm on Saturday\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Habrá una tormenta el sábado",
+      "en": "There will be a storm on Saturday"
+     },
+     {
+      "es": "Son las cinco",
+      "en": "It's five o'clock"
+     },
+     {
+      "es": "Parece que no hay solución",
+      "en": "There seems to be no solution"
+     },
+     {
+      "es": "Aquí había una biblioteca",
+      "en": "There used to be a library here"
+     },
+     {
+      "es": "No hace falta entrar en pánico",
+      "en": "There is no need to panic"
+     },
+     {
+      "es": "Fue difícil encontrarlos",
+      "en": "It's been hard to find them"
+     },
+     {
+      "es": "Tardo veinte minutos en llegar",
+      "en": "It takes me 20 minutes to get there"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Hay mucha gente\", \"correcta\": \"There are a lot of people.\", \"incorrecta\": \"It has a lot of people.\", \"motivo\": \"Para decir que algo existe se usa there + be.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Hay mucha gente",
+      "correcta": "There are a lot of people.",
+      "incorrecta": "It has a lot of people.",
+      "motivo": "Para decir que algo existe se usa there + be."
+     },
+     {
+      "pregunta": "Está lloviendo",
+      "correcta": "It is raining.",
+      "incorrecta": "There is raining.",
+      "motivo": "Para el clima se usa it."
+     },
+     {
+      "pregunta": "No tiene sentido odiar",
+      "correcta": "There is no point in hating anyone.",
+      "incorrecta": "It is no point to hate anyone.",
+      "motivo": "La expresión es there is no point (in) + -ing."
+     },
+     {
+      "pregunta": "Es una pena que no puedas venir",
+      "correcta": "It's a shame that you can't come.",
+      "incorrecta": "There's a shame that you can't come.",
+      "motivo": "It + be + sustantivo + that."
+     },
+     {
+      "pregunta": "Tardo 20 minutos",
+      "correcta": "It takes me 20 minutes.",
+      "incorrecta": "There takes me 20 minutes.",
+      "motivo": "Para el tiempo que lleva algo: it takes."
+     },
+     {
+      "pregunta": "Parece que no hay solución",
+      "correcta": "There seems to be no solution.",
+      "incorrecta": "It seems to be no solution.",
+      "motivo": "Para decir que algo (no) existe: there seems to be."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Habrá una tormenta el sábado.\", \"en\": [\"There will be a storm on Saturday.\", \"There's going to be a storm on Saturday.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Habrá una tormenta el sábado.",
+      "en": [
+       "There will be a storm on Saturday.",
+       "There's going to be a storm on Saturday."
+      ]
+     },
+     {
+      "es": "Aquí había una biblioteca.",
+      "en": [
+       "There used to be a library here."
+      ]
+     },
+     {
+      "es": "No tiene sentido odiar a nadie.",
+      "en": [
+       "There is no point in hating anyone.",
+       "There's no point in hating anyone.",
+       "There's no point hating anyone."
+      ]
+     },
+     {
+      "es": "No hace falta entrar en pánico.",
+      "en": [
+       "There is no need to panic.",
+       "There's no need to panic."
+      ]
+     },
+     {
+      "es": "Es raro que todavía no estén aquí.",
+      "en": [
+       "It's strange that they aren't here yet.",
+       "It is strange that they aren't here yet.",
+       "It's strange that they're not here yet."
+      ]
+     },
+     {
+      "es": "Tardo 20 minutos en llegar al trabajo.",
+      "en": [
+       "It takes me 20 minutes to get to work.",
+       "It takes me twenty minutes to get to work."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Hay o es",
+    "contenido": {
+     "parrafos": [
+      "**There + be** dice que algo **existe**. **It** es un sujeto vacío para la hora, el clima o la distancia, y también se refiere a algo **ya mencionado**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "there + be + sustantivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Distintos tiempos",
+       "texto": "There will be a storm. · There has been some tension. · There's going to be a conflict."
+      },
+      {
+       "etiqueta": "Distintas estructuras",
+       "texto": "There seems to be no solution. · There tends to be... · There is sure to be... · There used to be a library here."
+      },
+      {
+       "etiqueta": "there is no point / use (in) + -ing",
+       "texto": "There is no point in hating anyone. · It's no use trying."
+      },
+      {
+       "etiqueta": "there is no need + to",
+       "texto": "There is no need to panic."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "it",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Hora, clima, temperatura, distancia",
+       "texto": "It's 5 o'clock. · It's raining. · It's only two miles."
+      },
+      {
+       "etiqueta": "Algo ya mencionado",
+       "texto": "I like your new song. It sounds great!"
+      },
+      {
+       "etiqueta": "it + be/seem + adjetivo + to",
+       "texto": "It's been hard to find them."
+      },
+      {
+       "etiqueta": "it + be + adjetivo/sustantivo + that",
+       "texto": "It's strange that they aren't here. · It's a shame that you can't come."
+      },
+      {
+       "etiqueta": "it takes ... to · oraciones hendidas",
+       "texto": "It takes me 20 minutes. · It was Peter who took your car."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "En español decimos **hay**: en inglés **there is/are**, nunca it has.",
+      "**It** nunca dice que algo existe."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: it has para hay",
+    "contenido": {
+     "texto": "Hay se dice there is/are.",
+     "pares": [
+      {
+       "es": "Hay mucho tráfico",
+       "mal": "It has a lot of traffic.",
+       "bien": "There is a lot of traffic."
+      },
+      {
+       "es": "Llueve",
+       "mal": "There is raining.",
+       "bien": "It is raining."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

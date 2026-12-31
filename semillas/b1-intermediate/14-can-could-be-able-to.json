@@ -1,0 +1,400 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "can-could-be-able-to",
+  "nombre_corto": "S14",
+  "titulo": "Can, could y be able to",
+  "descripcion": "Posibilidad, permiso, pedidos y habilidad; be able to para las demás formas del verbo.",
+  "orden": 14,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: can/could (posibilidad, permiso, pedidos, verbos de los sentidos, habilidad; sólo presente y pasado) y be able to (todas las demás formas: will be able to, have been able to, to be able to) y was able to/managed to para una ocasión del pasado. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"He ___ speak five languages.\", \"opciones\": [\"can\", \"is can\", \"cans\"], \"correcta\": \"can\", \"pista\": \"habilidad\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "He ___ speak five languages.",
+      "opciones": [
+       "can",
+       "is can",
+       "cans"
+      ],
+      "correcta": "can",
+      "pista": "habilidad"
+     },
+     {
+      "frase": "I ___ read at four years old.",
+      "opciones": [
+       "was can",
+       "can",
+       "could"
+      ],
+      "correcta": "could",
+      "pista": "pasado"
+     },
+     {
+      "frase": "I won't ___ to come tomorrow.",
+      "opciones": [
+       "can",
+       "be able",
+       "could"
+      ],
+      "correcta": "be able",
+      "pista": "futuro"
+     },
+     {
+      "frase": "I haven't ___ able to study.",
+      "opciones": [
+       "been",
+       "be",
+       "could"
+      ],
+      "correcta": "been",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "I'd like to ___ able to help you.",
+      "opciones": [
+       "can",
+       "could",
+       "be"
+      ],
+      "correcta": "be",
+      "pista": "después de to"
+     },
+     {
+      "frase": "They ___ to escape the fire.",
+      "opciones": [
+       "can",
+       "managed",
+       "could"
+      ],
+      "correcta": "managed",
+      "pista": "una ocasión pasada"
+     },
+     {
+      "frase": "___ you speak slowly, please?",
+      "opciones": [
+       "Do",
+       "Could",
+       "Are"
+      ],
+      "correcta": "Could",
+      "pista": "pedido educado"
+     },
+     {
+      "frase": "You ___ smoke here.",
+      "opciones": [
+       "don't",
+       "aren't",
+       "can't"
+      ],
+      "correcta": "can't",
+      "pista": "prohibido"
+     },
+     {
+      "frase": "___ you hear that?",
+      "opciones": [
+       "Can",
+       "Are",
+       "Do"
+      ],
+      "correcta": "Can",
+      "pista": "sentidos"
+     },
+     {
+      "frase": "___ I come in?",
+      "opciones": [
+       "Can",
+       "Am",
+       "Do"
+      ],
+      "correcta": "Can",
+      "pista": "permiso"
+     },
+     {
+      "frase": "She was ___ to finish on time.",
+      "opciones": [
+       "could",
+       "can",
+       "able"
+      ],
+      "correcta": "able",
+      "pista": "una ocasión"
+     },
+     {
+      "frase": "They ___ escape the fire.",
+      "opciones": [
+       "didn't could",
+       "wasn't",
+       "couldn't"
+      ],
+      "correcta": "couldn't",
+      "pista": "negativa · pasado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Él puede hablar cinco idiomas\", \"en\": \"He can speak five languages\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Él puede hablar cinco idiomas",
+      "en": "He can speak five languages"
+     },
+     {
+      "es": "Yo sabía leer a los cuatro años",
+      "en": "I could read at four years old"
+     },
+     {
+      "es": "No podré estar allí",
+      "en": "I won't be able to be there"
+     },
+     {
+      "es": "No he podido estudiar",
+      "en": "I haven't been able to study"
+     },
+     {
+      "es": "¿Puedes hablar más despacio?",
+      "en": "Could you speak slowly?"
+     },
+     {
+      "es": "Lograron escapar del incendio",
+      "en": "They managed to escape the fire"
+     },
+     {
+      "es": "No se puede fumar aquí",
+      "en": "You can't smoke here"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No podré ir\", \"correcta\": \"I won't be able to go.\", \"incorrecta\": \"I won't can go.\", \"motivo\": \"Can no tiene futuro: se usa will be able to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No podré ir",
+      "correcta": "I won't be able to go.",
+      "incorrecta": "I won't can go.",
+      "motivo": "Can no tiene futuro: se usa will be able to."
+     },
+     {
+      "pregunta": "No he podido estudiar",
+      "correcta": "I haven't been able to study.",
+      "incorrecta": "I haven't can study.",
+      "motivo": "Can no tiene presente perfecto: have been able to."
+     },
+     {
+      "pregunta": "Me gustaría poder ayudarte",
+      "correcta": "I'd like to be able to help you.",
+      "incorrecta": "I'd like to can help you.",
+      "motivo": "Después de to va be able to, no can."
+     },
+     {
+      "pregunta": "Lograron escapar",
+      "correcta": "They managed to escape the fire.",
+      "incorrecta": "They could escape the fire.",
+      "motivo": "Para una ocasión concreta del pasado se usa was able to o managed to."
+     },
+     {
+      "pregunta": "Puede hablar cinco idiomas",
+      "correcta": "He can speak five languages.",
+      "incorrecta": "He can to speak five languages.",
+      "motivo": "Después de can va el verbo sin to."
+     },
+     {
+      "pregunta": "¿Me oyes?",
+      "correcta": "Can you hear me?",
+      "incorrecta": "Are you hearing me?",
+      "motivo": "Con los verbos de los sentidos se suele usar can."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Él puede hablar cinco idiomas.\", \"en\": [\"He can speak five languages.\", \"He is able to speak five languages.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Él puede hablar cinco idiomas.",
+      "en": [
+       "He can speak five languages.",
+       "He is able to speak five languages."
+      ]
+     },
+     {
+      "es": "Sabía leer a los cuatro años.",
+      "en": [
+       "I could read at four years old.",
+       "I could read when I was four.",
+       "I was able to read at four years old."
+      ]
+     },
+     {
+      "es": "No podré estar allí.",
+      "en": [
+       "I won't be able to be there.",
+       "I will not be able to be there."
+      ]
+     },
+     {
+      "es": "No he podido estudiar.",
+      "en": [
+       "I haven't been able to study.",
+       "I have not been able to study."
+      ]
+     },
+     {
+      "es": "¿Podrías hablar más despacio?",
+      "en": [
+       "Could you speak slowly?",
+       "Could you speak more slowly?"
+      ]
+     },
+     {
+      "es": "Lograron escapar del incendio.",
+      "en": [
+       "They managed to escape the fire.",
+       "They were able to escape the fire.",
+       "They managed to escape from the fire."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Poder",
+    "contenido": {
+     "parrafos": [
+      "**Can/could** sólo existen en **presente y pasado**. Para todo lo demás se usa **be able to**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Usos de can / could",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Posibilidad",
+       "texto": "You can win this game."
+      },
+      {
+       "etiqueta": "Permiso",
+       "texto": "Can I come in? · You can't smoke here."
+      },
+      {
+       "etiqueta": "Pedidos",
+       "texto": "Can you help me? · Could you speak slowly?"
+      },
+      {
+       "etiqueta": "Sentidos",
+       "texto": "Can you hear that?"
+      },
+      {
+       "etiqueta": "Habilidad",
+       "texto": "He can speak 5 languages."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "be able to en las demás formas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Futuro",
+       "texto": "I won't be able to be there."
+      },
+      {
+       "etiqueta": "Presente perfecto",
+       "texto": "I haven't been able to study."
+      },
+      {
+       "etiqueta": "Después de to",
+       "texto": "I'd like to be able to help you."
+      },
+      {
+       "etiqueta": "Una ocasión pasada",
+       "texto": "They were able / managed to escape."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Después de **can/could** va el verbo **sin to**.",
+      "**Could** para una ocasión concreta del pasado **sólo en negativa**: They couldn't escape.",
+      "En afirmativa se dice **was able to** o **managed to**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: can en formas que no tiene",
+    "contenido": {
+     "texto": "Can no tiene futuro ni perfecto.",
+     "pares": [
+      {
+       "es": "No podré ir",
+       "mal": "I won't can go.",
+       "bien": "I won't be able to go."
+      },
+      {
+       "es": "No he podido",
+       "mal": "I haven't can.",
+       "bien": "I haven't been able to."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

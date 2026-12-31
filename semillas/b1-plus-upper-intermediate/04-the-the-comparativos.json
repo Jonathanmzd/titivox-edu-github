@@ -1,0 +1,387 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "the-the-comparativos",
+  "nombre_corto": "S4",
+  "titulo": "The... the... con comparativos",
+  "descripcion": "Cuanto más..., más...: the + comparativo + sujeto + verbo, the + comparativo.",
+  "orden": 4,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la estructura the + comparativo + sujeto + verbo, the + comparativo (The healthier I eat, the better I feel), the more/less + sustantivo, the more/less + sujeto + verbo y la forma corta the sooner, the better. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The healthier I eat, the ___ I feel.\", \"opciones\": [\"good\", \"best\", \"better\"], \"correcta\": \"better\", \"pista\": \"comparativo de good\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The healthier I eat, the ___ I feel.",
+      "opciones": [
+       "good",
+       "best",
+       "better"
+      ],
+      "correcta": "better",
+      "pista": "comparativo de good"
+     },
+     {
+      "frase": "The ___ he works, the more stressed he is.",
+      "opciones": [
+       "hard",
+       "harder",
+       "hardest"
+      ],
+      "correcta": "harder",
+      "pista": "comparativo"
+     },
+     {
+      "frase": "The more exercise you do, the ___ you get.",
+      "opciones": [
+       "more fit",
+       "fit",
+       "fitter"
+      ],
+      "correcta": "fitter",
+      "pista": "comparativo"
+     },
+     {
+      "frase": "The ___ sleep you get, the more tired you feel.",
+      "opciones": [
+       "fewer",
+       "less",
+       "little"
+      ],
+      "correcta": "less",
+      "pista": "menos + incontable"
+     },
+     {
+      "frase": "The more you read, the ___ you get.",
+      "opciones": [
+       "more wise",
+       "wise",
+       "wiser"
+      ],
+      "correcta": "wiser",
+      "pista": "comparativo"
+     },
+     {
+      "frase": "The more you know, the ___ you need to learn.",
+      "opciones": [
+       "little",
+       "less",
+       "least"
+      ],
+      "correcta": "less",
+      "pista": "menos"
+     },
+     {
+      "frase": "Call me soon. The sooner, the ___.",
+      "opciones": [
+       "best",
+       "better",
+       "good"
+      ],
+      "correcta": "better",
+      "pista": "forma corta"
+     },
+     {
+      "frase": "The bigger the fridge, ___ better.",
+      "opciones": [
+       "more",
+       "the",
+       "a"
+      ],
+      "correcta": "the",
+      "pista": "the... the"
+     },
+     {
+      "frase": "___ more I see him, the more I like him.",
+      "opciones": [
+       "The",
+       "More",
+       "A"
+      ],
+      "correcta": "The",
+      "pista": "empieza con the"
+     },
+     {
+      "frase": "The older you get, the ___ you become.",
+      "opciones": [
+       "more wise",
+       "wisest",
+       "wiser"
+      ],
+      "correcta": "wiser",
+      "pista": "comparativo"
+     },
+     {
+      "frase": "The faster you drive, the ___ dangerous it is.",
+      "opciones": [
+       "most",
+       "much",
+       "more"
+      ],
+      "correcta": "more",
+      "pista": "más + adjetivo largo"
+     },
+     {
+      "frase": "The ___ people come, the better.",
+      "opciones": [
+       "more",
+       "most",
+       "much"
+      ],
+      "correcta": "more",
+      "pista": "más gente"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Cuanto más sano como mejor me siento\", \"en\": \"The healthier I eat the better I feel\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Cuanto más sano como mejor me siento",
+      "en": "The healthier I eat the better I feel"
+     },
+     {
+      "es": "Cuanto más trabaja más estresado está",
+      "en": "The harder he works the more stressed he is"
+     },
+     {
+      "es": "Cuanto más ejercicio haces más en forma estás",
+      "en": "The more exercise you do the fitter you get"
+     },
+     {
+      "es": "Cuanto más lees más sabio eres",
+      "en": "The more you read the wiser you get"
+     },
+     {
+      "es": "Cuanto antes mejor",
+      "en": "The sooner the better"
+     },
+     {
+      "es": "Cuanto más grande mejor",
+      "en": "The bigger the better"
+     },
+     {
+      "es": "Cuanto menos duermes más cansado estás",
+      "en": "The less you sleep the more tired you feel"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Cuanto más estudias, más aprendes\", \"correcta\": \"The more you study, the more you learn.\", \"incorrecta\": \"More you study, more you learn.\", \"motivo\": \"Las dos partes empiezan con the.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Cuanto más estudias, más aprendes",
+      "correcta": "The more you study, the more you learn.",
+      "incorrecta": "More you study, more you learn.",
+      "motivo": "Las dos partes empiezan con the."
+     },
+     {
+      "pregunta": "Cuanto antes, mejor",
+      "correcta": "The sooner, the better.",
+      "incorrecta": "The sooner, the best.",
+      "motivo": "Se usa el comparativo (better), no el superlativo."
+     },
+     {
+      "pregunta": "Cuanto más sano como, mejor me siento",
+      "correcta": "The healthier I eat, the better I feel.",
+      "incorrecta": "The more healthy I eat, the more good I feel.",
+      "motivo": "Con adjetivos cortos se usa -er, y good es irregular: better."
+     },
+     {
+      "pregunta": "Cuanto más trabaja, más cansado está",
+      "correcta": "The harder he works, the more tired he is.",
+      "incorrecta": "The harder he works, the more he is tired.",
+      "motivo": "El adjetivo va junto a the more: the more tired he is."
+     },
+     {
+      "pregunta": "Cuanto menos duermes, peor te sientes",
+      "correcta": "The less you sleep, the worse you feel.",
+      "incorrecta": "The less you sleep, the worst you feel.",
+      "motivo": "Se usa el comparativo: worse."
+     },
+     {
+      "pregunta": "Cuanto más ejercicio, más en forma",
+      "correcta": "The more exercise you do, the fitter you get.",
+      "incorrecta": "The most exercise you do, the fitter you get.",
+      "motivo": "Se dice the more, no the most."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Cuanto más sano como, mejor me siento.\", \"en\": [\"The healthier I eat, the better I feel.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Cuanto más sano como, mejor me siento.",
+      "en": [
+       "The healthier I eat, the better I feel."
+      ]
+     },
+     {
+      "es": "Cuanto más trabaja, más estresado está.",
+      "en": [
+       "The harder he works, the more stressed he is."
+      ]
+     },
+     {
+      "es": "Cuanto más ejercicio haces, más en forma estás.",
+      "en": [
+       "The more exercise you do, the fitter you get.",
+       "The more exercise you do, the fitter you are."
+      ]
+     },
+     {
+      "es": "Cuanto más lees, más sabio te vuelves.",
+      "en": [
+       "The more you read, the wiser you get.",
+       "The more you read, the wiser you become."
+      ]
+     },
+     {
+      "es": "Llámame pronto. Cuanto antes, mejor.",
+      "en": [
+       "Call me soon. The sooner, the better.",
+       "Call me soon. The sooner the better."
+      ]
+     },
+     {
+      "es": "Cuanto más sabes, menos necesitas aprender.",
+      "en": [
+       "The more you know, the less you need to learn."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cuanto más..., más...",
+    "contenido": {
+     "parrafos": [
+      "Para decir que una cosa **cambia con otra** se usan dos comparativos con **the**: la primera parte es la **causa** y la segunda el **efecto**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Las formas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "the + comparativo + sujeto + verbo",
+       "texto": "The healthier I eat, the better I feel."
+      },
+      {
+       "etiqueta": "the more / less + sustantivo",
+       "texto": "The more exercise you do, the fitter you get."
+      },
+      {
+       "etiqueta": "the more / less + sujeto + verbo",
+       "texto": "The more you read, the wiser you get."
+      },
+      {
+       "etiqueta": "Forma corta",
+       "texto": "The sooner, the better. · The bigger, the better."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "The harder he works, the more stressed he is.",
+       "es": "Cuanto más trabaja, más estresado está."
+      },
+      {
+       "en": "The less sleep you get, the more tired you feel.",
+       "es": "Cuanto menos duermes, más cansado te sientes."
+      },
+      {
+       "en": "The more you know, the less you need to learn.",
+       "es": "Cuanto más sabes, menos necesitas aprender."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Las **dos** partes empiezan con **the**.",
+      "Va el **comparativo**, nunca el superlativo.",
+      "El adjetivo o sustantivo va **justo después** de the more."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: olvidar the",
+    "contenido": {
+     "texto": "En español no hay artículo; en inglés sí.",
+     "pares": [
+      {
+       "es": "Cuanto más, mejor",
+       "mal": "More, better.",
+       "bien": "The more, the better."
+      },
+      {
+       "es": "Cuanto antes, mejor",
+       "mal": "The soonest, the best.",
+       "bien": "The sooner, the better."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

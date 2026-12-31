@@ -1,0 +1,412 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "must-y-have-to-forma",
+  "nombre_corto": "S27",
+  "titulo": "Must y have to: la forma",
+  "descripcion": "Cómo se forma must y have to en afirmativas, negativas, preguntas y respuestas cortas, y cómo se dice en pasado y futuro.",
+  "orden": 27,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la forma de must (auxiliar: must call, mustn't call, Must we call?) y de have to (no es auxiliar: has to wear, doesn't have to wear, Does he have to wear?), y que must no tiene pasado ni futuro: se usa had to y will have to. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We ___ call early.\", \"opciones\": [\"must\", \"musts\", \"have must\"], \"correcta\": \"must\", \"pista\": \"obligación\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We ___ call early.",
+      "opciones": [
+       "must",
+       "musts",
+       "have must"
+      ],
+      "correcta": "must",
+      "pista": "obligación"
+     },
+     {
+      "frase": "We ___ arrive early.",
+      "opciones": [
+       "mustn't",
+       "don't must",
+       "doesn't must"
+      ],
+      "correcta": "mustn't",
+      "pista": "negativa de must"
+     },
+     {
+      "frase": "___ we call early?",
+      "opciones": [
+       "Must",
+       "Do must",
+       "Does"
+      ],
+      "correcta": "Must",
+      "pista": "pregunta con must"
+     },
+     {
+      "frase": "Yes, we ___.",
+      "opciones": [
+       "must",
+       "do",
+       "have"
+      ],
+      "correcta": "must",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, we ___.",
+      "opciones": [
+       "mustn't",
+       "don't",
+       "haven't"
+      ],
+      "correcta": "mustn't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "He ___ wear a uniform.",
+      "opciones": [
+       "has to",
+       "have to",
+       "must to"
+      ],
+      "correcta": "has to",
+      "pista": "have to con he"
+     },
+     {
+      "frase": "He ___ have to wear a uniform.",
+      "opciones": [
+       "doesn't",
+       "don't",
+       "hasn't"
+      ],
+      "correcta": "doesn't",
+      "pista": "negativa de have to"
+     },
+     {
+      "frase": "___ he have to wear a uniform?",
+      "opciones": [
+       "Does",
+       "Do",
+       "Must"
+      ],
+      "correcta": "Does",
+      "pista": "pregunta con have to"
+     },
+     {
+      "frase": "Yesterday I ___ go to the dentist.",
+      "opciones": [
+       "had to",
+       "must",
+       "have to"
+      ],
+      "correcta": "had to",
+      "pista": "pasado"
+     },
+     {
+      "frase": "I ___ speak to her tomorrow.",
+      "opciones": [
+       "will have to",
+       "will must",
+       "must will"
+      ],
+      "correcta": "will have to",
+      "pista": "futuro"
+     },
+     {
+      "frase": "Did you ___ work yesterday?",
+      "opciones": [
+       "have to",
+       "has to",
+       "had to"
+      ],
+      "correcta": "have to",
+      "pista": "después de did"
+     },
+     {
+      "frase": "She ___ have to wait. (negativa)",
+      "opciones": [
+       "doesn't",
+       "don't",
+       "hasn't"
+      ],
+      "correcta": "doesn't",
+      "pista": "she"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Debemos llamar temprano\", \"en\": \"We must call early\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Debemos llamar temprano",
+      "en": "We must call early"
+     },
+     {
+      "es": "No debemos llegar temprano",
+      "en": "We mustn't arrive early"
+     },
+     {
+      "es": "¿Debemos llamar temprano?",
+      "en": "Must we call early"
+     },
+     {
+      "es": "Él tiene que usar uniforme",
+      "en": "He has to wear a uniform"
+     },
+     {
+      "es": "Él no tiene que usar uniforme",
+      "en": "He doesn't have to wear a uniform"
+     },
+     {
+      "es": "Ayer tuve que ir al dentista",
+      "en": "Yesterday I had to go to the dentist"
+     },
+     {
+      "es": "Mañana tendré que hablar con ella",
+      "en": "Tomorrow I will have to speak to her"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No debemos llegar temprano\", \"correcta\": \"We mustn't arrive early.\", \"incorrecta\": \"We don't must arrive early.\", \"motivo\": \"Must es auxiliar: su negativa es mustn't, sin don't.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No debemos llegar temprano",
+      "correcta": "We mustn't arrive early.",
+      "incorrecta": "We don't must arrive early.",
+      "motivo": "Must es auxiliar: su negativa es mustn't, sin don't."
+     },
+     {
+      "pregunta": "Él no tiene que usarlo",
+      "correcta": "He doesn't have to wear a uniform.",
+      "incorrecta": "He hadn't to wear a uniform.",
+      "motivo": "Have to no es auxiliar: su negativa usa do/does."
+     },
+     {
+      "pregunta": "Ayer tuve que ir",
+      "correcta": "Yesterday I had to go.",
+      "incorrecta": "Yesterday I must go.",
+      "motivo": "Must no tiene pasado: se usa had to."
+     },
+     {
+      "pregunta": "Mañana tendré que hablar",
+      "correcta": "I will have to speak to her tomorrow.",
+      "incorrecta": "I will must speak to her tomorrow.",
+      "motivo": "Must no tiene futuro: se usa will have to."
+     },
+     {
+      "pregunta": "¿Tiene él que usarlo?",
+      "correcta": "Does he have to wear it?",
+      "incorrecta": "Does he has to wear it?",
+      "motivo": "Después de does el verbo va sin -s: have to."
+     },
+     {
+      "pregunta": "¿Debemos llamar?",
+      "correcta": "Must we call early?",
+      "incorrecta": "Do we must call early?",
+      "motivo": "Must es auxiliar: la pregunta empieza con must, sin do."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Debemos llamar temprano.\", \"en\": [\"We must call early.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Debemos llamar temprano.",
+      "en": [
+       "We must call early."
+      ]
+     },
+     {
+      "es": "No debemos llegar temprano.",
+      "en": [
+       "We mustn't arrive early.",
+       "We must not arrive early."
+      ]
+     },
+     {
+      "es": "Él tiene que usar uniforme.",
+      "en": [
+       "He has to wear a uniform."
+      ]
+     },
+     {
+      "es": "Él no tiene que usar uniforme.",
+      "en": [
+       "He doesn't have to wear a uniform.",
+       "He does not have to wear a uniform."
+      ]
+     },
+     {
+      "es": "Ayer tuve que ir al dentista.",
+      "en": [
+       "Yesterday I had to go to the dentist.",
+       "I had to go to the dentist yesterday."
+      ]
+     },
+     {
+      "es": "Mañana tendré que hablar con ella.",
+      "en": [
+       "Tomorrow I will have to speak to her.",
+       "I will have to speak to her tomorrow.",
+       "Tomorrow I'll have to speak to her.",
+       "I'll have to speak to her tomorrow."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos formas de obligación",
+    "contenido": {
+     "parrafos": [
+      "**Must** y **have to** expresan obligación, pero se forman distinto: **must** es un verbo auxiliar; **have to** no lo es."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Must (auxiliar)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "We must call early."
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "We mustn't call early."
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Must we call early?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, we must.  ·  No, we mustn't."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Have to (no es auxiliar)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "He has to wear a uniform."
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "He doesn't have to wear a uniform."
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Does he have to wear a uniform?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, he does.  ·  No, he doesn't."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pasado y futuro",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Pasado",
+       "texto": "Yesterday I had to go to the dentist."
+      },
+      {
+       "etiqueta": "Futuro",
+       "texto": "I will have to speak to her tomorrow."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Must** no usa do/does/did: **We mustn't** arrive early.",
+      "**Have to** sí los usa: He **doesn't** have to wear a uniform.",
+      "**Must** no tiene pasado ni futuro: se usa **had to** y **will have to**.",
+      "En preguntas es más común **have to**: Do we have to call early?"
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: don't must y will must",
+    "contenido": {
+     "texto": "Must no se combina con do ni con will.",
+     "pares": [
+      {
+       "es": "No debemos llegar temprano",
+       "mal": "We don't must arrive early.",
+       "bien": "We mustn't arrive early."
+      },
+      {
+       "es": "Mañana tendré que hablar",
+       "mal": "I will must speak to her tomorrow.",
+       "bien": "I will have to speak to her tomorrow."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

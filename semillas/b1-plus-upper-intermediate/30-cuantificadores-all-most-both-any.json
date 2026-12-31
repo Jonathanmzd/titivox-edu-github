@@ -1,0 +1,396 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "cuantificadores-all-most-both-any",
+  "nombre_corto": "S30",
+  "titulo": "Cuantificadores: all, most, both, either, any",
+  "descripcion": "All y most; both, either y neither; any, no y none.",
+  "orden": 30,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los cuantificadores all (all + sustantivo, all (of) the, all of + pronombre, en medio, all + tiempo, everything/everybody en vez de all + verbo), most (most + sustantivo, most of the, most of them), both/either/neither y any/no/none con sus formas y verbos. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ plants need water.\", \"opciones\": [\"Most of\", \"All of\", \"All\"], \"correcta\": \"All\", \"pista\": \"en general\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ plants need water.",
+      "opciones": [
+       "Most of",
+       "All of",
+       "All"
+      ],
+      "correcta": "All",
+      "pista": "en general"
+     },
+     {
+      "frase": "We worked all ___.",
+      "opciones": [
+       "day",
+       "of day",
+       "the days"
+      ],
+      "correcta": "day",
+      "pista": "all + tiempo"
+     },
+     {
+      "frase": "___ is big in the US.",
+      "opciones": [
+       "All",
+       "All things",
+       "Everything"
+      ],
+      "correcta": "Everything",
+      "pista": "no all + verbo"
+     },
+     {
+      "frase": "___ was there.",
+      "opciones": [
+       "All people",
+       "Everybody",
+       "All"
+      ],
+      "correcta": "Everybody",
+      "pista": "no all + verbo"
+     },
+     {
+      "frase": "___ students think university should be free.",
+      "opciones": [
+       "The most",
+       "Most",
+       "Most of"
+      ],
+      "correcta": "Most",
+      "pista": "en general"
+     },
+     {
+      "frase": "Most of ___ students in my class are French.",
+      "opciones": [
+       "the",
+       "a",
+       "(nada)"
+      ],
+      "correcta": "the",
+      "pista": "en particular"
+     },
+     {
+      "frase": "Most of ___ are French.",
+      "opciones": [
+       "their",
+       "them",
+       "they"
+      ],
+      "correcta": "them",
+      "pista": "pronombre"
+     },
+     {
+      "frase": "Either Sue ___ her sister has been here.",
+      "opciones": [
+       "nor",
+       "or",
+       "and"
+      ],
+      "correcta": "or",
+      "pista": "either... or"
+     },
+     {
+      "frase": "Neither Sue ___ her sister has been here.",
+      "opciones": [
+       "or",
+       "and",
+       "nor"
+      ],
+      "correcta": "nor",
+      "pista": "neither... nor"
+     },
+     {
+      "frase": "I don't have ___ friends.",
+      "opciones": [
+       "any",
+       "no",
+       "none"
+      ],
+      "correcta": "any",
+      "pista": "negativa"
+     },
+     {
+      "frase": "I have ___ friends.",
+      "opciones": [
+       "none",
+       "no",
+       "any"
+      ],
+      "correcta": "no",
+      "pista": "verbo afirmativo"
+     },
+     {
+      "frase": "How many friends do you have? ___.",
+      "opciones": [
+       "Any",
+       "No",
+       "None"
+      ],
+      "correcta": "None",
+      "pista": "solo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Todas las plantas necesitan agua\", \"en\": \"All plants need water\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Todas las plantas necesitan agua",
+      "en": "All plants need water"
+     },
+     {
+      "es": "Trabajamos todo el día",
+      "en": "We worked all day"
+     },
+     {
+      "es": "Todo el mundo estaba allí",
+      "en": "Everybody was there"
+     },
+     {
+      "es": "La mayoría de los estudiantes son franceses",
+      "en": "Most of the students are French"
+     },
+     {
+      "es": "Los dos aprobaron el examen",
+      "en": "Both of them passed the exam"
+     },
+     {
+      "es": "No me gusta ninguno de los dos",
+      "en": "I like neither of them"
+     },
+     {
+      "es": "No tengo amigos",
+      "en": "I don't have any friends"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Todo es grande en EE. UU.\", \"correcta\": \"Everything is big in the US.\", \"incorrecta\": \"All is big in the US.\", \"motivo\": \"Como sujeto del verbo se usa everything, no all.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Todo es grande en EE. UU.",
+      "correcta": "Everything is big in the US.",
+      "incorrecta": "All is big in the US.",
+      "motivo": "Como sujeto del verbo se usa everything, no all."
+     },
+     {
+      "pregunta": "Todos estaban allí",
+      "correcta": "Everybody was there.",
+      "incorrecta": "All were there.",
+      "motivo": "Para todas las personas se usa everybody."
+     },
+     {
+      "pregunta": "La mayoría de los estudiantes",
+      "correcta": "Most students think it's free.",
+      "incorrecta": "The most students think it's free.",
+      "motivo": "Most + sustantivo, sin the, para hablar en general."
+     },
+     {
+      "pregunta": "La mayoría de ellos",
+      "correcta": "Most of them are French.",
+      "incorrecta": "Most of they are French.",
+      "motivo": "Después de of va them."
+     },
+     {
+      "pregunta": "Ninguno de los dos vino",
+      "correcta": "Neither of them came.",
+      "incorrecta": "Neither of them didn't come.",
+      "motivo": "Neither ya es negativo: verbo afirmativo."
+     },
+     {
+      "pregunta": "No tengo nada",
+      "correcta": "I don't have anything.",
+      "incorrecta": "I don't have nothing.",
+      "motivo": "Una sola negación: don't + anything."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Todas las plantas del jardín murieron.\", \"en\": [\"All the plants in the garden died.\", \"All of the plants in the garden died.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Todas las plantas del jardín murieron.",
+      "en": [
+       "All the plants in the garden died.",
+       "All of the plants in the garden died."
+      ]
+     },
+     {
+      "es": "Trabajamos todo el día.",
+      "en": [
+       "We worked all day."
+      ]
+     },
+     {
+      "es": "Todo el mundo estaba allí.",
+      "en": [
+       "Everybody was there.",
+       "Everyone was there."
+      ]
+     },
+     {
+      "es": "La mayoría de los estudiantes de mi clase son franceses.",
+      "en": [
+       "Most of the students in my class are French."
+      ]
+     },
+     {
+      "es": "Ni Sue ni su hermana han estado aquí.",
+      "en": [
+       "Neither Sue nor her sister has been here.",
+       "Neither Sue nor her sister have been here."
+      ]
+     },
+     {
+      "es": "Pensé que tenía dinero, pero no tengo nada.",
+      "en": [
+       "I thought I had some money, but I have none.",
+       "I thought I had some money but I have none."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Repaso de cuantificadores",
+    "contenido": {
+     "parrafos": [
+      "En B1+ se suman **most** y algunos usos nuevos de **all**, como **all + tiempo** y **everything / everybody** en lugar de all + verbo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "all y most",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "all + sustantivo · all (of) the",
+       "texto": "All plants need water. · All (of) the plants in the garden died."
+      },
+      {
+       "etiqueta": "all of + pronombre · en medio",
+       "texto": "All of them were at the party. · We all went to the event."
+      },
+      {
+       "etiqueta": "all + tiempo",
+       "texto": "We worked all day. · Suzan slept all morning."
+      },
+      {
+       "etiqueta": "everything / everybody (no all + verbo)",
+       "texto": "Everything is big in the US. · Everybody was there."
+      },
+      {
+       "etiqueta": "most · most of the · most of them",
+       "texto": "Most students think... · Most of the students in my class... · Most of them are French."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "both, either, neither / any, no, none",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "both a and b · either a or b · neither a nor b",
+       "texto": "Both Jane and Margaret passed. · Neither Sue nor her sister has been here."
+      },
+      {
+       "etiqueta": "any · negativas y preguntas",
+       "texto": "I don't have any friends. · We didn't go anywhere."
+      },
+      {
+       "etiqueta": "no · nobody · nowhere (verbo afirmativo)",
+       "texto": "I have no friends. · We went nowhere."
+      },
+      {
+       "etiqueta": "none · none of",
+       "texto": "'How many?' 'None.' · None of the students is/are from France."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Most** sin the para hablar en general; **most of the** para un grupo concreto.",
+      "Como sujeto: **everything / everybody**, no all.",
+      "**Neither** y **no** ya niegan."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: all como sujeto",
+    "contenido": {
+     "texto": "Para decir todo o todos, everything o everybody.",
+     "pares": [
+      {
+       "es": "Todo está bien",
+       "mal": "All is fine.",
+       "bien": "Everything is fine."
+      },
+      {
+       "es": "La mayoría de la gente",
+       "mal": "The most people",
+       "bien": "Most people"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

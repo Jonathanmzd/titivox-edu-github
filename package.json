@@ -1,0 +1,27 @@
+{
+  "name": "titivox-edu",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "contenido": "node scripts/compilar-contenido.mjs",
+    "predev": "npm run contenido",
+    "dev": "npm run dev -w @titivox-edu/web",
+    "prebuild": "npm run contenido",
+    "build": "npm run build -w @titivox-edu/web",
+    "preview": "npm run preview -w @titivox-edu/web",
+    "test": "vitest run",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "usuario": "node scripts/usuario.mjs"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "vitest": "^2.1.9"
+  }
+}

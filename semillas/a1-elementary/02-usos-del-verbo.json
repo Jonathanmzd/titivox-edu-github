@@ -1,0 +1,577 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "usos-del-verbo",
+  "nombre_corto": "S2",
+  "titulo": "Usos del verbo to be",
+  "descripcion": "Para qué se usa to be: presentar personas, edad, profesión, nacionalidad, sentimientos, color, precios, clima, hora y descripciones.",
+  "orden": 2,
+  "config": {
+   "validador": "to_be",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Practicas los USOS del verbo to be en presente (am, is, are). El sujeto de cada frase es SIEMPRE uno de: I, you, he, she, it, we, they, this, that, these, those. Frases cortas, de vocabulario básico, distintas entre sí. Cada ejercicio lleva la clave \"uso\" con UNO de estos valores: {usos}. Haz un ejercicio por cada uno de estos usos: {elegidos}.",
+   "usos": [
+    {
+     "clave": "presentar",
+     "nombre": "Presentar personas",
+     "motivo": "Para presentar a alguien se usa to be: “This is Isabella”."
+    },
+    {
+     "clave": "edad",
+     "nombre": "Edad",
+     "motivo": "La edad va con to be, no con “have”: “I am 24 years old”, no “I have 24 years”."
+    },
+    {
+     "clave": "profesion",
+     "nombre": "Profesión",
+     "motivo": "La profesión va con to be: “I am a teacher”."
+    },
+    {
+     "clave": "nacionalidad",
+     "nombre": "Nacionalidad",
+     "motivo": "El origen va con to be: “She is from Spain”."
+    },
+    {
+     "clave": "sentimientos",
+     "nombre": "Sentimientos",
+     "motivo": "Los sentimientos y estados van con to be, no con “have”: “I am hungry”."
+    },
+    {
+     "clave": "color",
+     "nombre": "Color",
+     "motivo": "El color va con to be: “The dog is black”."
+    },
+    {
+     "clave": "precios",
+     "nombre": "Precios",
+     "motivo": "El precio va con to be: “It is seven pounds”."
+    },
+    {
+     "clave": "clima",
+     "nombre": "Clima",
+     "motivo": "El clima va con to be, no con “make”: “It is cold”, no “It makes cold”."
+    },
+    {
+     "clave": "hora",
+     "nombre": "La hora",
+     "motivo": "La hora va con to be: “It is ten past four”."
+    },
+    {
+     "clave": "descripcion",
+     "nombre": "Descripciones",
+     "motivo": "Las descripciones van con to be: “He is very tall”."
+    }
+   ]
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge am, is o are según quién o qué es el sujeto.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} frases afirmativas cortas en inglés, de una sola oración, con el verbo to be (am, is o are). Claves: \"frase\" y \"uso\". Ejemplo: [{{\"frase\": \"I am 24 years old.\", \"uso\": \"edad\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ Steven.",
+      "uso": "presentar"
+     },
+     {
+      "frase": "This ___ my friend, Alicia.",
+      "uso": "presentar"
+     },
+     {
+      "frase": "I ___ 24 years old.",
+      "uso": "edad"
+     },
+     {
+      "frase": "She ___ 30 years old.",
+      "uso": "edad"
+     },
+     {
+      "frase": "We ___ teachers.",
+      "uso": "profesion"
+     },
+     {
+      "frase": "He ___ a doctor.",
+      "uso": "profesion"
+     },
+     {
+      "frase": "They ___ from Spain.",
+      "uso": "nacionalidad"
+     },
+     {
+      "frase": "She ___ from Ireland.",
+      "uso": "nacionalidad"
+     },
+     {
+      "frase": "I ___ scared.",
+      "uso": "sentimientos"
+     },
+     {
+      "frase": "She ___ very tired.",
+      "uso": "sentimientos"
+     },
+     {
+      "frase": "It ___ black.",
+      "uso": "color"
+     },
+     {
+      "frase": "These flowers ___ red.",
+      "uso": "color"
+     },
+     {
+      "frase": "It ___ seven pounds.",
+      "uso": "precios"
+     },
+     {
+      "frase": "That T-shirt ___ twenty dollars.",
+      "uso": "precios"
+     },
+     {
+      "frase": "It ___ sunny today.",
+      "uso": "clima"
+     },
+     {
+      "frase": "It ___ very cold this morning.",
+      "uso": "clima"
+     },
+     {
+      "frase": "It ___ ten past four.",
+      "uso": "hora"
+     },
+     {
+      "frase": "He ___ very short and thin.",
+      "uso": "descripcion"
+     },
+     {
+      "frase": "Those cars ___ old and cheap.",
+      "uso": "descripcion"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 7 palabras en inglés. Claves: \"es\", \"en\" y \"uso\". Ejemplo: [{{\"es\": \"Hoy hace mucho frío\", \"en\": \"It is very cold today\", \"uso\": \"clima\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Soy Steven y esta es Isabella",
+      "en": "I'm Steven and this is Isabella",
+      "uso": "presentar"
+     },
+     {
+      "es": "Tengo 24 años",
+      "en": "I am 24 years old",
+      "uso": "edad"
+     },
+     {
+      "es": "Ella es doctora",
+      "en": "She is a doctor",
+      "uso": "profesion"
+     },
+     {
+      "es": "Somos de España",
+      "en": "We are from Spain",
+      "uso": "nacionalidad"
+     },
+     {
+      "es": "Tengo mucho miedo",
+      "en": "I'm very scared",
+      "uso": "sentimientos"
+     },
+     {
+      "es": "Su perro es negro",
+      "en": "His dog is black",
+      "uso": "color"
+     },
+     {
+      "es": "Cuesta siete libras",
+      "en": "It is seven pounds",
+      "uso": "precios"
+     },
+     {
+      "es": "Hoy hace sol",
+      "en": "It is sunny today",
+      "uso": "clima"
+     },
+     {
+      "es": "Son las cuatro y diez",
+      "en": "It is ten past four",
+      "uso": "hora"
+     },
+     {
+      "es": "Él es muy bajo y delgado",
+      "en": "He is very short and thin",
+      "uso": "descripcion"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "En español dices tener o hacer; en inglés siempre va to be. Toca la frase bien escrita.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "instruccion": "Escribe {n} frases en español. Para cada una da la traducción CORRECTA con to be y la traducción INCORRECTA típica de un hispanohablante, que usa have, has o make en lugar de to be. Claves: \"es\", \"correcta\", \"incorrecta\" y \"uso\". Ejemplo: [{{\"es\": \"Tengo hambre\", \"correcta\": \"I am hungry\", \"incorrecta\": \"I have hungry\", \"uso\": \"sentimientos\"}}]",
+     "modo": "interferencia"
+    },
+    "banco": [
+     {
+      "es": "Tengo 24 años",
+      "correcta": "I am 24 years old",
+      "incorrecta": "I have 24 years",
+      "uso": "edad"
+     },
+     {
+      "es": "Ella tiene 30 años",
+      "correcta": "She is 30 years old",
+      "incorrecta": "She has 30 years",
+      "uso": "edad"
+     },
+     {
+      "es": "Tengo hambre",
+      "correcta": "I am hungry",
+      "incorrecta": "I have hungry",
+      "uso": "sentimientos"
+     },
+     {
+      "es": "Él tiene sed",
+      "correcta": "He is thirsty",
+      "incorrecta": "He has thirsty",
+      "uso": "sentimientos"
+     },
+     {
+      "es": "Tengo miedo",
+      "correcta": "I am scared",
+      "incorrecta": "I have scared",
+      "uso": "sentimientos"
+     },
+     {
+      "es": "Hace frío",
+      "correcta": "It is cold",
+      "incorrecta": "It makes cold",
+      "uso": "clima"
+     },
+     {
+      "es": "Hace calor hoy",
+      "correcta": "It is hot today",
+      "incorrecta": "It makes hot today",
+      "uso": "clima"
+     },
+     {
+      "es": "Ella tiene sueño",
+      "correcta": "She is sleepy",
+      "incorrecta": "She has sleepy",
+      "uso": "sentimientos"
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción. Claves: \"es\", \"en\" (una lista) y \"uso\". Ejemplo: [{{\"es\": \"¿Qué hora es?\", \"en\": [\"What time is it?\"], \"uso\": \"hora\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Qué hora es?",
+      "en": [
+       "What time is it?"
+      ],
+      "uso": "hora"
+     },
+     {
+      "es": "¿Cuántos años tienes?",
+      "en": [
+       "How old are you?"
+      ],
+      "uso": "edad"
+     },
+     {
+      "es": "Ella es profesora.",
+      "en": [
+       "She is a teacher.",
+       "She's a teacher."
+      ],
+      "uso": "profesion"
+     },
+     {
+      "es": "Hoy hace frío.",
+      "en": [
+       "It is cold today.",
+       "It's cold today."
+      ],
+      "uso": "clima"
+     },
+     {
+      "es": "¿Cuánto cuesta esto?",
+      "en": [
+       "How much is this?"
+      ],
+      "uso": "precios"
+     },
+     {
+      "es": "Mi amigo es de España.",
+      "en": [
+       "He is from Spain.",
+       "He's from Spain."
+      ],
+      "uso": "nacionalidad"
+     },
+     {
+      "es": "Tengo hambre.",
+      "en": [
+       "I am hungry.",
+       "I'm hungry."
+      ],
+      "uso": "sentimientos"
+     },
+     {
+      "es": "Esos carros son viejos.",
+      "en": [
+       "Those cars are old.",
+       "Those are old cars."
+      ],
+      "uso": "descripcion"
+     },
+     {
+      "es": "Son las cinco.",
+      "en": [
+       "It is five o'clock.",
+       "It's five o'clock."
+      ],
+      "uso": "hora"
+     },
+     {
+      "es": "Ellos son de Irlanda.",
+      "en": [
+       "They are from Ireland.",
+       "They're from Ireland."
+      ],
+      "uso": "nacionalidad"
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Para qué sirve to be?",
+    "contenido": {
+     "parrafos": [
+      "Además de “ser” y “estar”, en inglés **to be** (am, is, are) se usa para decir la edad, el clima, el precio y cómo te sientes. Son diez usos.",
+      "Con **this** y **that** va **is**; con **these** y **those** va **are**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Presentar personas",
+    "contenido": {
+     "items": [
+      {
+       "en": "I'm Steven and this is Isabella.",
+       "es": "Soy Steven y ella es Isabella."
+      },
+      {
+       "en": "And this is my daughter, Alicia.",
+       "es": "Y ella es mi hija, Alicia."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Edad",
+    "contenido": {
+     "items": [
+      {
+       "en": "I'm 24 years old and my father is 50.",
+       "es": "Tengo 24 años y mi padre tiene 50."
+      }
+     ],
+     "nota": "En español la edad se “tiene”; en inglés se “es”."
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Profesión",
+    "contenido": {
+     "items": [
+      {
+       "en": "I'm a teacher and my wife is a doctor.",
+       "es": "Soy profesor y mi esposa es doctora."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Nacionalidad",
+    "contenido": {
+     "items": [
+      {
+       "en": "Alex is from Ireland, and Sonia is from Spain.",
+       "es": "Alex es de Irlanda y Sonia es de España."
+      }
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Sentimientos",
+    "contenido": {
+     "items": [
+      {
+       "en": "I'm scared.",
+       "es": "Tengo miedo."
+      },
+      {
+       "en": "She is very tired.",
+       "es": "Ella está muy cansada."
+      }
+     ],
+     "nota": "Hambre, sed, miedo o sueño: en inglés se “es”, no se “tiene”."
+    },
+    "orden": 6
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Color",
+    "contenido": {
+     "items": [
+      {
+       "en": "Our dog is black.",
+       "es": "Nuestro perro es negro."
+      },
+      {
+       "en": "His eyes are blue.",
+       "es": "Sus ojos son azules."
+      }
+     ]
+    },
+    "orden": 7
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Precios",
+    "contenido": {
+     "items": [
+      {
+       "en": "It's seven pounds.",
+       "es": "Cuesta siete libras."
+      },
+      {
+       "en": "This T-shirt is twenty dollars.",
+       "es": "Esta camiseta cuesta veinte dólares."
+      }
+     ],
+     "nota": "El precio se dice con to be, no con “cost”."
+    },
+    "orden": 8
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Clima",
+    "contenido": {
+     "items": [
+      {
+       "en": "It's sunny today.",
+       "es": "Hoy hace sol."
+      },
+      {
+       "en": "It is very cold this morning.",
+       "es": "Esta mañana hace mucho frío."
+      }
+     ],
+     "nota": "En español el clima se “hace”; en inglés se “es”."
+    },
+    "orden": 9
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "La hora",
+    "contenido": {
+     "items": [
+      {
+       "en": "What time is it?",
+       "es": "¿Qué hora es?"
+      },
+      {
+       "en": "It's ten past four.",
+       "es": "Son las cuatro y diez."
+      }
+     ]
+    },
+    "orden": 10
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Descripciones",
+    "contenido": {
+     "items": [
+      {
+       "en": "He is very short and thin.",
+       "es": "Él es muy bajo y delgado."
+      },
+      {
+       "en": "These cars are old and cheap.",
+       "es": "Estos carros son viejos y baratos."
+      }
+     ]
+    },
+    "orden": 11
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: no traduzcas palabra por palabra",
+    "contenido": {
+     "texto": "Donde en español dices “tener” o “hacer”, en inglés va to be.",
+     "pares": [
+      {
+       "es": "Tengo 24 años",
+       "mal": "I have 24 years.",
+       "bien": "I am 24 years old."
+      },
+      {
+       "es": "Tengo hambre",
+       "mal": "I have hungry.",
+       "bien": "I am hungry."
+      },
+      {
+       "es": "Hace frío",
+       "mal": "It makes cold.",
+       "bien": "It is cold."
+      }
+     ]
+    },
+    "orden": 12
+   }
+  ]
+ }
+}

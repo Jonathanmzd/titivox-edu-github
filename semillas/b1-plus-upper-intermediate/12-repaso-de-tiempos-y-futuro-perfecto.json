@@ -1,0 +1,395 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "repaso-de-tiempos-y-futuro-perfecto",
+  "nombre_corto": "S12",
+  "titulo": "Repaso de tiempos y futuro perfecto",
+  "descripcion": "Repaso de todos los tiempos y el futuro perfecto: will have + participio y will have been + -ing.",
+  "orden": 12,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: repaso de los tiempos verbales de B1+ con atención al futuro perfecto simple (will have + participio: by tomorrow, by 2050, by the time...; acciones terminadas antes de un momento futuro y estados con for) y al futuro perfecto continuo (will have been + -ing: duración hasta un momento futuro). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"By 2050, we will have ___ a cure for cancer.\", \"opciones\": [\"finding\", \"find\", \"found\"], \"correcta\": \"found\", \"pista\": \"will have + participio\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "By 2050, we will have ___ a cure for cancer.",
+      "opciones": [
+       "finding",
+       "find",
+       "found"
+      ],
+      "correcta": "found",
+      "pista": "will have + participio"
+     },
+     {
+      "frase": "By the time you arrive, I'll have ___ the report.",
+      "opciones": [
+       "finish",
+       "finishing",
+       "finished"
+      ],
+      "correcta": "finished",
+      "pista": "antes de un momento"
+     },
+     {
+      "frase": "By this time next year, I will ___ graduated.",
+      "opciones": [
+       "had",
+       "have",
+       "be"
+      ],
+      "correcta": "have",
+      "pista": "will have"
+     },
+     {
+      "frase": "By the time I leave, I'll have ___ in England for 6 months.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "been",
+      "pista": "estado"
+     },
+     {
+      "frase": "When they marry, they'll have been ___ out for 8 years.",
+      "opciones": [
+       "go",
+       "gone",
+       "going"
+      ],
+      "correcta": "going",
+      "pista": "duración"
+     },
+     {
+      "frase": "By the end of the day, we'll have been ___ for 9 hours.",
+      "opciones": [
+       "exploring",
+       "explore",
+       "explored"
+      ],
+      "correcta": "exploring",
+      "pista": "duración"
+     },
+     {
+      "frase": "I ___ my hair every day.",
+      "opciones": [
+       "am washing",
+       "have washed",
+       "wash"
+      ],
+      "correcta": "wash",
+      "pista": "hábito"
+     },
+     {
+      "frase": "I've ___ this book twice.",
+      "opciones": [
+       "read",
+       "reading",
+       "been reading"
+      ],
+      "correcta": "read",
+      "pista": "experiencia"
+     },
+     {
+      "frase": "We ___ last Friday.",
+      "opciones": [
+       "had arrived",
+       "arrived",
+       "have arrived"
+      ],
+      "correcta": "arrived",
+      "pista": "momento terminado"
+     },
+     {
+      "frase": "By the time the police arrived, he ___ left.",
+      "opciones": [
+       "has",
+       "had",
+       "will have"
+      ],
+      "correcta": "had",
+      "pista": "pasado perfecto"
+     },
+     {
+      "frase": "This time tomorrow I'll be ___ to Rome.",
+      "opciones": [
+       "fly",
+       "flown",
+       "flying"
+      ],
+      "correcta": "flying",
+      "pista": "futuro continuo"
+     },
+     {
+      "frase": "They will have ___ the motorway in 3 months.",
+      "opciones": [
+       "finish",
+       "finishing",
+       "finished"
+      ],
+      "correcta": "finished",
+      "pista": "futuro perfecto"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Para 2050 habremos encontrado una cura\", \"en\": \"By 2050 we will have found a cure\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Para 2050 habremos encontrado una cura",
+      "en": "By 2050 we will have found a cure"
+     },
+     {
+      "es": "Para cuando llegues habré terminado",
+      "en": "By the time you arrive I'll have finished"
+     },
+     {
+      "es": "El año que viene me habré graduado",
+      "en": "By next year I will have graduated"
+     },
+     {
+      "es": "Llevaré seis meses en Inglaterra",
+      "en": "I will have been in England for 6 months"
+     },
+     {
+      "es": "Habrán estado saliendo ocho años",
+      "en": "They will have been going out for 8 years"
+     },
+     {
+      "es": "Perdí el tren hace dos horas",
+      "en": "I missed the train two hours ago"
+     },
+     {
+      "es": "Mañana a esta hora estaré volando",
+      "en": "This time tomorrow I'll be flying"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Para cuando llegues habré terminado\", \"correcta\": \"By the time you arrive, I'll have finished.\", \"incorrecta\": \"By the time you will arrive, I'll have finished.\", \"motivo\": \"Después de by the time va el presente, no will.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Para cuando llegues habré terminado",
+      "correcta": "By the time you arrive, I'll have finished.",
+      "incorrecta": "By the time you will arrive, I'll have finished.",
+      "motivo": "Después de by the time va el presente, no will."
+     },
+     {
+      "pregunta": "Para 2050 habremos encontrado una cura",
+      "correcta": "By 2050 we will have found a cure.",
+      "incorrecta": "By 2050 we will have find a cure.",
+      "motivo": "Después de will have va el participio: found."
+     },
+     {
+      "pregunta": "Llevaré seis meses aquí",
+      "correcta": "I'll have been here for 6 months.",
+      "incorrecta": "I'll have been being here for 6 months.",
+      "motivo": "Con verbos de estado (be) se usa el futuro perfecto simple."
+     },
+     {
+      "pregunta": "Llevarán ocho años saliendo",
+      "correcta": "They'll have been going out for 8 years.",
+      "incorrecta": "They'll have going out for 8 years.",
+      "motivo": "El futuro perfecto continuo es will have been + -ing."
+     },
+     {
+      "pregunta": "Para el viernes lo habré terminado",
+      "correcta": "I'll have finished it by Friday.",
+      "incorrecta": "I'll finish it until Friday.",
+      "motivo": "Para decir antes de un momento futuro se usa by, no until."
+     },
+     {
+      "pregunta": "Llegamos hace dos días",
+      "correcta": "We arrived two days ago.",
+      "incorrecta": "We have arrived two days ago.",
+      "motivo": "Con ago se usa pasado simple."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Para 2050 habremos encontrado una cura para el cáncer.\", \"en\": [\"By 2050, we will have found a cure for cancer.\", \"By 2050 we'll have found a cure for cancer.\", \"By 2050, we'll have found a cure for cancer.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Para 2050 habremos encontrado una cura para el cáncer.",
+      "en": [
+       "By 2050, we will have found a cure for cancer.",
+       "By 2050 we'll have found a cure for cancer.",
+       "By 2050, we'll have found a cure for cancer."
+      ]
+     },
+     {
+      "es": "Para cuando llegues, habré terminado el informe.",
+      "en": [
+       "By the time you arrive, I'll have finished the report.",
+       "By the time you arrive, I will have finished the report."
+      ]
+     },
+     {
+      "es": "El año que viene a estas alturas me habré graduado.",
+      "en": [
+       "By this time next year, I will have graduated.",
+       "By this time next year, I'll have graduated."
+      ]
+     },
+     {
+      "es": "Cuando me vaya, llevaré seis meses en Inglaterra.",
+      "en": [
+       "By the time I leave, I will have been in England for 6 months.",
+       "By the time I leave, I'll have been in England for six months."
+      ]
+     },
+     {
+      "es": "Mañana a esta hora estaré volando a Roma.",
+      "en": [
+       "This time tomorrow I'll be flying to Rome.",
+       "This time tomorrow, I will be flying to Rome."
+      ]
+     },
+     {
+      "es": "Para cuando llegó la policía, él ya se había ido.",
+      "en": [
+       "By the time the police arrived, he had already left.",
+       "By the time the police arrived, he had left."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Repaso general",
+    "contenido": {
+     "parrafos": [
+      "En B1+ se repasan todos los tiempos y se suma el **futuro perfecto**: lo que **ya habrá pasado** en un momento del futuro."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Resumen de los tiempos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presentes",
+       "texto": "I wash my hair every day. · I'm watching a series now."
+      },
+      {
+       "etiqueta": "Perfectos",
+       "texto": "I've read this book twice. · I've been working all day."
+      },
+      {
+       "etiqueta": "Pasados",
+       "texto": "We arrived last Friday. · When she arrived, we were cooking."
+      },
+      {
+       "etiqueta": "Pasados perfectos",
+       "texto": "By the time the police arrived, he had already left. · She had been waiting for 20 minutes."
+      },
+      {
+       "etiqueta": "Futuros",
+       "texto": "I think he'll win. · I'm going to fail. · I'll be flying to Rome."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Futuro perfecto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Simple · will have + participio",
+       "texto": "By 2050, we will have found a cure for cancer."
+      },
+      {
+       "etiqueta": "Simple · estado hasta un momento futuro",
+       "texto": "By the time I leave, I'll have been in England for 6 months."
+      },
+      {
+       "etiqueta": "Continuo · will have been + -ing",
+       "texto": "When they get married, they'll have been going out for 8 years."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Expresiones del futuro perfecto",
+    "contenido": {
+     "items": [
+      "**by tomorrow, by 2050, by the time..., by this time next year**",
+      "**in three days**, **in two weeks' time**",
+      "Después de **by the time** va **presente**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will después de by the time",
+    "contenido": {
+     "texto": "La oración de tiempo va en presente.",
+     "pares": [
+      {
+       "es": "Para cuando llegues",
+       "mal": "by the time you will arrive",
+       "bien": "by the time you arrive"
+      },
+      {
+       "es": "Habremos encontrado",
+       "mal": "we will have find",
+       "bien": "we will have found"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

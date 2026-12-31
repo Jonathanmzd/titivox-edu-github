@@ -1,0 +1,366 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "presente-continuo-vs-be-going-to",
+  "nombre_corto": "S15",
+  "titulo": "Presente continuo y be going to para planes",
+  "descripcion": "Hablar de planes: el presente continuo para lo ya organizado y be going to para las intenciones.",
+  "orden": 15,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los planes futuros: presente continuo para algo ya organizado (I'm leaving tomorrow: tengo los billetes) y be going to para la intención (I'm going to leave: puede que aún no esté organizado). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ very early tomorrow. I've bought the tickets.\", \"opciones\": [\"am leaving\", \"am going to leave\"], \"correcta\": \"am leaving\", \"pista\": \"ya está organizado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ very early tomorrow. I've bought the tickets.",
+      "opciones": [
+       "am leaving",
+       "am going to leave"
+      ],
+      "correcta": "am leaving",
+      "pista": "ya está organizado"
+     },
+     {
+      "frase": "I ___ very early tomorrow. It's my intention.",
+      "opciones": [
+       "am going to leave",
+       "am leaving"
+      ],
+      "correcta": "am going to leave",
+      "pista": "es mi intención"
+     },
+     {
+      "frase": "We ___ married in June. The wedding is booked.",
+      "opciones": [
+       "are getting",
+       "are going to get"
+      ],
+      "correcta": "are getting",
+      "pista": "ya está organizado"
+     },
+     {
+      "frase": "I ___ a new job one day.",
+      "opciones": [
+       "am going to find",
+       "am finding"
+      ],
+      "correcta": "am going to find",
+      "pista": "una idea"
+     },
+     {
+      "frase": "They ___ at the cinema at 7. They've booked seats.",
+      "opciones": [
+       "are meeting",
+       "are going to meet"
+      ],
+      "correcta": "are meeting",
+      "pista": "ya está organizado"
+     },
+     {
+      "frase": "I ___ learn to swim.",
+      "opciones": [
+       "am going to",
+       "am"
+      ],
+      "correcta": "am going to",
+      "pista": "tengo la intención"
+     },
+     {
+      "frase": "She ___ the doctor on Monday. She has an appointment.",
+      "opciones": [
+       "is seeing",
+       "is going to see"
+      ],
+      "correcta": "is seeing",
+      "pista": "ya está organizado"
+     },
+     {
+      "frase": "He ___ run a marathon.",
+      "opciones": [
+       "is going to",
+       "is"
+      ],
+      "correcta": "is going to",
+      "pista": "una intención"
+     },
+     {
+      "frase": "We ___ dinner with Tom tonight. It's arranged.",
+      "opciones": [
+       "are having",
+       "are going to have"
+      ],
+      "correcta": "are having",
+      "pista": "ya está organizado"
+     },
+     {
+      "frase": "Maybe I ___ study Spanish.",
+      "opciones": [
+       "am going to",
+       "am"
+      ],
+      "correcta": "am going to",
+      "pista": "una intención"
+     },
+     {
+      "frase": "Anna ___ to Madrid on Friday. She has a ticket.",
+      "opciones": [
+       "is flying",
+       "is going to fly"
+      ],
+      "correcta": "is flying",
+      "pista": "ya está organizado"
+     },
+     {
+      "frase": "I ___ clean the house.",
+      "opciones": [
+       "am going to",
+       "am cleaning"
+      ],
+      "correcta": "am going to",
+      "pista": "una intención"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me voy muy temprano mañana\", \"en\": \"I am leaving very early tomorrow\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me voy muy temprano mañana",
+      "en": "I am leaving very early tomorrow"
+     },
+     {
+      "es": "Voy a irme muy temprano mañana",
+      "en": "I am going to leave very early tomorrow"
+     },
+     {
+      "es": "Nos casamos en junio",
+      "en": "We are getting married in June"
+     },
+     {
+      "es": "Voy a aprender a nadar",
+      "en": "I am going to learn to swim"
+     },
+     {
+      "es": "Ellos se reúnen en el cine a las siete",
+      "en": "They are meeting at the cinema at seven"
+     },
+     {
+      "es": "Ella va al médico el lunes",
+      "en": "She is seeing the doctor on Monday"
+     },
+     {
+      "es": "Voy a limpiar la casa",
+      "en": "I am going to clean the house"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Me voy mañana\", \"correcta\": \"I am leaving tomorrow.\", \"incorrecta\": \"I leaving tomorrow.\", \"motivo\": \"Hace falta am, is o are antes del verbo con -ing.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Me voy mañana",
+      "correcta": "I am leaving tomorrow.",
+      "incorrecta": "I leaving tomorrow.",
+      "motivo": "Hace falta am, is o are antes del verbo con -ing."
+     },
+     {
+      "pregunta": "Voy a irme",
+      "correcta": "I'm going to leave.",
+      "incorrecta": "I'm going leave.",
+      "motivo": "Después de going va to antes del verbo: going to leave."
+     },
+     {
+      "pregunta": "¿Te vas mañana?",
+      "correcta": "Are you leaving tomorrow?",
+      "incorrecta": "Do you leaving tomorrow?",
+      "motivo": "La pregunta empieza con am, is o are, no con do."
+     },
+     {
+      "pregunta": "Ella no va a venir",
+      "correcta": "She isn't going to come.",
+      "incorrecta": "She doesn't going to come.",
+      "motivo": "La negativa se hace con isn't, no con doesn't."
+     },
+     {
+      "pregunta": "Nos casamos en junio",
+      "correcta": "We are getting married in June.",
+      "incorrecta": "We getting married in June.",
+      "motivo": "Hace falta are antes del verbo con -ing."
+     },
+     {
+      "pregunta": "Tenemos los billetes",
+      "correcta": "We have the tickets: we are flying on Friday.",
+      "incorrecta": "We have the tickets: we are going fly on Friday.",
+      "motivo": "Be going to lleva to antes del verbo: are going to fly."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me voy muy temprano mañana.\", \"en\": [\"I'm leaving very early tomorrow.\", \"I am leaving very early tomorrow.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me voy muy temprano mañana.",
+      "en": [
+       "I'm leaving very early tomorrow.",
+       "I am leaving very early tomorrow."
+      ]
+     },
+     {
+      "es": "Voy a irme muy temprano mañana.",
+      "en": [
+       "I'm going to leave very early tomorrow.",
+       "I am going to leave very early tomorrow."
+      ]
+     },
+     {
+      "es": "Nos casamos en junio.",
+      "en": [
+       "We are getting married in June.",
+       "We're getting married in June."
+      ]
+     },
+     {
+      "es": "Voy a aprender a nadar.",
+      "en": [
+       "I'm going to learn to swim.",
+       "I am going to learn to swim."
+      ]
+     },
+     {
+      "es": "Ella va al médico el lunes.",
+      "en": [
+       "She is seeing the doctor on Monday.",
+       "She's seeing the doctor on Monday."
+      ]
+     },
+     {
+      "es": "Voy a limpiar la casa.",
+      "en": [
+       "I'm going to clean the house.",
+       "I am going to clean the house."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos formas de hablar de planes",
+    "contenido": {
+     "parrafos": [
+      "Para hablar del futuro cercano se pueden usar el **presente continuo** y **be going to**, pero no dicen exactamente lo mismo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente continuo: un plan ya organizado",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Idea",
+       "texto": "Ya lo organizaste: tienes hora y lugar."
+      },
+      {
+       "etiqueta": "Ejemplo",
+       "texto": "I'm leaving very early tomorrow.  (ya tengo los billetes)"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Be going to: una intención",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Idea",
+       "texto": "Subraya lo que piensas hacer. Quizá todavía no esté organizado."
+      },
+      {
+       "etiqueta": "Ejemplo",
+       "texto": "I'm going to leave very early tomorrow.  (es mi intención)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Presente continuo** = el plan **ya está organizado**.",
+      "**Be going to** = la **intención**, aunque aún no haya arreglos.",
+      "En los dos hace falta **am / is / are**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: olvidar am, is o are",
+    "contenido": {
+     "texto": "Sin el verbo to be, la frase no está completa.",
+     "pares": [
+      {
+       "es": "Me voy mañana",
+       "mal": "I leaving tomorrow.",
+       "bien": "I am leaving tomorrow."
+      },
+      {
+       "es": "Voy a irme",
+       "mal": "I'm going leave.",
+       "bien": "I'm going to leave."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

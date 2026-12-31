@@ -1,0 +1,372 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "preguntas-sobre-el-sujeto",
+  "nombre_corto": "S3",
+  "titulo": "Preguntas sobre el sujeto",
+  "descripcion": "Cuando la palabra de pregunta es el sujeto no hay auxiliar: Who called you? frente a Who did you call?",
+  "orden": 3,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las preguntas sobre el sujeto: si la palabra de pregunta es el sujeto (Peter called me → Who called you?) no se usa did ni do; si es el objeto (I called Peter → Who did you call?) sí. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ called you yesterday?\", \"opciones\": [\"Who\", \"Who did\", \"Did who\"], \"correcta\": \"Who\", \"pista\": \"quién te llamó\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ called you yesterday?",
+      "opciones": [
+       "Who",
+       "Who did",
+       "Did who"
+      ],
+      "correcta": "Who",
+      "pista": "quién te llamó"
+     },
+     {
+      "frase": "___ you call yesterday?",
+      "opciones": [
+       "Who did",
+       "Who",
+       "Did who"
+      ],
+      "correcta": "Who did",
+      "pista": "a quién llamaste"
+     },
+     {
+      "frase": "Who ___ the window?",
+      "opciones": [
+       "broke",
+       "did break",
+       "breaks"
+      ],
+      "correcta": "broke",
+      "pista": "quién la rompió"
+     },
+     {
+      "frase": "What ___ yesterday?",
+      "opciones": [
+       "happened",
+       "did happen",
+       "does happen"
+      ],
+      "correcta": "happened",
+      "pista": "qué pasó"
+     },
+     {
+      "frase": "Who ___ you at the party?",
+      "opciones": [
+       "saw",
+       "did see",
+       "see"
+      ],
+      "correcta": "saw",
+      "pista": "quién te vio"
+     },
+     {
+      "frase": "Who ___ you see at the party?",
+      "opciones": [
+       "did",
+       "does",
+       "do"
+      ],
+      "correcta": "did",
+      "pista": "a quién viste"
+     },
+     {
+      "frase": "What ___ you want?",
+      "opciones": [
+       "do",
+       "does",
+       "did"
+      ],
+      "correcta": "do",
+      "pista": "qué quieres"
+     },
+     {
+      "frase": "Who ___ to the party?",
+      "opciones": [
+       "came",
+       "did come",
+       "come"
+      ],
+      "correcta": "came",
+      "pista": "quién vino"
+     },
+     {
+      "frase": "Who ___ the keys?",
+      "opciones": [
+       "has",
+       "does have",
+       "have"
+      ],
+      "correcta": "has",
+      "pista": "quién las tiene"
+     },
+     {
+      "frase": "Who ___ you meet?",
+      "opciones": [
+       "did",
+       "do",
+       "does"
+      ],
+      "correcta": "did",
+      "pista": "a quién conociste"
+     },
+     {
+      "frase": "Which car ___ more?",
+      "opciones": [
+       "costs",
+       "does cost",
+       "cost"
+      ],
+      "correcta": "costs",
+      "pista": "cuál cuesta más"
+     },
+     {
+      "frase": "Which car ___ you buy?",
+      "opciones": [
+       "did",
+       "do",
+       "does"
+      ],
+      "correcta": "did",
+      "pista": "cuál compraste"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Quién te llamó?\", \"en\": \"Who called you\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Quién te llamó?",
+      "en": "Who called you"
+     },
+     {
+      "es": "¿A quién llamaste?",
+      "en": "Who did you call"
+     },
+     {
+      "es": "¿Quién rompió la ventana?",
+      "en": "Who broke the window"
+     },
+     {
+      "es": "¿Qué pasó ayer?",
+      "en": "What happened yesterday"
+     },
+     {
+      "es": "¿Quién tiene las llaves?",
+      "en": "Who has the keys"
+     },
+     {
+      "es": "¿A quién viste en la fiesta?",
+      "en": "Who did you see at the party"
+     },
+     {
+      "es": "¿Quién vino a la fiesta?",
+      "en": "Who came to the party"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"¿Quién te llamó?\", \"correcta\": \"Who called you?\", \"incorrecta\": \"Who did call you?\", \"motivo\": \"Si who es el sujeto, no se usa did: Who called you?\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "¿Quién te llamó?",
+      "correcta": "Who called you?",
+      "incorrecta": "Who did call you?",
+      "motivo": "Si who es el sujeto, no se usa did: Who called you?"
+     },
+     {
+      "pregunta": "¿A quién llamaste?",
+      "correcta": "Who did you call?",
+      "incorrecta": "Who you called?",
+      "motivo": "Si who es el objeto, hace falta did antes del sujeto y el verbo en infinitivo."
+     },
+     {
+      "pregunta": "¿Quién rompió la ventana?",
+      "correcta": "Who broke the window?",
+      "incorrecta": "Who did break the window?",
+      "motivo": "Si who es el sujeto, el verbo va directo: Who broke…?"
+     },
+     {
+      "pregunta": "¿Qué pasó?",
+      "correcta": "What happened?",
+      "incorrecta": "What did happen?",
+      "motivo": "Si what es el sujeto, no se usa did: What happened?"
+     },
+     {
+      "pregunta": "¿Quién tiene las llaves?",
+      "correcta": "Who has the keys?",
+      "incorrecta": "Who does have the keys?",
+      "motivo": "Si who es el sujeto, no se usa does: Who has…?"
+     },
+     {
+      "pregunta": "¿Quién vino?",
+      "correcta": "Who came to the party?",
+      "incorrecta": "Who did came to the party?",
+      "motivo": "Si who es el sujeto, no se usa did y el verbo va en pasado: Who came…?"
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Quién te llamó?\", \"en\": [\"Who called you?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Quién te llamó?",
+      "en": [
+       "Who called you?"
+      ]
+     },
+     {
+      "es": "¿A quién llamaste?",
+      "en": [
+       "Who did you call?"
+      ]
+     },
+     {
+      "es": "¿Quién rompió la ventana?",
+      "en": [
+       "Who broke the window?"
+      ]
+     },
+     {
+      "es": "¿Qué pasó ayer?",
+      "en": [
+       "What happened yesterday?"
+      ]
+     },
+     {
+      "es": "¿Quién tiene las llaves?",
+      "en": [
+       "Who has the keys?"
+      ]
+     },
+     {
+      "es": "¿Quién vino a la fiesta?",
+      "en": [
+       "Who came to the party?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Quién es el sujeto?",
+    "contenido": {
+     "parrafos": [
+      "Una pregunta puede buscar **el sujeto** (quien hace la acción) o **el objeto** (a quien le pasa). Cambia si se usa auxiliar."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pregunta sobre el objeto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Frase",
+       "texto": "I called Peter."
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Who did you call?  →  palabra de pregunta + auxiliar + sujeto + verbo"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pregunta sobre el sujeto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Frase",
+       "texto": "Peter called me."
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Who called you?  →  la palabra de pregunta es el sujeto: sin auxiliar"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Cuando **la palabra de pregunta es el sujeto**, **no hay do, does ni did**.",
+      "El verbo va directo y lleva la forma de la frase: **Who called** you?",
+      "Si preguntas por el objeto, sí hace falta el auxiliar: Who **did** you call?"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: did cuando who es el sujeto",
+    "contenido": {
+     "texto": "Si who ya es quien hace la acción, el verbo va solo.",
+     "pares": [
+      {
+       "es": "¿Quién te llamó?",
+       "mal": "Who did call you?",
+       "bien": "Who called you?"
+      },
+      {
+       "es": "¿Quién vino?",
+       "mal": "Who did came to the party?",
+       "bien": "Who came to the party?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

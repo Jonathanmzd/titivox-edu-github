@@ -1,0 +1,388 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "presente-perfecto-continuo-significado",
+  "nombre_corto": "S9",
+  "titulo": "Presente perfecto continuo: significado",
+  "descripcion": "Duración desde el pasado hasta ahora, acciones con resultado visible y acciones repetidas.",
+  "orden": 9,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los usos del presente perfecto continuo: duración de una acción desde el pasado hasta ahora (for, since, how long, all day, lately), resultados visibles en el presente y acciones repetidas. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Your eyes are red. Have you been ___?\", \"opciones\": [\"cry\", \"crying\", \"cried\"], \"correcta\": \"crying\", \"pista\": \"resultado visible\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Your eyes are red. Have you been ___?",
+      "opciones": [
+       "cry",
+       "crying",
+       "cried"
+      ],
+      "correcta": "crying",
+      "pista": "resultado visible"
+     },
+     {
+      "frase": "I've been ___ the bedroom. I'm dirty.",
+      "opciones": [
+       "painting",
+       "paint",
+       "painted"
+      ],
+      "correcta": "painting",
+      "pista": "resultado visible"
+     },
+     {
+      "frase": "She's been calling you ___ days.",
+      "opciones": [
+       "during",
+       "since",
+       "for"
+      ],
+      "correcta": "for",
+      "pista": "periodo"
+     },
+     {
+      "frase": "We've been studying ___ you left.",
+      "opciones": [
+       "since",
+       "from",
+       "for"
+      ],
+      "correcta": "since",
+      "pista": "desde que"
+     },
+     {
+      "frase": "I've been trying to call you all ___.",
+      "opciones": [
+       "evenings",
+       "the evenings",
+       "evening"
+      ],
+      "correcta": "evening",
+      "pista": "all + tiempo"
+     },
+     {
+      "frase": "She hasn't been sleeping well ___.",
+      "opciones": [
+       "lately",
+       "ago",
+       "yesterday"
+      ],
+      "correcta": "lately",
+      "pista": "últimamente"
+     },
+     {
+      "frase": "How ___ have you been playing golf?",
+      "opciones": [
+       "many",
+       "much",
+       "long"
+      ],
+      "correcta": "long",
+      "pista": "cuánto tiempo"
+     },
+     {
+      "frase": "I'm tired. I've been ___ all day.",
+      "opciones": [
+       "worked",
+       "work",
+       "working"
+      ],
+      "correcta": "working",
+      "pista": "duración"
+     },
+     {
+      "frase": "It ___ been raining since 6 a.m.",
+      "opciones": [
+       "has",
+       "have",
+       "is"
+      ],
+      "correcta": "has",
+      "pista": "it"
+     },
+     {
+      "frase": "He's been ___ us all evening.",
+      "opciones": [
+       "annoying",
+       "annoyed",
+       "annoy"
+      ],
+      "correcta": "annoying",
+      "pista": "acción repetida"
+     },
+     {
+      "frase": "Why are you wet? I've been ___ in the rain.",
+      "opciones": [
+       "walking",
+       "walked",
+       "walk"
+      ],
+      "correcta": "walking",
+      "pista": "resultado visible"
+     },
+     {
+      "frase": "They've been ___ for two hours.",
+      "opciones": [
+       "waited",
+       "wait",
+       "waiting"
+      ],
+      "correcta": "waiting",
+      "pista": "duración"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Has estado llorando?\", \"en\": \"Have you been crying?\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Has estado llorando?",
+      "en": "Have you been crying?"
+     },
+     {
+      "es": "He estado pintando la habitación",
+      "en": "I have been painting the bedroom"
+     },
+     {
+      "es": "Te ha estado llamando durante días",
+      "en": "She has been calling you for days"
+     },
+     {
+      "es": "Hemos estado estudiando toda la mañana",
+      "en": "We have been studying all morning"
+     },
+     {
+      "es": "No ha dormido bien últimamente",
+      "en": "She hasn't been sleeping well lately"
+     },
+     {
+      "es": "¿Cuánto tiempo llevas jugando golf?",
+      "en": "How long have you been playing golf?"
+     },
+     {
+      "es": "He estado trabajando todo el día",
+      "en": "I have been working all day"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Llevo dos horas esperando\", \"correcta\": \"I've been waiting for two hours.\", \"incorrecta\": \"I'm waiting for two hours.\", \"motivo\": \"Una acción que empezó antes y sigue ahora va en presente perfecto continuo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Llevo dos horas esperando",
+      "correcta": "I've been waiting for two hours.",
+      "incorrecta": "I'm waiting for two hours.",
+      "motivo": "Una acción que empezó antes y sigue ahora va en presente perfecto continuo."
+     },
+     {
+      "pregunta": "Tienes la cara roja, ¿has estado corriendo?",
+      "correcta": "Have you been running?",
+      "incorrecta": "Did you run now?",
+      "motivo": "Un resultado visible ahora se explica con presente perfecto continuo."
+     },
+     {
+      "pregunta": "Conozco a Ana desde hace años",
+      "correcta": "I've known Ana for years.",
+      "incorrecta": "I've been knowing Ana for years.",
+      "motivo": "Know es de estado: va en presente perfecto simple, no continuo."
+     },
+     {
+      "pregunta": "Llevamos estudiando desde las ocho",
+      "correcta": "We've been studying since eight.",
+      "incorrecta": "We've been studying for eight.",
+      "motivo": "Since va con la hora de inicio."
+     },
+     {
+      "pregunta": "Ella te ha estado llamando por días",
+      "correcta": "She's been calling you for days.",
+      "incorrecta": "She calls you since days.",
+      "motivo": "Una acción repetida hasta ahora va en presente perfecto continuo con for."
+     },
+     {
+      "pregunta": "¿Cuánto llevas aprendiendo inglés?",
+      "correcta": "How long have you been learning English?",
+      "incorrecta": "How long are you learning English?",
+      "motivo": "How long + acción que sigue va en presente perfecto continuo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Has estado llorando?\", \"en\": [\"Have you been crying?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Has estado llorando?",
+      "en": [
+       "Have you been crying?"
+      ]
+     },
+     {
+      "es": "He estado pintando la habitación.",
+      "en": [
+       "I have been painting the bedroom.",
+       "I've been painting the bedroom.",
+       "I've been painting the room."
+      ]
+     },
+     {
+      "es": "Llevamos dos horas esperando.",
+      "en": [
+       "We have been waiting for two hours.",
+       "We've been waiting for two hours.",
+       "We've been waiting for 2 hours."
+      ]
+     },
+     {
+      "es": "No ha estado durmiendo bien últimamente.",
+      "en": [
+       "She hasn't been sleeping well lately.",
+       "He hasn't been sleeping well lately."
+      ]
+     },
+     {
+      "es": "¿Cuánto tiempo llevas aprendiendo inglés?",
+      "en": [
+       "How long have you been learning English?",
+       "How long have you been studying English?"
+      ]
+     },
+     {
+      "es": "He estado intentando llamarte toda la tarde.",
+      "en": [
+       "I have been trying to call you all evening.",
+       "I've been trying to call you all evening.",
+       "I've been trying to call you all afternoon."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Algo que viene durando",
+    "contenido": {
+     "parrafos": [
+      "El presente perfecto continuo habla de **acciones** que empezaron en el pasado y **siguen** o **acaban de terminar**, y muchas veces se ve el **resultado** ahora."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Tres usos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Duración hasta ahora",
+       "texto": "We have been studying since you left this morning."
+      },
+      {
+       "etiqueta": "Resultado visible",
+       "texto": "Have you been crying? (ojos rojos) · I've been painting. (estoy sucio)"
+      },
+      {
+       "etiqueta": "Acción repetida",
+       "texto": "She has been calling you for days."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Con sus expresiones",
+    "contenido": {
+     "items": [
+      {
+       "en": "We have been studying since you left.",
+       "es": "Hemos estado estudiando desde que te fuiste."
+      },
+      {
+       "en": "I've been trying to talk to you all evening.",
+       "es": "He estado intentando hablarte toda la tarde."
+      },
+      {
+       "en": "She hasn't been sleeping very well lately.",
+       "es": "No ha dormido muy bien últimamente."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Va con **for, since, how long, all day, lately, recently**.",
+      "Sólo con **verbos de acción**: con know, like o have (tener) se usa el perfecto simple.",
+      "Muchas veces explica algo que **se nota ahora**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: presente en vez de perfecto continuo",
+    "contenido": {
+     "texto": "Si empezó antes y sigue, no va en presente.",
+     "pares": [
+      {
+       "es": "Llevo una hora esperando",
+       "mal": "I'm waiting for an hour.",
+       "bien": "I've been waiting for an hour."
+      },
+      {
+       "es": "Estudio inglés desde 2020",
+       "mal": "I study English since 2020.",
+       "bien": "I've been studying English since 2020."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "neither-am-i-neither-do-i",
+  "nombre_corto": "S40",
+  "titulo": "Neither am I, neither do I",
+  "descripcion": "Decir «yo tampoco»: neither + auxiliar + sujeto, con el mismo auxiliar de la frase negativa.",
+  "orden": 40,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la respuesta «yo tampoco»: neither + auxiliar + sujeto (I'm not tired. Neither am I. / I don't like studying. Neither do I.), con el auxiliar en afirmativa porque neither ya es negativo; equivale a I am not … either. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I am not tired! ~ Neither ___ I.\", \"opciones\": [\"am\", \"do\", \"did\", \"will\"], \"correcta\": \"am\", \"pista\": \"am not → neither am\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I am not tired! ~ Neither ___ I.",
+      "opciones": [
+       "am",
+       "do",
+       "did",
+       "will"
+      ],
+      "correcta": "am",
+      "pista": "am not → neither am"
+     },
+     {
+      "frase": "I don't like studying. ~ Neither ___ I.",
+      "opciones": [
+       "do",
+       "am",
+       "did",
+       "does"
+      ],
+      "correcta": "do",
+      "pista": "don't → neither do"
+     },
+     {
+      "frase": "John doesn't like music. ~ Neither ___ Tim.",
+      "opciones": [
+       "does",
+       "do",
+       "is",
+       "did"
+      ],
+      "correcta": "does",
+      "pista": "doesn't → neither does"
+     },
+     {
+      "frase": "I wasn't ready. ~ Neither ___ I.",
+      "opciones": [
+       "was",
+       "did",
+       "am",
+       "were"
+      ],
+      "correcta": "was",
+      "pista": "wasn't → neither was"
+     },
+     {
+      "frase": "You weren't the best. ~ Neither ___ you.",
+      "opciones": [
+       "were",
+       "did",
+       "was",
+       "are"
+      ],
+      "correcta": "were",
+      "pista": "weren't → neither were"
+     },
+     {
+      "frase": "I didn't go to bed late. ~ Neither ___ I.",
+      "opciones": [
+       "did",
+       "went",
+       "was",
+       "do"
+      ],
+      "correcta": "did",
+      "pista": "didn't → neither did"
+     },
+     {
+      "frase": "Sally hasn't called yet. ~ Neither ___ Bill.",
+      "opciones": [
+       "has",
+       "does",
+       "did",
+       "have"
+      ],
+      "correcta": "has",
+      "pista": "hasn't → neither has"
+     },
+     {
+      "frase": "I won't be at the office. ~ Neither ___ I.",
+      "opciones": [
+       "will",
+       "do",
+       "am",
+       "would"
+      ],
+      "correcta": "will",
+      "pista": "won't → neither will"
+     },
+     {
+      "frase": "Tom can't speak French. ~ Neither ___ Mary.",
+      "opciones": [
+       "can",
+       "does",
+       "is",
+       "do"
+      ],
+      "correcta": "can",
+      "pista": "can't → neither can"
+     },
+     {
+      "frase": "You shouldn't be here. ~ Neither ___ you.",
+      "opciones": [
+       "should",
+       "do",
+       "must",
+       "did"
+      ],
+      "correcta": "should",
+      "pista": "shouldn't → neither should"
+     },
+     {
+      "frase": "I'm not hungry. ~ Neither ___ I.",
+      "opciones": [
+       "am",
+       "do",
+       "have",
+       "will"
+      ],
+      "correcta": "am",
+      "pista": "am not → neither am"
+     },
+     {
+      "frase": "She doesn't like fish. ~ Neither ___ he.",
+      "opciones": [
+       "does",
+       "do",
+       "is",
+       "likes"
+      ],
+      "correcta": "does",
+      "pista": "doesn't → neither does"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No estoy cansado. Yo tampoco\", \"en\": \"I am not tired Neither am I\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No estoy cansado. Yo tampoco",
+      "en": "I am not tired Neither am I"
+     },
+     {
+      "es": "No me gusta estudiar. A mí tampoco",
+      "en": "I don't like studying Neither do I"
+     },
+     {
+      "es": "A John no le gusta la música. A Tim tampoco",
+      "en": "John doesn't like music Neither does Tim"
+     },
+     {
+      "es": "Yo no estaba listo. Yo tampoco",
+      "en": "I wasn't ready Neither was I"
+     },
+     {
+      "es": "Tú no fuiste el mejor. Tú tampoco",
+      "en": "You weren't the best Neither were you"
+     },
+     {
+      "es": "No me acosté tarde. Yo tampoco",
+      "en": "I didn't go to bed late Neither did I"
+     },
+     {
+      "es": "Tom no habla francés. Mary tampoco",
+      "en": "Tom can't speak French Neither can Mary"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No estoy cansado. Yo tampoco\", \"correcta\": \"I am not tired. Neither am I.\", \"incorrecta\": \"I am not tired. Neither am not I.\", \"motivo\": \"Neither ya es negativo: el auxiliar va en afirmativa.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No estoy cansado. Yo tampoco",
+      "correcta": "I am not tired. Neither am I.",
+      "incorrecta": "I am not tired. Neither am not I.",
+      "motivo": "Neither ya es negativo: el auxiliar va en afirmativa."
+     },
+     {
+      "pregunta": "No me gusta. A mí tampoco",
+      "correcta": "I don't like studying. Neither do I.",
+      "incorrecta": "I don't like studying. Neither don't I.",
+      "motivo": "Neither ya es negativo: se usa do, no don't."
+     },
+     {
+      "pregunta": "A John no le gusta. A Tim tampoco",
+      "correcta": "John doesn't like music. Neither does Tim.",
+      "incorrecta": "John doesn't like music. Neither do Tim.",
+      "motivo": "Con Tim (he) se usa does."
+     },
+     {
+      "pregunta": "No fui. Yo tampoco",
+      "correcta": "I didn't go. Neither did I.",
+      "incorrecta": "I didn't go. Neither went I.",
+      "motivo": "En pasado simple se usa did, no el verbo."
+     },
+     {
+      "pregunta": "Yo tampoco (orden)",
+      "correcta": "Neither am I.",
+      "incorrecta": "Neither I am.",
+      "motivo": "El orden es neither + auxiliar + sujeto: Neither am I."
+     },
+     {
+      "pregunta": "No puede hablar francés. Ella tampoco",
+      "correcta": "Tom can't speak French. Neither can Mary.",
+      "incorrecta": "Tom can't speak French. Neither does Mary.",
+      "motivo": "Se repite el modal: can't → neither can."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"No estoy cansado. Yo tampoco.\", \"en\": [\"I am not tired. Neither am I.\", \"I'm not tired. Neither am I.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "No estoy cansado. Yo tampoco.",
+      "en": [
+       "I am not tired. Neither am I.",
+       "I'm not tired. Neither am I."
+      ]
+     },
+     {
+      "es": "No me gusta estudiar. A mí tampoco.",
+      "en": [
+       "I don't like studying. Neither do I."
+      ]
+     },
+     {
+      "es": "A John no le gusta la música. A Tim tampoco.",
+      "en": [
+       "John doesn't like music. Neither does Tim."
+      ]
+     },
+     {
+      "es": "Yo no estaba listo. Yo tampoco.",
+      "en": [
+       "I wasn't ready. Neither was I."
+      ]
+     },
+     {
+      "es": "No me acosté tarde. Yo tampoco.",
+      "en": [
+       "I didn't go to bed late. Neither did I."
+      ]
+     },
+     {
+      "es": "Tom no puede hablar francés. Mary tampoco.",
+      "en": [
+       "Tom can't speak French. Neither can Mary."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Yo tampoco",
+    "contenido": {
+     "parrafos": [
+      "Para decir que **tú tampoco** o **alguien más tampoco** hace o es lo mismo, se usa **neither + auxiliar + sujeto**: I'm not tired. **Neither am I.**"
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La fórmula",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden",
+       "texto": "neither + verbo auxiliar + sujeto"
+      },
+      {
+       "etiqueta": "Significado",
+       "texto": "Neither am I = I am not tired either."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuál auxiliar",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "to be",
+       "texto": "I am not tired!  →  Neither am I.  ·  I wasn't ready.  →  Neither was I.  ·  You weren't the best.  →  Neither were you."
+      },
+      {
+       "etiqueta": "do / does / did",
+       "texto": "I don't like studying.  →  Neither do I.  ·  John doesn't like music.  →  Neither does Tim.  ·  I didn't go to bed late.  →  Neither did I."
+      },
+      {
+       "etiqueta": "have / will / modales",
+       "texto": "Sally hasn't called yet.  →  Neither has Bill.  ·  I won't be at the office.  →  Neither will I.  ·  Tom can't speak French.  →  Neither can Mary.  ·  You shouldn't be here.  →  Neither should you."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Neither** ya es negativo: el auxiliar va en **afirmativa** (Neither **do** I, no Neither don't I).",
+      "Se **repite el auxiliar** de la frase; si no hay, **do, does o did**.",
+      "El sujeto va después del auxiliar: Neither am **I**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: negativa doble",
+    "contenido": {
+     "texto": "Neither ya niega; no se agrega not ni n't.",
+     "pares": [
+      {
+       "es": "No me gusta. A mí tampoco",
+       "mal": "I don't like studying. Neither don't I.",
+       "bien": "I don't like studying. Neither do I."
+      },
+      {
+       "es": "Yo tampoco",
+       "mal": "Neither I am.",
+       "bien": "Neither am I."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

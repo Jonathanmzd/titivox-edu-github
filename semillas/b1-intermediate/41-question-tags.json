@@ -1,0 +1,389 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "question-tags",
+  "nombre_corto": "S41",
+  "titulo": "Question tags",
+  "descripcion": "Las coletillas ¿verdad?, ¿no?: verbo afirmativo con coletilla negativa y al revés.",
+  "orden": 41,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las question tags: verbo afirmativo con coletilla negativa y verbo negativo con coletilla afirmativa, con el auxiliar del tiempo (is/isn't, do/don't, did/didn't, were/weren't, have/haven't, had/hadn't, will/won't, can/can't, should) y el pronombre del sujeto. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Your name is Pedro, ___ it?\", \"opciones\": [\"is\", \"isn't\", \"doesn't\"], \"correcta\": \"isn't\", \"pista\": \"be afirmativo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Your name is Pedro, ___ it?",
+      "opciones": [
+       "is",
+       "isn't",
+       "doesn't"
+      ],
+      "correcta": "isn't",
+      "pista": "be afirmativo"
+     },
+     {
+      "frase": "She's never late, ___ she?",
+      "opciones": [
+       "does",
+       "isn't",
+       "is"
+      ],
+      "correcta": "is",
+      "pista": "never es negativo"
+     },
+     {
+      "frase": "You live downstairs, ___ you?",
+      "opciones": [
+       "don't",
+       "aren't",
+       "do"
+      ],
+      "correcta": "don't",
+      "pista": "presente simple"
+     },
+     {
+      "frase": "You don't live here, ___ you?",
+      "opciones": [
+       "do",
+       "are",
+       "don't"
+      ],
+      "correcta": "do",
+      "pista": "negativa"
+     },
+     {
+      "frase": "She studied biology, ___ she?",
+      "opciones": [
+       "wasn't",
+       "did",
+       "didn't"
+      ],
+      "correcta": "didn't",
+      "pista": "pasado simple"
+     },
+     {
+      "frase": "You were joking, ___ you?",
+      "opciones": [
+       "were",
+       "weren't",
+       "didn't"
+      ],
+      "correcta": "weren't",
+      "pista": "pasado continuo"
+     },
+     {
+      "frase": "You've just called, ___ you?",
+      "opciones": [
+       "didn't",
+       "haven't",
+       "have"
+      ],
+      "correcta": "haven't",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "He had arrived, ___ he?",
+      "opciones": [
+       "had",
+       "hadn't",
+       "didn't"
+      ],
+      "correcta": "hadn't",
+      "pista": "pasado perfecto"
+     },
+     {
+      "frase": "You'll be fine here, ___ you?",
+      "opciones": [
+       "don't",
+       "won't",
+       "will"
+      ],
+      "correcta": "won't",
+      "pista": "will"
+     },
+     {
+      "frase": "She can speak English, ___ she?",
+      "opciones": [
+       "can't",
+       "can",
+       "doesn't"
+      ],
+      "correcta": "can't",
+      "pista": "modal"
+     },
+     {
+      "frase": "You shouldn't yell, ___ you?",
+      "opciones": [
+       "do",
+       "should",
+       "shouldn't"
+      ],
+      "correcta": "should",
+      "pista": "modal negativo"
+     },
+     {
+      "frase": "They didn't know, ___ they?",
+      "opciones": [
+       "do",
+       "didn't",
+       "did"
+      ],
+      "correcta": "did",
+      "pista": "pasado negativo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Te llamas Pedro ¿verdad?\", \"en\": \"Your name is Pedro isn't it?\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Te llamas Pedro ¿verdad?",
+      "en": "Your name is Pedro isn't it?"
+     },
+     {
+      "es": "Vives abajo ¿no?",
+      "en": "You live downstairs don't you?"
+     },
+     {
+      "es": "No vives aquí ¿verdad?",
+      "en": "You don't live here do you?"
+     },
+     {
+      "es": "Ella estudió biología ¿no?",
+      "en": "She studied biology didn't she?"
+     },
+     {
+      "es": "Estarás bien aquí ¿verdad?",
+      "en": "You'll be fine here won't you?"
+     },
+     {
+      "es": "Ella habla inglés ¿no?",
+      "en": "She can speak English can't she?"
+     },
+     {
+      "es": "No terminaremos ¿verdad?",
+      "en": "We won't finish will we?"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Vives abajo, ¿no?\", \"correcta\": \"You live downstairs, don't you?\", \"incorrecta\": \"You live downstairs, isn't it?\", \"motivo\": \"La coletilla usa el auxiliar del verbo (do) y el sujeto (you).\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Vives abajo, ¿no?",
+      "correcta": "You live downstairs, don't you?",
+      "incorrecta": "You live downstairs, isn't it?",
+      "motivo": "La coletilla usa el auxiliar del verbo (do) y el sujeto (you)."
+     },
+     {
+      "pregunta": "Ella nunca llega tarde, ¿verdad?",
+      "correcta": "She's never late, is she?",
+      "incorrecta": "She's never late, isn't she?",
+      "motivo": "Never hace negativa la frase: la coletilla va en afirmativa."
+     },
+     {
+      "pregunta": "Estudió biología, ¿no?",
+      "correcta": "She studied biology, didn't she?",
+      "incorrecta": "She studied biology, doesn't she?",
+      "motivo": "En pasado simple la coletilla es did/didn't."
+     },
+     {
+      "pregunta": "Has llamado, ¿no?",
+      "correcta": "You've called, haven't you?",
+      "incorrecta": "You've called, didn't you?",
+      "motivo": "Con presente perfecto la coletilla usa have."
+     },
+     {
+      "pregunta": "Estarás bien, ¿verdad?",
+      "correcta": "You'll be fine, won't you?",
+      "incorrecta": "You'll be fine, will you?",
+      "motivo": "Afirmativa con will lleva coletilla negativa: won't."
+     },
+     {
+      "pregunta": "No deberías gritar, ¿verdad?",
+      "correcta": "You shouldn't yell, should you?",
+      "incorrecta": "You shouldn't yell, shouldn't you?",
+      "motivo": "Negativa lleva coletilla afirmativa."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Te llamas Pedro, ¿verdad?\", \"en\": [\"Your name is Pedro, isn't it?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Te llamas Pedro, ¿verdad?",
+      "en": [
+       "Your name is Pedro, isn't it?"
+      ]
+     },
+     {
+      "es": "Vives abajo, ¿no?",
+      "en": [
+       "You live downstairs, don't you?"
+      ]
+     },
+     {
+      "es": "No vives aquí, ¿verdad?",
+      "en": [
+       "You don't live here, do you?"
+      ]
+     },
+     {
+      "es": "Ella estudió biología, ¿no?",
+      "en": [
+       "She studied biology, didn't she?"
+      ]
+     },
+     {
+      "es": "Estarás bien aquí, ¿verdad?",
+      "en": [
+       "You'll be fine here, won't you?",
+       "You will be fine here, won't you?"
+      ]
+     },
+     {
+      "es": "Ella sabe hablar inglés, ¿no?",
+      "en": [
+       "She can speak English, can't she?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Verdad? ¿No?",
+    "contenido": {
+     "parrafos": [
+      "Las **question tags** son las coletillas que piden confirmación. Se forman con el **auxiliar** del verbo y el **pronombre** del sujeto, y van al **revés** de la frase."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La regla",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Verbo afirmativo → coletilla negativa",
+       "texto": "Your name is Pedro, isn't it?"
+      },
+      {
+       "etiqueta": "Verbo negativo → coletilla afirmativa",
+       "texto": "You don't live here, do you?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Por tiempo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "be",
+       "texto": "Your name is Pedro, isn't it?"
+      },
+      {
+       "etiqueta": "Presente simple",
+       "texto": "You live downstairs, don't you?"
+      },
+      {
+       "etiqueta": "Pasado simple",
+       "texto": "She studied biology, didn't she?"
+      },
+      {
+       "etiqueta": "Pasado continuo",
+       "texto": "You were joking, weren't you?"
+      },
+      {
+       "etiqueta": "Presente y pasado perfecto",
+       "texto": "You've just called, haven't you? · He had arrived, hadn't he?"
+      },
+      {
+       "etiqueta": "will y modales",
+       "texto": "You'll be fine, won't you? · She can speak English, can't she?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Palabras como **never, nobody, nothing** hacen negativa la frase: She's never late, **is she?**",
+      "La coletilla usa **pronombre**: Your name → **it**.",
+      "No existe una coletilla única como el **¿no?** del español."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: isn't it para todo",
+    "contenido": {
+     "texto": "Cada frase tiene su coletilla.",
+     "pares": [
+      {
+       "es": "Vives aquí, ¿no?",
+       "mal": "You live here, isn't it?",
+       "bien": "You live here, don't you?"
+      },
+      {
+       "es": "Fuiste, ¿no?",
+       "mal": "You went, wasn't it?",
+       "bien": "You went, didn't you?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

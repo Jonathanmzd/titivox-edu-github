@@ -1,0 +1,396 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "whatever-whoever-wherever",
+  "nombre_corto": "S29",
+  "titulo": "Whatever, whoever, wherever...",
+  "descripcion": "Cualquier cosa, cualquiera, cuando sea, donde sea, como sea: lo que no importa.",
+  "orden": 29,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: whatever (cualquier cosa, no importa qué), whichever (cualquiera de un grupo limitado), whenever (cuando sea), wherever (donde sea), whoever (quienquiera, no importa quién) y however (como sea, de cualquier manera). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We can do ___ we want now.\", \"opciones\": [\"whatever\", \"whoever\", \"whenever\"], \"correcta\": \"whatever\", \"pista\": \"cualquier cosa\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We can do ___ we want now.",
+      "opciones": [
+       "whatever",
+       "whoever",
+       "whenever"
+      ],
+      "correcta": "whatever",
+      "pista": "cualquier cosa"
+     },
+     {
+      "frase": "Use ___ of those two pillows you prefer.",
+      "opciones": [
+       "whatever",
+       "whichever",
+       "whoever"
+      ],
+      "correcta": "whichever",
+      "pista": "uno de dos"
+     },
+     {
+      "frase": "You can come ___ you want.",
+      "opciones": [
+       "whenever",
+       "whatever",
+       "whoever"
+      ],
+      "correcta": "whenever",
+      "pista": "cuando sea"
+     },
+     {
+      "frase": "Leave it ___ you like.",
+      "opciones": [
+       "whenever",
+       "whoever",
+       "wherever"
+      ],
+      "correcta": "wherever",
+      "pista": "donde sea"
+     },
+     {
+      "frase": "We have to find ___ did this.",
+      "opciones": [
+       "whatever",
+       "whoever",
+       "wherever"
+      ],
+      "correcta": "whoever",
+      "pista": "quien sea"
+     },
+     {
+      "frase": "You can use the money ___ you like.",
+      "opciones": [
+       "whatever",
+       "whichever",
+       "however"
+      ],
+      "correcta": "however",
+      "pista": "como sea"
+     },
+     {
+      "frase": "___ you do, do it with determination.",
+      "opciones": [
+       "Whatever",
+       "Whoever",
+       "Whenever"
+      ],
+      "correcta": "Whatever",
+      "pista": "lo que sea"
+     },
+     {
+      "frase": "I'll follow you ___ you go.",
+      "opciones": [
+       "whichever",
+       "wherever",
+       "whatever"
+      ],
+      "correcta": "wherever",
+      "pista": "a donde sea"
+     },
+     {
+      "frase": "___ wins the game gets the prize.",
+      "opciones": [
+       "Whatever",
+       "Wherever",
+       "Whoever"
+      ],
+      "correcta": "Whoever",
+      "pista": "quien gane"
+     },
+     {
+      "frase": "Call me ___ you need help.",
+      "opciones": [
+       "whichever",
+       "whenever",
+       "whoever"
+      ],
+      "correcta": "whenever",
+      "pista": "siempre que"
+     },
+     {
+      "frase": "Take ___ seat you like. There are two.",
+      "opciones": [
+       "wherever",
+       "whoever",
+       "whichever"
+      ],
+      "correcta": "whichever",
+      "pista": "de un grupo"
+     },
+     {
+      "frase": "___ hard I try, I can't do it.",
+      "opciones": [
+       "Whatever",
+       "Whenever",
+       "However"
+      ],
+      "correcta": "However",
+      "pista": "por mucho que"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Podemos hacer lo que queramos\", \"en\": \"We can do whatever we want\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Podemos hacer lo que queramos",
+      "en": "We can do whatever we want"
+     },
+     {
+      "es": "Usa la almohada que prefieras",
+      "en": "Use whichever pillow you prefer"
+     },
+     {
+      "es": "Puedes venir cuando quieras",
+      "en": "You can come whenever you want"
+     },
+     {
+      "es": "Déjalo donde quieras",
+      "en": "Leave it wherever you like"
+     },
+     {
+      "es": "Tenemos que encontrar a quien hizo esto",
+      "en": "We have to find whoever did this"
+     },
+     {
+      "es": "Usa el dinero como quieras",
+      "en": "Use the money however you like"
+     },
+     {
+      "es": "Llámame siempre que necesites ayuda",
+      "en": "Call me whenever you need help"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Lo que hagas, hazlo con ganas\", \"correcta\": \"Whatever you do, do it well.\", \"incorrecta\": \"Whoever you do, do it well.\", \"motivo\": \"Para cosas se usa whatever; whoever es para personas.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Lo que hagas, hazlo con ganas",
+      "correcta": "Whatever you do, do it well.",
+      "incorrecta": "Whoever you do, do it well.",
+      "motivo": "Para cosas se usa whatever; whoever es para personas."
+     },
+     {
+      "pregunta": "Quien lo haya hecho",
+      "correcta": "We have to find whoever did this.",
+      "incorrecta": "We have to find whatever did this.",
+      "motivo": "Para personas se usa whoever."
+     },
+     {
+      "pregunta": "Elige una de las dos",
+      "correcta": "Take whichever you prefer.",
+      "incorrecta": "Take whatever of the two you prefer.",
+      "motivo": "Para elegir entre pocas opciones se usa whichever."
+     },
+     {
+      "pregunta": "Ven cuando quieras",
+      "correcta": "Come whenever you want.",
+      "incorrecta": "Come wherever you want.",
+      "motivo": "Para el tiempo se usa whenever."
+     },
+     {
+      "pregunta": "Te seguiré a donde vayas",
+      "correcta": "I'll follow you wherever you go.",
+      "incorrecta": "I'll follow you whenever you go.",
+      "motivo": "Para el lugar se usa wherever."
+     },
+     {
+      "pregunta": "Por mucho que lo intente",
+      "correcta": "However hard I try, I can't.",
+      "incorrecta": "Whatever hard I try, I can't.",
+      "motivo": "Con un adjetivo o adverbio se usa however."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Podemos hacer lo que queramos ahora.\", \"en\": [\"We can do whatever we want now.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Podemos hacer lo que queramos ahora.",
+      "en": [
+       "We can do whatever we want now."
+      ]
+     },
+     {
+      "es": "Usa la almohada que prefieras.",
+      "en": [
+       "Use whichever pillow you prefer.",
+       "Use whichever of those two pillows you prefer."
+      ]
+     },
+     {
+      "es": "Puedes venir cuando quieras.",
+      "en": [
+       "You can come whenever you want.",
+       "You can come whenever you like."
+      ]
+     },
+     {
+      "es": "Déjalo donde quieras.",
+      "en": [
+       "Leave it wherever you like.",
+       "Leave it wherever you want."
+      ]
+     },
+     {
+      "es": "Tenemos que encontrar a quien hizo esto.",
+      "en": [
+       "We have to find whoever did this."
+      ]
+     },
+     {
+      "es": "Puedes usar el dinero como quieras.",
+      "en": [
+       "You can use the money however you like.",
+       "You can use the money however you want."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "No importa qué, quién, cuándo...",
+    "contenido": {
+     "parrafos": [
+      "Las palabras con **-ever** dicen que **no importa** la cosa, la persona, el momento, el lugar o la manera."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cada una",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "whatever",
+       "texto": "cualquier cosa · We can do whatever we want now."
+      },
+      {
+       "etiqueta": "whichever",
+       "texto": "cualquiera (de un grupo limitado) · Use whichever of those two pillows you prefer."
+      },
+      {
+       "etiqueta": "whenever",
+       "texto": "cuando sea · You can come whenever you want."
+      },
+      {
+       "etiqueta": "wherever",
+       "texto": "donde sea · Leave it wherever you like."
+      },
+      {
+       "etiqueta": "whoever",
+       "texto": "quien sea · We have to find whoever did this."
+      },
+      {
+       "etiqueta": "however",
+       "texto": "como sea · You can use the money however you like."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "Whatever you do, do it with determination.",
+       "es": "Hagas lo que hagas, hazlo con determinación."
+      },
+      {
+       "en": "Whoever wins the game gets the prize.",
+       "es": "Quien gane el partido se lleva el premio."
+      },
+      {
+       "en": "However hard I try, I can't do it.",
+       "es": "Por mucho que lo intente, no puedo."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Whoever** es para personas; **whatever** para cosas.",
+      "**Whichever** cuando hay **pocas opciones** a elegir.",
+      "En español casi siempre va **subjuntivo**: lo que **quieras**, cuando **quieras**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: whatever para personas",
+    "contenido": {
+     "texto": "Para personas, whoever.",
+     "pares": [
+      {
+       "es": "Quien sea",
+       "mal": "whatever did this",
+       "bien": "whoever did this"
+      },
+      {
+       "es": "Por mucho que",
+       "mal": "whatever hard I try",
+       "bien": "however hard I try"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

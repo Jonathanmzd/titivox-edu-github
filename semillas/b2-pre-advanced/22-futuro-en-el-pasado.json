@@ -1,0 +1,394 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "futuro-en-el-pasado",
+  "nombre_corto": "S22",
+  "titulo": "Futuro en el pasado",
+  "descripcion": "Would, was going to, was getting, would be doing, would have done, was about to, was due to...",
+  "orden": 22,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el futuro en el pasado: hablar desde el pasado de algo que entonces era futuro: will → would, am going to → was going to, presente continuo → pasado continuo, will be + -ing → would be + -ing, will have + participio → would have + participio, y las expresiones was/were about to, on the verge of, was/were to y was/were due to. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We thought he ___ win the election.\", \"opciones\": [\"is going to\", \"would\", \"will\"], \"correcta\": \"would\", \"pista\": \"will → would\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We thought he ___ win the election.",
+      "opciones": [
+       "is going to",
+       "would",
+       "will"
+      ],
+      "correcta": "would",
+      "pista": "will → would"
+     },
+     {
+      "frase": "We ___ going to have a drink, but the boss made us stay.",
+      "opciones": [
+       "were",
+       "had",
+       "are"
+      ],
+      "correcta": "were",
+      "pista": "going to en pasado"
+     },
+     {
+      "frase": "She was ___ married soon.",
+      "opciones": [
+       "getting",
+       "got",
+       "get"
+      ],
+      "correcta": "getting",
+      "pista": "plan en pasado"
+     },
+     {
+      "frase": "She told her mother she wouldn't be ___ home.",
+      "opciones": [
+       "going",
+       "go",
+       "gone"
+      ],
+      "correcta": "going",
+      "pista": "would be + -ing"
+     },
+     {
+      "frase": "He said he would have ___ the book in two weeks.",
+      "opciones": [
+       "finish",
+       "finishing",
+       "finished"
+      ],
+      "correcta": "finished",
+      "pista": "would have + participio"
+     },
+     {
+      "frase": "I was about ___ confess, but she stopped me.",
+      "opciones": [
+       "of",
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "a punto de"
+     },
+     {
+      "frase": "I was on the verge of ___ something.",
+      "opciones": [
+       "to say",
+       "saying",
+       "say"
+      ],
+      "correcta": "saying",
+      "pista": "+ -ing"
+     },
+     {
+      "frase": "The victim was ___ arrive home for his wedding.",
+      "opciones": [
+       "due",
+       "to",
+       "about"
+      ],
+      "correcta": "to",
+      "pista": "estaba previsto"
+     },
+     {
+      "frase": "He was due ___ leave on Saturday, but the judge didn't allow it.",
+      "opciones": [
+       "of",
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "previsto"
+     },
+     {
+      "frase": "I knew you ___ like it.",
+      "opciones": [
+       "will",
+       "would",
+       "are going to"
+      ],
+      "correcta": "would",
+      "pista": "will → would"
+     },
+     {
+      "frase": "They were going to call, but they ___.",
+      "opciones": [
+       "didn't",
+       "don't",
+       "won't"
+      ],
+      "correcta": "didn't",
+      "pista": "no pasó"
+     },
+     {
+      "frase": "He promised he ___ be late.",
+      "opciones": [
+       "won't",
+       "doesn't",
+       "wouldn't"
+      ],
+      "correcta": "wouldn't",
+      "pista": "promesa en pasado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Pensábamos que ganaría\", \"en\": \"We thought he would win\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Pensábamos que ganaría",
+      "en": "We thought he would win"
+     },
+     {
+      "es": "Íbamos a tomar algo",
+      "en": "We were going to have a drink"
+     },
+     {
+      "es": "Ella se iba a casar pronto",
+      "en": "She was getting married soon"
+     },
+     {
+      "es": "Dijo que habría terminado en dos semanas",
+      "en": "He said he would have finished in two weeks"
+     },
+     {
+      "es": "Estaba a punto de confesar",
+      "en": "I was about to confess"
+     },
+     {
+      "es": "Él tenía que irse el sábado",
+      "en": "He was due to leave on Saturday"
+     },
+     {
+      "es": "Prometió que no llegaría tarde",
+      "en": "He promised he wouldn't be late"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Pensábamos que ganaría\", \"correcta\": \"We thought he would win.\", \"incorrecta\": \"We thought he will win.\", \"motivo\": \"En el pasado, will pasa a would.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Pensábamos que ganaría",
+      "correcta": "We thought he would win.",
+      "incorrecta": "We thought he will win.",
+      "motivo": "En el pasado, will pasa a would."
+     },
+     {
+      "pregunta": "Íbamos a tomar algo pero no pudimos",
+      "correcta": "We were going to have a drink.",
+      "incorrecta": "We are going to have a drink yesterday.",
+      "motivo": "Going to en el pasado: was/were going to."
+     },
+     {
+      "pregunta": "Estaba a punto de confesar",
+      "correcta": "I was about to confess.",
+      "incorrecta": "I was about confessing.",
+      "motivo": "Was about va con to + verbo."
+     },
+     {
+      "pregunta": "Dijo que habría terminado",
+      "correcta": "He said he would have finished.",
+      "incorrecta": "He said he will have finish.",
+      "motivo": "Will have pasa a would have + participio."
+     },
+     {
+      "pregunta": "Tenía previsto irse el sábado",
+      "correcta": "He was due to leave on Saturday.",
+      "incorrecta": "He was due leaving on Saturday.",
+      "motivo": "Was due va con to + verbo."
+     },
+     {
+      "pregunta": "Estaba a punto de decirlo",
+      "correcta": "I was on the verge of saying it.",
+      "incorrecta": "I was on the verge to say it.",
+      "motivo": "On the verge of va seguido de -ing."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Pensábamos que ganaría las elecciones.\", \"en\": [\"We thought he would win the election.\", \"We thought that he would win the election.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Pensábamos que ganaría las elecciones.",
+      "en": [
+       "We thought he would win the election.",
+       "We thought that he would win the election."
+      ]
+     },
+     {
+      "es": "Íbamos a tomar algo después del trabajo, pero el jefe nos hizo quedarnos.",
+      "en": [
+       "We were going to have a drink after work, but the boss made us stay."
+      ]
+     },
+     {
+      "es": "Le dijo a su madre que no iría a casa ese verano.",
+      "en": [
+       "She told her mother that she wouldn't be going home that summer.",
+       "She told her mother she wouldn't be going home that summer."
+      ]
+     },
+     {
+      "es": "Dijo que habría terminado el libro en dos semanas.",
+      "en": [
+       "He said he would have finished the book in two weeks.",
+       "He said that he would have finished the book in two weeks."
+      ]
+     },
+     {
+      "es": "Estaba a punto de confesar lo que había hecho.",
+      "en": [
+       "I was about to confess what I had done."
+      ]
+     },
+     {
+      "es": "Tenía que irse el sábado, pero el juez no lo permitió.",
+      "en": [
+       "He was due to leave on Saturday, but the judge didn't allow it."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "El futuro visto desde el pasado",
+    "contenido": {
+     "parrafos": [
+      "Para hablar de algo que **era futuro** en un momento del pasado, cada forma de futuro da **un paso atrás**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Formas de futuro",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "will → would",
+       "texto": "We think he will win. → We thought he would win."
+      },
+      {
+       "etiqueta": "am going to → was going to",
+       "texto": "We were going to have a drink, but the boss made us stay."
+      },
+      {
+       "etiqueta": "presente continuo → pasado continuo",
+       "texto": "She was getting married soon."
+      },
+      {
+       "etiqueta": "will be + -ing → would be + -ing",
+       "texto": "She told her mother she wouldn't be going home that summer."
+      },
+      {
+       "etiqueta": "will have + participio → would have + participio",
+       "texto": "He said he would have finished the book in two weeks."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Expresiones de futuro",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "am about to → was about to",
+       "texto": "I was about to confess, but she told me not to."
+      },
+      {
+       "etiqueta": "on the verge of → was on the verge of",
+       "texto": "I was on the verge of saying something."
+      },
+      {
+       "etiqueta": "am to → was to",
+       "texto": "The victim was to arrive home for his wedding."
+      },
+      {
+       "etiqueta": "am due to → was due to",
+       "texto": "He was due to leave on Saturday, but the judge didn't allow it."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Muchas veces el plan **no se cumplió**: We were going to..., **but**...",
+      "Es lo mismo que pasa en el **estilo indirecto**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: dejar will en el pasado",
+    "contenido": {
+     "texto": "Desde el pasado, will es would.",
+     "pares": [
+      {
+       "es": "Sabía que vendrías",
+       "mal": "I knew you will come.",
+       "bien": "I knew you would come."
+      },
+      {
+       "es": "Íbamos a salir",
+       "mal": "We are going to go out yesterday.",
+       "bien": "We were going to go out."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

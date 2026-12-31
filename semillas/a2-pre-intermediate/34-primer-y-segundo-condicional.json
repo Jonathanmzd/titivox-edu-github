@@ -1,0 +1,376 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "primer-y-segundo-condicional",
+  "nombre_corto": "S34",
+  "titulo": "Primer y segundo condicional",
+  "descripcion": "Qué es posible (primer condicional) y qué es imaginario (segundo condicional): cómo elegir entre los dos.",
+  "orden": 34,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la diferencia entre el primer condicional (situaciones posibles: if + presente, will) y el segundo (situaciones irreales: if + pasado, would). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"If you study, you ___ pass.\", \"opciones\": [\"will\", \"would\"], \"correcta\": \"will\", \"pista\": \"posible\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "If you study, you ___ pass.",
+      "opciones": [
+       "will",
+       "would"
+      ],
+      "correcta": "will",
+      "pista": "posible"
+     },
+     {
+      "frase": "If I won the lottery, I ___ buy a yacht.",
+      "opciones": [
+       "would",
+       "will"
+      ],
+      "correcta": "would",
+      "pista": "irreal"
+     },
+     {
+      "frase": "If he doesn't call, you ___ tell me.",
+      "opciones": [
+       "should",
+       "would"
+      ],
+      "correcta": "should",
+      "pista": "posible"
+     },
+     {
+      "frase": "If I had a better salary, I ___ travel more.",
+      "opciones": [
+       "could",
+       "can"
+      ],
+      "correcta": "could",
+      "pista": "irreal"
+     },
+     {
+      "frase": "If your room ___ tidy, you can leave.",
+      "opciones": [
+       "is",
+       "were"
+      ],
+      "correcta": "is",
+      "pista": "posible"
+     },
+     {
+      "frase": "If I ___ you, I might wait.",
+      "opciones": [
+       "were",
+       "am"
+      ],
+      "correcta": "were",
+      "pista": "irreal"
+     },
+     {
+      "frase": "If it rains tomorrow, we ___ stay home.",
+      "opciones": [
+       "will",
+       "would"
+      ],
+      "correcta": "will",
+      "pista": "posible"
+     },
+     {
+      "frase": "If I ___ a bird, I would fly.",
+      "opciones": [
+       "were",
+       "am"
+      ],
+      "correcta": "were",
+      "pista": "irreal"
+     },
+     {
+      "frase": "If she ___ time, she'll come.",
+      "opciones": [
+       "has",
+       "had"
+      ],
+      "correcta": "has",
+      "pista": "posible"
+     },
+     {
+      "frase": "If I ___ rich, I would travel.",
+      "opciones": [
+       "were",
+       "am"
+      ],
+      "correcta": "were",
+      "pista": "irreal"
+     },
+     {
+      "frase": "If they win, they ___ celebrate.",
+      "opciones": [
+       "will",
+       "would"
+      ],
+      "correcta": "will",
+      "pista": "posible"
+     },
+     {
+      "frase": "If we ___ a car, we would drive.",
+      "opciones": [
+       "had",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "irreal"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Si estudias, aprobarás\", \"en\": \"If you study you will pass\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Si estudias, aprobarás",
+      "en": "If you study you will pass"
+     },
+     {
+      "es": "Si ganara la lotería, compraría un yate",
+      "en": "If I won the lottery I would buy a yacht"
+     },
+     {
+      "es": "Si tu cuarto está ordenado, puedes salir",
+      "en": "If your room is tidy you can leave"
+     },
+     {
+      "es": "Si yo fuera tú, esperaría",
+      "en": "If I were you I might wait"
+     },
+     {
+      "es": "Si llueve mañana, nos quedaremos en casa",
+      "en": "If it rains tomorrow we will stay home"
+     },
+     {
+      "es": "Si fuera un pájaro, volaría",
+      "en": "If I were a bird I would fly"
+     },
+     {
+      "es": "Si ellos ganan, celebrarán",
+      "en": "If they win they will celebrate"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Si estudias, aprobarás (posible)\", \"correcta\": \"If you study, you will pass.\", \"incorrecta\": \"If you studied, you will pass.\", \"motivo\": \"Una situación posible va en primer condicional: if + presente.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Si estudias, aprobarás (posible)",
+      "correcta": "If you study, you will pass.",
+      "incorrecta": "If you studied, you will pass.",
+      "motivo": "Una situación posible va en primer condicional: if + presente."
+     },
+     {
+      "pregunta": "Si ganara la lotería (imaginario)",
+      "correcta": "If I won the lottery, I would buy a yacht.",
+      "incorrecta": "If I win the lottery, I would buy a yacht.",
+      "motivo": "Una situación imaginaria va en segundo condicional: if + pasado."
+     },
+     {
+      "pregunta": "Si llueve mañana (posible)",
+      "correcta": "If it rains, we will stay home.",
+      "incorrecta": "If it rained, we will stay home.",
+      "motivo": "En el primer condicional la parte con if va en presente."
+     },
+     {
+      "pregunta": "Si fuera un pájaro (imaginario)",
+      "correcta": "If I were a bird, I would fly.",
+      "incorrecta": "If I am a bird, I would fly.",
+      "motivo": "En el segundo condicional se usa were, no am."
+     },
+     {
+      "pregunta": "Si tiene tiempo (posible)",
+      "correcta": "If she has time, she'll come.",
+      "incorrecta": "If she will have time, she'll come.",
+      "motivo": "Con if se usa presente, no will."
+     },
+     {
+      "pregunta": "Si tuviéramos un coche (imaginario)",
+      "correcta": "If we had a car, we would drive.",
+      "incorrecta": "If we had a car, we will drive.",
+      "motivo": "En el segundo condicional el resultado lleva would, no will."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Si estudias, aprobarás.\", \"en\": [\"If you study, you will pass.\", \"If you study, you'll pass.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Si estudias, aprobarás.",
+      "en": [
+       "If you study, you will pass.",
+       "If you study, you'll pass."
+      ]
+     },
+     {
+      "es": "Si ganara la lotería, compraría un yate.",
+      "en": [
+       "If I won the lottery, I would buy a yacht.",
+       "If I won the lottery, I'd buy a yacht."
+      ]
+     },
+     {
+      "es": "Si llueve mañana, nos quedaremos en casa.",
+      "en": [
+       "If it rains tomorrow, we will stay at home.",
+       "If it rains tomorrow, we'll stay at home.",
+       "If it rains tomorrow, we will stay home.",
+       "If it rains tomorrow, we'll stay home."
+      ]
+     },
+     {
+      "es": "Si fuera un pájaro, volaría.",
+      "en": [
+       "If I were a bird, I would fly.",
+       "If I were a bird, I'd fly."
+      ]
+     },
+     {
+      "es": "Si ellos ganan, celebrarán.",
+      "en": [
+       "If they win, they will celebrate.",
+       "If they win, they'll celebrate."
+      ]
+     },
+     {
+      "es": "Si tuviéramos un coche, conduciríamos.",
+      "en": [
+       "If we had a car, we would drive.",
+       "If we had a car, we'd drive."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Posible o imaginario?",
+    "contenido": {
+     "parrafos": [
+      "La diferencia entre los dos condicionales es **qué tan real** es la situación. Si es **posible**, primer condicional. Si es **imaginaria**, segundo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Primer condicional: situaciones posibles",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Parte con if",
+       "texto": "presente  ·  If you study…"
+      },
+      {
+       "etiqueta": "Resultado",
+       "texto": "will / imperativo / modal  ·  …you will pass the exam."
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "If he doesn't call, you should tell me immediately.  ·  If your room is tidy, you can leave."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Segundo condicional: situaciones irreales",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Parte con if",
+       "texto": "pasado  ·  If I won the lottery…"
+      },
+      {
+       "etiqueta": "Resultado",
+       "texto": "would / could / might + infinitivo  ·  …I would buy a yacht."
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "If I had a better salary, I could travel more.  ·  If I were you, I might wait before making a decision."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Posible** → **if + presente, will**. **Imaginario** → **if + pasado, would**.",
+      "En ninguno se usa **will** ni **would** después de **if**.",
+      "En el segundo condicional, con to be se usa **were**: If I **were** a bird."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mezclar los dos",
+    "contenido": {
+     "texto": "Si la parte con if va en pasado, el resultado lleva would; si va en presente, will.",
+     "pares": [
+      {
+       "es": "Si ganara la lotería",
+       "mal": "If I win the lottery, I would buy a yacht.",
+       "bien": "If I won the lottery, I would buy a yacht."
+      },
+      {
+       "es": "Si tuviéramos un coche",
+       "mal": "If we had a car, we will drive.",
+       "bien": "If we had a car, we would drive."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

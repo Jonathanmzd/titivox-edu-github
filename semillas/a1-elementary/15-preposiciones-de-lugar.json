@@ -1,0 +1,429 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "preposiciones-de-lugar",
+  "nombre_corto": "S15",
+  "titulo": "Preposiciones de lugar",
+  "descripcion": "At, in y on para decir dónde: un punto, un espacio, una superficie, el transporte y los medios.",
+  "orden": 15,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las preposiciones de lugar at (un punto, casa, trabajo, tiendas, actividades), in (un espacio, ciudades y países, agua, coche, material impreso) y on (una superficie, piso, transporte público, medios). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The keys are ___ the table.\", \"opciones\": [\"at\", \"in\", \"on\"], \"correcta\": \"on\", \"pista\": \"una superficie\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The keys are ___ the table.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "una superficie"
+     },
+     {
+      "frase": "She is ___ the classroom.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "in",
+      "pista": "un espacio cerrado"
+     },
+     {
+      "frase": "I am ___ home.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "at",
+      "pista": "casa"
+     },
+     {
+      "frase": "He lives ___ London.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "in",
+      "pista": "una ciudad"
+     },
+     {
+      "frase": "We are ___ a concert.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "at",
+      "pista": "una actividad"
+     },
+     {
+      "frase": "I read it ___ the newspaper.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "in",
+      "pista": "material impreso"
+     },
+     {
+      "frase": "She is ___ the bus.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "transporte público"
+     },
+     {
+      "frase": "They swim ___ the sea.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "in",
+      "pista": "agua"
+     },
+     {
+      "frase": "I saw it ___ TV.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "un medio"
+     },
+     {
+      "frase": "The shop is ___ the left.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "izquierda"
+     },
+     {
+      "frase": "The cat is ___ the sofa.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "una superficie"
+     },
+     {
+      "frase": "Wait ___ the traffic light.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "at",
+      "pista": "un punto"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Las llaves están sobre la mesa\", \"en\": \"The keys are on the table\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Las llaves están sobre la mesa",
+      "en": "The keys are on the table"
+     },
+     {
+      "es": "Ella está en el aula",
+      "en": "She is in the classroom"
+     },
+     {
+      "es": "Estoy en casa",
+      "en": "I am at home"
+     },
+     {
+      "es": "Él vive en Londres",
+      "en": "He lives in London"
+     },
+     {
+      "es": "Estamos en un concierto",
+      "en": "We are at a concert"
+     },
+     {
+      "es": "Ella está en el autobús",
+      "en": "She is on the bus"
+     },
+     {
+      "es": "Lo vi en la televisión",
+      "en": "I saw it on TV"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"En casa\", \"correcta\": \"I am at home.\", \"incorrecta\": \"I am in home.\", \"motivo\": \"Con home se usa at: at home.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "En casa",
+      "correcta": "I am at home.",
+      "incorrecta": "I am in home.",
+      "motivo": "Con home se usa at: at home."
+     },
+     {
+      "pregunta": "En el autobús",
+      "correcta": "She is on the bus.",
+      "incorrecta": "She is in the bus.",
+      "motivo": "Con el transporte público se usa on: on the bus."
+     },
+     {
+      "pregunta": "En el periódico",
+      "correcta": "I read it in the newspaper.",
+      "incorrecta": "I read it on the newspaper.",
+      "motivo": "Con el material impreso se usa in: in the newspaper."
+     },
+     {
+      "pregunta": "Sobre la mesa",
+      "correcta": "The keys are on the table.",
+      "incorrecta": "The keys are in the table.",
+      "motivo": "Con una superficie se usa on: on the table."
+     },
+     {
+      "pregunta": "En la puerta",
+      "correcta": "He is at the door.",
+      "incorrecta": "He is in the door.",
+      "motivo": "Con un punto concreto se usa at: at the door."
+     },
+     {
+      "pregunta": "Dentro del coche",
+      "correcta": "I am in the car.",
+      "incorrecta": "I am on the car.",
+      "motivo": "Con un coche se usa in: in the car."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Estoy en casa.\", \"en\": [\"I am at home.\", \"I'm at home.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Estoy en casa.",
+      "en": [
+       "I am at home.",
+       "I'm at home."
+      ]
+     },
+     {
+      "es": "Las llaves están sobre la mesa.",
+      "en": [
+       "The keys are on the table."
+      ]
+     },
+     {
+      "es": "Él vive en Londres.",
+      "en": [
+       "He lives in London."
+      ]
+     },
+     {
+      "es": "Ella está en el autobús.",
+      "en": [
+       "She is on the bus.",
+       "She's on the bus."
+      ]
+     },
+     {
+      "es": "Lo vi en la televisión.",
+      "en": [
+       "I saw it on TV.",
+       "I saw it on television."
+      ]
+     },
+     {
+      "es": "Estamos en un concierto.",
+      "en": [
+       "We are at a concert.",
+       "We're at a concert."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "At, in, on",
+    "contenido": {
+     "parrafos": [
+      "Para decir **dónde**, **at** señala un punto, **in** un espacio donde cabes dentro y **on** una superficie o un transporte público."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "AT: un punto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Un punto",
+       "texto": "at the door  ·  at the traffic light"
+      },
+      {
+       "etiqueta": "Principio y final",
+       "texto": "at the top of the stairs  ·  at the end of the street"
+      },
+      {
+       "etiqueta": "Actividades",
+       "texto": "at a party  ·  at a concert  ·  at the cinema"
+      },
+      {
+       "etiqueta": "Estudio, casa, trabajo",
+       "texto": "at school  ·  at university  ·  at home  ·  at work"
+      },
+      {
+       "etiqueta": "Tiendas",
+       "texto": "at the bakery  ·  at the chemist's"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "IN: un espacio",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Espacio con volumen",
+       "texto": "in the bag  ·  in the classroom  ·  in a box"
+      },
+      {
+       "etiqueta": "Territorios",
+       "texto": "in London  ·  in Europe  ·  in the world"
+      },
+      {
+       "etiqueta": "Coche",
+       "texto": "in the car  ·  in a van"
+      },
+      {
+       "etiqueta": "Agua",
+       "texto": "in the sea  ·  in a river  ·  in the swimming pool"
+      },
+      {
+       "etiqueta": "Material impreso",
+       "texto": "in a book  ·  in the newspaper"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "ON: una superficie",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Superficies",
+       "texto": "on the table  ·  on the carpet  ·  on the sofa"
+      },
+      {
+       "etiqueta": "Pisos",
+       "texto": "on the first floor"
+      },
+      {
+       "etiqueta": "Derecha e izquierda",
+       "texto": "on the right  ·  on the left"
+      },
+      {
+       "etiqueta": "Transporte público",
+       "texto": "on the bus  ·  on the train  ·  on a plane"
+      },
+      {
+       "etiqueta": "Medios",
+       "texto": "on the radio  ·  on TV  ·  on the Internet"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Se dice **in the car**, pero **on the bus**: coche (un espacio), transporte público (se sube).",
+      "**At home**, **at work**, **at school**: sin artículo.",
+      "**In** el periódico y los libros; **on** la televisión y la radio."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: in con el transporte",
+    "contenido": {
+     "texto": "El transporte público lleva on, no in.",
+     "pares": [
+      {
+       "es": "En el autobús",
+       "mal": "She is in the bus.",
+       "bien": "She is on the bus."
+      },
+      {
+       "es": "En casa",
+       "mal": "I am in home.",
+       "bien": "I am at home."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "infinitivo-o-gerundio-patrones",
+  "nombre_corto": "S19",
+  "titulo": "Infinitivo o gerundio: patrones verbales",
+  "descripcion": "To + verbo, verbo sin to o -ing según lo que va antes, también después de hear/see.",
+  "orden": 19,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: patrones con to + infinitivo (propósito, ciertos adjetivos, it + be + adjetivo, sustantivos como decision/advice, would like, to be honest, enough/too, something/anything, what/how, superlativos y first), infinitivo sin to (modales, make/let/help + objeto, had better, would rather, hear/see para una acción completa) y -ing (sujeto, preposición, spend/waste, it's no use, there's no point, have difficulty, hear/see para una acción en curso). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I'm glad ___ you are OK.\", \"opciones\": [\"to know\", \"know\", \"knowing\"], \"correcta\": \"to know\", \"pista\": \"después de adjetivo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I'm glad ___ you are OK.",
+      "opciones": [
+       "to know",
+       "know",
+       "knowing"
+      ],
+      "correcta": "to know",
+      "pista": "después de adjetivo"
+     },
+     {
+      "frase": "It was so nice of her ___ that.",
+      "opciones": [
+       "to say",
+       "say",
+       "saying"
+      ],
+      "correcta": "to say",
+      "pista": "it + be + adjetivo"
+     },
+     {
+      "frase": "Nobody liked the decision ___ taxes.",
+      "opciones": [
+       "increase",
+       "increasing",
+       "to increase"
+      ],
+      "correcta": "to increase",
+      "pista": "después de sustantivo"
+     },
+     {
+      "frase": "___ be honest, I didn't want to go.",
+      "opciones": [
+       "To",
+       "(nada)",
+       "For"
+      ],
+      "correcta": "To",
+      "pista": "expresión"
+     },
+     {
+      "frase": "There's a lot ___ before we can go.",
+      "opciones": [
+       "do",
+       "to do",
+       "doing"
+      ],
+      "correcta": "to do",
+      "pista": "cuantificador"
+     },
+     {
+      "frase": "We need someone ___ us.",
+      "opciones": [
+       "helping",
+       "help",
+       "to help"
+      ],
+      "correcta": "to help",
+      "pista": "someone + to"
+     },
+     {
+      "frase": "He is the best player ___ in Scotland.",
+      "opciones": [
+       "ever play",
+       "to ever play",
+       "ever playing"
+      ],
+      "correcta": "to ever play",
+      "pista": "superlativo"
+     },
+     {
+      "frase": "I was the first ___.",
+      "opciones": [
+       "arriving",
+       "to arrive",
+       "arrive"
+      ],
+      "correcta": "to arrive",
+      "pista": "the first"
+     },
+     {
+      "frase": "He should ___ home by now.",
+      "opciones": [
+       "to be",
+       "being",
+       "be"
+      ],
+      "correcta": "be",
+      "pista": "modal"
+     },
+     {
+      "frase": "I'd rather ___ out another day.",
+      "opciones": [
+       "to go",
+       "going",
+       "go"
+      ],
+      "correcta": "go",
+      "pista": "would rather"
+     },
+     {
+      "frase": "It's no good ___ to cover a lie.",
+      "opciones": [
+       "try",
+       "trying",
+       "to try"
+      ],
+      "correcta": "trying",
+      "pista": "it's no good"
+     },
+     {
+      "frase": "I saw them ___ in the park. It was long.",
+      "opciones": [
+       "kiss",
+       "kissing",
+       "to kiss"
+      ],
+      "correcta": "kissing",
+      "pista": "acción en curso"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me alegra saber que estás bien\", \"en\": \"I'm glad to know you are OK\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me alegra saber que estás bien",
+      "en": "I'm glad to know you are OK"
+     },
+     {
+      "es": "No hay nada que hacer en este pueblo",
+      "en": "There's nothing to do in this town"
+     },
+     {
+      "es": "Fui el primero en llegar",
+      "en": "I was the first to arrive"
+     },
+     {
+      "es": "No sirve de nada discutir",
+      "en": "There's no point arguing"
+     },
+     {
+      "es": "Nos costó encontrar el camino",
+      "en": "We had a hard time finding our way"
+     },
+     {
+      "es": "Los vi besarse en el parque",
+      "en": "I saw them kiss in the park"
+     },
+     {
+      "es": "Oí a alguien gritar tu nombre",
+      "en": "I heard someone shout your name"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No hay nada que hacer\", \"correcta\": \"There's nothing to do here.\", \"incorrecta\": \"There's nothing doing here.\", \"motivo\": \"Después de nothing, something, anything va to + verbo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No hay nada que hacer",
+      "correcta": "There's nothing to do here.",
+      "incorrecta": "There's nothing doing here.",
+      "motivo": "Después de nothing, something, anything va to + verbo."
+     },
+     {
+      "pregunta": "No tiene sentido discutir",
+      "correcta": "There's no point arguing.",
+      "incorrecta": "There's no point to argue.",
+      "motivo": "There's no point va seguido de -ing."
+     },
+     {
+      "pregunta": "Fue el primero en llegar",
+      "correcta": "He was the first to arrive.",
+      "incorrecta": "He was the first arriving.",
+      "motivo": "Después de the first va to + verbo."
+     },
+     {
+      "pregunta": "Me ayudó a mover la mesa",
+      "correcta": "He helped me move the table.",
+      "incorrecta": "He helped me moving the table.",
+      "motivo": "Help + objeto va con el verbo sin to (o con to)."
+     },
+     {
+      "pregunta": "Mejor no digas nada",
+      "correcta": "You'd better not say anything.",
+      "incorrecta": "You'd better not to say anything.",
+      "motivo": "Después de had better va el verbo sin to."
+     },
+     {
+      "pregunta": "Tuvimos problemas para encontrarlo",
+      "correcta": "We had trouble finding it.",
+      "incorrecta": "We had trouble to find it.",
+      "motivo": "Have trouble/difficulty va seguido de -ing."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me alegra saber que estás bien.\", \"en\": [\"I'm glad to know you are OK.\", \"I'm glad to know you're OK.\", \"I'm glad to know that you are OK.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me alegra saber que estás bien.",
+      "en": [
+       "I'm glad to know you are OK.",
+       "I'm glad to know you're OK.",
+       "I'm glad to know that you are OK."
+      ]
+     },
+     {
+      "es": "Para ser sincero, no quería ir a la conferencia.",
+      "en": [
+       "To be honest, I didn't want to go to the conference."
+      ]
+     },
+     {
+      "es": "Fui el primero en llegar.",
+      "en": [
+       "I was the first to arrive.",
+       "I was the first one to arrive."
+      ]
+     },
+     {
+      "es": "No tiene sentido discutir. Paremos.",
+      "en": [
+       "There's no point arguing. Let's stop.",
+       "There is no point arguing. Let's stop.",
+       "There's no point in arguing. Let's stop."
+      ]
+     },
+     {
+      "es": "Nos costó encontrar el camino de vuelta.",
+      "en": [
+       "We had a hard time finding our way back.",
+       "We had difficulty finding our way back.",
+       "We had trouble finding our way back."
+      ]
+     },
+     {
+      "es": "Oí a alguien gritar tu nombre.",
+      "en": [
+       "I heard someone shout your name.",
+       "I heard somebody shout your name."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Patrones de B1+",
+    "contenido": {
+     "parrafos": [
+      "Además de lo visto en B1, hay más casos que piden **to**, **sin to** o **-ing**. Lo que decide es **lo que va antes**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "to + infinitivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Adjetivos · it + be + adjetivo",
+       "texto": "I'm glad to know you are OK. · It's fantastic to be here."
+      },
+      {
+       "etiqueta": "Sustantivos de verbos con to",
+       "texto": "the decision to increase taxes · his father's advice to stay calm"
+      },
+      {
+       "etiqueta": "Expresiones",
+       "texto": "To be honest... · To tell you the truth... · To begin with..."
+      },
+      {
+       "etiqueta": "Cuantificadores · something/anything",
+       "texto": "There's a lot to do. · There's nothing to do. · We need someone to help us."
+      },
+      {
+       "etiqueta": "Superlativos y the first",
+       "texto": "the best player to ever play · I was the first to arrive."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sin to y con -ing",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sin to: modales, make/let/help",
+       "texto": "He should be home by now. · They won't let me express myself."
+      },
+      {
+       "etiqueta": "Sin to: had better, would rather",
+       "texto": "You'd better not say anything. · I'd rather go out another day."
+      },
+      {
+       "etiqueta": "-ing: expresiones",
+       "texto": "It's no use / It's no good / There's no point / have difficulty / have a hard time"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "It's no good trying to cover a lie. · We had a hard time finding our way back."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "hear, see, notice, watch",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "+ verbo sin to: acción completa (corta)",
+       "texto": "I saw them kiss in the park. · I heard someone shout your name."
+      },
+      {
+       "etiqueta": "+ -ing: acción larga o en curso",
+       "texto": "I saw them kissing in the park. · I heard them arguing."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: to después de had better o would rather",
+    "contenido": {
+     "texto": "Van con el verbo base.",
+     "pares": [
+      {
+       "es": "Mejor no lo digas",
+       "mal": "You'd better not to say it.",
+       "bien": "You'd better not say it."
+      },
+      {
+       "es": "Prefiero ir otro día",
+       "mal": "I'd rather to go another day.",
+       "bien": "I'd rather go another day."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

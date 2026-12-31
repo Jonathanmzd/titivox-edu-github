@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2020", "DOM"],
+    "jsx": "react-jsx",
+    "paths": {
+      "@titivox-edu/api": ["../api/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}

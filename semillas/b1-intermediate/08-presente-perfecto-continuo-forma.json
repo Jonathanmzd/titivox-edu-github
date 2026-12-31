@@ -1,0 +1,396 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "presente-perfecto-continuo-forma",
+  "nombre_corto": "S8",
+  "titulo": "Presente perfecto continuo: forma",
+  "descripcion": "Have/has been + verbo-ing en afirmativa, negativa, pregunta y respuesta corta.",
+  "orden": 8,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la forma del presente perfecto continuo: have/has been + verbo-ing (I've been working, she hasn't been working, Have you been working?). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I have ___ working all day.\", \"opciones\": [\"being\", \"been\", \"be\"], \"correcta\": \"been\", \"pista\": \"have + been\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I have ___ working all day.",
+      "opciones": [
+       "being",
+       "been",
+       "be"
+      ],
+      "correcta": "been",
+      "pista": "have + been"
+     },
+     {
+      "frase": "She ___ been studying.",
+      "opciones": [
+       "has",
+       "have",
+       "is"
+      ],
+      "correcta": "has",
+      "pista": "she"
+     },
+     {
+      "frase": "They haven't been ___ well.",
+      "opciones": [
+       "sleep",
+       "sleeping",
+       "slept"
+      ],
+      "correcta": "sleeping",
+      "pista": "-ing"
+     },
+     {
+      "frase": "___ you been waiting long?",
+      "opciones": [
+       "Have",
+       "Are",
+       "Has"
+      ],
+      "correcta": "Have",
+      "pista": "pregunta · you"
+     },
+     {
+      "frase": "He's been ___ for an hour.",
+      "opciones": [
+       "ran",
+       "running",
+       "run"
+      ],
+      "correcta": "running",
+      "pista": "-ing"
+     },
+     {
+      "frase": "Has it been raining? Yes, it ___.",
+      "opciones": [
+       "have",
+       "has",
+       "is"
+      ],
+      "correcta": "has",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "We ___ been living here long.",
+      "opciones": [
+       "hasn't",
+       "aren't",
+       "haven't"
+      ],
+      "correcta": "haven't",
+      "pista": "negativa · we"
+     },
+     {
+      "frase": "How long have you been ___ English?",
+      "opciones": [
+       "learn",
+       "learning",
+       "learned"
+      ],
+      "correcta": "learning",
+      "pista": "-ing"
+     },
+     {
+      "frase": "___ she been crying?",
+      "opciones": [
+       "Have",
+       "Is",
+       "Has"
+      ],
+      "correcta": "Has",
+      "pista": "pregunta · she"
+     },
+     {
+      "frase": "Have they been playing? No, they ___.",
+      "opciones": [
+       "hasn't",
+       "didn't",
+       "haven't"
+      ],
+      "correcta": "haven't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "It's ___ snowing since morning.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "been",
+      "pista": "has + been"
+     },
+     {
+      "frase": "You've been ___ a lot lately.",
+      "opciones": [
+       "worked",
+       "working",
+       "work"
+      ],
+      "correcta": "working",
+      "pista": "-ing"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"He estado trabajando todo el día\", \"en\": \"I have been working all day\"}}]"
+    },
+    "banco": [
+     {
+      "es": "He estado trabajando todo el día",
+      "en": "I have been working all day"
+     },
+     {
+      "es": "Ella ha estado estudiando",
+      "en": "She has been studying"
+     },
+     {
+      "es": "¿Llevas mucho esperando?",
+      "en": "Have you been waiting long?"
+     },
+     {
+      "es": "No han estado durmiendo bien",
+      "en": "They haven't been sleeping well"
+     },
+     {
+      "es": "Ha estado lloviendo",
+      "en": "It has been raining"
+     },
+     {
+      "es": "¿Ha estado llorando ella?",
+      "en": "Has she been crying?"
+     },
+     {
+      "es": "Él lleva una hora corriendo",
+      "en": "He has been running for an hour"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"He estado trabajando\", \"correcta\": \"I've been working.\", \"incorrecta\": \"I've working.\", \"motivo\": \"La forma es have + been + -ing: I've been working.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "He estado trabajando",
+      "correcta": "I've been working.",
+      "incorrecta": "I've working.",
+      "motivo": "La forma es have + been + -ing: I've been working."
+     },
+     {
+      "pregunta": "Ella ha estado estudiando",
+      "correcta": "She has been studying.",
+      "incorrecta": "She have been studying.",
+      "motivo": "Con she se usa has."
+     },
+     {
+      "pregunta": "¿Has estado esperando?",
+      "correcta": "Have you been waiting?",
+      "incorrecta": "Are you been waiting?",
+      "motivo": "La pregunta empieza con have/has."
+     },
+     {
+      "pregunta": "No hemos estado durmiendo bien",
+      "correcta": "We haven't been sleeping well.",
+      "incorrecta": "We haven't be sleeping well.",
+      "motivo": "Después de have va been, no be."
+     },
+     {
+      "pregunta": "Ha estado lloviendo",
+      "correcta": "It has been raining.",
+      "incorrecta": "It has been rain.",
+      "motivo": "Después de been va el verbo con -ing."
+     },
+     {
+      "pregunta": "—¿Has estado corriendo? —Sí",
+      "correcta": "Yes, I have.",
+      "incorrecta": "Yes, I have been running been.",
+      "motivo": "La respuesta corta sólo repite el auxiliar: Yes, I have."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"He estado trabajando todo el día.\", \"en\": [\"I have been working all day.\", \"I've been working all day.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "He estado trabajando todo el día.",
+      "en": [
+       "I have been working all day.",
+       "I've been working all day."
+      ]
+     },
+     {
+      "es": "Ella ha estado estudiando mucho.",
+      "en": [
+       "She has been studying a lot.",
+       "She's been studying a lot.",
+       "She has been studying hard.",
+       "She's been studying hard."
+      ]
+     },
+     {
+      "es": "¿Llevas mucho tiempo esperando?",
+      "en": [
+       "Have you been waiting long?",
+       "Have you been waiting for long?",
+       "Have you been waiting a long time?"
+      ]
+     },
+     {
+      "es": "Ha estado lloviendo toda la mañana.",
+      "en": [
+       "It has been raining all morning.",
+       "It's been raining all morning."
+      ]
+     },
+     {
+      "es": "No han estado durmiendo bien.",
+      "en": [
+       "They haven't been sleeping well.",
+       "They have not been sleeping well."
+      ]
+     },
+     {
+      "es": "¿Ha estado llorando ella?",
+      "en": [
+       "Has she been crying?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Have been + -ing",
+    "contenido": {
+     "parrafos": [
+      "El presente perfecto continuo se forma con **have/has + been + verbo-ing**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I have been working. · She has been working."
+      },
+      {
+       "etiqueta": "Contracción",
+       "texto": "I've been working. · She's been working."
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "I haven't been working. · He hasn't been working."
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Have you been working? · Has she been working?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I have. · No, she hasn't."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "I've been working all day.",
+       "es": "He estado trabajando todo el día."
+      },
+      {
+       "en": "Have you been waiting long?",
+       "es": "¿Llevas mucho esperando?"
+      },
+      {
+       "en": "It hasn't been raining.",
+       "es": "No ha estado lloviendo."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Siempre tres partes: **have/has + been + -ing**.",
+      "**Has** con he, she, it.",
+      "En la respuesta corta no va been: Yes, I **have**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: olvidar been",
+    "contenido": {
+     "texto": "Sin been no hay continuo.",
+     "pares": [
+      {
+       "es": "He estado trabajando",
+       "mal": "I have working.",
+       "bien": "I have been working."
+      },
+      {
+       "es": "Ella ha estado esperando",
+       "mal": "She has waiting.",
+       "bien": "She has been waiting."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,395 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "cuantificadores-b1",
+  "nombre_corto": "S35",
+  "titulo": "Cuantificadores",
+  "descripcion": "A lot of, many, much, (a) few, (a) little, a bit of, some, any, no y none.",
+  "orden": 35,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los cuantificadores: a lot of/lots of/plenty of (contables e incontables), many (contables) y much (incontables) en negativas y preguntas, (a) few y (a) little, a bit of, some, any, no y none; a lot sin of al final, none sin sustantivo y some en ofrecimientos y pedidos. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"There aren't ___ people here.\", \"opciones\": [\"a little\", \"much\", \"many\"], \"correcta\": \"many\", \"pista\": \"contable · negativa\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "There aren't ___ people here.",
+      "opciones": [
+       "a little",
+       "much",
+       "many"
+      ],
+      "correcta": "many",
+      "pista": "contable · negativa"
+     },
+     {
+      "frase": "Is there ___ milk?",
+      "opciones": [
+       "much",
+       "many",
+       "a few"
+      ],
+      "correcta": "much",
+      "pista": "incontable · pregunta"
+     },
+     {
+      "frase": "I have ___ friends in this city.",
+      "opciones": [
+       "a few",
+       "a little",
+       "much"
+      ],
+      "correcta": "a few",
+      "pista": "contable · pocos"
+     },
+     {
+      "frase": "Can I have ___ sugar, please?",
+      "opciones": [
+       "many",
+       "a little",
+       "a few"
+      ],
+      "correcta": "a little",
+      "pista": "incontable · poco"
+     },
+     {
+      "frase": "They made cookies and I had ___.",
+      "opciones": [
+       "a lot",
+       "much of",
+       "a lot of"
+      ],
+      "correcta": "a lot",
+      "pista": "al final"
+     },
+     {
+      "frase": "Would you like ___ tea?",
+      "opciones": [
+       "no",
+       "any",
+       "some"
+      ],
+      "correcta": "some",
+      "pista": "ofrecer"
+     },
+     {
+      "frase": "I don't have ___ money.",
+      "opciones": [
+       "no",
+       "some",
+       "any"
+      ],
+      "correcta": "any",
+      "pista": "negativa"
+     },
+     {
+      "frase": "You have many friends, but I have ___.",
+      "opciones": [
+       "any",
+       "none",
+       "no"
+      ],
+      "correcta": "none",
+      "pista": "sin sustantivo"
+     },
+     {
+      "frase": "There's ___ time left. Hurry!",
+      "opciones": [
+       "no",
+       "any",
+       "none"
+      ],
+      "correcta": "no",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "We have ___ of food for the party.",
+      "opciones": [
+       "many",
+       "much",
+       "plenty"
+      ],
+      "correcta": "plenty",
+      "pista": "mucha"
+     },
+     {
+      "frase": "I'm ___ tired today.",
+      "opciones": [
+       "a bit",
+       "a few",
+       "many"
+      ],
+      "correcta": "a bit",
+      "pista": "un poco"
+     },
+     {
+      "frase": "How ___ apples do you want?",
+      "opciones": [
+       "much",
+       "lot",
+       "many"
+      ],
+      "correcta": "many",
+      "pista": "contable"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No hay mucha gente aquí\", \"en\": \"There aren't many people here\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No hay mucha gente aquí",
+      "en": "There aren't many people here"
+     },
+     {
+      "es": "¿Hay mucha leche?",
+      "en": "Is there much milk?"
+     },
+     {
+      "es": "Tengo algunos amigos aquí",
+      "en": "I have a few friends here"
+     },
+     {
+      "es": "¿Me das un poco de azúcar?",
+      "en": "Can I have a little sugar?"
+     },
+     {
+      "es": "¿Quieres té?",
+      "en": "Would you like some tea?"
+     },
+     {
+      "es": "No tengo dinero",
+      "en": "I don't have any money"
+     },
+     {
+      "es": "Tenemos mucha comida",
+      "en": "We have plenty of food"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Me gusta mucho\", \"correcta\": \"I like her a lot.\", \"incorrecta\": \"I like her a lot of.\", \"motivo\": \"Al final de la frase se dice a lot, sin of.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Me gusta mucho",
+      "correcta": "I like her a lot.",
+      "incorrecta": "I like her a lot of.",
+      "motivo": "Al final de la frase se dice a lot, sin of."
+     },
+     {
+      "pregunta": "No tengo ninguno",
+      "correcta": "I have none.",
+      "incorrecta": "I have none friends.",
+      "motivo": "None no lleva sustantivo; con sustantivo se usa no."
+     },
+     {
+      "pregunta": "No hay mucha leche",
+      "correcta": "There isn't much milk.",
+      "incorrecta": "There isn't many milk.",
+      "motivo": "Con incontables (milk) se usa much."
+     },
+     {
+      "pregunta": "¿Quieres té?",
+      "correcta": "Would you like some tea?",
+      "incorrecta": "Would you like any tea?",
+      "motivo": "Para ofrecer se usa some aunque sea pregunta."
+     },
+     {
+      "pregunta": "Tengo pocos amigos",
+      "correcta": "I have a few friends.",
+      "incorrecta": "I have a little friends.",
+      "motivo": "Con contables se usa a few, no a little."
+     },
+     {
+      "pregunta": "No tengo dinero",
+      "correcta": "I don't have any money.",
+      "incorrecta": "I don't have no money.",
+      "motivo": "En inglés no se usan dos negaciones: don't + any."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"No hay mucha gente aquí.\", \"en\": [\"There aren't many people here.\", \"There are not many people here.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "No hay mucha gente aquí.",
+      "en": [
+       "There aren't many people here.",
+       "There are not many people here."
+      ]
+     },
+     {
+      "es": "¿Hay mucha leche?",
+      "en": [
+       "Is there much milk?",
+       "Is there a lot of milk?"
+      ]
+     },
+     {
+      "es": "¿Me das un poco de azúcar, por favor?",
+      "en": [
+       "Can I have a little sugar, please?",
+       "Can I have some sugar, please?",
+       "Could I have a little sugar, please?"
+      ]
+     },
+     {
+      "es": "¿Quieres un poco de té?",
+      "en": [
+       "Would you like some tea?"
+      ]
+     },
+     {
+      "es": "Tienes muchos amigos, pero yo no tengo ninguno.",
+      "en": [
+       "You have many friends, but I have none.",
+       "You have a lot of friends, but I have none."
+      ]
+     },
+     {
+      "es": "Hicieron galletas y comí muchas.",
+      "en": [
+       "They made cookies, and I had lots.",
+       "They made cookies and I had a lot.",
+       "They made cookies, and I had a lot."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Cuánto hay?",
+    "contenido": {
+     "parrafos": [
+      "Los cuantificadores dicen **cuánto** o **cuántos**. Algunos van sólo con **contables**, otros sólo con **incontables** y otros con los dos."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Mucho",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "a lot of / lots of / plenty of",
+       "texto": "contables e incontables · a lot of people, lots of time"
+      },
+      {
+       "etiqueta": "many",
+       "texto": "contables, en negativas y preguntas · not many people"
+      },
+      {
+       "etiqueta": "much",
+       "texto": "incontables, en negativas y preguntas · not much milk"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Poco y nada",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "(a) few",
+       "texto": "contables · a few friends"
+      },
+      {
+       "etiqueta": "(a) little · a bit of",
+       "texto": "incontables · a little sugar, a bit of time"
+      },
+      {
+       "etiqueta": "some",
+       "texto": "afirmativas, ofrecer y pedir · Would you like some tea?"
+      },
+      {
+       "etiqueta": "any",
+       "texto": "negativas y preguntas · I don't have any money."
+      },
+      {
+       "etiqueta": "no · none",
+       "texto": "no + sustantivo · none solo"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Al final de la frase: **a lot**, sin of.",
+      "**None** no va seguido de sustantivo: I have **none**.",
+      "En inglés **no** se usan dos negaciones: I don't have **any**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: doble negación",
+    "contenido": {
+     "texto": "Con don't va any, no no.",
+     "pares": [
+      {
+       "es": "No tengo dinero",
+       "mal": "I don't have no money.",
+       "bien": "I don't have any money."
+      },
+      {
+       "es": "No tengo ninguno",
+       "mal": "I have none friends.",
+       "bien": "I have no friends."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

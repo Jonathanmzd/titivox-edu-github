@@ -1,0 +1,382 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "adjetivos-sin-sustantivo",
+  "nombre_corto": "S6",
+  "titulo": "Adjetivos sin sustantivo",
+  "descripcion": "The rich, the young, the English, the Swiss: the + adjetivo para un grupo de personas.",
+  "orden": 6,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: the + adjetivo para hablar de un grupo de personas (the rich, the young, the poor, the blind, the deaf, the elderly, the needy), the + adjetivo de nacionalidad en -ch, -sh, -ese, -ss (the English, the French, the Chinese, the Swiss) y the + sustantivo plural para las demás (the Brazilians, the Italians); siempre con verbo en plural. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ young are losing faith in democracy.\", \"opciones\": [\"(nada)\", \"The\", \"A\"], \"correcta\": \"The\", \"pista\": \"grupo de personas\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ young are losing faith in democracy.",
+      "opciones": [
+       "(nada)",
+       "The",
+       "A"
+      ],
+      "correcta": "The",
+      "pista": "grupo de personas"
+     },
+     {
+      "frase": "The poor need money, and the ___ want more.",
+      "opciones": [
+       "riches",
+       "rich people's",
+       "rich"
+      ],
+      "correcta": "rich",
+      "pista": "the + adjetivo"
+     },
+     {
+      "frase": "He works for a charity that helps the ___.",
+      "opciones": [
+       "needy",
+       "needy one",
+       "needies"
+      ],
+      "correcta": "needy",
+      "pista": "the + adjetivo"
+     },
+     {
+      "frase": "She attended a school for the ___.",
+      "opciones": [
+       "deaf ones",
+       "deafs",
+       "deaf"
+      ],
+      "correcta": "deaf",
+      "pista": "sin -s"
+     },
+     {
+      "frase": "The English ___ tea.",
+      "opciones": [
+       "love",
+       "loves",
+       "is loving"
+      ],
+      "correcta": "love",
+      "pista": "verbo en plural"
+     },
+     {
+      "frase": "The ___ make great watches.",
+      "opciones": [
+       "Swiss people's",
+       "Swiss",
+       "Swisses"
+      ],
+      "correcta": "Swiss",
+      "pista": "-ss"
+     },
+     {
+      "frase": "The ___ invented paper.",
+      "opciones": [
+       "Chinese",
+       "China",
+       "Chineses"
+      ],
+      "correcta": "Chinese",
+      "pista": "-ese"
+     },
+     {
+      "frase": "The ___ enjoy wine during meals.",
+      "opciones": [
+       "France",
+       "French",
+       "Frenches"
+      ],
+      "correcta": "French",
+      "pista": "-ch"
+     },
+     {
+      "frase": "The ___ have a great Carnival.",
+      "opciones": [
+       "Brazil",
+       "Brazilian",
+       "Brazilians"
+      ],
+      "correcta": "Brazilians",
+      "pista": "+ plural"
+     },
+     {
+      "frase": "The ___ are known for their pasta.",
+      "opciones": [
+       "Italy",
+       "Italians",
+       "Italian"
+      ],
+      "correcta": "Italians",
+      "pista": "+ plural"
+     },
+     {
+      "frase": "The ___ created democracy.",
+      "opciones": [
+       "Greek",
+       "Greece",
+       "Greeks"
+      ],
+      "correcta": "Greeks",
+      "pista": "+ plural"
+     },
+     {
+      "frase": "The elderly ___ more help.",
+      "opciones": [
+       "needs",
+       "need",
+       "is needing"
+      ],
+      "correcta": "need",
+      "pista": "verbo en plural"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Los jóvenes están perdiendo la fe\", \"en\": \"The young are losing faith\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Los jóvenes están perdiendo la fe",
+      "en": "The young are losing faith"
+     },
+     {
+      "es": "Los pobres necesitan dinero",
+      "en": "The poor need money"
+     },
+     {
+      "es": "Ayuda a los necesitados",
+      "en": "He helps the needy"
+     },
+     {
+      "es": "A los ingleses les encanta el té",
+      "en": "The English love tea"
+     },
+     {
+      "es": "Los suizos hacen buenos relojes",
+      "en": "The Swiss make great watches"
+     },
+     {
+      "es": "Los chinos inventaron el papel",
+      "en": "The Chinese invented paper"
+     },
+     {
+      "es": "Los italianos son famosos por su pasta",
+      "en": "The Italians are known for their pasta"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Los ricos quieren más\", \"correcta\": \"The rich always want more.\", \"incorrecta\": \"The riches always want more.\", \"motivo\": \"El adjetivo no lleva -s aunque hable de varias personas.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Los ricos quieren más",
+      "correcta": "The rich always want more.",
+      "incorrecta": "The riches always want more.",
+      "motivo": "El adjetivo no lleva -s aunque hable de varias personas."
+     },
+     {
+      "pregunta": "Los jóvenes",
+      "correcta": "The young are losing faith.",
+      "incorrecta": "The young is losing faith.",
+      "motivo": "The + adjetivo es plural: el verbo va en plural."
+     },
+     {
+      "pregunta": "Los franceses",
+      "correcta": "The French enjoy wine.",
+      "incorrecta": "The Frenches enjoy wine.",
+      "motivo": "Las nacionalidades en -ch no llevan -s: the French."
+     },
+     {
+      "pregunta": "Los brasileños",
+      "correcta": "The Brazilians have a great Carnival.",
+      "incorrecta": "The Brazilian have a great Carnival.",
+      "motivo": "Las demás nacionalidades usan el sustantivo plural: Brazilians."
+     },
+     {
+      "pregunta": "Los pobres necesitan ayuda",
+      "correcta": "The poor need help.",
+      "incorrecta": "Poor need help.",
+      "motivo": "Para el grupo hace falta the."
+     },
+     {
+      "pregunta": "Los ingleses",
+      "correcta": "The English love tea.",
+      "incorrecta": "The Englishes love tea.",
+      "motivo": "Las nacionalidades en -sh no llevan -s: the English."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Los jóvenes están perdiendo la fe en la democracia.\", \"en\": [\"The young are losing faith in democracy.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Los jóvenes están perdiendo la fe en la democracia.",
+      "en": [
+       "The young are losing faith in democracy."
+      ]
+     },
+     {
+      "es": "Los pobres necesitan dinero y los ricos siempre quieren más.",
+      "en": [
+       "The poor need money, and the rich always want more.",
+       "The poor need money and the rich always want more."
+      ]
+     },
+     {
+      "es": "Trabaja para una organización que ayuda a los necesitados.",
+      "en": [
+       "He works for a charity that helps the needy.",
+       "She works for a charity that helps the needy."
+      ]
+     },
+     {
+      "es": "A los ingleses les encanta el té.",
+      "en": [
+       "The English love tea."
+      ]
+     },
+     {
+      "es": "Los chinos inventaron el papel.",
+      "en": [
+       "The Chinese invented paper."
+      ]
+     },
+     {
+      "es": "Los griegos crearon la democracia.",
+      "en": [
+       "The Greeks created democracy."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "The + adjetivo = un grupo",
+    "contenido": {
+     "parrafos": [
+      "Con **the + adjetivo** se habla de **todo un grupo de personas**. No lleva -s, pero el verbo va en **plural**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Grupos de personas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Rich people",
+       "texto": "the rich"
+      },
+      {
+       "etiqueta": "Young people · old people",
+       "texto": "the young · the old / the elderly"
+      },
+      {
+       "etiqueta": "Blind · deaf people",
+       "texto": "the blind · the deaf"
+      },
+      {
+       "etiqueta": "Poor people · needy people",
+       "texto": "the poor · the needy"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Nacionalidades",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Acaban en -ch, -sh, -ese, -ss",
+       "texto": "the French · the English · the Chinese · the Swiss"
+      },
+      {
+       "etiqueta": "Las demás: the + plural",
+       "texto": "the Brazilians · the Italians · the Greeks"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Sin -s**: the rich, no the riches.",
+      "Verbo en **plural**: The young **are**...",
+      "Para una persona se dice **a rich man**, **a young woman**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la -s del plural",
+    "contenido": {
+     "texto": "El adjetivo nunca toma -s.",
+     "pares": [
+      {
+       "es": "Los ricos",
+       "mal": "the riches",
+       "bien": "the rich"
+      },
+      {
+       "es": "Los franceses",
+       "mal": "the Frenches",
+       "bien": "the French"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

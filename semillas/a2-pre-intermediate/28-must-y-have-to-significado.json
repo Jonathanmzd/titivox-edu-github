@@ -1,0 +1,376 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "must-y-have-to-significado",
+  "nombre_corto": "S28",
+  "titulo": "Must y have to: significado",
+  "descripcion": "Qué dice cada uno: must (obligación que viene de quien habla), have to (obligación externa), mustn't (prohibido) y don't have to (no hace falta).",
+  "orden": 28,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el significado de must (obligación que piensa quien habla), have to (obligación externa, que viene de otra persona), mustn't (prohibición) y don't have to (no es necesario, no hay obligación). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Doctor: You ___ rest for two weeks.\", \"opciones\": [\"must\", \"have to\", \"mustn't\"], \"correcta\": \"must\", \"pista\": \"lo piensa quien habla\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Doctor: You ___ rest for two weeks.",
+      "opciones": [
+       "must",
+       "have to",
+       "mustn't"
+      ],
+      "correcta": "must",
+      "pista": "lo piensa quien habla"
+     },
+     {
+      "frase": "Patient: I ___ rest for two weeks.",
+      "opciones": [
+       "have to",
+       "must",
+       "mustn't"
+      ],
+      "correcta": "have to",
+      "pista": "lo dice otra persona"
+     },
+     {
+      "frase": "You ___ wait here. It's not allowed.",
+      "opciones": [
+       "mustn't",
+       "don't have to",
+       "must"
+      ],
+      "correcta": "mustn't",
+      "pista": "prohibido"
+     },
+     {
+      "frase": "You ___ wait here. It's not necessary.",
+      "opciones": [
+       "don't have to",
+       "mustn't",
+       "must"
+      ],
+      "correcta": "don't have to",
+      "pista": "no hace falta"
+     },
+     {
+      "frase": "Manager: You ___ be here at 7.",
+      "opciones": [
+       "must",
+       "have to",
+       "mustn't"
+      ],
+      "correcta": "must",
+      "pista": "lo piensa quien habla"
+     },
+     {
+      "frase": "Worker: I ___ be there at 7.",
+      "opciones": [
+       "have to",
+       "must",
+       "don't have to"
+      ],
+      "correcta": "have to",
+      "pista": "lo dice otra persona"
+     },
+     {
+      "frase": "He ___ call her at work. It's forbidden.",
+      "opciones": [
+       "mustn't",
+       "doesn't have to",
+       "has to"
+      ],
+      "correcta": "mustn't",
+      "pista": "prohibido"
+     },
+     {
+      "frase": "He ___ call her at work. He can if he wants.",
+      "opciones": [
+       "doesn't have to",
+       "mustn't",
+       "must"
+      ],
+      "correcta": "doesn't have to",
+      "pista": "no hace falta"
+     },
+     {
+      "frase": "You ___ smoke here. It's dangerous.",
+      "opciones": [
+       "mustn't",
+       "don't have to",
+       "have to"
+      ],
+      "correcta": "mustn't",
+      "pista": "prohibido"
+     },
+     {
+      "frase": "It's Sunday. We ___ go to school.",
+      "opciones": [
+       "don't have to",
+       "mustn't",
+       "must"
+      ],
+      "correcta": "don't have to",
+      "pista": "no hace falta"
+     },
+     {
+      "frase": "I ___ stop smoking. My doctor says so.",
+      "opciones": [
+       "have to",
+       "must",
+       "mustn't"
+      ],
+      "correcta": "have to",
+      "pista": "lo dice otra persona"
+     },
+     {
+      "frase": "I think I ___ stop smoking. It's my decision.",
+      "opciones": [
+       "must",
+       "have to",
+       "don't have to"
+      ],
+      "correcta": "must",
+      "pista": "lo pienso yo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Tienes que descansar dos semanas\", \"en\": \"You must rest for two weeks\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Tienes que descansar dos semanas",
+      "en": "You must rest for two weeks"
+     },
+     {
+      "es": "Tengo que descansar dos semanas",
+      "en": "I have to rest for two weeks"
+     },
+     {
+      "es": "No debes esperar aquí",
+      "en": "You mustn't wait here"
+     },
+     {
+      "es": "No tienes que esperar aquí",
+      "en": "You don't have to wait here"
+     },
+     {
+      "es": "Debes estar aquí a las siete",
+      "en": "You must be here at seven"
+     },
+     {
+      "es": "Él no debe llamarla al trabajo",
+      "en": "He mustn't call her at work"
+     },
+     {
+      "es": "Él no tiene que llamarla al trabajo",
+      "en": "He doesn't have to call her at work"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Está prohibido esperar aquí\", \"correcta\": \"You mustn't wait here.\", \"incorrecta\": \"You don't have to wait here.\", \"motivo\": \"Mustn't dice que está prohibido; don't have to dice que no hace falta.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Está prohibido esperar aquí",
+      "correcta": "You mustn't wait here.",
+      "incorrecta": "You don't have to wait here.",
+      "motivo": "Mustn't dice que está prohibido; don't have to dice que no hace falta."
+     },
+     {
+      "pregunta": "No hace falta esperar aquí",
+      "correcta": "You don't have to wait here.",
+      "incorrecta": "You mustn't wait here.",
+      "motivo": "Don't have to dice que no es necesario; mustn't dice que está prohibido."
+     },
+     {
+      "pregunta": "El médico dice: debo descansar",
+      "correcta": "I have to rest for two weeks.",
+      "incorrecta": "I mustn't rest for two weeks.",
+      "motivo": "Mustn't prohíbe; have to es una obligación que viene de otro."
+     },
+     {
+      "pregunta": "Pienso que debo dejar de fumar",
+      "correcta": "I must stop smoking.",
+      "incorrecta": "I don't have to stop smoking.",
+      "motivo": "Must expresa la obligación que siente quien habla."
+     },
+     {
+      "pregunta": "Él no puede llamarla al trabajo",
+      "correcta": "He mustn't call her at work.",
+      "incorrecta": "He doesn't have to call her at work.",
+      "motivo": "Mustn't expresa que está prohibido."
+     },
+     {
+      "pregunta": "Domingo: no hay clases",
+      "correcta": "We don't have to go to school.",
+      "incorrecta": "We mustn't go to school.",
+      "motivo": "Don't have to expresa que no es necesario, no que esté prohibido."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Debes descansar dos semanas.\", \"en\": [\"You must rest for two weeks.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Debes descansar dos semanas.",
+      "en": [
+       "You must rest for two weeks."
+      ]
+     },
+     {
+      "es": "Tengo que descansar dos semanas.",
+      "en": [
+       "I have to rest for two weeks."
+      ]
+     },
+     {
+      "es": "No debes esperar aquí.",
+      "en": [
+       "You mustn't wait here.",
+       "You must not wait here."
+      ]
+     },
+     {
+      "es": "No tienes que esperar aquí.",
+      "en": [
+       "You don't have to wait here.",
+       "You do not have to wait here."
+      ]
+     },
+     {
+      "es": "Él no tiene que llamarla al trabajo.",
+      "en": [
+       "He doesn't have to call her at work.",
+       "He does not have to call her at work."
+      ]
+     },
+     {
+      "es": "Él no debe llamarla al trabajo.",
+      "en": [
+       "He mustn't call her at work.",
+       "He must not call her at work."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Quién lo piensa",
+    "contenido": {
+     "parrafos": [
+      "**Must** y **have to** significan «tener que», pero cambia **quién piensa que es necesario**. Y sus negativas dicen cosas muy distintas."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Obligación",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "must: viene de quien habla",
+       "texto": "Doctor: You must rest for two weeks.  ·  Manager: You must be here at 7."
+      },
+      {
+       "etiqueta": "have to: viene de fuera",
+       "texto": "Patient: I have to rest for two weeks.  ·  Worker: I have to be there at 7."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Negativa: prohibido o no hace falta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "mustn't: está prohibido",
+       "texto": "You mustn't wait here.  (no está permitido)  ·  He mustn't call her at work."
+      },
+      {
+       "etiqueta": "don't have to: no hace falta",
+       "texto": "You don't have to wait here.  (no es necesario)  ·  He doesn't have to call her at work."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Mustn't** = prohibido; **don't have to** = no es necesario. **No son sinónimos.**",
+      "**Must** es lo que piensa quien habla; **have to**, lo que viene de otra persona o de una regla.",
+      "Las dos afirmativas se traducen «tener que», pero no dicen lo mismo."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mustn't y don't have to",
+    "contenido": {
+     "texto": "Se traducen parecido al español, pero significan cosas opuestas.",
+     "pares": [
+      {
+       "es": "Prohibido esperar",
+       "mal": "You don't have to wait here.",
+       "bien": "You mustn't wait here."
+      },
+      {
+       "es": "No hace falta esperar",
+       "mal": "You mustn't wait here.",
+       "bien": "You don't have to wait here."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

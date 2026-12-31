@@ -1,0 +1,403 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "marcadores-del-discurso",
+  "nombre_corto": "S8",
+  "titulo": "Marcadores del discurso",
+  "descripcion": "By the way, actually, anyway, after all, at least, on the whole, otherwise, as far as... is concerned...",
+  "orden": 8,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los marcadores del discurso: by the way/incidentally (otro tema), actually/in fact/as a matter of fact (sorpresa), anyway/in any case (volver al tema), as I was saying, after all (porque / a pesar de lo que se cree), at least, all in all, on the whole, besides/furthermore/what's more, obviously, basically, in other words/that is to say, otherwise, regarding/as far as ... is concerned, on the other hand y whereas. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ the way, did you call your mum?\", \"opciones\": [\"In\", \"On\", \"By\"], \"correcta\": \"By\", \"pista\": \"cambiar de tema\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ the way, did you call your mum?",
+      "opciones": [
+       "In",
+       "On",
+       "By"
+      ],
+      "correcta": "By",
+      "pista": "cambiar de tema"
+     },
+     {
+      "frase": "I thought it was cheap. ___, it was very expensive.",
+      "opciones": [
+       "Actually",
+       "Anyway",
+       "Besides"
+      ],
+      "correcta": "Actually",
+      "pista": "sorpresa"
+     },
+     {
+      "frase": "___, as I was saying, we need more staff.",
+      "opciones": [
+       "Anyway",
+       "Actually",
+       "Otherwise"
+      ],
+      "correcta": "Anyway",
+      "pista": "volver al tema"
+     },
+     {
+      "frase": "Don't be angry with him. After ___, he's only a child.",
+      "opciones": [
+       "all",
+       "that",
+       "least"
+      ],
+      "correcta": "all",
+      "pista": "porque"
+     },
+     {
+      "frase": "The hotel was awful, but at ___ the food was good.",
+      "opciones": [
+       "all",
+       "least",
+       "last"
+      ],
+      "correcta": "least",
+      "pista": "lo positivo"
+     },
+     {
+      "frase": "On the ___, I enjoyed the course.",
+      "opciones": [
+       "general",
+       "all",
+       "whole"
+      ],
+      "correcta": "whole",
+      "pista": "en general"
+     },
+     {
+      "frase": "It's too expensive. ___, I don't really need it.",
+      "opciones": [
+       "Otherwise",
+       "Whereas",
+       "Besides"
+      ],
+      "correcta": "Besides",
+      "pista": "además"
+     },
+     {
+      "frase": "Hurry up, ___ we'll miss the train.",
+      "opciones": [
+       "anyway",
+       "otherwise",
+       "besides"
+      ],
+      "correcta": "otherwise",
+      "pista": "si no"
+     },
+     {
+      "frase": "As far as I'm ___, it's a good idea.",
+      "opciones": [
+       "concern",
+       "concerned",
+       "concerning"
+      ],
+      "correcta": "concerned",
+      "pista": "en lo que a mí respecta"
+     },
+     {
+      "frase": "He's rich. On the other ___, he isn't happy.",
+      "opciones": [
+       "hand",
+       "side",
+       "way"
+      ],
+      "correcta": "hand",
+      "pista": "por otro lado"
+     },
+     {
+      "frase": "In other ___, you're fired.",
+      "opciones": [
+       "ways",
+       "words",
+       "terms"
+      ],
+      "correcta": "words",
+      "pista": "dicho de otro modo"
+     },
+     {
+      "frase": "___ the contract, we need to talk.",
+      "opciones": [
+       "Regarding",
+       "Otherwise",
+       "Anyway"
+      ],
+      "correcta": "Regarding",
+      "pista": "en cuanto a"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Por cierto ¿llamaste a tu madre?\", \"en\": \"By the way did you call your mum?\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Por cierto ¿llamaste a tu madre?",
+      "en": "By the way did you call your mum?"
+     },
+     {
+      "es": "De hecho era muy caro",
+      "en": "In fact it was very expensive"
+     },
+     {
+      "es": "En cualquier caso hay que seguir",
+      "en": "Anyway we have to carry on"
+     },
+     {
+      "es": "Al menos la comida era buena",
+      "en": "At least the food was good"
+     },
+     {
+      "es": "En general me gustó el curso",
+      "en": "On the whole I enjoyed the course"
+     },
+     {
+      "es": "Date prisa o perderemos el tren",
+      "en": "Hurry up otherwise we'll miss the train"
+     },
+     {
+      "es": "Dicho de otro modo estás despedido",
+      "en": "In other words you're fired"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"En realidad no es caro\", \"correcta\": \"Actually, it isn't expensive.\", \"incorrecta\": \"Actually, it's currently cheap.\", \"motivo\": \"Actually significa en realidad, no actualmente (currently).\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "En realidad no es caro",
+      "correcta": "Actually, it isn't expensive.",
+      "incorrecta": "Actually, it's currently cheap.",
+      "motivo": "Actually significa en realidad, no actualmente (currently)."
+     },
+     {
+      "pregunta": "Al menos lo intentaste",
+      "correcta": "At least you tried.",
+      "incorrecta": "At last you tried.",
+      "motivo": "Al menos es at least; at last significa por fin."
+     },
+     {
+      "pregunta": "En lo que a mí respecta",
+      "correcta": "As far as I'm concerned, it's fine.",
+      "incorrecta": "As far as I'm concerning, it's fine.",
+      "motivo": "La expresión es as far as ... is concerned."
+     },
+     {
+      "pregunta": "Date prisa; si no, llegaremos tarde",
+      "correcta": "Hurry, otherwise we'll be late.",
+      "incorrecta": "Hurry, however we'll be late.",
+      "motivo": "Otherwise significa si no."
+     },
+     {
+      "pregunta": "Por otro lado",
+      "correcta": "On the other hand, it's cheap.",
+      "incorrecta": "In the other hand, it's cheap.",
+      "motivo": "La expresión es on the other hand."
+     },
+     {
+      "pregunta": "En general",
+      "correcta": "On the whole, it was good.",
+      "incorrecta": "In the whole, it was good.",
+      "motivo": "La expresión es on the whole."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Por cierto, ¿llamaste a tu madre?\", \"en\": [\"By the way, did you call your mum?\", \"By the way, did you call your mom?\", \"Incidentally, did you call your mum?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Por cierto, ¿llamaste a tu madre?",
+      "en": [
+       "By the way, did you call your mum?",
+       "By the way, did you call your mom?",
+       "Incidentally, did you call your mum?"
+      ]
+     },
+     {
+      "es": "Pensé que era barato. De hecho, era muy caro.",
+      "en": [
+       "I thought it was cheap. Actually, it was very expensive.",
+       "I thought it was cheap. In fact, it was very expensive."
+      ]
+     },
+     {
+      "es": "El hotel era horrible, pero al menos la comida era buena.",
+      "en": [
+       "The hotel was awful, but at least the food was good.",
+       "The hotel was terrible, but at least the food was good."
+      ]
+     },
+     {
+      "es": "En general, disfruté el curso.",
+      "en": [
+       "On the whole, I enjoyed the course.",
+       "All in all, I enjoyed the course."
+      ]
+     },
+     {
+      "es": "Date prisa o perderemos el tren.",
+      "en": [
+       "Hurry up, otherwise we'll miss the train.",
+       "Hurry up or we'll miss the train."
+      ]
+     },
+     {
+      "es": "En lo que a mí respecta, es una buena idea.",
+      "en": [
+       "As far as I'm concerned, it's a good idea.",
+       "As far as I am concerned, it is a good idea."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Organizar lo que decimos",
+    "contenido": {
+     "parrafos": [
+      "Los **marcadores del discurso** conectan ideas y orientan a quien escucha: cambian de tema, añaden, contrastan o resumen."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cambiar, sorprender, volver",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "by the way / incidentally",
+       "texto": "otro tema · By the way, did you call your mum?"
+      },
+      {
+       "etiqueta": "actually / in fact / as a matter of fact",
+       "texto": "sorpresa · Actually, it was very expensive."
+      },
+      {
+       "etiqueta": "anyway / in any case · as I was saying",
+       "texto": "volver al tema principal"
+      },
+      {
+       "etiqueta": "after all",
+       "texto": "porque / a pesar de lo que se creía"
+      },
+      {
+       "etiqueta": "at least",
+       "texto": "por suerte / como mínimo"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Resumir, añadir, aclarar",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "all in all · on the whole",
+       "texto": "considerándolo todo · en general"
+      },
+      {
+       "etiqueta": "besides · furthermore · what's more",
+       "texto": "además"
+      },
+      {
+       "etiqueta": "obviously · basically",
+       "texto": "claramente · esencialmente"
+      },
+      {
+       "etiqueta": "in other words · that is to say",
+       "texto": "dicho de otro modo"
+      },
+      {
+       "etiqueta": "otherwise · regarding · on the other hand · whereas",
+       "texto": "si no · en cuanto a · por otro lado · mientras que"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Falsos amigos",
+    "contenido": {
+     "items": [
+      "**Actually** = en realidad, no actualmente.",
+      "**At least** = al menos; **at last** = por fin.",
+      "**Eventually** = finalmente, no eventualmente."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: actually = actualmente",
+    "contenido": {
+     "texto": "Actualmente es currently o nowadays.",
+     "pares": [
+      {
+       "es": "Actualmente vivo en Lima",
+       "mal": "Actually I live in Lima.",
+       "bien": "Currently I live in Lima."
+      },
+      {
+       "es": "Al menos",
+       "mal": "at last",
+       "bien": "at least"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

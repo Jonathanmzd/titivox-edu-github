@@ -1,0 +1,379 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "adjetivos-compuestos-con-numeros",
+  "nombre_corto": "S47",
+  "titulo": "Adjetivos compuestos con números",
+  "descripcion": "Número + guion + sustantivo en singular: a three-hour flight, a two-day trip.",
+  "orden": 47,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los adjetivos compuestos con números: número + guion + sustantivo en singular antes de otro sustantivo (a three-hour flight, a two-day journey, a ten-page report, a five-minute walk), nunca con -s. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We took a three-___ flight to Rome.\", \"opciones\": [\"hour\", \"hours\", \"hour's\"], \"correcta\": \"hour\", \"pista\": \"singular\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We took a three-___ flight to Rome.",
+      "opciones": [
+       "hour",
+       "hours",
+       "hour's"
+      ],
+      "correcta": "hour",
+      "pista": "singular"
+     },
+     {
+      "frase": "It was a two-___ journey.",
+      "opciones": [
+       "day",
+       "daily",
+       "days"
+      ],
+      "correcta": "day",
+      "pista": "singular"
+     },
+     {
+      "frase": "I wrote a ten-___ report.",
+      "opciones": [
+       "page",
+       "pages",
+       "paged"
+      ],
+      "correcta": "page",
+      "pista": "singular"
+     },
+     {
+      "frase": "It's a five-___ walk.",
+      "opciones": [
+       "minute",
+       "minutes",
+       "minute's"
+      ],
+      "correcta": "minute",
+      "pista": "singular"
+     },
+     {
+      "frase": "They are on a ___ trip.",
+      "opciones": [
+       "two-day",
+       "two-days",
+       "two days"
+      ],
+      "correcta": "two-day",
+      "pista": "con guion"
+     },
+     {
+      "frase": "She has a ___ son.",
+      "opciones": [
+       "six year old",
+       "six-year-old",
+       "six-years-old"
+      ],
+      "correcta": "six-year-old",
+      "pista": "edad"
+     },
+     {
+      "frase": "It was a ___ meeting.",
+      "opciones": [
+       "two-hour",
+       "two-hours",
+       "two hours"
+      ],
+      "correcta": "two-hour",
+      "pista": "con guion"
+     },
+     {
+      "frase": "He gave me a ___ note.",
+      "opciones": [
+       "fifty-dollars",
+       "fifty dollar's",
+       "fifty-dollar"
+      ],
+      "correcta": "fifty-dollar",
+      "pista": "dinero"
+     },
+     {
+      "frase": "We need a ___ break.",
+      "opciones": [
+       "ten-minutes",
+       "ten minutes",
+       "ten-minute"
+      ],
+      "correcta": "ten-minute",
+      "pista": "con guion"
+     },
+     {
+      "frase": "It's a ___ building.",
+      "opciones": [
+       "ten storeys",
+       "ten-storeys",
+       "ten-storey"
+      ],
+      "correcta": "ten-storey",
+      "pista": "pisos"
+     },
+     {
+      "frase": "I did a ___ course.",
+      "opciones": [
+       "three-month",
+       "three-months",
+       "three month's"
+      ],
+      "correcta": "three-month",
+      "pista": "con guion"
+     },
+     {
+      "frase": "The flight takes three ___.",
+      "opciones": [
+       "hour's",
+       "hour",
+       "hours"
+      ],
+      "correcta": "hours",
+      "pista": "aquí es sustantivo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Tomamos un vuelo de tres horas\", \"en\": \"We took a three-hour flight\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Tomamos un vuelo de tres horas",
+      "en": "We took a three-hour flight"
+     },
+     {
+      "es": "Fue un viaje de dos días",
+      "en": "It was a two-day journey"
+     },
+     {
+      "es": "Escribí un informe de diez páginas",
+      "en": "I wrote a ten-page report"
+     },
+     {
+      "es": "Es un paseo de cinco minutos",
+      "en": "It's a five-minute walk"
+     },
+     {
+      "es": "Tiene un hijo de seis años",
+      "en": "She has a six-year-old son"
+     },
+     {
+      "es": "Necesitamos un descanso de diez minutos",
+      "en": "We need a ten-minute break"
+     },
+     {
+      "es": "El vuelo dura tres horas",
+      "en": "The flight takes three hours"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Un viaje de dos días\", \"correcta\": \"They are on a two-day trip.\", \"incorrecta\": \"They are on a two-days trip.\", \"motivo\": \"En el adjetivo compuesto el sustantivo va en singular.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Un viaje de dos días",
+      "correcta": "They are on a two-day trip.",
+      "incorrecta": "They are on a two-days trip.",
+      "motivo": "En el adjetivo compuesto el sustantivo va en singular."
+     },
+     {
+      "pregunta": "Un vuelo de tres horas",
+      "correcta": "a three-hour flight",
+      "incorrecta": "a three-hours flight",
+      "motivo": "Número + guion + sustantivo singular: three-hour."
+     },
+     {
+      "pregunta": "Una niña de seis años",
+      "correcta": "a six-year-old girl",
+      "incorrecta": "a six-years-old girl",
+      "motivo": "La edad como adjetivo va en singular y con guiones."
+     },
+     {
+      "pregunta": "Un paseo de cinco minutos",
+      "correcta": "It's a five-minute walk.",
+      "incorrecta": "It's a five minutes walk.",
+      "motivo": "Antes de un sustantivo, el compuesto va con guion y en singular."
+     },
+     {
+      "pregunta": "El vuelo dura tres horas",
+      "correcta": "The flight takes three hours.",
+      "incorrecta": "The flight takes three-hour.",
+      "motivo": "Si no va antes de otro sustantivo, es un sustantivo normal: plural."
+     },
+     {
+      "pregunta": "Un informe de diez páginas",
+      "correcta": "a ten-page report",
+      "incorrecta": "a report of ten-pages",
+      "motivo": "El compuesto va antes del sustantivo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Tomamos un vuelo de tres horas a Roma.\", \"en\": [\"We took a three-hour flight to Rome.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Tomamos un vuelo de tres horas a Roma.",
+      "en": [
+       "We took a three-hour flight to Rome."
+      ]
+     },
+     {
+      "es": "Fue un viaje de dos días.",
+      "en": [
+       "It was a two-day journey.",
+       "It was a two-day trip."
+      ]
+     },
+     {
+      "es": "Escribí un informe de diez páginas.",
+      "en": [
+       "I wrote a ten-page report."
+      ]
+     },
+     {
+      "es": "Es un paseo de cinco minutos.",
+      "en": [
+       "It's a five-minute walk.",
+       "It is a five-minute walk."
+      ]
+     },
+     {
+      "es": "Ella tiene un hijo de seis años.",
+      "en": [
+       "She has a six-year-old son.",
+       "She's got a six-year-old son."
+      ]
+     },
+     {
+      "es": "Necesitamos un descanso de diez minutos.",
+      "en": [
+       "We need a ten-minute break."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Número + sustantivo como adjetivo",
+    "contenido": {
+     "parrafos": [
+      "Cuando un número y un sustantivo **describen** a otro sustantivo, se unen con **guion** y el sustantivo va **en singular**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "número + guion + sustantivo",
+       "texto": "a three-hour flight"
+      },
+      {
+       "etiqueta": "Más ejemplos",
+       "texto": "a two-day journey · a ten-page report · a five-minute walk"
+      },
+      {
+       "etiqueta": "Edades",
+       "texto": "a six-year-old son"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Adjetivo o sustantivo",
+    "contenido": {
+     "items": [
+      {
+       "en": "We took a three-hour flight.",
+       "es": "Tomamos un vuelo de tres horas. (adjetivo: singular)"
+      },
+      {
+       "en": "The flight took three hours.",
+       "es": "El vuelo duró tres horas. (sustantivo: plural)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Como adjetivo **nunca** lleva -s: two-**day**, no two-days.",
+      "Va **antes** del sustantivo que describe.",
+      "Si no describe a otro sustantivo, es un plural normal: three **hours**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la -s del plural",
+    "contenido": {
+     "texto": "Los adjetivos no tienen plural en inglés.",
+     "pares": [
+      {
+       "es": "Un viaje de dos días",
+       "mal": "a two-days trip",
+       "bien": "a two-day trip"
+      },
+      {
+       "es": "Un niño de diez años",
+       "mal": "a ten-years-old boy",
+       "bien": "a ten-year-old boy"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

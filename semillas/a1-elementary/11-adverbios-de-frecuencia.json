@@ -1,0 +1,427 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "adverbios-de-frecuencia",
+  "nombre_corto": "S11",
+  "titulo": "Adverbios de frecuencia",
+  "descripcion": "Always, usually, often, sometimes, hardly ever y never: cuántas veces se hace algo y dónde va el adverbio en la frase.",
+  "orden": 11,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los adverbios de frecuencia (always 100%, usually 90%, often 70%, sometimes 50%, hardly ever / rarely 10%, never 0%) y su lugar en la frase: antes del verbo, después de to be. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"You are ___ late.\", \"opciones\": [\"always\", \"usually\", \"often\", \"sometimes\", \"hardly ever\", \"never\"], \"correcta\": \"always\", \"pista\": \"100 %\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "You are ___ late.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "always",
+      "pista": "100 %"
+     },
+     {
+      "frase": "We ___ go to the cinema on Sunday.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "usually",
+      "pista": "90 %"
+     },
+     {
+      "frase": "He ___ cooks pasta.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "often",
+      "pista": "70 %"
+     },
+     {
+      "frase": "I ___ order pizza for dinner.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "sometimes",
+      "pista": "50 %"
+     },
+     {
+      "frase": "She ___ smiles.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "hardly ever",
+      "pista": "10 %"
+     },
+     {
+      "frase": "They are ___ at home when we call.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "never",
+      "pista": "0 %"
+     },
+     {
+      "frase": "He ___ goes to the gym.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "usually",
+      "pista": "90 %"
+     },
+     {
+      "frase": "She is ___ happy.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "often",
+      "pista": "70 %"
+     },
+     {
+      "frase": "We ___ watch TV.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "never",
+      "pista": "0 %"
+     },
+     {
+      "frase": "I ___ drink coffee.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "sometimes",
+      "pista": "50 %"
+     },
+     {
+      "frase": "They ___ eat meat.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "hardly ever",
+      "pista": "10 %"
+     },
+     {
+      "frase": "He is ___ tired.",
+      "opciones": [
+       "always",
+       "usually",
+       "often",
+       "sometimes",
+       "hardly ever",
+       "never"
+      ],
+      "correcta": "always",
+      "pista": "100 %"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Siempre llegas tarde\", \"en\": \"You are always late\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Siempre llegas tarde",
+      "en": "You are always late"
+     },
+     {
+      "es": "Él a menudo cocina pasta",
+      "en": "He often cooks pasta"
+     },
+     {
+      "es": "Normalmente vamos al cine el domingo",
+      "en": "We usually go to the cinema on Sunday"
+     },
+     {
+      "es": "A veces pido pizza",
+      "en": "I sometimes order pizza"
+     },
+     {
+      "es": "Ellos nunca están en casa",
+      "en": "They are never at home"
+     },
+     {
+      "es": "Ella casi nunca sonríe",
+      "en": "She hardly ever smiles"
+     },
+     {
+      "es": "¿Siempre llegas tarde?",
+      "en": "Are you always late"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Él nunca llega tarde\", \"correcta\": \"He is never late.\", \"incorrecta\": \"He isn't never late.\", \"motivo\": \"Never ya es negativo: no se usa con isn't.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Él nunca llega tarde",
+      "correcta": "He is never late.",
+      "incorrecta": "He isn't never late.",
+      "motivo": "Never ya es negativo: no se usa con isn't."
+     },
+     {
+      "pregunta": "Casi nunca van a la biblioteca",
+      "correcta": "They hardly ever go to the library.",
+      "incorrecta": "They don't hardly ever go to the library.",
+      "motivo": "Hardly ever ya es negativo: se usa con un verbo afirmativo."
+     },
+     {
+      "pregunta": "Siempre llegas tarde",
+      "correcta": "You are always late.",
+      "incorrecta": "You always are late.",
+      "motivo": "Con to be, el adverbio va después: are always."
+     },
+     {
+      "pregunta": "Él a menudo cocina pasta",
+      "correcta": "He often cooks pasta.",
+      "incorrecta": "He cooks often pasta.",
+      "motivo": "Con otros verbos, el adverbio va antes del verbo: often cooks."
+     },
+     {
+      "pregunta": "¿Siempre llegas tarde?",
+      "correcta": "Are you always late?",
+      "incorrecta": "Always are you late?",
+      "motivo": "En la pregunta el adverbio va después del sujeto: Are you always late?"
+     },
+     {
+      "pregunta": "A veces pido pizza",
+      "correcta": "I sometimes order pizza.",
+      "incorrecta": "I order sometimes pizza.",
+      "motivo": "El adverbio va antes del verbo, no entre el verbo y el objeto."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Siempre llegas tarde.\", \"en\": [\"You are always late.\", \"You're always late.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Siempre llegas tarde.",
+      "en": [
+       "You are always late.",
+       "You're always late."
+      ]
+     },
+     {
+      "es": "Él a menudo cocina pasta.",
+      "en": [
+       "He often cooks pasta."
+      ]
+     },
+     {
+      "es": "A veces pido pizza.",
+      "en": [
+       "I sometimes order pizza."
+      ]
+     },
+     {
+      "es": "Ellos nunca están en casa.",
+      "en": [
+       "They are never at home.",
+       "They're never at home."
+      ]
+     },
+     {
+      "es": "Ella casi nunca sonríe.",
+      "en": [
+       "She hardly ever smiles."
+      ]
+     },
+     {
+      "es": "¿Él cocina a menudo?",
+      "en": [
+       "Does he often cook?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Cuántas veces?",
+    "contenido": {
+     "parrafos": [
+      "Los adverbios de frecuencia dicen **cada cuánto** pasa algo. Van de **always** (siempre) a **never** (nunca)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "De más a menos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "100 %",
+       "texto": "always  ·  You are always late."
+      },
+      {
+       "etiqueta": "90 %",
+       "texto": "usually  ·  We usually go to the cinema on Sunday."
+      },
+      {
+       "etiqueta": "70 %",
+       "texto": "often  ·  He often cooks pasta."
+      },
+      {
+       "etiqueta": "50 %",
+       "texto": "sometimes  ·  I sometimes order pizza."
+      },
+      {
+       "etiqueta": "10 %",
+       "texto": "hardly ever, rarely  ·  She hardly ever smiles."
+      },
+      {
+       "etiqueta": "0 %",
+       "texto": "never  ·  They are never at home."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Dónde va el adverbio",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Con otros verbos",
+       "texto": "sujeto + adverbio + verbo  ·  He often cooks pasta."
+      },
+      {
+       "etiqueta": "Con to be",
+       "texto": "sujeto + be + adverbio  ·  You are always late."
+      },
+      {
+       "etiqueta": "En la pregunta",
+       "texto": "auxiliar + sujeto + adverbio  ·  Does he often cook?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Con **to be** el adverbio va **después**; con los demás verbos, **antes**.",
+      "**Never** y **hardly ever** ya son negativos: se usan con un verbo afirmativo."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: negativo doble",
+    "contenido": {
+     "texto": "Never y hardly ever ya niegan; no hace falta not.",
+     "pares": [
+      {
+       "mal": "He isn't never late.",
+       "bien": "He is never late."
+      },
+      {
+       "mal": "They don't hardly ever go to the library.",
+       "bien": "They hardly ever go to the library."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "pasiva-presente-y-pasado",
+  "nombre_corto": "S35",
+  "titulo": "La voz pasiva: presente y pasado simple",
+  "descripcion": "Decir qué se le hace a algo: The photos are taken, The photos were taken, y las preguntas pasivas.",
+  "orden": 35,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la voz pasiva en presente y pasado simple: be (am/is/are, was/were) + participio pasado (The photos are taken / were taken), y las preguntas pasivas (How often are the photos taken? When were they taken?). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The photos ___ taken every day.\", \"opciones\": [\"are\", \"were\", \"is\"], \"correcta\": \"are\", \"pista\": \"presente · plural\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The photos ___ taken every day.",
+      "opciones": [
+       "are",
+       "were",
+       "is"
+      ],
+      "correcta": "are",
+      "pista": "presente · plural"
+     },
+     {
+      "frase": "The photos ___ taken yesterday.",
+      "opciones": [
+       "were",
+       "are",
+       "was"
+      ],
+      "correcta": "were",
+      "pista": "pasado · plural"
+     },
+     {
+      "frase": "English ___ spoken here.",
+      "opciones": [
+       "is",
+       "are",
+       "was"
+      ],
+      "correcta": "is",
+      "pista": "presente · singular"
+     },
+     {
+      "frase": "These cars ___ made in Japan.",
+      "opciones": [
+       "are",
+       "is",
+       "were"
+      ],
+      "correcta": "are",
+      "pista": "presente · plural"
+     },
+     {
+      "frase": "The window ___ broken last night.",
+      "opciones": [
+       "was",
+       "were",
+       "is"
+      ],
+      "correcta": "was",
+      "pista": "pasado · singular"
+     },
+     {
+      "frase": "The letters ___ sent on Monday.",
+      "opciones": [
+       "were",
+       "are",
+       "was"
+      ],
+      "correcta": "were",
+      "pista": "pasado · plural"
+     },
+     {
+      "frase": "The photos were ___ by a friend.",
+      "opciones": [
+       "taken",
+       "took",
+       "taked"
+      ],
+      "correcta": "taken",
+      "pista": "take"
+     },
+     {
+      "frase": "The house was ___ in 1990.",
+      "opciones": [
+       "built",
+       "builded",
+       "build"
+      ],
+      "correcta": "built",
+      "pista": "build"
+     },
+     {
+      "frase": "The car was ___ yesterday.",
+      "opciones": [
+       "stolen",
+       "stole",
+       "stealed"
+      ],
+      "correcta": "stolen",
+      "pista": "steal"
+     },
+     {
+      "frase": "English is ___ here.",
+      "opciones": [
+       "spoken",
+       "spoke",
+       "speaked"
+      ],
+      "correcta": "spoken",
+      "pista": "speak"
+     },
+     {
+      "frase": "How often ___ the photos taken?",
+      "opciones": [
+       "are",
+       "were",
+       "is"
+      ],
+      "correcta": "are",
+      "pista": "pregunta · presente"
+     },
+     {
+      "frase": "When ___ the photos taken?",
+      "opciones": [
+       "were",
+       "are",
+       "is"
+      ],
+      "correcta": "were",
+      "pista": "pregunta · pasado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Las fotos se toman todos los días\", \"en\": \"The photos are taken every day\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Las fotos se toman todos los días",
+      "en": "The photos are taken every day"
+     },
+     {
+      "es": "Las fotos se tomaron ayer",
+      "en": "The photos were taken yesterday"
+     },
+     {
+      "es": "Aquí se habla inglés",
+      "en": "English is spoken here"
+     },
+     {
+      "es": "Estos coches se fabrican en Japón",
+      "en": "These cars are made in Japan"
+     },
+     {
+      "es": "La ventana se rompió anoche",
+      "en": "The window was broken last night"
+     },
+     {
+      "es": "¿Con qué frecuencia se toman las fotos?",
+      "en": "How often are the photos taken"
+     },
+     {
+      "es": "¿Cuándo se tomaron las fotos?",
+      "en": "When were the photos taken"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Las fotos se toman\", \"correcta\": \"The photos are taken.\", \"incorrecta\": \"The photos are took.\", \"motivo\": \"La pasiva lleva el participio (taken), no el pasado (took).\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Las fotos se toman",
+      "correcta": "The photos are taken.",
+      "incorrecta": "The photos are took.",
+      "motivo": "La pasiva lleva el participio (taken), no el pasado (took)."
+     },
+     {
+      "pregunta": "Las fotos se tomaron",
+      "correcta": "The photos were taken.",
+      "incorrecta": "The photos was taken.",
+      "motivo": "Photos es plural: en pasado va con were."
+     },
+     {
+      "pregunta": "Aquí se habla inglés",
+      "correcta": "English is spoken here.",
+      "incorrecta": "English speaks here.",
+      "motivo": "La pasiva necesita be + participio: is spoken."
+     },
+     {
+      "pregunta": "La ventana se rompió",
+      "correcta": "The window was broken.",
+      "incorrecta": "The window was broke.",
+      "motivo": "La pasiva lleva el participio: broken, no broke."
+     },
+     {
+      "pregunta": "¿Con qué frecuencia?",
+      "correcta": "How often are the photos taken?",
+      "incorrecta": "How often the photos are taken?",
+      "motivo": "En la pregunta pasiva, be va antes del sujeto."
+     },
+     {
+      "pregunta": "Se fabrican en Japón",
+      "correcta": "These cars are made in Japan.",
+      "incorrecta": "These cars is made in Japan.",
+      "motivo": "Cars es plural: va con are."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Las fotos se toman todos los días.\", \"en\": [\"The photos are taken every day.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Las fotos se toman todos los días.",
+      "en": [
+       "The photos are taken every day."
+      ]
+     },
+     {
+      "es": "Las fotos se tomaron ayer.",
+      "en": [
+       "The photos were taken yesterday."
+      ]
+     },
+     {
+      "es": "Aquí se habla inglés.",
+      "en": [
+       "English is spoken here."
+      ]
+     },
+     {
+      "es": "Estos coches se fabrican en Japón.",
+      "en": [
+       "These cars are made in Japan."
+      ]
+     },
+     {
+      "es": "La ventana se rompió anoche.",
+      "en": [
+       "The window was broken last night."
+      ]
+     },
+     {
+      "es": "¿Cuándo se tomaron las fotos?",
+      "en": [
+       "When were the photos taken?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cuando importa lo que se hace",
+    "contenido": {
+     "parrafos": [
+      "En la **voz pasiva** el sujeto **recibe** la acción. Se forma con **be + participio pasado**: **The photos are taken**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "be",
+       "texto": "presente: am / is / are  ·  pasado: was / were"
+      },
+      {
+       "etiqueta": "participio pasado",
+       "texto": "verbos regulares: -ed  ·  irregulares: la tercera columna"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Activa y pasiva",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente",
+       "texto": "They take the photos.  →  The photos are taken."
+      },
+      {
+       "etiqueta": "Pasado",
+       "texto": "They took the photos.  →  The photos were taken."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Preguntas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden",
+       "texto": "palabra de pregunta + be + sujeto + participio"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "How often are the photos taken?  ·  When were the photos taken?"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Be** concuerda con el sujeto: **The photo is** taken · **The photos are** taken.",
+      "El verbo principal va en **participio**: taken, made, broken.",
+      "En la pregunta, **be va antes del sujeto**."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el pasado en lugar del participio",
+    "contenido": {
+     "texto": "En la pasiva el verbo lleva participio.",
+     "pares": [
+      {
+       "es": "Las fotos se toman",
+       "mal": "The photos are took.",
+       "bien": "The photos are taken."
+      },
+      {
+       "es": "La ventana se rompió",
+       "mal": "The window was broke.",
+       "bien": "The window was broken."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

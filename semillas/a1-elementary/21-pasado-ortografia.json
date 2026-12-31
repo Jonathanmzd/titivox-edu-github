@@ -1,0 +1,365 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "pasado-ortografia",
+  "nombre_corto": "S21",
+  "titulo": "Pasado: ortografía de -ed",
+  "descripcion": "Cómo se escribe el pasado de los verbos regulares: -ed, -d, -ied y la consonante doble.",
+  "orden": 21,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la ortografía del pasado regular con -ed: +ed (watched), +d después de -e (liked), consonante+y → -ied (studied) y consonante doble (stopped). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Yesterday I ___ TV.\", \"opciones\": [\"watched\", \"watchd\", \"watchied\"], \"correcta\": \"watched\", \"pista\": \"watch\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Yesterday I ___ TV.",
+      "opciones": [
+       "watched",
+       "watchd",
+       "watchied"
+      ],
+      "correcta": "watched",
+      "pista": "watch"
+     },
+     {
+      "frase": "She ___ football.",
+      "opciones": [
+       "played",
+       "plaied",
+       "playd"
+      ],
+      "correcta": "played",
+      "pista": "play"
+     },
+     {
+      "frase": "He ___ the film.",
+      "opciones": [
+       "liked",
+       "likeed",
+       "likd"
+      ],
+      "correcta": "liked",
+      "pista": "like"
+     },
+     {
+      "frase": "They ___ late.",
+      "opciones": [
+       "arrived",
+       "arriveed",
+       "arrivd"
+      ],
+      "correcta": "arrived",
+      "pista": "arrive"
+     },
+     {
+      "frase": "We ___ English.",
+      "opciones": [
+       "studied",
+       "studyed",
+       "studdied"
+      ],
+      "correcta": "studied",
+      "pista": "study"
+     },
+     {
+      "frase": "She ___ to call.",
+      "opciones": [
+       "tried",
+       "tryed",
+       "triied"
+      ],
+      "correcta": "tried",
+      "pista": "try"
+     },
+     {
+      "frase": "The bus ___.",
+      "opciones": [
+       "stopped",
+       "stoped",
+       "stopt"
+      ],
+      "correcta": "stopped",
+      "pista": "stop"
+     },
+     {
+      "frase": "He ___ a bank.",
+      "opciones": [
+       "robbed",
+       "robed",
+       "robbd"
+      ],
+      "correcta": "robbed",
+      "pista": "rob"
+     },
+     {
+      "frase": "I ___ my friend.",
+      "opciones": [
+       "visited",
+       "visitted",
+       "visitd"
+      ],
+      "correcta": "visited",
+      "pista": "visit"
+     },
+     {
+      "frase": "She ___ the door.",
+      "opciones": [
+       "closed",
+       "closeed",
+       "closd"
+      ],
+      "correcta": "closed",
+      "pista": "close"
+     },
+     {
+      "frase": "They ___ the window.",
+      "opciones": [
+       "opened",
+       "openned",
+       "openeed"
+      ],
+      "correcta": "opened",
+      "pista": "open"
+     },
+     {
+      "frase": "He ___ his bag.",
+      "opciones": [
+       "carried",
+       "carryed",
+       "carrid"
+      ],
+      "correcta": "carried",
+      "pista": "carry"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Yo miré la tele\", \"en\": \"I watched TV\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Yo miré la tele",
+      "en": "I watched TV"
+     },
+     {
+      "es": "Ella jugó al fútbol",
+      "en": "She played football"
+     },
+     {
+      "es": "A él le gustó la película",
+      "en": "He liked the film"
+     },
+     {
+      "es": "Ellos llegaron tarde",
+      "en": "They arrived late"
+     },
+     {
+      "es": "Nosotros estudiamos inglés",
+      "en": "We studied English"
+     },
+     {
+      "es": "Ella intentó llamar",
+      "en": "She tried to call"
+     },
+     {
+      "es": "El autobús se detuvo",
+      "en": "The bus stopped"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Yo miré la tele\", \"correcta\": \"I watched TV.\", \"incorrecta\": \"I watchd TV.\", \"motivo\": \"El pasado regular termina en -ed: watched.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Yo miré la tele",
+      "correcta": "I watched TV.",
+      "incorrecta": "I watchd TV.",
+      "motivo": "El pasado regular termina en -ed: watched."
+     },
+     {
+      "pregunta": "Nosotros estudiamos",
+      "correcta": "We studied English.",
+      "incorrecta": "We studyed English.",
+      "motivo": "Consonante + y: se quita la y y se agrega -ied: studied."
+     },
+     {
+      "pregunta": "El autobús se detuvo",
+      "correcta": "The bus stopped.",
+      "incorrecta": "The bus stoped.",
+      "motivo": "Consonante + vocal + consonante: se duplica la última letra: stopped."
+     },
+     {
+      "pregunta": "A él le gustó",
+      "correcta": "He liked the film.",
+      "incorrecta": "He likeed the film.",
+      "motivo": "Si el verbo ya termina en -e, sólo se agrega -d: liked."
+     },
+     {
+      "pregunta": "Ella intentó",
+      "correcta": "She tried to call.",
+      "incorrecta": "She tryed to call.",
+      "motivo": "Consonante + y: se quita la y y se agrega -ied: tried."
+     },
+     {
+      "pregunta": "Ella jugó",
+      "correcta": "She played football.",
+      "incorrecta": "She plaied football.",
+      "motivo": "Vocal + y: no cambia, sólo se agrega -ed: played."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Yo miré la tele.\", \"en\": [\"I watched TV.\", \"I watched television.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Yo miré la tele.",
+      "en": [
+       "I watched TV.",
+       "I watched television."
+      ]
+     },
+     {
+      "es": "Ella jugó al fútbol.",
+      "en": [
+       "She played football."
+      ]
+     },
+     {
+      "es": "A él le gustó la película.",
+      "en": [
+       "He liked the film.",
+       "He liked the movie."
+      ]
+     },
+     {
+      "es": "Ellos llegaron tarde.",
+      "en": [
+       "They arrived late."
+      ]
+     },
+     {
+      "es": "Nosotros estudiamos inglés.",
+      "en": [
+       "We studied English."
+      ]
+     },
+     {
+      "es": "El autobús se detuvo.",
+      "en": [
+       "The bus stopped."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "El pasado de los verbos regulares",
+    "contenido": {
+     "parrafos": [
+      "Casi todos los verbos hacen el pasado agregando **-ed**: watch → **watched**. A veces la ortografía cambia un poco."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se escribe",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Regla general: + ed",
+       "texto": "watch → watched  ·  play → played"
+      },
+      {
+       "etiqueta": "Termina en -e: + d",
+       "texto": "like → liked  ·  arrive → arrived"
+      },
+      {
+       "etiqueta": "consonante + y: -ied",
+       "texto": "study → studied  ·  try → tried"
+      },
+      {
+       "etiqueta": "consonante + vocal + consonante: se duplica",
+       "texto": "stop → stopped  ·  rob → robbed"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "La **-ed** suena distinto (watched, played, visited) pero se escribe igual.",
+      "**Vocal + y** no cambia: **played**, no plaied.",
+      "Con una sola sílaba y consonante-vocal-consonante, se **duplica** la última: stopped."
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la y en el pasado",
+    "contenido": {
+     "texto": "Consonante + y cambia a -ied; vocal + y no cambia.",
+     "pares": [
+      {
+       "es": "Nosotros estudiamos",
+       "mal": "We studyed English.",
+       "bien": "We studied English."
+      },
+      {
+       "es": "Ella jugó",
+       "mal": "She plaied football.",
+       "bien": "She played football."
+      }
+     ]
+    },
+    "orden": 4
+   }
+  ]
+ }
+}

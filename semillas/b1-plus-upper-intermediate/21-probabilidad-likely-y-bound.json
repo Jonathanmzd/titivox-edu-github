@@ -1,0 +1,392 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "probabilidad-likely-y-bound",
+  "nombre_corto": "S21",
+  "titulo": "Probabilidad: likely, bound, definitely",
+  "descripcion": "Be bound/sure to, definitely/probably, it's likely that y be (un)likely to.",
+  "orden": 21,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las expresiones de probabilidad: be bound/sure to (es seguro o muy probable), definitely/probably (antes del verbo principal, después de be o del auxiliar, y antes del auxiliar negativo en formas cortas), it's (un)likely that + oración y sujeto + be (un)likely to + infinitivo; no se dice will unlikely. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"He is bound ___ win the final.\", \"opciones\": [\"to\", \"for\", \"that\"], \"correcta\": \"to\", \"pista\": \"be bound to\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "He is bound ___ win the final.",
+      "opciones": [
+       "to",
+       "for",
+       "that"
+      ],
+      "correcta": "to",
+      "pista": "be bound to"
+     },
+     {
+      "frase": "The final is sure to ___ intense.",
+      "opciones": [
+       "be",
+       "been",
+       "being"
+      ],
+      "correcta": "be",
+      "pista": "be sure to"
+     },
+     {
+      "frase": "There are bound to ___ problems.",
+      "opciones": [
+       "being",
+       "be",
+       "have"
+      ],
+      "correcta": "be",
+      "pista": "there are bound to be"
+     },
+     {
+      "frase": "You will ___ get the job.",
+      "opciones": [
+       "definitely",
+       "definitive",
+       "definite"
+      ],
+      "correcta": "definitely",
+      "pista": "después del auxiliar"
+     },
+     {
+      "frase": "He's ___ our best player.",
+      "opciones": [
+       "probability",
+       "probable",
+       "probably"
+      ],
+      "correcta": "probably",
+      "pista": "después de be"
+     },
+     {
+      "frase": "They ___ won't find anything.",
+      "opciones": [
+       "will probably",
+       "probably",
+       "probable"
+      ],
+      "correcta": "probably",
+      "pista": "antes de won't"
+     },
+     {
+      "frase": "It's likely ___ he will win the game.",
+      "opciones": [
+       "that",
+       "for",
+       "to"
+      ],
+      "correcta": "that",
+      "pista": "it's likely that"
+     },
+     {
+      "frase": "It's unlikely that they ___ find out.",
+      "opciones": [
+       "to",
+       "are",
+       "will"
+      ],
+      "correcta": "will",
+      "pista": "+ oración"
+     },
+     {
+      "frase": "He is likely ___ win the game.",
+      "opciones": [
+       "to",
+       "that",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "be likely to"
+     },
+     {
+      "frase": "They are unlikely ___ find out.",
+      "opciones": [
+       "to",
+       "that",
+       "will"
+      ],
+      "correcta": "to",
+      "pista": "be unlikely to"
+     },
+     {
+      "frase": "He ___ win the game.",
+      "opciones": [
+       "is unlikely to",
+       "will unlikely",
+       "unlikely will"
+      ],
+      "correcta": "is unlikely to",
+      "pista": "error común"
+     },
+     {
+      "frase": "She ___ isn't seeing anyone.",
+      "opciones": [
+       "definitely",
+       "is definitely",
+       "definite"
+      ],
+      "correcta": "definitely",
+      "pista": "antes de isn't"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Seguro que gana la final\", \"en\": \"He is bound to win the final\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Seguro que gana la final",
+      "en": "He is bound to win the final"
+     },
+     {
+      "es": "Seguro que habrá problemas",
+      "en": "There are bound to be problems"
+     },
+     {
+      "es": "Definitivamente conseguirás el trabajo",
+      "en": "You will definitely get the job"
+     },
+     {
+      "es": "Probablemente no encuentren nada",
+      "en": "They probably won't find anything"
+     },
+     {
+      "es": "Es probable que gane el partido",
+      "en": "It's likely that he will win the game"
+     },
+     {
+      "es": "Es poco probable que lo descubran",
+      "en": "They are unlikely to find out"
+     },
+     {
+      "es": "Probablemente es nuestro mejor jugador",
+      "en": "He's probably our best player"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Es poco probable que gane\", \"correcta\": \"He is unlikely to win the game.\", \"incorrecta\": \"He will unlikely win the game.\", \"motivo\": \"No se dice will unlikely: se usa be unlikely to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Es poco probable que gane",
+      "correcta": "He is unlikely to win the game.",
+      "incorrecta": "He will unlikely win the game.",
+      "motivo": "No se dice will unlikely: se usa be unlikely to."
+     },
+     {
+      "pregunta": "Probablemente no lo encuentren",
+      "correcta": "They probably won't find it.",
+      "incorrecta": "They won't probably find it.",
+      "motivo": "En la forma corta negativa, probably va antes de won't."
+     },
+     {
+      "pregunta": "Seguro que gana",
+      "correcta": "He is bound to win.",
+      "incorrecta": "He is bound to winning.",
+      "motivo": "Be bound to va con el verbo base."
+     },
+     {
+      "pregunta": "Es probable que llueva",
+      "correcta": "It's likely that it will rain.",
+      "incorrecta": "It's likely to it will rain.",
+      "motivo": "Con it's likely va that + oración."
+     },
+     {
+      "pregunta": "Definitivamente lo conseguirás",
+      "correcta": "You will definitely get it.",
+      "incorrecta": "You definitely will get it.",
+      "motivo": "Definitely va después del auxiliar will."
+     },
+     {
+      "pregunta": "Probablemente es el mejor",
+      "correcta": "He's probably the best.",
+      "incorrecta": "He probably's the best.",
+      "motivo": "Con be, probably va después de be."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Seguro que gana la final.\", \"en\": [\"He is bound to win the final.\", \"He is sure to win the final.\", \"He's bound to win the final.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Seguro que gana la final.",
+      "en": [
+       "He is bound to win the final.",
+       "He is sure to win the final.",
+       "He's bound to win the final."
+      ]
+     },
+     {
+      "es": "Seguro que habrá problemas.",
+      "en": [
+       "There are bound to be problems.",
+       "There are sure to be problems."
+      ]
+     },
+     {
+      "es": "Definitivamente conseguirás el trabajo.",
+      "en": [
+       "You will definitely get the job.",
+       "You'll definitely get the job."
+      ]
+     },
+     {
+      "es": "Probablemente no encontrarán nada.",
+      "en": [
+       "They probably won't find anything.",
+       "They will probably not find anything."
+      ]
+     },
+     {
+      "es": "Es probable que gane el partido.",
+      "en": [
+       "It's likely that he will win the game.",
+       "He is likely to win the game.",
+       "He's likely to win the game."
+      ]
+     },
+     {
+      "es": "Es poco probable que lo descubran.",
+      "en": [
+       "They are unlikely to find out.",
+       "It's unlikely that they will find out.",
+       "It is unlikely that they will find out."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Qué tan probable es",
+    "contenido": {
+     "parrafos": [
+      "Estas expresiones dicen **qué tan seguro** es algo: desde casi seguro (**bound, sure, definitely**) hasta poco probable (**unlikely**)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "bound / sure",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "be bound / sure + to + verbo",
+       "texto": "He is bound / sure to win the final."
+      },
+      {
+       "etiqueta": "there is / are bound / sure + to be",
+       "texto": "There are bound / sure to be problems."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "definitely / probably y likely",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Antes del verbo; después de be o del auxiliar",
+       "texto": "You will definitely get the job. · He's probably our best player."
+      },
+      {
+       "etiqueta": "Antes del auxiliar negativo corto",
+       "texto": "They probably won't find anything. · She definitely isn't seeing anyone."
+      },
+      {
+       "etiqueta": "Después del auxiliar y antes de not",
+       "texto": "They will probably not find anything."
+      },
+      {
+       "etiqueta": "it's (un)likely + that",
+       "texto": "It's likely that he will win the game."
+      },
+      {
+       "etiqueta": "sujeto + be (un)likely + to",
+       "texto": "He is likely to win. · They are unlikely to find out."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Bound / sure / likely** van con **to + verbo base**.",
+      "**No** se dice **will unlikely**: He **is unlikely to** win."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will unlikely",
+    "contenido": {
+     "texto": "Unlikely es adjetivo: va con be.",
+     "pares": [
+      {
+       "es": "Es poco probable que gane",
+       "mal": "He will unlikely win.",
+       "bien": "He is unlikely to win."
+      },
+      {
+       "es": "Probablemente no venga",
+       "mal": "He won't probably come.",
+       "bien": "He probably won't come."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

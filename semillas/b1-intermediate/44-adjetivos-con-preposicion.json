@@ -1,0 +1,391 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "adjetivos-con-preposicion",
+  "nombre_corto": "S44",
+  "titulo": "Adjetivos con preposición",
+  "descripcion": "Different from/to, good at, interested in, keen on, afraid of, angry with/about, worried about...",
+  "orden": 44,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: adjetivos seguidos de preposición: to (addicted, close, different, kind, married, rude, similar), for (bad, famous, good, sorry), at (good, bad, angry at), in (interested), on (keen, hooked), of (afraid, capable, fond, proud, tired), with (angry, bored, fed up, obsessed, pleased) y about (angry, excited, sorry, worried). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I'm interested ___ history.\", \"opciones\": [\"for\", \"on\", \"in\"], \"correcta\": \"in\", \"pista\": \"interesado en\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I'm interested ___ history.",
+      "opciones": [
+       "for",
+       "on",
+       "in"
+      ],
+      "correcta": "in",
+      "pista": "interesado en"
+     },
+     {
+      "frase": "She's good ___ maths.",
+      "opciones": [
+       "in",
+       "on",
+       "at"
+      ],
+      "correcta": "at",
+      "pista": "bueno en"
+     },
+     {
+      "frase": "I'm afraid ___ spiders.",
+      "opciones": [
+       "from",
+       "of",
+       "to"
+      ],
+      "correcta": "of",
+      "pista": "miedo a"
+     },
+     {
+      "frase": "He's married ___ a doctor.",
+      "opciones": [
+       "with",
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "casado con"
+     },
+     {
+      "frase": "I'm worried ___ the exam.",
+      "opciones": [
+       "of",
+       "about",
+       "for"
+      ],
+      "correcta": "about",
+      "pista": "preocupado por"
+     },
+     {
+      "frase": "She's keen ___ cooking.",
+      "opciones": [
+       "of",
+       "on",
+       "in"
+      ],
+      "correcta": "on",
+      "pista": "le gusta mucho"
+     },
+     {
+      "frase": "I'm proud ___ you.",
+      "opciones": [
+       "of",
+       "about",
+       "for"
+      ],
+      "correcta": "of",
+      "pista": "orgulloso de"
+     },
+     {
+      "frase": "Paris is famous ___ its food.",
+      "opciones": [
+       "of",
+       "for",
+       "by"
+      ],
+      "correcta": "for",
+      "pista": "famoso por"
+     },
+     {
+      "frase": "I'm fed up ___ this weather.",
+      "opciones": [
+       "about",
+       "with",
+       "of"
+      ],
+      "correcta": "with",
+      "pista": "harto de"
+     },
+     {
+      "frase": "Your bag is similar ___ mine.",
+      "opciones": [
+       "to",
+       "as",
+       "with"
+      ],
+      "correcta": "to",
+      "pista": "parecido a"
+     },
+     {
+      "frase": "I'm tired ___ waiting.",
+      "opciones": [
+       "from",
+       "with",
+       "of"
+      ],
+      "correcta": "of",
+      "pista": "cansado de"
+     },
+     {
+      "frase": "She was very kind ___ me.",
+      "opciones": [
+       "to",
+       "with",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "amable con"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me interesa la historia\", \"en\": \"I'm interested in history\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me interesa la historia",
+      "en": "I'm interested in history"
+     },
+     {
+      "es": "Ella es buena en matemáticas",
+      "en": "She is good at maths"
+     },
+     {
+      "es": "Tengo miedo a las arañas",
+      "en": "I'm afraid of spiders"
+     },
+     {
+      "es": "Él está casado con una doctora",
+      "en": "He is married to a doctor"
+     },
+     {
+      "es": "Estoy preocupado por el examen",
+      "en": "I'm worried about the exam"
+     },
+     {
+      "es": "Estoy orgulloso de ti",
+      "en": "I'm proud of you"
+     },
+     {
+      "es": "Estoy harto de este tiempo",
+      "en": "I'm fed up with this weather"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Está casado con una doctora\", \"correcta\": \"He's married to a doctor.\", \"incorrecta\": \"He's married with a doctor.\", \"motivo\": \"Married va con to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Está casado con una doctora",
+      "correcta": "He's married to a doctor.",
+      "incorrecta": "He's married with a doctor.",
+      "motivo": "Married va con to."
+     },
+     {
+      "pregunta": "Me interesa el arte",
+      "correcta": "I'm interested in art.",
+      "incorrecta": "I'm interested on art.",
+      "motivo": "Interested va con in."
+     },
+     {
+      "pregunta": "Es buena en tenis",
+      "correcta": "She's good at tennis.",
+      "incorrecta": "She's good in tennis.",
+      "motivo": "Good (hábil) va con at."
+     },
+     {
+      "pregunta": "Tengo miedo a los perros",
+      "correcta": "I'm afraid of dogs.",
+      "incorrecta": "I'm afraid to dogs.",
+      "motivo": "Afraid va con of."
+     },
+     {
+      "pregunta": "Es muy distinto de su hermano",
+      "correcta": "He's very different from his brother.",
+      "incorrecta": "He's very different of his brother.",
+      "motivo": "Different va con from o to, no con of."
+     },
+     {
+      "pregunta": "Estoy cansado de esperar",
+      "correcta": "I'm tired of waiting.",
+      "incorrecta": "I'm tired of wait.",
+      "motivo": "Después de una preposición va el verbo con -ing."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me interesa la historia.\", \"en\": [\"I'm interested in history.\", \"I am interested in history.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me interesa la historia.",
+      "en": [
+       "I'm interested in history.",
+       "I am interested in history."
+      ]
+     },
+     {
+      "es": "Ella es buena en matemáticas.",
+      "en": [
+       "She is good at maths.",
+       "She's good at maths.",
+       "She's good at math."
+      ]
+     },
+     {
+      "es": "Tengo miedo a las arañas.",
+      "en": [
+       "I'm afraid of spiders.",
+       "I am afraid of spiders."
+      ]
+     },
+     {
+      "es": "Él está casado con una doctora.",
+      "en": [
+       "He is married to a doctor.",
+       "He's married to a doctor."
+      ]
+     },
+     {
+      "es": "Estoy preocupado por el examen.",
+      "en": [
+       "I'm worried about the exam.",
+       "I am worried about the exam."
+      ]
+     },
+     {
+      "es": "Estoy orgulloso de ti.",
+      "en": [
+       "I'm proud of you.",
+       "I am proud of you."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Adjetivo + preposición fija",
+    "contenido": {
+     "parrafos": [
+      "Como los verbos, muchos adjetivos van con una **preposición fija**. Se aprenden en **pareja**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Por preposición",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "to",
+       "texto": "addicted, close, different, kind, married, rude, similar"
+      },
+      {
+       "etiqueta": "for",
+       "texto": "bad for, famous for, good for, sorry for"
+      },
+      {
+       "etiqueta": "at",
+       "texto": "good at, bad at, angry at"
+      },
+      {
+       "etiqueta": "in · on",
+       "texto": "interested in · keen on, hooked on"
+      },
+      {
+       "etiqueta": "of",
+       "texto": "afraid, capable, fond, proud, tired of"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "with y about",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "with",
+       "texto": "angry with sb, bored with, fed up with, obsessed with, pleased with"
+      },
+      {
+       "etiqueta": "about",
+       "texto": "angry about sth, excited about, sorry about, worried about"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Married to**, no married with.",
+      "**Good at** (hábil) pero **good for** (beneficioso).",
+      "Después de la preposición, el verbo va con **-ing**: tired of **waiting**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la preposición del español",
+    "contenido": {
+     "texto": "Casado con es married to.",
+     "pares": [
+      {
+       "es": "Casada con él",
+       "mal": "married with him",
+       "bien": "married to him"
+      },
+      {
+       "es": "Interesado en",
+       "mal": "interested on",
+       "bien": "interested in"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

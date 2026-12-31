@@ -1,0 +1,390 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "modales-de-deduccion-en-pasado",
+  "nombre_corto": "S20",
+  "titulo": "Modales de deducción en pasado",
+  "descripcion": "Must have, can't have, may/might have y should have + participio para deducir sobre el pasado.",
+  "orden": 20,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los modales de deducción en presente (must, can't, may/might, should/ought to + infinitivo) y en pasado (must have, can't/couldn't have, may/might (not) have, could have, should/ought to have + participio), con can't en vez de mustn't y may/might en vez de can. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She must have ___ in the garden when I called.\", \"opciones\": [\"be\", \"being\", \"been\"], \"correcta\": \"been\", \"pista\": \"participio\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She must have ___ in the garden when I called.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "been",
+      "pista": "participio"
+     },
+     {
+      "frase": "You can't have ___ her. She was at home.",
+      "opciones": [
+       "saw",
+       "see",
+       "seen"
+      ],
+      "correcta": "seen",
+      "pista": "seguro que no"
+     },
+     {
+      "frase": "He may have ___ a different train.",
+      "opciones": [
+       "took",
+       "taken",
+       "take"
+      ],
+      "correcta": "taken",
+      "pista": "quizás"
+     },
+     {
+      "frase": "He might not have ___ you.",
+      "opciones": [
+       "hearing",
+       "hear",
+       "heard"
+      ],
+      "correcta": "heard",
+      "pista": "quizás no"
+     },
+     {
+      "frase": "He ___ be hurt. Call the hospital.",
+      "opciones": [
+       "must not",
+       "can",
+       "could"
+      ],
+      "correcta": "could",
+      "pista": "posibilidad"
+     },
+     {
+      "frase": "You should have ___ your things. You'll be late.",
+      "opciones": [
+       "pack",
+       "packing",
+       "packed"
+      ],
+      "correcta": "packed",
+      "pista": "debías haberlo hecho"
+     },
+     {
+      "frase": "You shouldn't have ___ that. It was rude.",
+      "opciones": [
+       "done",
+       "did",
+       "do"
+      ],
+      "correcta": "done",
+      "pista": "no debías"
+     },
+     {
+      "frase": "He's just left. He ___ be too far.",
+      "opciones": [
+       "can't",
+       "must",
+       "mustn't"
+      ],
+      "correcta": "can't",
+      "pista": "presente"
+     },
+     {
+      "frase": "Look at their house. They ___ be rich.",
+      "opciones": [
+       "must",
+       "can't",
+       "should"
+      ],
+      "correcta": "must",
+      "pista": "presente"
+     },
+     {
+      "frase": "You ___ have seen her. She was in Paris.",
+      "opciones": [
+       "shouldn't",
+       "couldn't",
+       "mustn't"
+      ],
+      "correcta": "couldn't",
+      "pista": "seguro que no"
+     },
+     {
+      "frase": "He should ___ at work now.",
+      "opciones": [
+       "been",
+       "being",
+       "be"
+      ],
+      "correcta": "be",
+      "pista": "esperado"
+     },
+     {
+      "frase": "The ground is wet. It must ___ rained.",
+      "opciones": [
+       "has",
+       "had",
+       "have"
+      ],
+      "correcta": "have",
+      "pista": "must have"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Debe de haber estado en el jardín\", \"en\": \"She must have been in the garden\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Debe de haber estado en el jardín",
+      "en": "She must have been in the garden"
+     },
+     {
+      "es": "No puedes haberla visto",
+      "en": "You can't have seen her"
+     },
+     {
+      "es": "Puede que haya tomado otro tren",
+      "en": "He may have taken a different train"
+     },
+     {
+      "es": "Puede que no te haya oído",
+      "en": "He might not have heard you"
+     },
+     {
+      "es": "Deberías haber hecho la maleta",
+      "en": "You should have packed your things"
+     },
+     {
+      "es": "No deberías haber hecho eso",
+      "en": "You shouldn't have done that"
+     },
+     {
+      "es": "Debe de haber llovido",
+      "en": "It must have rained"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No puede haberla visto\", \"correcta\": \"You can't have seen her.\", \"incorrecta\": \"You mustn't have seen her.\", \"motivo\": \"Para seguro que no, se usa can't have, no mustn't have.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No puede haberla visto",
+      "correcta": "You can't have seen her.",
+      "incorrecta": "You mustn't have seen her.",
+      "motivo": "Para seguro que no, se usa can't have, no mustn't have."
+     },
+     {
+      "pregunta": "Debe de haber estado allí",
+      "correcta": "She must have been there.",
+      "incorrecta": "She must be there yesterday.",
+      "motivo": "Para deducir sobre el pasado: must have + participio."
+     },
+     {
+      "pregunta": "Puede que haya tomado otro tren",
+      "correcta": "He may have taken another train.",
+      "incorrecta": "He may have took another train.",
+      "motivo": "Después de have va el participio: taken."
+     },
+     {
+      "pregunta": "Quizás esté herido",
+      "correcta": "He could be hurt.",
+      "incorrecta": "He can be hurt.",
+      "motivo": "Para una posibilidad se usa could, may o might, no can."
+     },
+     {
+      "pregunta": "Deberías haber venido",
+      "correcta": "You should have come.",
+      "incorrecta": "You should came.",
+      "motivo": "Lo que no se hizo y convenía: should have + participio."
+     },
+     {
+      "pregunta": "Debe de haber llovido",
+      "correcta": "It must have rained.",
+      "incorrecta": "It must had rained.",
+      "motivo": "La forma es must have, no must had."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella debe de haber estado en el jardín cuando llamé.\", \"en\": [\"She must have been in the garden when I called.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella debe de haber estado en el jardín cuando llamé.",
+      "en": [
+       "She must have been in the garden when I called."
+      ]
+     },
+     {
+      "es": "No puedes haberla visto; estaba en casa.",
+      "en": [
+       "You can't have seen her; she was at home.",
+       "You can't have seen her. She was at home.",
+       "You couldn't have seen her. She was at home."
+      ]
+     },
+     {
+      "es": "Puede que haya tomado otro tren.",
+      "en": [
+       "He may have taken a different train.",
+       "He might have taken a different train.",
+       "He may have taken another train."
+      ]
+     },
+     {
+      "es": "Puede que no te haya oído.",
+      "en": [
+       "He might not have heard you.",
+       "He may not have heard you."
+      ]
+     },
+     {
+      "es": "No deberías haber hecho eso. Fue grosero.",
+      "en": [
+       "You shouldn't have done that. It was rude.",
+       "You should not have done that. It was rude."
+      ]
+     },
+     {
+      "es": "Debe de haber llovido.",
+      "en": [
+       "It must have rained."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Deducir sobre el pasado",
+    "contenido": {
+     "parrafos": [
+      "Con **modal + have + participio** se deduce o se juzga algo que **ya pasó**. Es la versión en pasado de must, can't, may/might y should."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente → pasado",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "must · 90-100 % sí",
+       "texto": "She must be in the garden. → She must have been in the garden when I called."
+      },
+      {
+       "etiqueta": "can't · 90-100 % no",
+       "texto": "She can't be his mother. → You can't / couldn't have seen her."
+      },
+      {
+       "etiqueta": "may / might · 30-50 %",
+       "texto": "He may take the next train. → He may have taken a different train."
+      },
+      {
+       "etiqueta": "should / ought to · lo esperado",
+       "texto": "He should be at work now. → You should have packed your things."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "He might not have heard you.",
+       "es": "Puede que no te haya oído."
+      },
+      {
+       "en": "He could be hurt.",
+       "es": "Podría estar herido."
+      },
+      {
+       "en": "You shouldn't have done that. It was rude.",
+       "es": "No deberías haber hecho eso. Fue grosero."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Lo contrario de **must have** es **can't / couldn't have**, no mustn't have.",
+      "**Could** también sirve para una posibilidad; **can** no.",
+      "Después de **have** va siempre el **participio**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mustn't have",
+    "contenido": {
+     "texto": "Para seguro que no, can't have.",
+     "pares": [
+      {
+       "es": "No puede haberlo visto",
+       "mal": "He mustn't have seen it.",
+       "bien": "He can't have seen it."
+      },
+      {
+       "es": "Puede que haya ido",
+       "mal": "He can have gone.",
+       "bien": "He may have gone."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

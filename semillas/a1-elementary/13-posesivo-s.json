@@ -1,0 +1,410 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "posesivo-s",
+  "nombre_corto": "S13",
+  "titulo": "El posesivo 's",
+  "descripcion": "Cómo decir de quién es algo con 's y con of: my father's car, the boys' room, the end of the street.",
+  "orden": 13,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el posesivo con 's (singular: the dog's toys; plural regular: the boys' room; plural irregular: the children's story), y cuándo se usa of (the end of the street) o dos sustantivos juntos (the car keys). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"This is my ___ car.\", \"opciones\": [\"father's\", \"fathers\", \"fathers'\"], \"correcta\": \"father's\", \"pista\": \"un padre\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "This is my ___ car.",
+      "opciones": [
+       "father's",
+       "fathers",
+       "fathers'"
+      ],
+      "correcta": "father's",
+      "pista": "un padre"
+     },
+     {
+      "frase": "The ___ toys are red.",
+      "opciones": [
+       "dog's",
+       "dogs",
+       "dogs'"
+      ],
+      "correcta": "dog's",
+      "pista": "un perro"
+     },
+     {
+      "frase": "The ___ restroom is clean.",
+      "opciones": [
+       "boys'",
+       "boy's",
+       "boys"
+      ],
+      "correcta": "boys'",
+      "pista": "varios chicos"
+     },
+     {
+      "frase": "That is the ___ story.",
+      "opciones": [
+       "children's",
+       "childrens'",
+       "childrens"
+      ],
+      "correcta": "children's",
+      "pista": "varios niños (irregular)"
+     },
+     {
+      "frase": "I'm going to the ___.",
+      "opciones": [
+       "baker's",
+       "bakers",
+       "baker"
+      ],
+      "correcta": "baker's",
+      "pista": "la panadería"
+     },
+     {
+      "frase": "This is the end ___ the street.",
+      "opciones": [
+       "of",
+       "'s",
+       "at"
+      ],
+      "correcta": "of",
+      "pista": "una cosa, no una persona"
+     },
+     {
+      "frase": "These are the ___ passports.",
+      "opciones": [
+       "tourists'",
+       "tourist's",
+       "tourists"
+      ],
+      "correcta": "tourists'",
+      "pista": "varios turistas"
+     },
+     {
+      "frase": "The ___ lounge is big.",
+      "opciones": [
+       "teachers'",
+       "teacher's",
+       "teachers"
+      ],
+      "correcta": "teachers'",
+      "pista": "varios profesores"
+     },
+     {
+      "frase": "I met ___ brother.",
+      "opciones": [
+       "Peter's",
+       "Peters",
+       "Peter"
+      ],
+      "correcta": "Peter's",
+      "pista": "el hermano de Peter"
+     },
+     {
+      "frase": "The car ___ are here.",
+      "opciones": [
+       "keys",
+       "key's",
+       "keys'"
+      ],
+      "correcta": "keys",
+      "pista": "dos sustantivos juntos"
+     },
+     {
+      "frase": "___ problems are important.",
+      "opciones": [
+       "People's",
+       "Peoples'",
+       "Peoples"
+      ],
+      "correcta": "People's",
+      "pista": "plural irregular"
+     },
+     {
+      "frase": "The ___ collar is blue.",
+      "opciones": [
+       "cat's",
+       "cats",
+       "cats'"
+      ],
+      "correcta": "cat's",
+      "pista": "un gato"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"El coche de mi padre\", \"en\": \"My father's car\"}}]"
+    },
+    "banco": [
+     {
+      "es": "El coche de mi padre",
+      "en": "My father's car"
+     },
+     {
+      "es": "Los juguetes del perro",
+      "en": "The dog's toys"
+     },
+     {
+      "es": "La computadora de Mary",
+      "en": "Mary's computer"
+     },
+     {
+      "es": "La historia de los niños",
+      "en": "The children's story"
+     },
+     {
+      "es": "Los pasaportes de los turistas",
+      "en": "The tourists' passports"
+     },
+     {
+      "es": "Voy a la panadería",
+      "en": "I'm going to the baker's"
+     },
+     {
+      "es": "El final de la calle",
+      "en": "The end of the street"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"La computadora de Mary\", \"correcta\": \"Mary's computer.\", \"incorrecta\": \"The computer of Mary.\", \"motivo\": \"Con personas se usa 's, no of: Mary's computer.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "La computadora de Mary",
+      "correcta": "Mary's computer.",
+      "incorrecta": "The computer of Mary.",
+      "motivo": "Con personas se usa 's, no of: Mary's computer."
+     },
+     {
+      "pregunta": "El final de la calle",
+      "correcta": "The end of the street.",
+      "incorrecta": "The street's end.",
+      "motivo": "Con cosas se usa of: the end of the street."
+     },
+     {
+      "pregunta": "La historia de los niños",
+      "correcta": "The children's story.",
+      "incorrecta": "The childrens' story.",
+      "motivo": "Children ya es plural y no termina en -s: se agrega 's, no un apóstrofo solo."
+     },
+     {
+      "pregunta": "El baño de los chicos",
+      "correcta": "The boys' restroom.",
+      "incorrecta": "The boy's restroom.",
+      "motivo": "Varios chicos: el plural ya termina en -s, así que sólo se agrega el apóstrofo: boys'."
+     },
+     {
+      "pregunta": "Las llaves del coche",
+      "correcta": "The car keys.",
+      "incorrecta": "The cars keys.",
+      "motivo": "Dos sustantivos juntos: el primero hace de adjetivo y no lleva s: car keys."
+     },
+     {
+      "pregunta": "El coche de Anna y Tom (uno solo)",
+      "correcta": "Anna and Tom's car.",
+      "incorrecta": "Anna's and Tom's car.",
+      "motivo": "Si es un solo coche de los dos, 's va después del último nombre."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"El coche de mi padre.\", \"en\": [\"My father's car.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "El coche de mi padre.",
+      "en": [
+       "My father's car."
+      ]
+     },
+     {
+      "es": "Los juguetes del perro.",
+      "en": [
+       "The dog's toys."
+      ]
+     },
+     {
+      "es": "La computadora de Mary.",
+      "en": [
+       "Mary's computer."
+      ]
+     },
+     {
+      "es": "Los pasaportes de los turistas.",
+      "en": [
+       "The tourists' passports."
+      ]
+     },
+     {
+      "es": "Voy a la panadería.",
+      "en": [
+       "I'm going to the baker's.",
+       "I am going to the baker's."
+      ]
+     },
+     {
+      "es": "El final de la calle.",
+      "en": [
+       "The end of the street."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿De quién es?",
+    "contenido": {
+     "parrafos": [
+      "En inglés se dice de quién es algo con **'s**: **my father's** car, no «the car of my father». Para cosas se usa **of**: the end **of** the street."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Singular: + 's",
+       "texto": "my father's car  ·  the cat's collar"
+      },
+      {
+       "etiqueta": "Plural regular (-s): + '",
+       "texto": "the boys' restroom  ·  the teachers' lounge"
+      },
+      {
+       "etiqueta": "Plural irregular: + 's",
+       "texto": "the children's story  ·  the men's room  ·  people's problems"
+      },
+      {
+       "etiqueta": "Singular en -s: 's o '",
+       "texto": "Chris's computer  ·  Chris' computer"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Dos dueños",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Una sola cosa de los dos",
+       "texto": "Anna and Tom's car  (tienen un coche)"
+      },
+      {
+       "etiqueta": "Cada uno la suya",
+       "texto": "Anna's and Tom's cars  (cada uno tiene un coche)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuándo se usa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "'s: posesión",
+       "texto": "the dog's toys  ·  Mary's computer"
+      },
+      {
+       "etiqueta": "'s: relación",
+       "texto": "John's friends  ·  Sara's mother"
+      },
+      {
+       "etiqueta": "'s: tiendas y casas",
+       "texto": "I'm at John's  ·  I'm going to the baker's"
+      },
+      {
+       "etiqueta": "of: cosas",
+       "texto": "the end of the street  ·  the secret of life"
+      },
+      {
+       "etiqueta": "dos sustantivos",
+       "texto": "the city center  ·  the car keys"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Con **personas y animales** se usa **'s**; con **cosas**, **of**.",
+      "Si el plural ya termina en **-s**, sólo se agrega el apóstrofo: **boys'**.",
+      "Si el plural no termina en -s (**children, men, people**), se agrega **'s**."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: of con personas",
+    "contenido": {
+     "texto": "Con personas no se dice «the … of …».",
+     "pares": [
+      {
+       "es": "La computadora de Mary",
+       "mal": "The computer of Mary.",
+       "bien": "Mary's computer."
+      },
+      {
+       "es": "La historia de los niños",
+       "mal": "The childrens' story.",
+       "bien": "The children's story."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

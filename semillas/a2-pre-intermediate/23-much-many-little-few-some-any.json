@@ -1,0 +1,397 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "much-many-little-few-some-any",
+  "nombre_corto": "S23",
+  "titulo": "Much, many, little, few, some, any",
+  "descripcion": "Decir cuánto hay: a lot of, many, much, (a) few, (a) little, some y any, con cosas que se cuentan y con las que no.",
+  "orden": 23,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las cantidades: a lot of / lots of, many y much (negativas y preguntas), (a) few y (a) little, some (afirmativas, ofertas) y any (negativas y preguntas), y la diferencia entre few/little (casi nada) y a few/a little (no mucho, pero suficiente). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"There isn't ___ coffee.\", \"opciones\": [\"much\", \"many\", \"few\", \"a lot of\"], \"correcta\": \"much\", \"pista\": \"incontable · negativa\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "There isn't ___ coffee.",
+      "opciones": [
+       "much",
+       "many",
+       "few",
+       "a lot of"
+      ],
+      "correcta": "much",
+      "pista": "incontable · negativa"
+     },
+     {
+      "frase": "Did you invite ___ people?",
+      "opciones": [
+       "many",
+       "much",
+       "little"
+      ],
+      "correcta": "many",
+      "pista": "contable · pregunta"
+     },
+     {
+      "frase": "She spends ___ time watching TV.",
+      "opciones": [
+       "a lot of",
+       "many",
+       "few"
+      ],
+      "correcta": "a lot of",
+      "pista": "mucho"
+     },
+     {
+      "frase": "There's ___ milk in the fridge. We need to buy more.",
+      "opciones": [
+       "little",
+       "few",
+       "a little"
+      ],
+      "correcta": "little",
+      "pista": "casi nada"
+     },
+     {
+      "frase": "I speak ___ English. I can order food.",
+      "opciones": [
+       "a little",
+       "little",
+       "a few"
+      ],
+      "correcta": "a little",
+      "pista": "no mucho, pero suficiente"
+     },
+     {
+      "frase": "There are ___ beers in the fridge. It's enough.",
+      "opciones": [
+       "a few",
+       "a little",
+       "few"
+      ],
+      "correcta": "a few",
+      "pista": "unas pocas, suficientes"
+     },
+     {
+      "frase": "How ___ children do you have?",
+      "opciones": [
+       "many",
+       "much",
+       "few"
+      ],
+      "correcta": "many",
+      "pista": "contable"
+     },
+     {
+      "frase": "Do you have ___ sugar?",
+      "opciones": [
+       "any",
+       "some",
+       "a few"
+      ],
+      "correcta": "any",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "I have ___ questions for you.",
+      "opciones": [
+       "some",
+       "any",
+       "much"
+      ],
+      "correcta": "some",
+      "pista": "afirmativa"
+     },
+     {
+      "frase": "There is too ___ salt in the soup.",
+      "opciones": [
+       "much",
+       "many",
+       "few"
+      ],
+      "correcta": "much",
+      "pista": "incontable"
+     },
+     {
+      "frase": "Would you like ___ tea?",
+      "opciones": [
+       "some",
+       "any",
+       "many"
+      ],
+      "correcta": "some",
+      "pista": "una oferta"
+     },
+     {
+      "frase": "I like it ___.",
+      "opciones": [
+       "a lot",
+       "a lot of",
+       "many"
+      ],
+      "correcta": "a lot",
+      "pista": "al final de la frase"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No hay mucho café\", \"en\": \"There isn't much coffee\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No hay mucho café",
+      "en": "There isn't much coffee"
+     },
+     {
+      "es": "¿Invitaste a mucha gente?",
+      "en": "Did you invite many people"
+     },
+     {
+      "es": "Ella pasa mucho tiempo viendo la tele",
+      "en": "She spends a lot of time watching TV"
+     },
+     {
+      "es": "Hay poca leche en el refrigerador",
+      "en": "There's little milk in the fridge"
+     },
+     {
+      "es": "Hablo un poco de inglés",
+      "en": "I speak a little English"
+     },
+     {
+      "es": "Hay unas pocas cervezas",
+      "en": "There are a few beers"
+     },
+     {
+      "es": "¿Cuántos hijos tienes?",
+      "en": "How many children do you have"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No hay mucho café\", \"correcta\": \"There isn't much coffee.\", \"incorrecta\": \"There isn't many coffee.\", \"motivo\": \"Coffee no se cuenta: se usa much.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No hay mucho café",
+      "correcta": "There isn't much coffee.",
+      "incorrecta": "There isn't many coffee.",
+      "motivo": "Coffee no se cuenta: se usa much."
+     },
+     {
+      "pregunta": "¿Mucha gente?",
+      "correcta": "Did you invite many people?",
+      "incorrecta": "Did you invite much people?",
+      "motivo": "People se cuenta: se usa many."
+     },
+     {
+      "pregunta": "Mucho tiempo",
+      "correcta": "She spends a lot of time.",
+      "incorrecta": "She spends a lot time.",
+      "motivo": "A lot lleva of antes del sustantivo: a lot of."
+     },
+     {
+      "pregunta": "Me gusta mucho",
+      "correcta": "I like it a lot.",
+      "incorrecta": "I like it a lot of.",
+      "motivo": "Al final de la frase se dice a lot, sin of."
+     },
+     {
+      "pregunta": "Casi nada de leche",
+      "correcta": "There's little milk.",
+      "incorrecta": "There's a few milk.",
+      "motivo": "Milk no se cuenta: se usa little o a little, no a few."
+     },
+     {
+      "pregunta": "¿Cuántos hijos?",
+      "correcta": "How many children do you have?",
+      "incorrecta": "How much children do you have?",
+      "motivo": "Children se cuenta: se usa how many."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"No hay mucho café.\", \"en\": [\"There isn't much coffee.\", \"There is not much coffee.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "No hay mucho café.",
+      "en": [
+       "There isn't much coffee.",
+       "There is not much coffee."
+      ]
+     },
+     {
+      "es": "¿Invitaste a mucha gente?",
+      "en": [
+       "Did you invite many people?",
+       "Did you invite a lot of people?"
+      ]
+     },
+     {
+      "es": "Ella pasa mucho tiempo viendo la tele.",
+      "en": [
+       "She spends a lot of time watching TV.",
+       "She spends a lot of time watching television."
+      ]
+     },
+     {
+      "es": "Hablo un poco de inglés.",
+      "en": [
+       "I speak a little English."
+      ]
+     },
+     {
+      "es": "Hay unas pocas cervezas.",
+      "en": [
+       "There are a few beers."
+      ]
+     },
+     {
+      "es": "¿Cuántos hijos tienes?",
+      "en": [
+       "How many children do you have?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cuánto hay",
+    "contenido": {
+     "parrafos": [
+      "La palabra para decir **cuánto** depende de si lo que cuentas **se puede contar** y de si la frase es **afirmativa, negativa o pregunta**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Mucho y poco",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "a lot of / lots of",
+       "texto": "contables e incontables  ·  She spends a lot of time watching TV."
+      },
+      {
+       "etiqueta": "many (contable) · much (incontable)",
+       "texto": "negativas y preguntas  ·  There isn't much coffee.  ·  Did you invite many people?"
+      },
+      {
+       "etiqueta": "(a) few · (a) little",
+       "texto": "poco  ·  a few beers  ·  a little English"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Some y any",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "some",
+       "texto": "afirmativas  ·  I have some questions for you.  ·  ofertas: Would you like some tea?"
+      },
+      {
+       "etiqueta": "any",
+       "texto": "negativas y preguntas  ·  Is there any sugar in the jar?  ·  We didn't have any problems."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Few / little y a few / a little",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "few / little",
+       "texto": "casi nada: no es suficiente  ·  There's little milk in the fridge."
+      },
+      {
+       "etiqueta": "a few / a little",
+       "texto": "no mucho, pero suficiente  ·  I speak a little English."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**How many** con lo que se cuenta; **how much** con lo que no.",
+      "**Little** y **few** casi no hay; **a little** y **a few** hay algo.",
+      "Al final de la frase: **a lot** (sin of): I like it a lot."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: a few con incontables",
+    "contenido": {
+     "texto": "A few es para lo que se cuenta; a little, para lo que no.",
+     "pares": [
+      {
+       "es": "Casi nada de leche",
+       "mal": "There's a few milk.",
+       "bien": "There's little milk."
+      },
+      {
+       "es": "Me gusta mucho",
+       "mal": "I like it a lot of.",
+       "bien": "I like it a lot."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

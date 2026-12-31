@@ -1,0 +1,394 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "orden-de-los-adjetivos",
+  "nombre_corto": "S7",
+  "titulo": "Orden de los adjetivos",
+  "descripcion": "OSASCOMP: opinión, tamaño, edad, forma, color, origen, material y propósito antes del sustantivo.",
+  "orden": 7,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el orden de varios adjetivos antes de un sustantivo (OSASCOMP): opinion, size, age, shape, colour, origin, material, purpose (a cheap big old house, long curly red hair, a nice new kitchen top), precedidos de determinante y número. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"a ___ big old house\", \"opciones\": [\"French\", \"wooden\", \"cheap\"], \"correcta\": \"cheap\", \"pista\": \"opinión primero\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "a ___ big old house",
+      "opciones": [
+       "French",
+       "wooden",
+       "cheap"
+      ],
+      "correcta": "cheap",
+      "pista": "opinión primero"
+     },
+     {
+      "frase": "long ___ red hair",
+      "opciones": [
+       "curly",
+       "old",
+       "nice"
+      ],
+      "correcta": "curly",
+      "pista": "forma antes de color"
+     },
+     {
+      "frase": "a nice new ___ top",
+      "opciones": [
+       "red",
+       "kitchen",
+       "old"
+      ],
+      "correcta": "kitchen",
+      "pista": "propósito al final"
+     },
+     {
+      "frase": "a round French ___ table",
+      "opciones": [
+       "big",
+       "nice",
+       "wood"
+      ],
+      "correcta": "wood",
+      "pista": "material"
+     },
+     {
+      "frase": "a stupid ___ man",
+      "opciones": [
+       "wooden",
+       "round",
+       "old"
+      ],
+      "correcta": "old",
+      "pista": "edad"
+     },
+     {
+      "frase": "a red ___ party dress",
+      "opciones": [
+       "old",
+       "Spanish",
+       "big"
+      ],
+      "correcta": "Spanish",
+      "pista": "origen"
+     },
+     {
+      "frase": "a great modern ___ door",
+      "opciones": [
+       "steel",
+       "big",
+       "nice"
+      ],
+      "correcta": "steel",
+      "pista": "material"
+     },
+     {
+      "frase": "She has ___ hair.",
+      "opciones": [
+       "long black",
+       "longs black",
+       "black long"
+      ],
+      "correcta": "long black",
+      "pista": "tamaño · color"
+     },
+     {
+      "frase": "They bought a ___ car.",
+      "opciones": [
+       "newly beauty",
+       "new beautiful",
+       "beautiful new"
+      ],
+      "correcta": "beautiful new",
+      "pista": "opinión · edad"
+     },
+     {
+      "frase": "It's a ___ bag.",
+      "opciones": [
+       "small leather",
+       "smalls leather",
+       "leather small"
+      ],
+      "correcta": "small leather",
+      "pista": "tamaño · material"
+     },
+     {
+      "frase": "He wore ___ shoes.",
+      "opciones": [
+       "brown old",
+       "old brown",
+       "old browns"
+      ],
+      "correcta": "old brown",
+      "pista": "edad · color"
+     },
+     {
+      "frase": "We stayed in a ___ hotel.",
+      "opciones": [
+       "lovely little",
+       "lovely littles",
+       "little lovely"
+      ],
+      "correcta": "lovely little",
+      "pista": "opinión · tamaño"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Una casa grande vieja y barata\", \"en\": \"a cheap big old house\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Una casa grande vieja y barata",
+      "en": "a cheap big old house"
+     },
+     {
+      "es": "Pelo largo rizado y rojo",
+      "en": "long curly red hair"
+     },
+     {
+      "es": "Una mesa redonda francesa de madera",
+      "en": "a round French wood table"
+     },
+     {
+      "es": "Un vestido de fiesta rojo español",
+      "en": "a red Spanish party dress"
+     },
+     {
+      "es": "Ella tiene pelo largo y negro",
+      "en": "She has long black hair"
+     },
+     {
+      "es": "Compraron un carro nuevo precioso",
+      "en": "They bought a beautiful new car"
+     },
+     {
+      "es": "Es un bolso pequeño de cuero",
+      "en": "It's a small leather bag"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Un carro nuevo precioso\", \"correcta\": \"a beautiful new car\", \"incorrecta\": \"a new beautiful car\", \"motivo\": \"La opinión va antes de la edad.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Un carro nuevo precioso",
+      "correcta": "a beautiful new car",
+      "incorrecta": "a new beautiful car",
+      "motivo": "La opinión va antes de la edad."
+     },
+     {
+      "pregunta": "Pelo largo negro",
+      "correcta": "long black hair",
+      "incorrecta": "black long hair",
+      "motivo": "El tamaño va antes del color."
+     },
+     {
+      "pregunta": "Un bolso pequeño de cuero",
+      "correcta": "a small leather bag",
+      "incorrecta": "a leather small bag",
+      "motivo": "El material va justo antes del sustantivo, después del tamaño."
+     },
+     {
+      "pregunta": "Zapatos marrones viejos",
+      "correcta": "old brown shoes",
+      "incorrecta": "brown old shoes",
+      "motivo": "La edad va antes del color."
+     },
+     {
+      "pregunta": "Una mesa francesa redonda",
+      "correcta": "a round French table",
+      "incorrecta": "a French round table",
+      "motivo": "La forma va antes del origen."
+     },
+     {
+      "pregunta": "Un vestido rojo de fiesta",
+      "correcta": "a red party dress",
+      "incorrecta": "a party red dress",
+      "motivo": "El propósito (party) va pegado al sustantivo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella tiene pelo largo y negro.\", \"en\": [\"She has long black hair.\", \"She's got long black hair.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella tiene pelo largo y negro.",
+      "en": [
+       "She has long black hair.",
+       "She's got long black hair."
+      ]
+     },
+     {
+      "es": "Compraron un carro nuevo precioso.",
+      "en": [
+       "They bought a beautiful new car."
+      ]
+     },
+     {
+      "es": "Es un bolso pequeño de cuero.",
+      "en": [
+       "It's a small leather bag.",
+       "It is a small leather bag."
+      ]
+     },
+     {
+      "es": "Llevaba unos zapatos marrones viejos.",
+      "en": [
+       "He wore old brown shoes.",
+       "He was wearing old brown shoes."
+      ]
+     },
+     {
+      "es": "Nos quedamos en un hotel pequeño y encantador.",
+      "en": [
+       "We stayed in a lovely little hotel.",
+       "We stayed at a lovely little hotel."
+      ]
+     },
+     {
+      "es": "Tienen una mesa redonda de madera.",
+      "en": [
+       "They have a round wooden table.",
+       "They've got a round wooden table.",
+       "They have a round wood table."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Varios adjetivos juntos",
+    "contenido": {
+     "parrafos": [
+      "En inglés los adjetivos van **antes** del sustantivo y, si son varios, siguen un **orden fijo**. Una forma de recordarlo es **OSASCOMP**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "OSASCOMP",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "1 Opinion · 2 Size",
+       "texto": "nice, cheap, stupid · big, long, small"
+      },
+      {
+       "etiqueta": "3 Age · 4 Shape",
+       "texto": "old, new, modern · round, curly"
+      },
+      {
+       "etiqueta": "5 Colour · 6 Origin",
+       "texto": "red, black · French, Spanish"
+      },
+      {
+       "etiqueta": "7 Material · 8 Purpose",
+       "texto": "wood, steel, leather · kitchen, party"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "a cheap big old house",
+       "es": "una casa grande, vieja y barata"
+      },
+      {
+       "en": "long curly red hair",
+       "es": "pelo largo, rizado y rojo"
+      },
+      {
+       "en": "a round French wood table",
+       "es": "una mesa redonda francesa de madera"
+      },
+      {
+       "en": "a red Spanish party dress",
+       "es": "un vestido de fiesta rojo español"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Antes de todo van el **determinante** (a, the, my) y el **número** (two, many).",
+      "La **opinión** siempre va primero; el **propósito**, pegado al sustantivo.",
+      "En español el orden es casi el contrario."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el orden del español",
+    "contenido": {
+     "texto": "En inglés el color va después del tamaño y la edad.",
+     "pares": [
+      {
+       "es": "Pelo negro largo",
+       "mal": "black long hair",
+       "bien": "long black hair"
+      },
+      {
+       "es": "Un carro nuevo precioso",
+       "mal": "a new beautiful car",
+       "bien": "a beautiful new car"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

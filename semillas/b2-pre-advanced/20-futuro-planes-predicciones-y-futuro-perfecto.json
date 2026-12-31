@@ -1,0 +1,401 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "futuro-planes-predicciones-y-futuro-perfecto",
+  "nombre_corto": "S20",
+  "titulo": "Futuro: planes, predicciones y futuro perfecto",
+  "descripcion": "Will, be going to, presente continuo, futuro continuo y presente simple, más el futuro perfecto simple y continuo.",
+  "orden": 20,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las formas del futuro para intenciones, planes y decisiones (will al decidir, be going to para intenciones, presente continuo para planes con hora y lugar, futuro continuo para planes o preguntar con cortesía, presente simple para horarios), para predicciones (will lo que se piensa, be going to lo que se ve) y el futuro perfecto simple (acciones terminadas antes de un momento, duración de estados) y continuo (duración de acciones hasta un momento futuro). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"'I'm hungry.' 'I'll ___ you something to eat.'\", \"opciones\": [\"making\", \"to make\", \"make\"], \"correcta\": \"make\", \"pista\": \"decisión al hablar\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "'I'm hungry.' 'I'll ___ you something to eat.'",
+      "opciones": [
+       "making",
+       "to make",
+       "make"
+      ],
+      "correcta": "make",
+      "pista": "decisión al hablar"
+     },
+     {
+      "frase": "I'm going to ___ early tomorrow.",
+      "opciones": [
+       "left",
+       "leave",
+       "leaving"
+      ],
+      "correcta": "leave",
+      "pista": "intención"
+     },
+     {
+      "frase": "We ___ getting married next week.",
+      "opciones": [
+       "will",
+       "are",
+       "have"
+      ],
+      "correcta": "are",
+      "pista": "plan decidido"
+     },
+     {
+      "frase": "___ you be going home this summer?",
+      "opciones": [
+       "Will",
+       "Are",
+       "Do"
+      ],
+      "correcta": "Will",
+      "pista": "preguntar con cortesía"
+     },
+     {
+      "frase": "I ___ my yoga class tomorrow at 10.",
+      "opciones": [
+       "will having",
+       "am having to",
+       "have"
+      ],
+      "correcta": "have",
+      "pista": "horario"
+     },
+     {
+      "frase": "Don't drive like that. We're going to ___ an accident!",
+      "opciones": [
+       "having",
+       "have",
+       "had"
+      ],
+      "correcta": "have",
+      "pista": "lo que se ve"
+     },
+     {
+      "frase": "By this time tomorrow, I will ___ finished.",
+      "opciones": [
+       "had",
+       "be",
+       "have"
+      ],
+      "correcta": "have",
+      "pista": "futuro perfecto"
+     },
+     {
+      "frase": "In 10 years' time, I will have ___ married for 20 years.",
+      "opciones": [
+       "been",
+       "be",
+       "being"
+      ],
+      "correcta": "been",
+      "pista": "estado"
+     },
+     {
+      "frase": "I will have been ___ here for 20 years.",
+      "opciones": [
+       "worked",
+       "working",
+       "work"
+      ],
+      "correcta": "working",
+      "pista": "duración"
+     },
+     {
+      "frase": "By the time you ___, I'll have left.",
+      "opciones": [
+       "will arrive",
+       "arrived",
+       "arrive"
+      ],
+      "correcta": "arrive",
+      "pista": "by the time"
+     },
+     {
+      "frase": "I think he'll ___ the election.",
+      "opciones": [
+       "won",
+       "winning",
+       "win"
+      ],
+      "correcta": "win",
+      "pista": "predicción"
+     },
+     {
+      "frase": "We'll be ___ at 8 am tomorrow.",
+      "opciones": [
+       "left",
+       "leave",
+       "leaving"
+      ],
+      "correcta": "leaving",
+      "pista": "futuro continuo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Tengo hambre. Te preparo algo\", \"en\": \"I'm hungry. I'll make you something\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Tengo hambre. Te preparo algo",
+      "en": "I'm hungry. I'll make you something"
+     },
+     {
+      "es": "Voy a salir temprano mañana",
+      "en": "I'm going to leave early tomorrow"
+     },
+     {
+      "es": "Nos casamos la semana que viene",
+      "en": "We are getting married next week"
+     },
+     {
+      "es": "¿Vas a ir a casa este verano?",
+      "en": "Will you be going home this summer?"
+     },
+     {
+      "es": "Vamos a tener un accidente",
+      "en": "We're going to have an accident"
+     },
+     {
+      "es": "Mañana a esta hora habré terminado",
+      "en": "By this time tomorrow I'll have finished"
+     },
+     {
+      "es": "Llevaré veinte años trabajando aquí",
+      "en": "I will have been working here for 20 years"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Habré terminado mañana\", \"correcta\": \"I will have finished by tomorrow.\", \"incorrecta\": \"I will finished by tomorrow.\", \"motivo\": \"El futuro perfecto es will have + participio.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Habré terminado mañana",
+      "correcta": "I will have finished by tomorrow.",
+      "incorrecta": "I will finished by tomorrow.",
+      "motivo": "El futuro perfecto es will have + participio."
+     },
+     {
+      "pregunta": "Llevaré 20 años casado",
+      "correcta": "I will have been married for 20 years.",
+      "incorrecta": "I will have been being married for 20 years.",
+      "motivo": "Con estados se usa el futuro perfecto simple."
+     },
+     {
+      "pregunta": "Llevaré 20 años trabajando aquí",
+      "correcta": "I will have been working here for 20 years.",
+      "incorrecta": "I will have working here for 20 years.",
+      "motivo": "Con acciones: will have been + -ing."
+     },
+     {
+      "pregunta": "—No hay azúcar. —Compro yo",
+      "correcta": "Don't worry, I'll buy some.",
+      "incorrecta": "Don't worry, I'm going to buy some.",
+      "motivo": "Una decisión tomada al hablar va con will."
+     },
+     {
+      "pregunta": "Para cuando llegues, me habré ido",
+      "correcta": "By the time you arrive, I'll have left.",
+      "incorrecta": "By the time you will arrive, I'll have left.",
+      "motivo": "Después de by the time va el presente."
+     },
+     {
+      "pregunta": "El tren sale a las 4",
+      "correcta": "The train leaves at 4.",
+      "incorrecta": "The train will leaving at 4.",
+      "motivo": "Un horario va en presente simple."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"—Tengo hambre. —Te preparo algo de comer.\", \"en\": [\"I'll make you something to eat.\", \"I will make you something to eat.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "—Tengo hambre. —Te preparo algo de comer.",
+      "en": [
+       "I'll make you something to eat.",
+       "I will make you something to eat."
+      ]
+     },
+     {
+      "es": "Nos casamos la semana que viene.",
+      "en": [
+       "We are getting married next week.",
+       "We're getting married next week."
+      ]
+     },
+     {
+      "es": "¿Vas a ir a casa este verano?",
+      "en": [
+       "Will you be going home this summer?",
+       "Are you going home this summer?"
+      ]
+     },
+     {
+      "es": "El médico dijo que voy a tener una niña.",
+      "en": [
+       "The doctor said I'm going to have a girl.",
+       "The doctor said that I'm going to have a girl."
+      ]
+     },
+     {
+      "es": "Mañana a esta hora habré terminado mi trabajo.",
+      "en": [
+       "By this time tomorrow, I will have finished my work.",
+       "By this time tomorrow I'll have finished my work."
+      ]
+     },
+     {
+      "es": "Dentro de diez años llevaré veinte años trabajando aquí.",
+      "en": [
+       "In ten years' time, I will have been working here for twenty years.",
+       "In 10 years' time, I'll have been working here for 20 years."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Muchas formas de futuro",
+    "contenido": {
+     "parrafos": [
+      "La forma depende de **si es una decisión, una intención, un plan o un horario**, o de si es una **predicción**. El futuro perfecto mira **hacia atrás** desde un momento del futuro."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Intenciones, planes y decisiones",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "will · decisión al hablar",
+       "texto": "'I'm hungry.' 'I'll make you something to eat.'"
+      },
+      {
+       "etiqueta": "be going to · intención",
+       "texto": "I'm going to leave early tomorrow. (sin arreglos todavía)"
+      },
+      {
+       "etiqueta": "presente continuo · plan con hora y lugar",
+       "texto": "I'm leaving early tomorrow. (ya lo organicé)"
+      },
+      {
+       "etiqueta": "futuro continuo · plan o pregunta cortés",
+       "texto": "We'll be leaving at 8. · Will you be going home this summer?"
+      },
+      {
+       "etiqueta": "presente simple · horario",
+       "texto": "The train leaves at 4."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Predicciones y futuro perfecto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "will · lo que pienso",
+       "texto": "I think he'll win the election."
+      },
+      {
+       "etiqueta": "be going to · lo que veo",
+       "texto": "Don't drive like a crazy person. We're going to have an accident!"
+      },
+      {
+       "etiqueta": "will have + participio",
+       "texto": "By this time tomorrow, I will have finished my work."
+      },
+      {
+       "etiqueta": "will have been (estado)",
+       "texto": "In 10 years' time, I will have been married for 20 years."
+      },
+      {
+       "etiqueta": "will have been + -ing (acción)",
+       "texto": "I will have been working here for 20 years."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Expresiones del futuro perfecto",
+    "contenido": {
+     "items": [
+      "**by tomorrow, by next week, by 2050, by the time + presente**",
+      "**in two weeks' time, in five years' time**"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will en la oración de tiempo",
+    "contenido": {
+     "texto": "Después de by the time va el presente.",
+     "pares": [
+      {
+       "es": "Para cuando llegues",
+       "mal": "by the time you will arrive",
+       "bien": "by the time you arrive"
+      },
+      {
+       "es": "Habré acabado",
+       "mal": "I will finished.",
+       "bien": "I will have finished."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

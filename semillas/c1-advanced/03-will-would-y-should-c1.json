@@ -1,0 +1,400 @@
+{
+ "modulo": "c1-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "C1 Advanced",
+  "orden": 6
+ },
+ "seccion": {
+  "slug": "will-would-y-should-c1",
+  "nombre_corto": "S3",
+  "titulo": "Will, would y should (C1)",
+  "descripcion": "Hábitos y comportamientos característicos, suposiciones, rechazo, cortesía, y should formal en oraciones con that, if e in case.",
+  "orden": 3,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel C1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: will para hábitos característicos, verdades generales, negativas puntuales (won't start), críticas, suposiciones sobre el presente (That'll be Mary), deducciones con will have + participio y if you will; would para hábitos pasados, verdades pasadas, rechazo (wouldn't), críticas, would have + participio y cortesía (I'd have to agree); should para recomendaciones, conclusiones lógicas, expectativas, should have + participio, y formal tras suggest/propose, adjetivos de importancia, if + should y so that / in case + should. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Every day, my grandad ___ tell the same stories.\", \"opciones\": [\"shall\", \"would\", \"will\"], \"correcta\": \"will\", \"pista\": \"hábito presente\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Every day, my grandad ___ tell the same stories.",
+      "opciones": [
+       "shall",
+       "would",
+       "will"
+      ],
+      "correcta": "will",
+      "pista": "hábito presente"
+     },
+     {
+      "frase": "Oil ___ float on water.",
+      "opciones": [
+       "should",
+       "will",
+       "would"
+      ],
+      "correcta": "will",
+      "pista": "siempre verdad"
+     },
+     {
+      "frase": "The car ___ start.",
+      "opciones": [
+       "won't",
+       "wouldn't have",
+       "shouldn't"
+      ],
+      "correcta": "won't",
+      "pista": "se niega"
+     },
+     {
+      "frase": "That'___ be Mary. Go and open the door.",
+      "opciones": [
+       "s",
+       "ll",
+       "d"
+      ],
+      "correcta": "ll",
+      "pista": "suposición"
+     },
+     {
+      "frase": "She'll have ___ by now.",
+      "opciones": [
+       "leaving",
+       "left",
+       "leave"
+      ],
+      "correcta": "left",
+      "pista": "deducción"
+     },
+     {
+      "frase": "When we were students, we ___ stay up late talking.",
+      "opciones": [
+       "would",
+       "will",
+       "should"
+      ],
+      "correcta": "would",
+      "pista": "hábito pasado"
+     },
+     {
+      "frase": "The car ___ start yesterday.",
+      "opciones": [
+       "shouldn't",
+       "wouldn't",
+       "won't"
+      ],
+      "correcta": "wouldn't",
+      "pista": "se negó"
+     },
+     {
+      "frase": "I'd have ___ agree with you on that.",
+      "opciones": [
+       "(nada)",
+       "for",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "cortesía"
+     },
+     {
+      "frase": "He ___ be home by now.",
+      "opciones": [
+       "should",
+       "shall",
+       "would to"
+      ],
+      "correcta": "should",
+      "pista": "se espera"
+     },
+     {
+      "frase": "They shouldn't have ___ to her like that.",
+      "opciones": [
+       "spoken",
+       "spoke",
+       "speak"
+      ],
+      "correcta": "spoken",
+      "pista": "crítica pasada"
+     },
+     {
+      "frase": "I suggest that he ___ apologise.",
+      "opciones": [
+       "would",
+       "will",
+       "should"
+      ],
+      "correcta": "should",
+      "pista": "formal"
+     },
+     {
+      "frase": "If you ___ need any help, let me know.",
+      "opciones": [
+       "would",
+       "will",
+       "should"
+      ],
+      "correcta": "should",
+      "pista": "if + should"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Mi abuelo siempre cuenta las mismas historias\", \"en\": \"My grandad will tell the same stories\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Mi abuelo siempre cuenta las mismas historias",
+      "en": "My grandad will tell the same stories"
+     },
+     {
+      "es": "El carro no arranca",
+      "en": "The car won't start"
+     },
+     {
+      "es": "Esa será Mary",
+      "en": "That'll be Mary"
+     },
+     {
+      "es": "Nos quedábamos despiertos hasta tarde",
+      "en": "We would stay up late"
+     },
+     {
+      "es": "Yo habría ayudado pero dijo que no",
+      "en": "I would've helped but he said no"
+     },
+     {
+      "es": "Debería estar en casa ya",
+      "en": "He should be home by now"
+     },
+     {
+      "es": "Si necesitas algo avísame",
+      "en": "If you should need anything let me know"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"El carro no arrancó ayer\", \"correcta\": \"The car wouldn't start yesterday.\", \"incorrecta\": \"The car didn't would start yesterday.\", \"motivo\": \"Para un rechazo en el pasado: wouldn't.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "El carro no arrancó ayer",
+      "correcta": "The car wouldn't start yesterday.",
+      "incorrecta": "The car didn't would start yesterday.",
+      "motivo": "Para un rechazo en el pasado: wouldn't."
+     },
+     {
+      "pregunta": "Se habrá ido ya",
+      "correcta": "She'll have left by now.",
+      "incorrecta": "She'll left by now.",
+      "motivo": "Para deducir algo ya ocurrido: will have + participio."
+     },
+     {
+      "pregunta": "No deberían haberle hablado así",
+      "correcta": "They shouldn't have spoken to her like that.",
+      "incorrecta": "They shouldn't spoke to her like that.",
+      "motivo": "Para criticar el pasado: should have + participio."
+     },
+     {
+      "pregunta": "Sugiero que se disculpe",
+      "correcta": "I suggest that he should apologise.",
+      "incorrecta": "I suggest that he should to apologise.",
+      "motivo": "Should va con el verbo sin to."
+     },
+     {
+      "pregunta": "Es esencial que actuemos rápido",
+      "correcta": "It's essential that we should act quickly.",
+      "incorrecta": "It's essential that we would act quickly.",
+      "motivo": "Tras adjetivos de importancia (formal) se usa should."
+     },
+     {
+      "pregunta": "Toma mi número por si necesitas algo",
+      "correcta": "Take my number in case you should need anything.",
+      "incorrecta": "Take my number in case you would need anything.",
+      "motivo": "In case + should (formal), no would."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Todos los días mi abuelo cuenta las mismas historias.\", \"en\": [\"Every day, my grandad will tell the same stories.\", \"Every day my grandad tells the same stories.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Todos los días mi abuelo cuenta las mismas historias.",
+      "en": [
+       "Every day, my grandad will tell the same stories.",
+       "Every day my grandad tells the same stories."
+      ]
+     },
+     {
+      "es": "Esa será Mary. Ve a abrir la puerta, por favor.",
+      "en": [
+       "That'll be Mary. Go and open the door, please.",
+       "That will be Mary. Go and open the door, please."
+      ]
+     },
+     {
+      "es": "Cuando éramos estudiantes, nos quedábamos despiertos hasta tarde hablando.",
+      "en": [
+       "When we were students, we would stay up late talking for hours.",
+       "When we were students, we would stay up late talking."
+      ]
+     },
+     {
+      "es": "Yo habría ayudado, pero dijo que no.",
+      "en": [
+       "I would've helped, but he said no.",
+       "I would have helped, but he said no."
+      ]
+     },
+     {
+      "es": "Los resultados deberían estar listos mañana.",
+      "en": [
+       "The results should be ready tomorrow."
+      ]
+     },
+     {
+      "es": "Si necesitas ayuda, avísame.",
+      "en": [
+       "If you should need any help, just let me know.",
+       "If you need any help, just let me know."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Modales con muchos matices",
+    "contenido": {
+     "parrafos": [
+      "En C1, **will**, **would** y **should** sirven para mucho más que el futuro, el condicional o el consejo: hábitos, suposiciones, rechazos, cortesía y registro formal."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "will y would",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "will · hábito o comportamiento característico",
+       "texto": "Every day, my grandad will tell the same stories. · She won't listen to anything you say."
+      },
+      {
+       "etiqueta": "will · siempre verdad · rechazo",
+       "texto": "Oil will float on water. · The car won't start."
+      },
+      {
+       "etiqueta": "will · suposición y deducción",
+       "texto": "That'll be Mary. · She'll have left by now. · 'Well, if you will stay up all night, don't complain.'"
+      },
+      {
+       "etiqueta": "would · hábitos y verdades del pasado",
+       "texto": "When we were students, we would stay up late. · The river would freeze in winter."
+      },
+      {
+       "etiqueta": "would · rechazo, crítica, cortesía",
+       "texto": "The car wouldn't start yesterday. · I'd have to agree with you on that. · I would've thought he'd apologise."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "should",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Recomendación · conclusión lógica",
+       "texto": "People should treat others with respect. · That should be enough to fix the problem."
+      },
+      {
+       "etiqueta": "Lo esperado",
+       "texto": "He should be home by now. · The results should be ready tomorrow."
+      },
+      {
+       "etiqueta": "should have + participio",
+       "texto": "They shouldn't have spoken to her like that."
+      },
+      {
+       "etiqueta": "Formal tras suggest/propose/advise y adjetivos",
+       "texto": "I suggest that he should apologise. · It's essential that we should act quickly."
+      },
+      {
+       "etiqueta": "Formal con if y con so that / in case",
+       "texto": "If you should need any help, just let me know. · Take my number in case you should need anything."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**won't / wouldn't** también significan **se niega / se negaba**.",
+      "**will have / should have / would have** + **participio**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: would en vez de should formal",
+    "contenido": {
+     "texto": "En registro formal se usa should.",
+     "pares": [
+      {
+       "es": "Si necesitaras algo",
+       "mal": "If you would need anything",
+       "bien": "If you should need anything"
+      },
+      {
+       "es": "Sugiero que se vaya",
+       "mal": "I suggest that he would leave.",
+       "bien": "I suggest that he should leave."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

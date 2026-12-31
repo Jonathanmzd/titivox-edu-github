@@ -1,0 +1,404 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "verbos-auxiliares-do-be-have",
+  "nombre_corto": "S52",
+  "titulo": "Verbos auxiliares: do, be y have",
+  "descripcion": "Qué auxiliar va con cada tiempo: do (presente y pasado simple), be (continuos y pasiva) y have (perfectos).",
+  "orden": 52,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los auxiliares: do/does/did + infinitivo (negativas y preguntas del presente y pasado simple), be + -ing (continuos), be + participio (pasiva) y have/has/had + participio (presente perfecto y pasado perfecto). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ like spicy food.\", \"opciones\": [\"don't\", \"am not\", \"haven't\"], \"correcta\": \"don't\", \"pista\": \"presente simple\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ like spicy food.",
+      "opciones": [
+       "don't",
+       "am not",
+       "haven't"
+      ],
+      "correcta": "don't",
+      "pista": "presente simple"
+     },
+     {
+      "frase": "___ you finish the report?",
+      "opciones": [
+       "Did",
+       "Were",
+       "Had"
+      ],
+      "correcta": "Did",
+      "pista": "pasado simple"
+     },
+     {
+      "frase": "They ___ watching TV.",
+      "opciones": [
+       "aren't",
+       "don't",
+       "haven't"
+      ],
+      "correcta": "aren't",
+      "pista": "presente continuo"
+     },
+     {
+      "frase": "I ___ cooking dinner at 8 o'clock.",
+      "opciones": [
+       "was",
+       "did",
+       "had"
+      ],
+      "correcta": "was",
+      "pista": "pasado continuo"
+     },
+     {
+      "frase": "___ the homework finished?",
+      "opciones": [
+       "Is",
+       "Does",
+       "Has"
+      ],
+      "correcta": "Is",
+      "pista": "pasiva en presente"
+     },
+     {
+      "frase": "The emails ___ sent.",
+      "opciones": [
+       "weren't",
+       "didn't",
+       "hadn't"
+      ],
+      "correcta": "weren't",
+      "pista": "pasiva en pasado"
+     },
+     {
+      "frase": "___ you seen this film?",
+      "opciones": [
+       "Have",
+       "Do",
+       "Are"
+      ],
+      "correcta": "Have",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "I ___ left before the meeting started.",
+      "opciones": [
+       "had",
+       "did",
+       "was"
+      ],
+      "correcta": "had",
+      "pista": "pasado perfecto"
+     },
+     {
+      "frase": "She ___ like coffee.",
+      "opciones": [
+       "doesn't",
+       "isn't",
+       "hasn't"
+      ],
+      "correcta": "doesn't",
+      "pista": "presente simple"
+     },
+     {
+      "frase": "He ___ working today.",
+      "opciones": [
+       "isn't",
+       "doesn't",
+       "hasn't"
+      ],
+      "correcta": "isn't",
+      "pista": "presente continuo"
+     },
+     {
+      "frase": "We ___ seen him.",
+      "opciones": [
+       "haven't",
+       "don't",
+       "aren't"
+      ],
+      "correcta": "haven't",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "The car ___ stolen yesterday.",
+      "opciones": [
+       "was",
+       "did",
+       "had"
+      ],
+      "correcta": "was",
+      "pista": "pasiva en pasado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No me gusta la comida picante\", \"en\": \"I don't like spicy food\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No me gusta la comida picante",
+      "en": "I don't like spicy food"
+     },
+     {
+      "es": "¿Terminaste el informe?",
+      "en": "Did you finish the report"
+     },
+     {
+      "es": "Ellos no están viendo la tele",
+      "en": "They aren't watching TV"
+     },
+     {
+      "es": "Yo estaba cocinando a las ocho",
+      "en": "I was cooking dinner at eight"
+     },
+     {
+      "es": "¿La tarea está terminada?",
+      "en": "Is the homework finished"
+     },
+     {
+      "es": "Los correos no fueron enviados",
+      "en": "The emails weren't sent"
+     },
+     {
+      "es": "¿Has visto esta película?",
+      "en": "Have you seen this film"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No me gusta la comida picante\", \"correcta\": \"I don't like spicy food.\", \"incorrecta\": \"I'm not like spicy food.\", \"motivo\": \"Con un verbo de acción en presente simple, el auxiliar es do: don't like.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No me gusta la comida picante",
+      "correcta": "I don't like spicy food.",
+      "incorrecta": "I'm not like spicy food.",
+      "motivo": "Con un verbo de acción en presente simple, el auxiliar es do: don't like."
+     },
+     {
+      "pregunta": "¿Terminaste el informe?",
+      "correcta": "Did you finish the report?",
+      "incorrecta": "Were you finish the report?",
+      "motivo": "En pasado simple el auxiliar es did, con el verbo en infinitivo."
+     },
+     {
+      "pregunta": "Ellos no están viendo la tele",
+      "correcta": "They aren't watching TV.",
+      "incorrecta": "They don't watching TV.",
+      "motivo": "Con -ing el auxiliar es be: aren't watching."
+     },
+     {
+      "pregunta": "Los correos no fueron enviados",
+      "correcta": "The emails weren't sent.",
+      "incorrecta": "The emails didn't sent.",
+      "motivo": "En la pasiva el auxiliar es be + participio: weren't sent."
+     },
+     {
+      "pregunta": "¿Has visto la película?",
+      "correcta": "Have you seen this film?",
+      "incorrecta": "Do you have seen this film?",
+      "motivo": "En el presente perfecto el auxiliar es have, no do."
+     },
+     {
+      "pregunta": "Había salido antes de que empezara",
+      "correcta": "I had left before the meeting started.",
+      "incorrecta": "I did leave before the meeting started.",
+      "motivo": "Para algo anterior a otra cosa del pasado se usa had + participio."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"No me gusta la comida picante.\", \"en\": [\"I don't like spicy food.\", \"I do not like spicy food.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "No me gusta la comida picante.",
+      "en": [
+       "I don't like spicy food.",
+       "I do not like spicy food."
+      ]
+     },
+     {
+      "es": "¿Terminaste el informe?",
+      "en": [
+       "Did you finish the report?"
+      ]
+     },
+     {
+      "es": "Ellos no están viendo la tele.",
+      "en": [
+       "They aren't watching TV.",
+       "They are not watching TV.",
+       "They're not watching TV."
+      ]
+     },
+     {
+      "es": "Yo estaba cocinando a las ocho.",
+      "en": [
+       "I was cooking dinner at 8 o'clock.",
+       "I was cooking dinner at eight o'clock.",
+       "I was cooking dinner at 8.",
+       "I was cooking dinner at eight."
+      ]
+     },
+     {
+      "es": "¿Has visto esta película?",
+      "en": [
+       "Have you seen this film?",
+       "Have you seen this movie?"
+      ]
+     },
+     {
+      "es": "Había salido antes de que empezara la reunión.",
+      "en": [
+       "I had left before the meeting started."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tres auxiliares",
+    "contenido": {
+     "parrafos": [
+      "Un **auxiliar** es un verbo que **ayuda** al verbo principal a formar un tiempo, una negativa o una pregunta. Los tres principales son **do**, **be** y **have**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Do",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "don't / doesn't / do / does + infinitivo",
+       "texto": "presente simple (negativas y preguntas)  ·  I don't like spicy food."
+      },
+      {
+       "etiqueta": "didn't / did + infinitivo",
+       "texto": "pasado simple (negativas y preguntas)  ·  Did you finish the report?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Be",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "am / is / are + -ing",
+       "texto": "presente continuo  ·  They aren't watching TV."
+      },
+      {
+       "etiqueta": "was / were + -ing",
+       "texto": "pasado continuo  ·  I was cooking dinner at 8 o'clock."
+      },
+      {
+       "etiqueta": "am / is / are + participio",
+       "texto": "pasiva en presente  ·  Is the homework finished?"
+      },
+      {
+       "etiqueta": "was / were + participio",
+       "texto": "pasiva en pasado  ·  The emails weren't sent."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Have",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "have / has + participio",
+       "texto": "presente perfecto  ·  Have you seen this film?"
+      },
+      {
+       "etiqueta": "had + participio",
+       "texto": "pasado perfecto  ·  I had left before the meeting started."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Do** necesita el verbo en **infinitivo**; **be** pide **-ing** o **participio**; **have** pide **participio**.",
+      "La forma del verbo principal te dice **qué auxiliar** va.",
+      "En el pasado simple afirmativo **no** hace falta auxiliar."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el auxiliar equivocado",
+    "contenido": {
+     "texto": "Cada tiempo tiene el suyo.",
+     "pares": [
+      {
+       "es": "¿Has visto la película?",
+       "mal": "Do you have seen this film?",
+       "bien": "Have you seen this film?"
+      },
+      {
+       "es": "Ellos no están viendo la tele",
+       "mal": "They don't watching TV.",
+       "bien": "They aren't watching TV."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

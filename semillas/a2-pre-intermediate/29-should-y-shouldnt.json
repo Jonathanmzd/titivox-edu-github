@@ -1,0 +1,364 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "should-y-shouldnt",
+  "nombre_corto": "S29",
+  "titulo": "Should y shouldn't",
+  "descripcion": "Dar consejos: should y shouldn't en afirmativas, negativas, preguntas y respuestas cortas.",
+  "orden": 29,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: should/shouldn't para aconsejar: should + verbo (sin to ni -s), negativa (shouldn't), pregunta (Should I go?) y respuestas cortas (Yes, you should. / No, she shouldn't.). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"You ___ go to bed early.\", \"opciones\": [\"should\", \"shoulds\", \"should to\"], \"correcta\": \"should\", \"pista\": \"un consejo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "You ___ go to bed early.",
+      "opciones": [
+       "should",
+       "shoulds",
+       "should to"
+      ],
+      "correcta": "should",
+      "pista": "un consejo"
+     },
+     {
+      "frase": "He ___ eat so much.",
+      "opciones": [
+       "shouldn't",
+       "doesn't should",
+       "don't should"
+      ],
+      "correcta": "shouldn't",
+      "pista": "no es buena idea"
+     },
+     {
+      "frase": "___ I call him?",
+      "opciones": [
+       "Should",
+       "Do I should",
+       "Does"
+      ],
+      "correcta": "Should",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "Yes, you ___.",
+      "opciones": [
+       "should",
+       "do",
+       "must"
+      ],
+      "correcta": "should",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, she ___.",
+      "opciones": [
+       "shouldn't",
+       "doesn't",
+       "don't"
+      ],
+      "correcta": "shouldn't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "She should ___ more water.",
+      "opciones": [
+       "drink",
+       "drinks",
+       "to drink"
+      ],
+      "correcta": "drink",
+      "pista": "después de should"
+     },
+     {
+      "frase": "They ___ not be late.",
+      "opciones": [
+       "should",
+       "shoulds",
+       "does"
+      ],
+      "correcta": "should",
+      "pista": "negativa"
+     },
+     {
+      "frase": "We ___ listen to the teacher.",
+      "opciones": [
+       "should",
+       "shoulds",
+       "should to"
+      ],
+      "correcta": "should",
+      "pista": "un consejo"
+     },
+     {
+      "frase": "You shouldn't ___ so late.",
+      "opciones": [
+       "stay",
+       "to stay",
+       "staying"
+      ],
+      "correcta": "stay",
+      "pista": "después de shouldn't"
+     },
+     {
+      "frase": "___ she see a doctor?",
+      "opciones": [
+       "Should",
+       "Does",
+       "Do"
+      ],
+      "correcta": "Should",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "I think you ___ rest.",
+      "opciones": [
+       "should",
+       "shoulds",
+       "are should"
+      ],
+      "correcta": "should",
+      "pista": "un consejo"
+     },
+     {
+      "frase": "He ___ study more.",
+      "opciones": [
+       "should",
+       "shoulds",
+       "have should"
+      ],
+      "correcta": "should",
+      "pista": "un consejo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Deberías ir a la cama temprano\", \"en\": \"You should go to bed early\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Deberías ir a la cama temprano",
+      "en": "You should go to bed early"
+     },
+     {
+      "es": "Él no debería comer tanto",
+      "en": "He shouldn't eat so much"
+     },
+     {
+      "es": "¿Debería llamarlo?",
+      "en": "Should I call him"
+     },
+     {
+      "es": "Ella debería beber más agua",
+      "en": "She should drink more water"
+     },
+     {
+      "es": "No deberían llegar tarde",
+      "en": "They shouldn't be late"
+     },
+     {
+      "es": "Deberíamos escuchar al profesor",
+      "en": "We should listen to the teacher"
+     },
+     {
+      "es": "¿Debería ella ver a un médico?",
+      "en": "Should she see a doctor"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella debería ir\", \"correcta\": \"She should go.\", \"incorrecta\": \"She shoulds go.\", \"motivo\": \"Should no cambia: no lleva -s con he, she ni it.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella debería ir",
+      "correcta": "She should go.",
+      "incorrecta": "She shoulds go.",
+      "motivo": "Should no cambia: no lleva -s con he, she ni it."
+     },
+     {
+      "pregunta": "Deberías ir",
+      "correcta": "You should go.",
+      "incorrecta": "You should to go.",
+      "motivo": "Después de should el verbo va sin to."
+     },
+     {
+      "pregunta": "¿Debería llamarlo?",
+      "correcta": "Should I call him?",
+      "incorrecta": "Do I should call him?",
+      "motivo": "Should no usa do: la pregunta empieza con should."
+     },
+     {
+      "pregunta": "Él no debería comer",
+      "correcta": "He shouldn't eat so much.",
+      "incorrecta": "He doesn't should eat so much.",
+      "motivo": "Should ya tiene su negativa: shouldn't, sin doesn't."
+     },
+     {
+      "pregunta": "Ella no debería quedarse",
+      "correcta": "She shouldn't stay.",
+      "incorrecta": "She shouldn't staying.",
+      "motivo": "Después de shouldn't el verbo va en infinitivo, sin -ing."
+     },
+     {
+      "pregunta": "Responde: sí, deberías",
+      "correcta": "Yes, you should.",
+      "incorrecta": "Yes, you do.",
+      "motivo": "La respuesta corta repite should: Should I…? → Yes, you should."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Deberías ir a la cama temprano.\", \"en\": [\"You should go to bed early.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Deberías ir a la cama temprano.",
+      "en": [
+       "You should go to bed early."
+      ]
+     },
+     {
+      "es": "Él no debería comer tanto.",
+      "en": [
+       "He shouldn't eat so much.",
+       "He should not eat so much."
+      ]
+     },
+     {
+      "es": "¿Debería llamarlo?",
+      "en": [
+       "Should I call him?"
+      ]
+     },
+     {
+      "es": "Ella debería beber más agua.",
+      "en": [
+       "She should drink more water."
+      ]
+     },
+     {
+      "es": "Deberíamos escuchar al profesor.",
+      "en": [
+       "We should listen to the teacher."
+      ]
+     },
+     {
+      "es": "Responde con sí a «Should I go?».",
+      "en": [
+       "Yes, you should."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dar un consejo",
+    "contenido": {
+     "parrafos": [
+      "**Should** sirve para **aconsejar** y decir lo que es buena idea. Es igual para todas las personas y el verbo va **sin to y sin -s**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I/you/he/she/it/we/they should go."
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "should not go  ·  shouldn't go"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Should I go?  ·  Should she go?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I should.  ·  No, she shouldn't."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Should** no cambia con he, she, it: **she should go**.",
+      "Después de should va el verbo **sin to**: You should **come**.",
+      "En preguntas y negativas **no se usa do**: Should I…? · You shouldn't…"
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: poner do, to o -s",
+    "contenido": {
+     "texto": "Should es un verbo especial: no necesita ayuda.",
+     "pares": [
+      {
+       "es": "¿Debería llamarlo?",
+       "mal": "Do I should call him?",
+       "bien": "Should I call him?"
+      },
+      {
+       "es": "Deberías ir",
+       "mal": "You should to go.",
+       "bien": "You should go."
+      }
+     ]
+    },
+    "orden": 4
+   }
+  ]
+ }
+}

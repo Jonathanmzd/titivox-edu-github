@@ -1,0 +1,392 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "have-something-done",
+  "nombre_corto": "S26",
+  "titulo": "Have something done",
+  "descripcion": "Have/get + objeto + participio: que otra persona lo haga por nosotros, o que nos pase algo malo.",
+  "orden": 26,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: have + objeto + participio (pagar o pedir a alguien que lo haga: I'm having my hair cut; o sufrir algo malo: We had our car stolen), get something done (informal), have someone do something y get someone to do something; have no es auxiliar: usa do/did en negativas y preguntas. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I'm having my hair ___.\", \"opciones\": [\"cut\", \"cutting\", \"to cut\"], \"correcta\": \"cut\", \"pista\": \"+ participio\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I'm having my hair ___.",
+      "opciones": [
+       "cut",
+       "cutting",
+       "to cut"
+      ],
+      "correcta": "cut",
+      "pista": "+ participio"
+     },
+     {
+      "frase": "I had my house ___.",
+      "opciones": [
+       "paint",
+       "painted",
+       "painting"
+      ],
+      "correcta": "painted",
+      "pista": "+ participio"
+     },
+     {
+      "frase": "I should get my eyes ___.",
+      "opciones": [
+       "testing",
+       "test",
+       "tested"
+      ],
+      "correcta": "tested",
+      "pista": "get + participio"
+     },
+     {
+      "frase": "I'm having my computer ___.",
+      "opciones": [
+       "repaired",
+       "repairing",
+       "repair"
+      ],
+      "correcta": "repaired",
+      "pista": "pagar a alguien"
+     },
+     {
+      "frase": "We had our car ___.",
+      "opciones": [
+       "steal",
+       "stole",
+       "stolen"
+      ],
+      "correcta": "stolen",
+      "pista": "algo malo"
+     },
+     {
+      "frase": "They had their house ___ by the fire.",
+      "opciones": [
+       "destroying",
+       "destroyed",
+       "destroy"
+      ],
+      "correcta": "destroyed",
+      "pista": "algo malo"
+     },
+     {
+      "frase": "We are having the architect ___ the floor.",
+      "opciones": [
+       "redesigned",
+       "to redesign",
+       "redesign"
+      ],
+      "correcta": "redesign",
+      "pista": "have + persona + verbo"
+     },
+     {
+      "frase": "I got a mechanic ___ a look at the car.",
+      "opciones": [
+       "to take",
+       "taken",
+       "take"
+      ],
+      "correcta": "to take",
+      "pista": "get + persona + to"
+     },
+     {
+      "frase": "We ___ have our house painted.",
+      "opciones": [
+       "didn't",
+       "weren't",
+       "hadn't"
+      ],
+      "correcta": "didn't",
+      "pista": "negativa"
+     },
+     {
+      "frase": "___ you have your house painted?",
+      "opciones": [
+       "Had",
+       "Did",
+       "Were"
+      ],
+      "correcta": "Did",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "We've ___ our kitchen redecorated.",
+      "opciones": [
+       "have",
+       "having",
+       "had"
+      ],
+      "correcta": "had",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "Where do you have your hair ___?",
+      "opciones": [
+       "done",
+       "do",
+       "doing"
+      ],
+      "correcta": "done",
+      "pista": "+ participio"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me estoy cortando el pelo\", \"en\": \"I'm having my hair cut\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me estoy cortando el pelo",
+      "en": "I'm having my hair cut"
+     },
+     {
+      "es": "Me pintaron la casa",
+      "en": "I had my house painted"
+     },
+     {
+      "es": "Debería revisarme la vista",
+      "en": "I should get my eyes tested"
+     },
+     {
+      "es": "Nos robaron el carro",
+      "en": "We had our car stolen"
+     },
+     {
+      "es": "Hemos reformado la cocina",
+      "en": "We've had our kitchen redecorated"
+     },
+     {
+      "es": "¿Te pintaron la casa?",
+      "en": "Did you have your house painted?"
+     },
+     {
+      "es": "Hice que un mecánico mirara el carro",
+      "en": "I got a mechanic to look at the car"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Me corté el pelo (en la peluquería)\", \"correcta\": \"I had my hair cut.\", \"incorrecta\": \"I cut my hair.\", \"motivo\": \"Si otra persona lo hizo por ti, se dice have + objeto + participio.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Me corté el pelo (en la peluquería)",
+      "correcta": "I had my hair cut.",
+      "incorrecta": "I cut my hair.",
+      "motivo": "Si otra persona lo hizo por ti, se dice have + objeto + participio."
+     },
+     {
+      "pregunta": "No nos pintaron la casa",
+      "correcta": "We didn't have our house painted.",
+      "incorrecta": "We hadn't our house painted.",
+      "motivo": "Have aquí no es auxiliar: la negativa usa didn't."
+     },
+     {
+      "pregunta": "¿Te pintaron la casa?",
+      "correcta": "Did you have your house painted?",
+      "incorrecta": "Had you your house painted?",
+      "motivo": "La pregunta usa did, no had."
+     },
+     {
+      "pregunta": "Me robaron el carro",
+      "correcta": "We had our car stolen.",
+      "incorrecta": "We had stolen our car.",
+      "motivo": "El orden es have + objeto + participio."
+     },
+     {
+      "pregunta": "Hice que lo mirara un mecánico",
+      "correcta": "I got a mechanic to look at it.",
+      "incorrecta": "I got a mechanic look at it.",
+      "motivo": "Get + persona va con to + verbo."
+     },
+     {
+      "pregunta": "El arquitecto nos rediseña la planta",
+      "correcta": "We're having the architect redesign it.",
+      "incorrecta": "We're having the architect to redesign it.",
+      "motivo": "Have + persona va con el verbo sin to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me estoy cortando el pelo (en la peluquería).\", \"en\": [\"I'm having my hair cut.\", \"I am having my hair cut.\", \"I'm getting my hair cut.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me estoy cortando el pelo (en la peluquería).",
+      "en": [
+       "I'm having my hair cut.",
+       "I am having my hair cut.",
+       "I'm getting my hair cut."
+      ]
+     },
+     {
+      "es": "Me pintaron la casa.",
+      "en": [
+       "I had my house painted.",
+       "I got my house painted."
+      ]
+     },
+     {
+      "es": "Debería revisarme la vista.",
+      "en": [
+       "I should get my eyes tested.",
+       "I should have my eyes tested.",
+       "I should get my eyes checked."
+      ]
+     },
+     {
+      "es": "Nos robaron el carro.",
+      "en": [
+       "We had our car stolen.",
+       "Our car was stolen."
+      ]
+     },
+     {
+      "es": "¿Te pintaron la casa?",
+      "en": [
+       "Did you have your house painted?",
+       "Did you get your house painted?"
+      ]
+     },
+     {
+      "es": "Hice que un mecánico mirara el carro.",
+      "en": [
+       "I got a mechanic to take a look at the car.",
+       "I got a mechanic to look at the car.",
+       "I had a mechanic look at the car."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Que lo haga otro",
+    "contenido": {
+     "parrafos": [
+      "Con **have + objeto + participio** decimos que **otra persona** hace algo por nosotros, o que nos **pasó algo malo**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Hacerlo uno o que lo hagan",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Lo hago yo",
+       "texto": "I'm cutting my hair. · I painted my house."
+      },
+      {
+       "etiqueta": "Lo hace otro (have)",
+       "texto": "I'm having my hair cut. · I had my house painted."
+      },
+      {
+       "etiqueta": "Informal (get)",
+       "texto": "I should get my eyes tested. · I've got my car repaired."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Dos significados y más formas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Pagar o pedir que lo hagan",
+       "texto": "I'm having my computer repaired."
+      },
+      {
+       "etiqueta": "Sufrir algo malo",
+       "texto": "We had our car stolen. · They had their house destroyed by the fire."
+      },
+      {
+       "etiqueta": "have + persona + verbo",
+       "texto": "We are having the architect redesign the ground floor."
+      },
+      {
+       "etiqueta": "get + persona + to + verbo",
+       "texto": "I got a mechanic to take a look at the car."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El orden es **have + objeto + participio**.",
+      "**Have** aquí no es auxiliar: **didn't have**, **Did you have...?**"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: have como auxiliar",
+    "contenido": {
+     "texto": "En negativas y preguntas va do/did.",
+     "pares": [
+      {
+       "es": "No nos pintaron la casa",
+       "mal": "We hadn't our house painted.",
+       "bien": "We didn't have our house painted."
+      },
+      {
+       "es": "¿Te la pintaron?",
+       "mal": "Had you your house painted?",
+       "bien": "Did you have your house painted?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

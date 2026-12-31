@@ -1,0 +1,411 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "infinitivo-y-gerundio-b1",
+  "nombre_corto": "S34",
+  "titulo": "Infinitivo y gerundio",
+  "descripcion": "Cuándo va to + verbo, el verbo sin to o el verbo con -ing.",
+  "orden": 34,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el infinitivo con to (propósito, después de too/enough, would like, verbo + persona, what/where/how, verbos como agree, decide, hope, offer, promise, want), el infinitivo sin to (después de modales y make/let + persona) y el gerundio -ing (como sujeto, después de preposición, spend/waste, like/love/hate/don't mind, verbos como avoid, deny, enjoy, finish, mind, suggest). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I'll call her ___ tell her what happened.\", \"opciones\": [\"for\", \"to\", \"telling\"], \"correcta\": \"to\", \"pista\": \"propósito\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I'll call her ___ tell her what happened.",
+      "opciones": [
+       "for",
+       "to",
+       "telling"
+      ],
+      "correcta": "to",
+      "pista": "propósito"
+     },
+     {
+      "frase": "He is too young ___ here.",
+      "opciones": [
+       "to be",
+       "being",
+       "be"
+      ],
+      "correcta": "to be",
+      "pista": "too + adjetivo"
+     },
+     {
+      "frase": "I'd like ___ to the cinema.",
+      "opciones": [
+       "to go",
+       "go",
+       "going"
+      ],
+      "correcta": "to go",
+      "pista": "would like"
+     },
+     {
+      "frase": "He told me ___.",
+      "opciones": [
+       "waiting",
+       "wait",
+       "to wait"
+      ],
+      "correcta": "to wait",
+      "pista": "verbo + persona"
+     },
+     {
+      "frase": "I can't ___ you any money.",
+      "opciones": [
+       "to lend",
+       "lending",
+       "lend"
+      ],
+      "correcta": "lend",
+      "pista": "después de modal"
+     },
+     {
+      "frase": "He made us ___ for a long time.",
+      "opciones": [
+       "to wait",
+       "waiting",
+       "wait"
+      ],
+      "correcta": "wait",
+      "pista": "make + persona"
+     },
+     {
+      "frase": "___ candy is bad for your teeth.",
+      "opciones": [
+       "Eating",
+       "To eating",
+       "Eat"
+      ],
+      "correcta": "Eating",
+      "pista": "sujeto"
+     },
+     {
+      "frase": "I'm tired of ___ for you.",
+      "opciones": [
+       "wait",
+       "to wait",
+       "waiting"
+      ],
+      "correcta": "waiting",
+      "pista": "después de preposición"
+     },
+     {
+      "frase": "He spends a lot of time ___ with his kids.",
+      "opciones": [
+       "to play",
+       "play",
+       "playing"
+      ],
+      "correcta": "playing",
+      "pista": "spend + tiempo"
+     },
+     {
+      "frase": "He suggested ___ to the museum.",
+      "opciones": [
+       "go",
+       "going",
+       "to go"
+      ],
+      "correcta": "going",
+      "pista": "suggest"
+     },
+     {
+      "frase": "We decided ___ a bit longer.",
+      "opciones": [
+       "stay",
+       "to stay",
+       "staying"
+      ],
+      "correcta": "to stay",
+      "pista": "decide"
+     },
+     {
+      "frase": "I promise not ___ it again.",
+      "opciones": [
+       "do",
+       "doing",
+       "to do"
+      ],
+      "correcta": "to do",
+      "pista": "negativa con to"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"La llamaré para contarle lo que pasó\", \"en\": \"I'll call her to tell her what happened\"}}]"
+    },
+    "banco": [
+     {
+      "es": "La llamaré para contarle lo que pasó",
+      "en": "I'll call her to tell her what happened"
+     },
+     {
+      "es": "Él no tiene edad para votar",
+      "en": "He isn't old enough to vote"
+     },
+     {
+      "es": "Me gustaría ir al cine",
+      "en": "I'd like to go to the cinema"
+     },
+     {
+      "es": "No sé qué hacer",
+      "en": "I don't know what to do"
+     },
+     {
+      "es": "Él nos hizo esperar mucho",
+      "en": "He made us wait for a long time"
+     },
+     {
+      "es": "Estoy cansado de esperarte",
+      "en": "I'm tired of waiting for you"
+     },
+     {
+      "es": "Él negó haber robado el dinero",
+      "en": "He denied stealing the money"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Me hizo esperar\", \"correcta\": \"He made me wait.\", \"incorrecta\": \"He made me to wait.\", \"motivo\": \"Después de make + persona va el verbo sin to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Me hizo esperar",
+      "correcta": "He made me wait.",
+      "incorrecta": "He made me to wait.",
+      "motivo": "Después de make + persona va el verbo sin to."
+     },
+     {
+      "pregunta": "Es bueno pintando",
+      "correcta": "He's good at painting.",
+      "incorrecta": "He's good at paint.",
+      "motivo": "Después de una preposición va el verbo con -ing."
+     },
+     {
+      "pregunta": "Quiero que estudies más",
+      "correcta": "I want you to study more.",
+      "incorrecta": "I want that you study more.",
+      "motivo": "Want + persona + to + verbo."
+     },
+     {
+      "pregunta": "Sugirió ir al museo",
+      "correcta": "He suggested going to the museum.",
+      "incorrecta": "He suggested to go to the museum.",
+      "motivo": "Suggest va seguido de -ing."
+     },
+     {
+      "pregunta": "Decidimos quedarnos",
+      "correcta": "We decided to stay.",
+      "incorrecta": "We decided staying.",
+      "motivo": "Decide va seguido de to + verbo."
+     },
+     {
+      "pregunta": "No debes llamarla",
+      "correcta": "You must call her now.",
+      "incorrecta": "You must to call her now.",
+      "motivo": "Después de un modal va el verbo sin to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Vamos al mercado a comprar comida.\", \"en\": [\"We're going to the market to buy some food.\", \"We are going to the market to buy some food.\", \"We're going to the market to buy food.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Vamos al mercado a comprar comida.",
+      "en": [
+       "We're going to the market to buy some food.",
+       "We are going to the market to buy some food.",
+       "We're going to the market to buy food."
+      ]
+     },
+     {
+      "es": "Me gustaría ir al cine.",
+      "en": [
+       "I'd like to go to the cinema.",
+       "I would like to go to the cinema.",
+       "I'd like to go to the movies."
+      ]
+     },
+     {
+      "es": "No sé qué hacer.",
+      "en": [
+       "I don't know what to do."
+      ]
+     },
+     {
+      "es": "Él nos hizo esperar mucho tiempo.",
+      "en": [
+       "He made us wait for a long time.",
+       "He made us wait a long time."
+      ]
+     },
+     {
+      "es": "Estoy cansado de esperarte.",
+      "en": [
+       "I'm tired of waiting for you.",
+       "I am tired of waiting for you."
+      ]
+     },
+     {
+      "es": "Me encanta montar en bicicleta.",
+      "en": [
+       "I love cycling.",
+       "I love riding my bike.",
+       "I love riding a bike."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "To, sin to o -ing",
+    "contenido": {
+     "parrafos": [
+      "Que un verbo vaya con **to**, **sin to** o con **-ing** depende de **lo que va antes**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "to + infinitivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Propósito",
+       "texto": "I'll call her to tell her what happened."
+      },
+      {
+       "etiqueta": "too / enough + adjetivo",
+       "texto": "He is too young to be here."
+      },
+      {
+       "etiqueta": "would like / love / hate / prefer",
+       "texto": "I'd like to go to the cinema."
+      },
+      {
+       "etiqueta": "Verbo + persona",
+       "texto": "He told me to wait. · I want you to study."
+      },
+      {
+       "etiqueta": "what, where, how...",
+       "texto": "I don't know what to do."
+      },
+      {
+       "etiqueta": "Verbos",
+       "texto": "afford, agree, decide, expect, hope, learn, manage, offer, plan, promise, refuse, want"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sin to y con -ing",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Modales (sin to)",
+       "texto": "I can't lend you any money."
+      },
+      {
+       "etiqueta": "make / let + persona (sin to)",
+       "texto": "He made us wait. · They won't let me express myself."
+      },
+      {
+       "etiqueta": "Sujeto (-ing)",
+       "texto": "Cheating is not allowed."
+      },
+      {
+       "etiqueta": "Después de preposición (-ing)",
+       "texto": "I'm tired of waiting."
+      },
+      {
+       "etiqueta": "spend / waste (-ing)",
+       "texto": "He spends a lot of time playing."
+      },
+      {
+       "etiqueta": "Verbos (-ing)",
+       "texto": "admit, avoid, deny, enjoy, finish, imagine, keep, mind, miss, practise, suggest"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Negativas",
+    "contenido": {
+     "items": [
+      "Con to: **not to** + verbo · He pretended not to see me.",
+      "Con -ing: **not** + verbo-ing · I love not having to go to work."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: to después de make o de un modal",
+    "contenido": {
+     "texto": "Make, let y los modales van sin to.",
+     "pares": [
+      {
+       "es": "Me hizo esperar",
+       "mal": "He made me to wait.",
+       "bien": "He made me wait."
+      },
+      {
+       "es": "Debes llamarla",
+       "mal": "You must to call her.",
+       "bien": "You must call her."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

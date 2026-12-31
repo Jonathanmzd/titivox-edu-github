@@ -1,0 +1,391 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "presente-perfecto-significado",
+  "nombre_corto": "S5",
+  "titulo": "Presente perfecto: significado",
+  "descripcion": "Hechos recientes, experiencias y situaciones que empezaron en el pasado y siguen.",
+  "orden": 5,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los usos del presente perfecto: hechos recientes sin decir cuándo (just, already, yet), experiencias (ever, never, before) y situaciones sin terminar (how long, for, since, all my life, lately). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She's ___ an accident.\", \"opciones\": [\"had\", \"have\", \"having\"], \"correcta\": \"had\", \"pista\": \"algo reciente\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She's ___ an accident.",
+      "opciones": [
+       "had",
+       "have",
+       "having"
+      ],
+      "correcta": "had",
+      "pista": "algo reciente"
+     },
+     {
+      "frase": "Have you ___ read it?",
+      "opciones": [
+       "never",
+       "ever",
+       "yet"
+      ],
+      "correcta": "ever",
+      "pista": "experiencia · pregunta"
+     },
+     {
+      "frase": "I have ___ read that book.",
+      "opciones": [
+       "yet",
+       "never",
+       "ever"
+      ],
+      "correcta": "never",
+      "pista": "experiencia · negativa"
+     },
+     {
+      "frase": "This is the best food I've ___ tried.",
+      "opciones": [
+       "yet",
+       "ever",
+       "never"
+      ],
+      "correcta": "ever",
+      "pista": "superlativo + ever"
+     },
+     {
+      "frase": "How long ___ you been here?",
+      "opciones": [
+       "did",
+       "are",
+       "have"
+      ],
+      "correcta": "have",
+      "pista": "situación que sigue"
+     },
+     {
+      "frase": "We've been married ___ 20 years.",
+      "opciones": [
+       "since",
+       "for",
+       "during"
+      ],
+      "correcta": "for",
+      "pista": "cuánto tiempo"
+     },
+     {
+      "frase": "I've lived here all my ___.",
+      "opciones": [
+       "life",
+       "lives",
+       "time"
+      ],
+      "correcta": "life",
+      "pista": "toda la vida"
+     },
+     {
+      "frase": "We have been very busy ___.",
+      "opciones": [
+       "lately",
+       "yesterday",
+       "ago"
+      ],
+      "correcta": "lately",
+      "pista": "estos días"
+     },
+     {
+      "frase": "I've seen this film three ___.",
+      "opciones": [
+       "times",
+       "once",
+       "time"
+      ],
+      "correcta": "times",
+      "pista": "número de veces"
+     },
+     {
+      "frase": "Have you seen any good films ___?",
+      "opciones": [
+       "last week",
+       "ago",
+       "recently"
+      ],
+      "correcta": "recently",
+      "pista": "recientemente"
+     },
+     {
+      "frase": "I haven't seen Ted ___ week.",
+      "opciones": [
+       "ago",
+       "last",
+       "this"
+      ],
+      "correcta": "this",
+      "pista": "periodo sin terminar"
+     },
+     {
+      "frase": "I've ___ passed the exam!",
+      "opciones": [
+       "ever",
+       "just",
+       "yet"
+      ],
+      "correcta": "just",
+      "pista": "acaba de pasar"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella ha tenido un accidente\", \"en\": \"She has had an accident\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ha tenido un accidente",
+      "en": "She has had an accident"
+     },
+     {
+      "es": "He aprobado el examen",
+      "en": "I have passed the exam"
+     },
+     {
+      "es": "Nunca he leído ese libro",
+      "en": "I have never read that book"
+     },
+     {
+      "es": "¿Has estado alguna vez en Roma?",
+      "en": "Have you ever been to Rome?"
+     },
+     {
+      "es": "Llevamos veinte años casados",
+      "en": "We have been married for 20 years"
+     },
+     {
+      "es": "He vivido aquí toda mi vida",
+      "en": "I have lived here all my life"
+     },
+     {
+      "es": "He visto esta película tres veces",
+      "en": "I have seen this film three times"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Llevamos 20 años casados\", \"correcta\": \"We've been married for 20 years.\", \"incorrecta\": \"We are married for 20 years.\", \"motivo\": \"Una situación que empezó en el pasado y sigue va en presente perfecto.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Llevamos 20 años casados",
+      "correcta": "We've been married for 20 years.",
+      "incorrecta": "We are married for 20 years.",
+      "motivo": "Una situación que empezó en el pasado y sigue va en presente perfecto."
+     },
+     {
+      "pregunta": "¿Has leído alguna vez...?",
+      "correcta": "Have you ever read it?",
+      "incorrecta": "Did you ever read it?",
+      "motivo": "Para experiencias sin decir cuándo se usa el presente perfecto."
+     },
+     {
+      "pregunta": "Es la mejor comida que he probado",
+      "correcta": "It's the best food I've ever tried.",
+      "incorrecta": "It's the best food I ever try.",
+      "motivo": "Con superlativo + ever se usa presente perfecto."
+     },
+     {
+      "pregunta": "Hoy no he visto a Ted",
+      "correcta": "I haven't seen Ted today.",
+      "incorrecta": "I didn't see Ted today.",
+      "motivo": "Today es un periodo que no ha terminado: presente perfecto."
+     },
+     {
+      "pregunta": "¿Cuánto llevas aquí?",
+      "correcta": "How long have you been here?",
+      "incorrecta": "How long are you here?",
+      "motivo": "How long + situación que sigue va en presente perfecto."
+     },
+     {
+      "pregunta": "He vivido aquí toda mi vida",
+      "correcta": "I've lived here all my life.",
+      "incorrecta": "I live here all my life.",
+      "motivo": "All my life con una situación que sigue va en presente perfecto."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella ha tenido un accidente.\", \"en\": [\"She has had an accident.\", \"She's had an accident.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ha tenido un accidente.",
+      "en": [
+       "She has had an accident.",
+       "She's had an accident."
+      ]
+     },
+     {
+      "es": "Nunca he leído ese libro.",
+      "en": [
+       "I have never read that book.",
+       "I've never read that book."
+      ]
+     },
+     {
+      "es": "¿Has estado alguna vez en Roma?",
+      "en": [
+       "Have you ever been to Rome?"
+      ]
+     },
+     {
+      "es": "Llevamos veinte años casados.",
+      "en": [
+       "We have been married for 20 years.",
+       "We've been married for 20 years.",
+       "We have been married for twenty years.",
+       "We've been married for twenty years."
+      ]
+     },
+     {
+      "es": "¿Cuánto tiempo llevas aquí?",
+      "en": [
+       "How long have you been here?"
+      ]
+     },
+     {
+      "es": "He visto esta película tres veces.",
+      "en": [
+       "I have seen this film three times.",
+       "I've seen this film three times.",
+       "I've seen this movie three times."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Pasado que importa ahora",
+    "contenido": {
+     "parrafos": [
+      "El presente perfecto une el pasado con el **ahora**: no dice **cuándo** pasó algo, dice que **importa hoy** o que **todavía sigue**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Tres usos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Hechos recientes",
+       "texto": "She's had an accident. · Have you finished yet?"
+      },
+      {
+       "etiqueta": "Experiencias",
+       "texto": "We've been to Rome. · I haven't read that book."
+      },
+      {
+       "etiqueta": "Situaciones sin terminar",
+       "texto": "How long have you been here? · I've lived here all my life."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Con sus palabras clave",
+    "contenido": {
+     "items": [
+      {
+       "en": "Have you finished yet? Yes, I've already finished.",
+       "es": "¿Ya terminaste? Sí, ya terminé."
+      },
+      {
+       "en": "Have you ever read it? I have never read it.",
+       "es": "¿Lo has leído? Nunca lo he leído."
+      },
+      {
+       "en": "This is the best food I've ever tried.",
+       "es": "Es la mejor comida que he probado."
+      },
+      {
+       "en": "We have been very busy lately.",
+       "es": "Hemos estado muy ocupados últimamente."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Palabras que lo acompañan",
+    "contenido": {
+     "items": [
+      "Recientes: **just, already, yet, recently, today, this week**.",
+      "Experiencias: **ever, never, before**, superlativo + **ever**, **three times**.",
+      "Sin terminar: **how long, for, since, all my life, lately**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: presente en vez de perfecto",
+    "contenido": {
+     "texto": "Si empezó antes y sigue, va en presente perfecto.",
+     "pares": [
+      {
+       "es": "Llevo aquí dos horas",
+       "mal": "I am here for two hours.",
+       "bien": "I have been here for two hours."
+      },
+      {
+       "es": "Vivo aquí desde 2010",
+       "mal": "I live here since 2010.",
+       "bien": "I have lived here since 2010."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

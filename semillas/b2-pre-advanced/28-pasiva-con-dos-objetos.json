@@ -1,0 +1,382 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "pasiva-con-dos-objetos",
+  "nombre_corto": "S28",
+  "titulo": "La pasiva con dos objetos",
+  "descripcion": "My friends were sent a picture / A picture was sent to my friends: give, lend, offer, send... to; buy, cook, make... for.",
+  "orden": 28,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la voz pasiva con verbos de dos objetos (alguien y algo): la persona como sujeto (My friends were sent a picture) o la cosa como sujeto con to/for + persona (A picture was sent to my friends); verbos con to (give, lend, offer, pass, promise, read, sell, send, show, tell, write) y con for (bring, buy, cook, find, get, make). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"My friends ___ sent a picture.\", \"opciones\": [\"are being\", \"was\", \"were\"], \"correcta\": \"were\", \"pista\": \"persona como sujeto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "My friends ___ sent a picture.",
+      "opciones": [
+       "are being",
+       "was",
+       "were"
+      ],
+      "correcta": "were",
+      "pista": "persona como sujeto"
+     },
+     {
+      "frase": "A picture was sent ___ my friends.",
+      "opciones": [
+       "to",
+       "(nada)",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "cosa como sujeto"
+     },
+     {
+      "frase": "I was ___ a job in London.",
+      "opciones": [
+       "offer",
+       "offered",
+       "offering"
+      ],
+      "correcta": "offered",
+      "pista": "persona como sujeto"
+     },
+     {
+      "frase": "A job was offered ___ me.",
+      "opciones": [
+       "to",
+       "for",
+       "by"
+      ],
+      "correcta": "to",
+      "pista": "verbos con to"
+     },
+     {
+      "frase": "A cake was made ___ the children.",
+      "opciones": [
+       "to",
+       "for",
+       "by"
+      ],
+      "correcta": "for",
+      "pista": "verbos con for"
+     },
+     {
+      "frase": "She was ___ the truth.",
+      "opciones": [
+       "told",
+       "telling",
+       "tell"
+      ],
+      "correcta": "told",
+      "pista": "tell"
+     },
+     {
+      "frase": "The house was sold ___ a young couple.",
+      "opciones": [
+       "at",
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "sell + to"
+     },
+     {
+      "frase": "A new dress was bought ___ her.",
+      "opciones": [
+       "to",
+       "by",
+       "for"
+      ],
+      "correcta": "for",
+      "pista": "buy + for"
+     },
+     {
+      "frase": "We were ___ a lot of money.",
+      "opciones": [
+       "lending",
+       "lend",
+       "lent"
+      ],
+      "correcta": "lent",
+      "pista": "participio"
+     },
+     {
+      "frase": "Dinner was cooked ___ us by my aunt.",
+      "opciones": [
+       "for",
+       "to",
+       "by"
+      ],
+      "correcta": "for",
+      "pista": "cook + for"
+     },
+     {
+      "frase": "He ___ promised a promotion.",
+      "opciones": [
+       "has",
+       "was",
+       "did"
+      ],
+      "correcta": "was",
+      "pista": "pasiva"
+     },
+     {
+      "frase": "The photos were shown ___ everyone.",
+      "opciones": [
+       "(nada)",
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "show + to"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Les enviaron una foto a mis amigos\", \"en\": \"My friends were sent a picture\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Les enviaron una foto a mis amigos",
+      "en": "My friends were sent a picture"
+     },
+     {
+      "es": "Una foto fue enviada a mis amigos",
+      "en": "A picture was sent to my friends"
+     },
+     {
+      "es": "Me ofrecieron un trabajo",
+      "en": "I was offered a job"
+     },
+     {
+      "es": "Se hizo un pastel para los niños",
+      "en": "A cake was made for the children"
+     },
+     {
+      "es": "Le contaron la verdad",
+      "en": "She was told the truth"
+     },
+     {
+      "es": "La casa se vendió a una pareja",
+      "en": "The house was sold to a couple"
+     },
+     {
+      "es": "Le compraron un vestido nuevo",
+      "en": "A new dress was bought for her"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Me ofrecieron un trabajo\", \"correcta\": \"I was offered a job.\", \"incorrecta\": \"I offered a job.\", \"motivo\": \"La persona que recibe va como sujeto de la pasiva: I was offered.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Me ofrecieron un trabajo",
+      "correcta": "I was offered a job.",
+      "incorrecta": "I offered a job.",
+      "motivo": "La persona que recibe va como sujeto de la pasiva: I was offered."
+     },
+     {
+      "pregunta": "Se hizo un pastel para ella",
+      "correcta": "A cake was made for her.",
+      "incorrecta": "A cake was made to her.",
+      "motivo": "Make va con for, no con to."
+     },
+     {
+      "pregunta": "Se envió una foto a mis amigos",
+      "correcta": "A picture was sent to my friends.",
+      "incorrecta": "A picture was sent my friends.",
+      "motivo": "Si la cosa es el sujeto, la persona va con to."
+     },
+     {
+      "pregunta": "Le dijeron la verdad",
+      "correcta": "She was told the truth.",
+      "incorrecta": "She was said the truth.",
+      "motivo": "Con la persona como sujeto se usa told, no said."
+     },
+     {
+      "pregunta": "Le compraron un regalo",
+      "correcta": "A gift was bought for him.",
+      "incorrecta": "A gift was bought to him.",
+      "motivo": "Buy va con for."
+     },
+     {
+      "pregunta": "Nos prestaron dinero",
+      "correcta": "We were lent some money.",
+      "incorrecta": "We were lend some money.",
+      "motivo": "La pasiva lleva el participio: lent."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"A mis amigos les enviaron una foto.\", \"en\": [\"My friends were sent a picture.\", \"My friends were sent a photo.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "A mis amigos les enviaron una foto.",
+      "en": [
+       "My friends were sent a picture.",
+       "My friends were sent a photo."
+      ]
+     },
+     {
+      "es": "Una foto fue enviada a mis amigos.",
+      "en": [
+       "A picture was sent to my friends.",
+       "A photo was sent to my friends."
+      ]
+     },
+     {
+      "es": "Me ofrecieron un trabajo en Londres.",
+      "en": [
+       "I was offered a job in London."
+      ]
+     },
+     {
+      "es": "Se hizo un pastel para los niños.",
+      "en": [
+       "A cake was made for the children."
+      ]
+     },
+     {
+      "es": "Le dijeron la verdad.",
+      "en": [
+       "She was told the truth.",
+       "He was told the truth."
+      ]
+     },
+     {
+      "es": "La casa fue vendida a una pareja joven.",
+      "en": [
+       "The house was sold to a young couple."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos objetos, dos pasivas",
+    "contenido": {
+     "parrafos": [
+      "Verbos como **send, give, offer** tienen dos objetos: **alguien** y **algo**. Cualquiera de los dos puede ser el sujeto de la pasiva."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Activa y pasiva",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Activa: verbo + alguien + algo",
+       "texto": "I sent my friends a picture."
+      },
+      {
+       "etiqueta": "Pasiva: alguien + verbo pasivo + algo",
+       "texto": "My friends were sent a picture."
+      },
+      {
+       "etiqueta": "Activa: verbo + algo + to/for + alguien",
+       "texto": "I sent a picture to my friends."
+      },
+      {
+       "etiqueta": "Pasiva: algo + verbo pasivo + to/for + alguien",
+       "texto": "A picture was sent to my friends."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "to o for",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Verbos con to",
+       "texto": "give, lend, offer, pass, promise, read, sell, send, show, tell, write"
+      },
+      {
+       "etiqueta": "Verbos con for",
+       "texto": "bring, buy, cook, find, get, make"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Es más común que la **persona** sea el sujeto: I **was offered** a job.",
+      "Con say no se puede: **She was told**, no she was said."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: to o for equivocado",
+    "contenido": {
+     "texto": "Cada verbo tiene su preposición.",
+     "pares": [
+      {
+       "es": "Se cocinó para nosotros",
+       "mal": "Dinner was cooked to us.",
+       "bien": "Dinner was cooked for us."
+      },
+      {
+       "es": "Me dijeron",
+       "mal": "I was said that...",
+       "bien": "I was told that..."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "have-usos-y-significados",
+  "nombre_corto": "S1",
+  "titulo": "Have: usos y significados",
+  "descripcion": "Have como verbo principal (tener, tomar, tener que, have something done) y como auxiliar (have got, perfectos, to have done, must have done).",
+  "orden": 1,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los usos de have: como verbo principal (poseer o sufrir, tomar/dar/vivir una experiencia: have a coffee, have a party, have fun; have to; have something done), que necesita do/did en preguntas y negativas; y como auxiliar (have got para posesión en presente, have got to para una obligación concreta, tiempos perfectos, futuro perfecto, to have done y modales perfectos), que tiene sus propias negativas y contracciones. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ you have time?\", \"opciones\": [\"Have\", \"Are\", \"Do\"], \"correcta\": \"Do\", \"pista\": \"verbo principal\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ you have time?",
+      "opciones": [
+       "Have",
+       "Are",
+       "Do"
+      ],
+      "correcta": "Do",
+      "pista": "verbo principal"
+     },
+     {
+      "frase": "How many coffees do you ___ every day?",
+      "opciones": [
+       "take have",
+       "have",
+       "have got"
+      ],
+      "correcta": "have",
+      "pista": "tomar"
+     },
+     {
+      "frase": "We are ___ a party next week.",
+      "opciones": [
+       "having",
+       "have",
+       "had"
+      ],
+      "correcta": "having",
+      "pista": "verbo de acción"
+     },
+     {
+      "frase": "I ___ have to say anything.",
+      "opciones": [
+       "didn't",
+       "haven't",
+       "hadn't"
+      ],
+      "correcta": "didn't",
+      "pista": "verbo principal"
+     },
+     {
+      "frase": "I haven't ___ any brothers or sisters.",
+      "opciones": [
+       "got",
+       "get",
+       "had got"
+      ],
+      "correcta": "got",
+      "pista": "have got"
+     },
+     {
+      "frase": "I've got ___ call my boss after lunch.",
+      "opciones": [
+       "to",
+       "for",
+       "(nada)"
+      ],
+      "correcta": "to",
+      "pista": "obligación concreta"
+     },
+     {
+      "frase": "___ you been crying?",
+      "opciones": [
+       "Do",
+       "Are",
+       "Have"
+      ],
+      "correcta": "Have",
+      "pista": "auxiliar"
+     },
+     {
+      "frase": "By January, I will have ___ working here for two years.",
+      "opciones": [
+       "been",
+       "being",
+       "be"
+      ],
+      "correcta": "been",
+      "pista": "futuro perfecto continuo"
+     },
+     {
+      "frase": "I'm glad to have ___ you.",
+      "opciones": [
+       "meeting",
+       "meet",
+       "met"
+      ],
+      "correcta": "met",
+      "pista": "infinitivo perfecto"
+     },
+     {
+      "frase": "You can't have ___ Tom. He's in Chicago.",
+      "opciones": [
+       "saw",
+       "see",
+       "seen"
+      ],
+      "correcta": "seen",
+      "pista": "modal perfecto"
+     },
+     {
+      "frase": "Where did you get your car ___?",
+      "opciones": [
+       "service",
+       "servicing",
+       "serviced"
+      ],
+      "correcta": "serviced",
+      "pista": "have/get something done"
+     },
+     {
+      "frase": "Did you have any trouble ___ the place?",
+      "opciones": [
+       "find",
+       "to find",
+       "finding"
+      ],
+      "correcta": "finding",
+      "pista": "have trouble + -ing"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Tienes tiempo?\", \"en\": \"Do you have time?\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Tienes tiempo?",
+      "en": "Do you have time?"
+     },
+     {
+      "es": "Tuve un dolor de cabeza terrible",
+      "en": "I had a terrible headache"
+     },
+     {
+      "es": "Lo pasamos genial",
+      "en": "We had so much fun"
+     },
+     {
+      "es": "No tengo hermanos",
+      "en": "I haven't got any brothers or sisters"
+     },
+     {
+      "es": "Tengo que llamar a mi jefe",
+      "en": "I've got to call my boss"
+     },
+     {
+      "es": "Me alegra haberte conocido",
+      "en": "I'm glad to have met you"
+     },
+     {
+      "es": "Puede que haya cometido un error",
+      "en": "I may have made a mistake"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"¿Tienes tiempo?\", \"correcta\": \"Do you have time?\", \"incorrecta\": \"Have you time?\", \"motivo\": \"Como verbo principal, have necesita do en las preguntas.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "¿Tienes tiempo?",
+      "correcta": "Do you have time?",
+      "incorrecta": "Have you time?",
+      "motivo": "Como verbo principal, have necesita do en las preguntas."
+     },
+     {
+      "pregunta": "No tuve que decir nada",
+      "correcta": "I didn't have to say anything.",
+      "incorrecta": "I hadn't to say anything.",
+      "motivo": "Have to usa didn't en la negativa del pasado."
+     },
+     {
+      "pregunta": "¿Cuántas computadoras tienes?",
+      "correcta": "How many computers have you got?",
+      "incorrecta": "How many computers do you got?",
+      "motivo": "Have got forma la pregunta con have: have you got."
+     },
+     {
+      "pregunta": "Tuvimos una fiesta",
+      "correcta": "We had a party.",
+      "incorrecta": "We had got a party.",
+      "motivo": "Have got sólo existe en presente y para posesión."
+     },
+     {
+      "pregunta": "Fingió haber perdido la llave",
+      "correcta": "He pretended to have lost the key.",
+      "incorrecta": "He pretended to have lose the key.",
+      "motivo": "Después de to have va el participio: lost."
+     },
+     {
+      "pregunta": "Limpian mi casa los jueves",
+      "correcta": "I have my house cleaned every Thursday.",
+      "incorrecta": "I have cleaned my house every Thursday.",
+      "motivo": "Si otra persona lo hace: have + objeto + participio."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Tienes tiempo?\", \"en\": [\"Do you have time?\", \"Have you got time?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Tienes tiempo?",
+      "en": [
+       "Do you have time?",
+       "Have you got time?"
+      ]
+     },
+     {
+      "es": "Tuve un dolor de cabeza terrible.",
+      "en": [
+       "I had a terrible headache."
+      ]
+     },
+     {
+      "es": "¿Tuviste problemas para encontrar el lugar?",
+      "en": [
+       "Did you have any trouble finding the place?",
+       "Did you have trouble finding the place?"
+      ]
+     },
+     {
+      "es": "No tengo hermanos.",
+      "en": [
+       "I haven't got any brothers or sisters.",
+       "I don't have any brothers or sisters."
+      ]
+     },
+     {
+      "es": "Me alegra haberte conocido.",
+      "en": [
+       "I'm glad to have met you.",
+       "I am glad to have met you."
+      ]
+     },
+     {
+      "es": "Para 2050 habremos encontrado la cura para el cáncer.",
+      "en": [
+       "In 2050, we will have found the cure for cancer.",
+       "By 2050, we will have found the cure for cancer.",
+       "By 2050 we'll have found the cure for cancer."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Un verbo, muchos papeles",
+    "contenido": {
+     "parrafos": [
+      "**Have** puede ser **verbo principal** (y entonces necesita do/did en preguntas y negativas) o **auxiliar** (y entonces tiene sus propias negativas y contracciones)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Verbo principal",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Poseer o sufrir",
+       "texto": "Do you have time? · I had a terrible headache."
+      },
+      {
+       "etiqueta": "Tomar, dar, vivir",
+       "texto": "How many coffees do you have? · We are having a party. · We had so much fun."
+      },
+      {
+       "etiqueta": "have to · obligación",
+       "texto": "I have to wear a uniform. · We don't have to get up early."
+      },
+      {
+       "etiqueta": "have something done",
+       "texto": "I have my house cleaned every Thursday."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Auxiliar",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "have got · posesión, sólo presente",
+       "texto": "I haven't got any brothers. · How many computers have you got?"
+      },
+      {
+       "etiqueta": "have got to · obligación concreta",
+       "texto": "I've got to call my boss after lunch."
+      },
+      {
+       "etiqueta": "Perfectos",
+       "texto": "Have you been crying? · By January, I will have been working here for two years."
+      },
+      {
+       "etiqueta": "to have done · infinitivo perfecto",
+       "texto": "I'm glad to have met you."
+      },
+      {
+       "etiqueta": "Modales perfectos",
+       "texto": "You can't have seen Tom. · I may have made a mistake."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Como verbo principal: **Do you have...?**, **I didn't have to...**",
+      "Como auxiliar: **Have you got...?**, **She hadn't been...**",
+      "**Have got** no tiene pasado: se usa **had**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: have sin do",
+    "contenido": {
+     "texto": "Como verbo principal, have necesita do.",
+     "pares": [
+      {
+       "es": "¿Tienes tiempo?",
+       "mal": "Have you time?",
+       "bien": "Do you have time?"
+      },
+      {
+       "es": "No tuve que hacerlo",
+       "mal": "I hadn't to do it.",
+       "bien": "I didn't have to do it."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

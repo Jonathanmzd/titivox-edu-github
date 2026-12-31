@@ -1,0 +1,416 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "repaso-tiempos-del-presente",
+  "nombre_corto": "S41",
+  "titulo": "Repaso de los tiempos del presente",
+  "descripcion": "Cuándo usar el presente simple, el presente continuo y el presente perfecto, con sus palabras clave.",
+  "orden": 41,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el repaso de los tiempos del presente: presente simple (hábitos, hechos, futuro tras when/if/as soon as), presente continuo (ahora, temporal, planes organizados) y presente perfecto (hechos recientes, experiencias, situaciones que siguen). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ my hair every day.\", \"opciones\": [\"wash\", \"am washing\", \"have washed\"], \"correcta\": \"wash\", \"pista\": \"un hábito\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ my hair every day.",
+      "opciones": [
+       "wash",
+       "am washing",
+       "have washed"
+      ],
+      "correcta": "wash",
+      "pista": "un hábito"
+     },
+     {
+      "frase": "Listen! The neighbours ___ an argument.",
+      "opciones": [
+       "are having",
+       "have",
+       "had"
+      ],
+      "correcta": "are having",
+      "pista": "ahora mismo"
+     },
+     {
+      "frase": "I've ___ the exam!",
+      "opciones": [
+       "passed",
+       "pass",
+       "passing"
+      ],
+      "correcta": "passed",
+      "pista": "reciente y relevante"
+     },
+     {
+      "frase": "Have you ___ been to Ireland?",
+      "opciones": [
+       "ever",
+       "yet",
+       "since"
+      ],
+      "correcta": "ever",
+      "pista": "experiencia"
+     },
+     {
+      "frase": "I'll call you as soon as I ___.",
+      "opciones": [
+       "arrive",
+       "will arrive",
+       "am arriving"
+      ],
+      "correcta": "arrive",
+      "pista": "futuro tras as soon as"
+     },
+     {
+      "frase": "I ___ the bus this week. My car is in the garage.",
+      "opciones": [
+       "am taking",
+       "take",
+       "have taken"
+      ],
+      "correcta": "am taking",
+      "pista": "temporal"
+     },
+     {
+      "frase": "How long ___ you been married?",
+      "opciones": [
+       "have",
+       "are",
+       "did"
+      ],
+      "correcta": "have",
+      "pista": "situación que sigue"
+     },
+     {
+      "frase": "Water ___ at 100 degrees.",
+      "opciones": [
+       "boils",
+       "is boiling",
+       "has boiled"
+      ],
+      "correcta": "boils",
+      "pista": "un hecho"
+     },
+     {
+      "frase": "We ___ getting married next week.",
+      "opciones": [
+       "are",
+       "have",
+       "do"
+      ],
+      "correcta": "are",
+      "pista": "plan organizado"
+     },
+     {
+      "frase": "I've lived in this house ___ over 20 years.",
+      "opciones": [
+       "for",
+       "since",
+       "ago"
+      ],
+      "correcta": "for",
+      "pista": "una duración"
+     },
+     {
+      "frase": "We've known each other ___ we were children.",
+      "opciones": [
+       "since",
+       "for",
+       "ago"
+      ],
+      "correcta": "since",
+      "pista": "un punto de partida"
+     },
+     {
+      "frase": "She ___ as a nurse.",
+      "opciones": [
+       "works",
+       "is working",
+       "has worked"
+      ],
+      "correcta": "works",
+      "pista": "una situación permanente"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me lavo el pelo todos los días\", \"en\": \"I wash my hair every day\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me lavo el pelo todos los días",
+      "en": "I wash my hair every day"
+     },
+     {
+      "es": "Escucha, los vecinos están discutiendo",
+      "en": "Listen the neighbours are having an argument"
+     },
+     {
+      "es": "He aprobado el examen",
+      "en": "I've passed the exam"
+     },
+     {
+      "es": "¿Alguna vez has estado en Irlanda?",
+      "en": "Have you ever been to Ireland"
+     },
+     {
+      "es": "Te llamaré en cuanto llegue",
+      "en": "I'll call you as soon as I arrive"
+     },
+     {
+      "es": "Esta semana voy en autobús",
+      "en": "I'm taking the bus this week"
+     },
+     {
+      "es": "¿Cuánto tiempo llevan casados?",
+      "en": "How long have you been married"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Te llamaré en cuanto llegue\", \"correcta\": \"I'll call you as soon as I arrive.\", \"incorrecta\": \"I'll call you as soon as I will arrive.\", \"motivo\": \"Después de as soon as, when, if… se usa presente, no will.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Te llamaré en cuanto llegue",
+      "correcta": "I'll call you as soon as I arrive.",
+      "incorrecta": "I'll call you as soon as I will arrive.",
+      "motivo": "Después de as soon as, when, if… se usa presente, no will."
+     },
+     {
+      "pregunta": "Esta semana voy en autobús",
+      "correcta": "I'm taking the bus this week.",
+      "incorrecta": "I take the bus this week.",
+      "motivo": "Una acción temporal, por estos días, va en presente continuo."
+     },
+     {
+      "pregunta": "He aprobado el examen",
+      "correcta": "I've passed the exam!",
+      "incorrecta": "I've passed the exam yesterday!",
+      "motivo": "Con ayer no se usa presente perfecto; se usaría pasado simple."
+     },
+     {
+      "pregunta": "Vivo aquí desde hace veinte años",
+      "correcta": "I've lived here for over 20 years.",
+      "incorrecta": "I've lived here since over 20 years.",
+      "motivo": "For va con una duración; since, con un punto de partida."
+     },
+     {
+      "pregunta": "Los hechos siempre ciertos",
+      "correcta": "Water boils at 100 degrees.",
+      "incorrecta": "Water is boiling at 100 degrees.",
+      "motivo": "Un hecho siempre cierto va en presente simple."
+     },
+     {
+      "pregunta": "¿Cuánto llevas casado?",
+      "correcta": "How long have you been married?",
+      "incorrecta": "How long are you married?",
+      "motivo": "Una situación que sigue se dice con presente perfecto."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me lavo el pelo todos los días.\", \"en\": [\"I wash my hair every day.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me lavo el pelo todos los días.",
+      "en": [
+       "I wash my hair every day."
+      ]
+     },
+     {
+      "es": "¡Escucha! Los vecinos están discutiendo.",
+      "en": [
+       "Listen! The neighbours are having an argument.",
+       "Listen! The neighbors are having an argument."
+      ]
+     },
+     {
+      "es": "¡He aprobado el examen!",
+      "en": [
+       "I've passed the exam!",
+       "I have passed the exam!"
+      ]
+     },
+     {
+      "es": "¿Alguna vez has estado en Irlanda?",
+      "en": [
+       "Have you ever been to Ireland?"
+      ]
+     },
+     {
+      "es": "Te llamaré en cuanto llegue.",
+      "en": [
+       "I'll call you as soon as I arrive.",
+       "I will call you as soon as I arrive."
+      ]
+     },
+     {
+      "es": "¿Cuánto tiempo llevan casados?",
+      "en": [
+       "How long have you been married?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tres tiempos del presente",
+    "contenido": {
+     "parrafos": [
+      "El **presente simple**, el **presente continuo** y el **presente perfecto** hablan del presente de maneras distintas. Las palabras clave ayudan a elegir."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Palabras clave",
+       "texto": "always, never, usually, often, hardly ever, twice a week"
+      },
+      {
+       "etiqueta": "Hábitos y situaciones regulares",
+       "texto": "I wash my hair every day.  ·  She works as a nurse."
+      },
+      {
+       "etiqueta": "Estados y hechos",
+       "texto": "I have two brothers.  ·  Water boils at 100 degrees."
+      },
+      {
+       "etiqueta": "Futuro tras when, if, as soon as…",
+       "texto": "I'll call you as soon as I arrive.  ·  When I am 67, I will retire."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Palabras clave",
+       "texto": "now, these days, this week, at present  ·  Look! Listen!"
+      },
+      {
+       "etiqueta": "Acciones en curso",
+       "texto": "I'm watching a new series now.  ·  Listen! The neighbours are having an argument."
+      },
+      {
+       "etiqueta": "Acciones temporales",
+       "texto": "My car is in the garage; I'm taking the bus this week."
+      },
+      {
+       "etiqueta": "Planes organizados",
+       "texto": "I'm seeing the dentist at 6.  ·  We are getting married next week."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente perfecto",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Palabras clave",
+       "texto": "recently, lately, ever, never, before, just, already, yet, for, since, how long"
+      },
+      {
+       "etiqueta": "Hechos recientes y relevantes",
+       "texto": "I've passed the exam!  ·  Have you finished yet?"
+      },
+      {
+       "etiqueta": "Experiencias",
+       "texto": "Have you ever been to Ireland?  ·  I've never been here before."
+      },
+      {
+       "etiqueta": "Situaciones que siguen",
+       "texto": "How long have you been married?  ·  I've lived in this house for over 20 years."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Simple** para lo que **haces siempre**; **continuo** para lo que pasa **ahora o por estos días**; **perfecto** cuando **no dices cuándo** y importa ahora.",
+      "Después de **when, if, as soon as** se usa **presente**, no will.",
+      "**For** + duración; **since** + punto de partida."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will después de as soon as",
+    "contenido": {
+     "texto": "Después de una palabra de tiempo no se usa will.",
+     "pares": [
+      {
+       "es": "En cuanto llegue",
+       "mal": "I'll call you as soon as I will arrive.",
+       "bien": "I'll call you as soon as I arrive."
+      },
+      {
+       "es": "Vivo aquí desde hace veinte años",
+       "mal": "I've lived here since over 20 years.",
+       "bien": "I've lived here for over 20 years."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

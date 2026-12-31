@@ -1,0 +1,401 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "a-an-y-plurales",
+  "nombre_corto": "S5",
+  "titulo": "A, an y plurales",
+  "descripcion": "Cuándo usar a o an, y cómo se forma el plural: regular, con ortografía especial e irregular.",
+  "orden": 5,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los artículos a y an (por el sonido de la palabra siguiente) y la formación del plural en inglés (-s, -es, -ies, -ves e irregulares). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I have ___ egg.\", \"opciones\": [\"a\", \"an\"], \"correcta\": \"an\", \"pista\": \"empieza con vocal\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I have ___ egg.",
+      "opciones": [
+       "a",
+       "an"
+      ],
+      "correcta": "an",
+      "pista": "empieza con vocal"
+     },
+     {
+      "frase": "She is ___ student.",
+      "opciones": [
+       "a",
+       "an"
+      ],
+      "correcta": "a",
+      "pista": "empieza con consonante"
+     },
+     {
+      "frase": "It is ___ orange.",
+      "opciones": [
+       "a",
+       "an"
+      ],
+      "correcta": "an",
+      "pista": "empieza con vocal"
+     },
+     {
+      "frase": "I wait for ___ hour.",
+      "opciones": [
+       "a",
+       "an"
+      ],
+      "correcta": "an",
+      "pista": "la h no suena"
+     },
+     {
+      "frase": "He has ___ hat.",
+      "opciones": [
+       "a",
+       "an"
+      ],
+      "correcta": "a",
+      "pista": "la h sí suena"
+     },
+     {
+      "frase": "She studies at ___ university.",
+      "opciones": [
+       "a",
+       "an"
+      ],
+      "correcta": "a",
+      "pista": "suena /ju/"
+     },
+     {
+      "frase": "I have ___ umbrella.",
+      "opciones": [
+       "a",
+       "an"
+      ],
+      "correcta": "an",
+      "pista": "suena /ʌ/"
+     },
+     {
+      "frase": "Two ___ are here.",
+      "opciones": [
+       "bus",
+       "buses",
+       "buss"
+      ],
+      "correcta": "buses",
+      "pista": "bus → plural"
+     },
+     {
+      "frase": "Three ___ are crying.",
+      "opciones": [
+       "babys",
+       "babies",
+       "babyes"
+      ],
+      "correcta": "babies",
+      "pista": "baby → plural"
+     },
+     {
+      "frase": "Two ___ are in the shop.",
+      "opciones": [
+       "wifes",
+       "wives",
+       "wive"
+      ],
+      "correcta": "wives",
+      "pista": "wife → plural"
+     },
+     {
+      "frase": "Five ___ are at school.",
+      "opciones": [
+       "childs",
+       "children",
+       "childrens"
+      ],
+      "correcta": "children",
+      "pista": "child → plural"
+     },
+     {
+      "frase": "Six ___ are on the table.",
+      "opciones": [
+       "toies",
+       "toys",
+       "toyes"
+      ],
+      "correcta": "toys",
+      "pista": "toy → plural"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Es una manzana\", \"en\": \"It is an apple\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Es una manzana",
+      "en": "It is an apple"
+     },
+     {
+      "es": "Ellos son estudiantes",
+      "en": "They are students"
+     },
+     {
+      "es": "Tengo un huevo",
+      "en": "I have an egg"
+     },
+     {
+      "es": "Dos niños están aquí",
+      "en": "Two children are here"
+     },
+     {
+      "es": "Mi esposa tiene dos gatos",
+      "en": "My wife has two cats"
+     },
+     {
+      "es": "Estos son mis dientes",
+      "en": "These are my teeth"
+     },
+     {
+      "es": "Ella es una profesora",
+      "en": "She is a teacher"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Una hora\", \"correcta\": \"I wait for an hour.\", \"incorrecta\": \"I wait for a hour.\", \"motivo\": \"La h de hour no suena, así que la palabra empieza con sonido de vocal: an.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Una hora",
+      "correcta": "I wait for an hour.",
+      "incorrecta": "I wait for a hour.",
+      "motivo": "La h de hour no suena, así que la palabra empieza con sonido de vocal: an."
+     },
+     {
+      "pregunta": "Una universidad",
+      "correcta": "She studies at a university.",
+      "incorrecta": "She studies at an university.",
+      "motivo": "University empieza con sonido /ju/ (como una consonante): a."
+     },
+     {
+      "pregunta": "Varias mesas",
+      "correcta": "These are tables.",
+      "incorrecta": "These are a tables.",
+      "motivo": "No se usa a ni an con plurales."
+     },
+     {
+      "pregunta": "Dos autobuses",
+      "correcta": "Two buses are here.",
+      "incorrecta": "Two buss are here.",
+      "motivo": "Después de -s se agrega -es: buses."
+     },
+     {
+      "pregunta": "Tres bebés",
+      "correcta": "Three babies are crying.",
+      "incorrecta": "Three babys are crying.",
+      "motivo": "Consonante + y: se quita la y y se agrega -ies."
+     },
+     {
+      "pregunta": "Cinco niños",
+      "correcta": "Five children are at school.",
+      "incorrecta": "Five childs are at school.",
+      "motivo": "Child tiene plural irregular: children."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Es una naranja.\", \"en\": [\"It is an orange.\", \"It's an orange.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Es una naranja.",
+      "en": [
+       "It is an orange.",
+       "It's an orange."
+      ]
+     },
+     {
+      "es": "Ella es una estudiante.",
+      "en": [
+       "She is a student."
+      ]
+     },
+     {
+      "es": "Veo dos autobuses.",
+      "en": [
+       "I see two buses."
+      ]
+     },
+     {
+      "es": "Los niños están aquí.",
+      "en": [
+       "The children are here."
+      ]
+     },
+     {
+      "es": "Tengo tres cajas.",
+      "en": [
+       "I have three boxes."
+      ]
+     },
+     {
+      "es": "Estos son países.",
+      "en": [
+       "These are countries."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "A o an: depende del sonido",
+    "contenido": {
+     "parrafos": [
+      "Se usa **a** antes de un sonido de consonante (a table) y **an** antes de un sonido de vocal (an orange). Lo que importa es cómo suena, no cómo se escribe."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Casos especiales del sonido",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "an + h muda",
+       "texto": "an hour (la h no suena)  ·  a hat (la h suena)"
+      },
+      {
+       "etiqueta": "a + sonido /ju/",
+       "texto": "a university  ·  a uniform"
+      },
+      {
+       "etiqueta": "an + vocal",
+       "texto": "an umbrella  ·  an egg  ·  an orange"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Plural regular: la ortografía",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Regla general: + s",
+       "texto": "a student → students  ·  an apple → apples"
+      },
+      {
+       "etiqueta": "-s, -ch, -sh, -x: + es",
+       "texto": "a bus → buses  ·  a box → boxes"
+      },
+      {
+       "etiqueta": "consonante + y: -ies",
+       "texto": "a baby → babies  ·  a country → countries"
+      },
+      {
+       "etiqueta": "vocal + y: + s",
+       "texto": "a day → days  ·  a toy → toys"
+      },
+      {
+       "etiqueta": "-f o -fe: -ves",
+       "texto": "a shelf → shelves  ·  a wife → wives"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Plural irregular",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "hombre / mujer / niño",
+       "texto": "man → men  ·  woman → women  ·  child → children"
+      },
+      {
+       "etiqueta": "partes del cuerpo",
+       "texto": "foot → feet  ·  tooth → teeth"
+      },
+      {
+       "etiqueta": "animales",
+       "texto": "mouse → mice  ·  fish → fish  ·  sheep → sheep"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**A** y **an** significan «un, una»: sólo van con **un** objeto, nunca con plurales.",
+      "El plural se forma casi siempre con **-s**; cambia si la palabra termina en -s, -ch, -sh, -x, -y o -f.",
+      "Los irregulares hay que aprenderlos: no siguen regla."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: a o an con plurales",
+    "contenido": {
+     "texto": "Con plurales no se pone artículo.",
+     "pares": [
+      {
+       "mal": "These are a tables.",
+       "bien": "These are tables."
+      },
+      {
+       "mal": "Two childs are here.",
+       "bien": "Two children are here."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

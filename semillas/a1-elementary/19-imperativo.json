@@ -1,0 +1,389 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "imperativo",
+  "nombre_corto": "S19",
+  "titulo": "El imperativo",
+  "descripcion": "Dar órdenes, instrucciones, consejos y avisos: Be quiet, Don't shout, Press the green button.",
+  "orden": 19,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el imperativo: verbo en infinitivo sin to y sin sujeto (Call me soon), negativo con Don't o Do not (Don't shout), y sus usos: órdenes, instrucciones, consejos, avisos, ofertas e invitaciones. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ quiet!\", \"opciones\": [\"Be\", \"Are\", \"Is\", \"Do\"], \"correcta\": \"Be\", \"pista\": \"ser/estar en imperativo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ quiet!",
+      "opciones": [
+       "Be",
+       "Are",
+       "Is",
+       "Do"
+      ],
+      "correcta": "Be",
+      "pista": "ser/estar en imperativo"
+     },
+     {
+      "frase": "___ shout.",
+      "opciones": [
+       "Don't",
+       "Not",
+       "Doesn't",
+       "Isn't"
+      ],
+      "correcta": "Don't",
+      "pista": "no grites"
+     },
+     {
+      "frase": "___ me soon.",
+      "opciones": [
+       "Call",
+       "Calls",
+       "Calling",
+       "To call"
+      ],
+      "correcta": "Call",
+      "pista": "llámame"
+     },
+     {
+      "frase": "___ touch that cable!",
+      "opciones": [
+       "Don't",
+       "Not",
+       "Doesn't"
+      ],
+      "correcta": "Don't",
+      "pista": "un aviso"
+     },
+     {
+      "frase": "___ some cookies.",
+      "opciones": [
+       "Have",
+       "Has",
+       "Having"
+      ],
+      "correcta": "Have",
+      "pista": "una oferta"
+     },
+     {
+      "frase": "___ the car!",
+      "opciones": [
+       "Stop",
+       "Stops",
+       "To stop"
+      ],
+      "correcta": "Stop",
+      "pista": "un aviso"
+     },
+     {
+      "frase": "___ your seatbelt!",
+      "opciones": [
+       "Fasten",
+       "Fastens",
+       "To fasten"
+      ],
+      "correcta": "Fasten",
+      "pista": "una orden"
+     },
+     {
+      "frase": "Do not ___.",
+      "opciones": [
+       "disturb",
+       "disturbs",
+       "disturbing"
+      ],
+      "correcta": "disturb",
+      "pista": "después de do not"
+     },
+     {
+      "frase": "___ some sleep.",
+      "opciones": [
+       "Get",
+       "Gets",
+       "Getting"
+      ],
+      "correcta": "Get",
+      "pista": "un consejo"
+     },
+     {
+      "frase": "___ the package carefully.",
+      "opciones": [
+       "Open",
+       "Opens",
+       "Opening"
+      ],
+      "correcta": "Open",
+      "pista": "una instrucción"
+     },
+     {
+      "frase": "___ the green button.",
+      "opciones": [
+       "Press",
+       "Presses",
+       "To press"
+      ],
+      "correcta": "Press",
+      "pista": "una instrucción"
+     },
+     {
+      "frase": "___ and sit with us.",
+      "opciones": [
+       "Come",
+       "Comes",
+       "Coming"
+      ],
+      "correcta": "Come",
+      "pista": "una invitación"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Sé silencioso\", \"en\": \"Be quiet\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Sé silencioso",
+      "en": "Be quiet"
+     },
+     {
+      "es": "Llámame pronto",
+      "en": "Call me soon"
+     },
+     {
+      "es": "No grites",
+      "en": "Don't shout"
+     },
+     {
+      "es": "Ven y siéntate con nosotros",
+      "en": "Come and sit with us"
+     },
+     {
+      "es": "Presiona el botón verde",
+      "en": "Press the green button"
+     },
+     {
+      "es": "No toques ese cable",
+      "en": "Don't touch that cable"
+     },
+     {
+      "es": "Abróchate el cinturón",
+      "en": "Fasten your seatbelt"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Sé silencioso\", \"correcta\": \"Be quiet!\", \"incorrecta\": \"Are quiet!\", \"motivo\": \"El imperativo de to be es be, sin sujeto: Be quiet!\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Sé silencioso",
+      "correcta": "Be quiet!",
+      "incorrecta": "Are quiet!",
+      "motivo": "El imperativo de to be es be, sin sujeto: Be quiet!"
+     },
+     {
+      "pregunta": "No grites",
+      "correcta": "Don't shout.",
+      "incorrecta": "No shout.",
+      "motivo": "La negación del imperativo se hace con don't o do not."
+     },
+     {
+      "pregunta": "Llámame pronto",
+      "correcta": "Call me soon.",
+      "incorrecta": "To call me soon.",
+      "motivo": "El imperativo va sin to: Call me soon."
+     },
+     {
+      "pregunta": "No toques el cable",
+      "correcta": "Don't touch that cable!",
+      "incorrecta": "Don't touching that cable!",
+      "motivo": "Después de don't va el verbo en infinitivo, sin -ing."
+     },
+     {
+      "pregunta": "Abre el paquete",
+      "correcta": "Open the package carefully.",
+      "incorrecta": "Opens the package carefully.",
+      "motivo": "El imperativo no lleva -s ni sujeto: Open."
+     },
+     {
+      "pregunta": "Detén el coche",
+      "correcta": "Stop the car!",
+      "incorrecta": "Stops the car!",
+      "motivo": "El imperativo no lleva -s: Stop."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Sé silencioso.\", \"en\": [\"Be quiet.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Sé silencioso.",
+      "en": [
+       "Be quiet."
+      ]
+     },
+     {
+      "es": "Llámame pronto.",
+      "en": [
+       "Call me soon."
+      ]
+     },
+     {
+      "es": "No grites.",
+      "en": [
+       "Don't shout.",
+       "Do not shout."
+      ]
+     },
+     {
+      "es": "Presiona el botón verde.",
+      "en": [
+       "Press the green button."
+      ]
+     },
+     {
+      "es": "No toques ese cable.",
+      "en": [
+       "Don't touch that cable.",
+       "Do not touch that cable."
+      ]
+     },
+     {
+      "es": "Ven y siéntate con nosotros.",
+      "en": [
+       "Come and sit with us."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dar una orden",
+    "contenido": {
+     "parrafos": [
+      "El imperativo sirve para decirle a alguien **qué hacer**. Es el verbo en **infinitivo, sin to y sin sujeto**: **Call** me soon."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativo",
+       "texto": "verbo sin to  ·  Be quiet.  ·  Call me soon."
+      },
+      {
+       "etiqueta": "Negativo",
+       "texto": "Don't / Do not + verbo  ·  Don't shout.  ·  Do not disturb."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Para qué se usa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Ofrecer o invitar",
+       "texto": "Come and sit with us.  ·  Have some cookies."
+      },
+      {
+       "etiqueta": "Aconsejar",
+       "texto": "Get some sleep.  ·  Tell her how you feel."
+      },
+      {
+       "etiqueta": "Dar instrucciones",
+       "texto": "Press the green button.  ·  Open the package carefully."
+      },
+      {
+       "etiqueta": "Ordenar",
+       "texto": "Stop talking!  ·  Fasten your seatbelt."
+      },
+      {
+       "etiqueta": "Avisar",
+       "texto": "Don't touch that cable!  ·  Stop the car!"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El imperativo **no lleva sujeto**: Open the door, no You open the door.",
+      "El verbo va **sin to y sin -s**: Call, no calls ni to call.",
+      "Para negar se usa **don't** o **do not** antes del verbo."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: ponerle -s o to",
+    "contenido": {
+     "texto": "El imperativo usa el verbo tal cual, sin cambios.",
+     "pares": [
+      {
+       "es": "Abre el paquete",
+       "mal": "Opens the package carefully.",
+       "bien": "Open the package carefully."
+      },
+      {
+       "es": "Llámame pronto",
+       "mal": "To call me soon.",
+       "bien": "Call me soon."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

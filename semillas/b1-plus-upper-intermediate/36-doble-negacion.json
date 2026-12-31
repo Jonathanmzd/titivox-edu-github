@@ -1,0 +1,384 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "doble-negacion",
+  "nombre_corto": "S36",
+  "titulo": "La doble negación",
+  "descripcion": "Una sola palabra negativa por frase: I don't know anything o I know nothing.",
+  "orden": 36,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la doble negación (dos palabras negativas en la misma frase, incorrecta en inglés estándar: I don't know nothing), cómo corregirla (any-words con verbo negativo, o una sola palabra negativa), las palabras negativas (not, never, nowhere, hardly, barely, scarcely, rarely, seldom, no, nobody, nothing, none, neither) y cuándo se usa a propósito para suavizar (I didn't not like it). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I don't know ___.\", \"opciones\": [\"nothing\", \"anything\", \"something not\"], \"correcta\": \"anything\", \"pista\": \"verbo negativo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I don't know ___.",
+      "opciones": [
+       "nothing",
+       "anything",
+       "something not"
+      ],
+      "correcta": "anything",
+      "pista": "verbo negativo"
+     },
+     {
+      "frase": "I know ___.",
+      "opciones": [
+       "nothing",
+       "not nothing",
+       "anything"
+      ],
+      "correcta": "nothing",
+      "pista": "verbo afirmativo"
+     },
+     {
+      "frase": "She didn't go ___.",
+      "opciones": [
+       "nowhere",
+       "anywhere",
+       "somewhere not"
+      ],
+      "correcta": "anywhere",
+      "pista": "verbo negativo"
+     },
+     {
+      "frase": "She went ___.",
+      "opciones": [
+       "anywhere",
+       "nowhere",
+       "not anywhere"
+      ],
+      "correcta": "nowhere",
+      "pista": "verbo afirmativo"
+     },
+     {
+      "frase": "I ___ hardly breathe.",
+      "opciones": [
+       "can't",
+       "can",
+       "couldn't not"
+      ],
+      "correcta": "can",
+      "pista": "hardly ya niega"
+     },
+     {
+      "frase": "There isn't ___ here.",
+      "opciones": [
+       "nobody",
+       "not somebody",
+       "anybody"
+      ],
+      "correcta": "anybody",
+      "pista": "verbo negativo"
+     },
+     {
+      "frase": "There's ___ here.",
+      "opciones": [
+       "nobody",
+       "anybody",
+       "not anybody"
+      ],
+      "correcta": "nobody",
+      "pista": "verbo afirmativo"
+     },
+     {
+      "frase": "I have ___ seen him.",
+      "opciones": [
+       "ever",
+       "not never",
+       "never"
+      ],
+      "correcta": "never",
+      "pista": "never ya niega"
+     },
+     {
+      "frase": "We ___ ever go out.",
+      "opciones": [
+       "don't rarely",
+       "rarely",
+       "not rarely"
+      ],
+      "correcta": "rarely",
+      "pista": "rarely ya niega"
+     },
+     {
+      "frase": "I didn't see ___ of them.",
+      "opciones": [
+       "none",
+       "neither",
+       "either"
+      ],
+      "correcta": "either",
+      "pista": "verbo negativo"
+     },
+     {
+      "frase": "He ___ said a word.",
+      "opciones": [
+       "not barely",
+       "didn't barely",
+       "barely"
+      ],
+      "correcta": "barely",
+      "pista": "barely ya niega"
+     },
+     {
+      "frase": "It's not ___. We can do it.",
+      "opciones": [
+       "unpossible",
+       "impossible",
+       "possible"
+      ],
+      "correcta": "impossible",
+      "pista": "suavizar"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No sé nada\", \"en\": \"I don't know anything\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No sé nada",
+      "en": "I don't know anything"
+     },
+     {
+      "es": "No sé nada",
+      "en": "I know nothing"
+     },
+     {
+      "es": "Ella no fue a ninguna parte",
+      "en": "She didn't go anywhere"
+     },
+     {
+      "es": "Casi no puedo respirar",
+      "en": "I can hardly breathe"
+     },
+     {
+      "es": "No hay nadie aquí",
+      "en": "There's nobody here"
+     },
+     {
+      "es": "Nunca lo he visto",
+      "en": "I have never seen him"
+     },
+     {
+      "es": "No es imposible",
+      "en": "It's not impossible"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No sé nada\", \"correcta\": \"I don't know anything.\", \"incorrecta\": \"I don't know nothing.\", \"motivo\": \"En inglés sólo va una negación: don't + anything.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No sé nada",
+      "correcta": "I don't know anything.",
+      "incorrecta": "I don't know nothing.",
+      "motivo": "En inglés sólo va una negación: don't + anything."
+     },
+     {
+      "pregunta": "No fue a ninguna parte",
+      "correcta": "She didn't go anywhere.",
+      "incorrecta": "She didn't go nowhere.",
+      "motivo": "Con verbo negativo se usa anywhere."
+     },
+     {
+      "pregunta": "Casi no puedo respirar",
+      "correcta": "I can hardly breathe.",
+      "incorrecta": "I can't hardly breathe.",
+      "motivo": "Hardly ya es negativo: el verbo va en afirmativa."
+     },
+     {
+      "pregunta": "No vi a nadie",
+      "correcta": "I saw nobody.",
+      "incorrecta": "I didn't see nobody.",
+      "motivo": "Nobody ya niega: el verbo va en afirmativa."
+     },
+     {
+      "pregunta": "Nunca hago nada",
+      "correcta": "I never do anything.",
+      "incorrecta": "I never do nothing.",
+      "motivo": "Con never, el resto va con any-."
+     },
+     {
+      "pregunta": "No me disgustó (me gustó un poco)",
+      "correcta": "I didn't not like it.",
+      "incorrecta": "I didn't like nothing about it.",
+      "motivo": "La doble negación a propósito sirve para suavizar."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"No sé nada.\", \"en\": [\"I don't know anything.\", \"I know nothing.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "No sé nada.",
+      "en": [
+       "I don't know anything.",
+       "I know nothing."
+      ]
+     },
+     {
+      "es": "Ella no fue a ninguna parte.",
+      "en": [
+       "She didn't go anywhere.",
+       "She went nowhere."
+      ]
+     },
+     {
+      "es": "Casi no puedo respirar.",
+      "en": [
+       "I can hardly breathe.",
+       "I can barely breathe."
+      ]
+     },
+     {
+      "es": "No hay nadie aquí.",
+      "en": [
+       "There's nobody here.",
+       "There isn't anybody here.",
+       "There is nobody here.",
+       "There's no one here."
+      ]
+     },
+     {
+      "es": "Nunca hago nada los domingos.",
+      "en": [
+       "I never do anything on Sundays."
+      ]
+     },
+     {
+      "es": "No es imposible.",
+      "en": [
+       "It's not impossible.",
+       "It isn't impossible.",
+       "It is not impossible."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Una sola negación",
+    "contenido": {
+     "parrafos": [
+      "En español decimos **no sé nada**, con dos negaciones. En inglés estándar eso es un **error**: cada frase lleva **una sola** palabra negativa."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo corregirla",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Verbo negativo + any-",
+       "texto": "I don't know anything. · She didn't go anywhere."
+      },
+      {
+       "etiqueta": "O una sola palabra negativa",
+       "texto": "I know nothing. · She went nowhere."
+      },
+      {
+       "etiqueta": "Con hardly / barely",
+       "texto": "I can hardly breathe. (no I can't hardly)"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Palabras negativas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Adverbios",
+       "texto": "not, never, nowhere, hardly, barely, scarcely, rarely, seldom"
+      },
+      {
+       "etiqueta": "Pronombres y determinantes",
+       "texto": "no, nobody, no one, nothing, none, neither (...nor)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Cuándo se usa a propósito",
+    "contenido": {
+     "items": [
+      "Para **suavizar** o ser más educado.",
+      "I didn't **not** like it. (= me gustó un poco)",
+      "I can't **not** help her. (= tengo que ayudarla) · It's **not impossible**. (= es posible)"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: traducir el español",
+    "contenido": {
+     "texto": "No + nada se dice don't + anything.",
+     "pares": [
+      {
+       "es": "No sé nada",
+       "mal": "I don't know nothing.",
+       "bien": "I don't know anything."
+      },
+      {
+       "es": "Casi no puedo",
+       "mal": "I can't hardly.",
+       "bien": "I can hardly."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

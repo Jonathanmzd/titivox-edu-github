@@ -1,0 +1,392 @@
+{
+ "modulo": "c1-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "C1 Advanced",
+  "orden": 6
+ },
+ "seccion": {
+  "slug": "patrones-avanzados-con-preposiciones",
+  "nombre_corto": "S9",
+  "titulo": "Patrones avanzados con preposiciones",
+  "descripcion": "To whom were you talking?, the claim was looked into, a room to work in, with a view to reducing...",
+  "orden": 9,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel C1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los patrones con preposición: en preguntas y relativas (neutral: Who were you talking to?; formal: To whom...?; the extent to which, the basis on which), en estructuras pasivas (la preposición se queda tras el verbo: The claim was looked into), en infinitivos (la preposición va al final: a room to work in, difficult to work with, sin it) y las frases preposicionales avanzadas (with a view to, in the event of, by means of, in addition to, apart from, with regard to...) seguidas de sustantivo o -ing. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Who were you talking ___?\", \"opciones\": [\"to\", \"whom\", \"(nada)\"], \"correcta\": \"to\", \"pista\": \"neutral\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Who were you talking ___?",
+      "opciones": [
+       "to",
+       "whom",
+       "(nada)"
+      ],
+      "correcta": "to",
+      "pista": "neutral"
+     },
+     {
+      "frase": "To ___ were you talking?",
+      "opciones": [
+       "which",
+       "whom",
+       "who"
+      ],
+      "correcta": "whom",
+      "pista": "formal"
+     },
+     {
+      "frase": "the person ___ whom I spoke",
+      "opciones": [
+       "of",
+       "to",
+       "with to"
+      ],
+      "correcta": "to",
+      "pista": "relativa formal"
+     },
+     {
+      "frase": "the extent to ___ it matters",
+      "opciones": [
+       "which",
+       "what",
+       "that"
+      ],
+      "correcta": "which",
+      "pista": "patrón formal"
+     },
+     {
+      "frase": "The claim was looked ___.",
+      "opciones": [
+       "(nada)",
+       "into",
+       "at it"
+      ],
+      "correcta": "into",
+      "pista": "pasiva"
+     },
+     {
+      "frase": "She was accused ___ fraud.",
+      "opciones": [
+       "of",
+       "with",
+       "for"
+      ],
+      "correcta": "of",
+      "pista": "pasiva"
+     },
+     {
+      "frase": "I need a room to work ___.",
+      "opciones": [
+       "(nada)",
+       "it",
+       "in"
+      ],
+      "correcta": "in",
+      "pista": "infinitivo"
+     },
+     {
+      "frase": "This software is difficult to work ___.",
+      "opciones": [
+       "(nada)",
+       "with it",
+       "with"
+      ],
+      "correcta": "with",
+      "pista": "infinitivo"
+     },
+     {
+      "frase": "someone in ___ to confide",
+      "opciones": [
+       "who",
+       "whom",
+       "which"
+      ],
+      "correcta": "whom",
+      "pista": "formal"
+     },
+     {
+      "frase": "He saved money with a view to ___ a house.",
+      "opciones": [
+       "bought",
+       "buy",
+       "buying"
+      ],
+      "correcta": "buying",
+      "pista": "to + -ing"
+     },
+     {
+      "frase": "In the event ___ fire, leave the building.",
+      "opciones": [
+       "for",
+       "to",
+       "of"
+      ],
+      "correcta": "of",
+      "pista": "condición"
+     },
+     {
+      "frase": "___ from Tom, everyone came.",
+      "opciones": [
+       "Except",
+       "Other",
+       "Apart"
+      ],
+      "correcta": "Apart",
+      "pista": "excepción"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Con quién hablabas?\", \"en\": \"Who were you talking to?\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Con quién hablabas?",
+      "en": "Who were you talking to?"
+     },
+     {
+      "es": "¿Con quién estaba usted hablando?",
+      "en": "To whom were you talking?"
+     },
+     {
+      "es": "La reclamación fue investigada",
+      "en": "The claim was looked into"
+     },
+     {
+      "es": "Necesito un cuarto donde trabajar",
+      "en": "I need a room to work in"
+     },
+     {
+      "es": "No hay nada de qué preocuparse",
+      "en": "There's nothing to worry about"
+     },
+     {
+      "es": "En caso de incendio salga",
+      "en": "In the event of fire leave"
+     },
+     {
+      "es": "Con vistas a reducir costes",
+      "en": "With a view to reducing costs"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Es difícil trabajar con este programa\", \"correcta\": \"This software is difficult to work with.\", \"incorrecta\": \"This software is difficult to work with it.\", \"motivo\": \"En el infinitivo, no se repite el objeto: sin it.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Es difícil trabajar con este programa",
+      "correcta": "This software is difficult to work with.",
+      "incorrecta": "This software is difficult to work with it.",
+      "motivo": "En el infinitivo, no se repite el objeto: sin it."
+     },
+     {
+      "pregunta": "Con vistas a reducir costes",
+      "correcta": "with a view to reducing costs",
+      "incorrecta": "with a view to reduce costs",
+      "motivo": "En with a view to, to es preposición: va -ing."
+     },
+     {
+      "pregunta": "La reclamación fue investigada",
+      "correcta": "The claim was looked into.",
+      "incorrecta": "The claim was looked.",
+      "motivo": "En la pasiva, la preposición se queda tras el verbo."
+     },
+     {
+      "pregunta": "¿Con quién hablaba usted?",
+      "correcta": "To whom were you talking?",
+      "incorrecta": "To who were you talking?",
+      "motivo": "Tras preposición, el formal es whom."
+     },
+     {
+      "pregunta": "La persona con la que hablé",
+      "correcta": "the person to whom I spoke",
+      "incorrecta": "the person to who I spoke",
+      "motivo": "Tras preposición se usa whom."
+     },
+     {
+      "pregunta": "Fue acusada de fraude",
+      "correcta": "She was accused of fraud.",
+      "incorrecta": "She was accused for fraud.",
+      "motivo": "Accuse va con of."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Con quién estabas hablando?\", \"en\": [\"Who were you talking to?\", \"To whom were you talking?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Con quién estabas hablando?",
+      "en": [
+       "Who were you talking to?",
+       "To whom were you talking?"
+      ]
+     },
+     {
+      "es": "La reclamación fue investigada por un comité.",
+      "en": [
+       "The claim was looked into by a panel."
+      ]
+     },
+     {
+      "es": "Necesito un cuarto en el que trabajar.",
+      "en": [
+       "I need a room to work in.",
+       "I need a room in which to work."
+      ]
+     },
+     {
+      "es": "Este programa es difícil de usar.",
+      "en": [
+       "This software is difficult to work with."
+      ]
+     },
+     {
+      "es": "Ahorra dinero con la intención de comprar una casa.",
+      "en": [
+       "He saves money with a view to buying a house.",
+       "He is saving money with a view to buying a house.",
+       "He saves money with the intention of buying a house."
+      ]
+     },
+     {
+      "es": "Aparte de Tom, vinieron todos.",
+      "en": [
+       "Apart from Tom, everyone came.",
+       "Except for Tom, everyone came."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dónde va la preposición",
+    "contenido": {
+     "parrafos": [
+      "En inglés la preposición puede quedarse **al final** (más natural) o ir **delante del relativo** (más formal). En C1 también aparecen frases preposicionales largas."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Preguntas, relativas, pasivas e infinitivos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Preguntas",
+       "texto": "Neutral: Who were you talking to? · Formal: To whom were you talking?"
+      },
+      {
+       "etiqueta": "Relativas",
+       "texto": "the person (who/that/Ø) I spoke to · the person to whom I spoke · the extent to which · the basis on which"
+      },
+      {
+       "etiqueta": "Pasivas: la preposición se queda",
+       "texto": "They looked into the claim. → The claim was looked into. · She was accused of fraud."
+      },
+      {
+       "etiqueta": "Infinitivos: al final",
+       "texto": "a room to work in · nothing to worry about · difficult to work with (no: with it) · Formal: a room in which to work"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Frases preposicionales avanzadas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Propósito",
+       "texto": "with a view to · with the intention of · in the hope of · for fear of"
+      },
+      {
+       "etiqueta": "Condición",
+       "texto": "in the event of · in the absence of · subject to · regardless of"
+      },
+      {
+       "etiqueta": "Medio · adición",
+       "texto": "by means of · with the aid of · by way of · in addition to · along with · as well as · on top of"
+      },
+      {
+       "etiqueta": "Excepción · tema",
+       "texto": "apart from · except for · other than · in place of · with regard to · in relation to · in response to · as for"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Todas van seguidas de **sustantivo, pronombre o -ing**.",
+      "**to** es preposición: with a view to **reducing**, no to reduce."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: repetir el objeto",
+    "contenido": {
+     "texto": "La preposición del final no lleva objeto.",
+     "pares": [
+      {
+       "es": "Difícil de usar",
+       "mal": "difficult to work with it",
+       "bien": "difficult to work with"
+      },
+      {
+       "es": "Con vistas a reducir",
+       "mal": "with a view to reduce",
+       "bien": "with a view to reducing"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

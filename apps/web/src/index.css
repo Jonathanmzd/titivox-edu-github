@@ -1,0 +1,24 @@
+/*
+ * Lo mínimo que react-native-web no puede resolver solo.
+ *
+ * RNW traduce cada <View> a un div flex, pero `#root`, `body` y `html` son
+ * HTML plano: sin esto, `#root` es un bloque normal y un hijo con
+ * `alignSelf: "center"` no se centra (align-self sólo aplica dentro de un
+ * contenedor flex), y el margen que el navegador le pone al body desplaza
+ * todo unos píxeles y hace que un `minHeight: 100vh` desborde la ventana.
+ */
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,395 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "comparativos-y-superlativos",
+  "nombre_corto": "S11",
+  "titulo": "Comparativos y superlativos",
+  "descripcion": "Older, the oldest; hotter, the hottest; happier; more famous; better, worse y farther.",
+  "orden": 11,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los comparativos y superlativos de adjetivos: una sílaba con -er/-est (older, the oldest), consonante doble (hotter), -y a -ier (happier), more/the most con dos o más sílabas, e irregulares (better, worse, farther/further). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"This car is ___ than mine.\", \"opciones\": [\"cheapest\", \"cheaper\", \"more cheap\"], \"correcta\": \"cheaper\", \"pista\": \"una sílaba\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "This car is ___ than mine.",
+      "opciones": [
+       "cheapest",
+       "cheaper",
+       "more cheap"
+      ],
+      "correcta": "cheaper",
+      "pista": "una sílaba"
+     },
+     {
+      "frase": "It's the ___ day of the year.",
+      "opciones": [
+       "hottest",
+       "most hot",
+       "hotest"
+      ],
+      "correcta": "hottest",
+      "pista": "consonante doble"
+     },
+     {
+      "frase": "She's ___ than her sister.",
+      "opciones": [
+       "happier",
+       "more happy",
+       "happyer"
+      ],
+      "correcta": "happier",
+      "pista": "-y a -ier"
+     },
+     {
+      "frase": "He's the ___ actor in the country.",
+      "opciones": [
+       "more famous",
+       "famousest",
+       "most famous"
+      ],
+      "correcta": "most famous",
+      "pista": "dos o más sílabas"
+     },
+     {
+      "frase": "My test was ___ than yours.",
+      "opciones": [
+       "gooder",
+       "better",
+       "best"
+      ],
+      "correcta": "better",
+      "pista": "irregular de good"
+     },
+     {
+      "frase": "This is the ___ film I've seen.",
+      "opciones": [
+       "worst",
+       "worse",
+       "baddest"
+      ],
+      "correcta": "worst",
+      "pista": "irregular de bad"
+     },
+     {
+      "frase": "Your bag is ___ than mine.",
+      "opciones": [
+       "bigger",
+       "more big",
+       "biger"
+      ],
+      "correcta": "bigger",
+      "pista": "consonante doble"
+     },
+     {
+      "frase": "It's the ___ mountain in Europe.",
+      "opciones": [
+       "higher",
+       "highest",
+       "most high"
+      ],
+      "correcta": "highest",
+      "pista": "superlativo"
+     },
+     {
+      "frase": "She is ___ than you think.",
+      "opciones": [
+       "generouser",
+       "more generous",
+       "most generous"
+      ],
+      "correcta": "more generous",
+      "pista": "más de dos sílabas"
+     },
+     {
+      "frase": "Which city is ___ from here?",
+      "opciones": [
+       "farest",
+       "farther",
+       "more far"
+      ],
+      "correcta": "farther",
+      "pista": "irregular de far"
+     },
+     {
+      "frase": "This street is ___ than the main road.",
+      "opciones": [
+       "more noisy",
+       "noisyer",
+       "noisier"
+      ],
+      "correcta": "noisier",
+      "pista": "-y a -ier"
+     },
+     {
+      "frase": "He's the ___ person I know.",
+      "opciones": [
+       "older",
+       "most old",
+       "oldest"
+      ],
+      "correcta": "oldest",
+      "pista": "superlativo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Este carro es más barato que el mío\", \"en\": \"This car is cheaper than mine\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Este carro es más barato que el mío",
+      "en": "This car is cheaper than mine"
+     },
+     {
+      "es": "Es el día más caluroso del año",
+      "en": "It's the hottest day of the year"
+     },
+     {
+      "es": "Ella es más feliz que su hermana",
+      "en": "She is happier than her sister"
+     },
+     {
+      "es": "Él es el actor más famoso",
+      "en": "He is the most famous actor"
+     },
+     {
+      "es": "Mi examen fue mejor que el tuyo",
+      "en": "My test was better than yours"
+     },
+     {
+      "es": "Es la peor película",
+      "en": "It's the worst film"
+     },
+     {
+      "es": "Esta calle es más ruidosa",
+      "en": "This street is noisier"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Más grande que el mío\", \"correcta\": \"It's bigger than mine.\", \"incorrecta\": \"It's more big than mine.\", \"motivo\": \"Los adjetivos de una sílaba llevan -er: bigger.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Más grande que el mío",
+      "correcta": "It's bigger than mine.",
+      "incorrecta": "It's more big than mine.",
+      "motivo": "Los adjetivos de una sílaba llevan -er: bigger."
+     },
+     {
+      "pregunta": "El más famoso",
+      "correcta": "He's the most famous actor.",
+      "incorrecta": "He's the famousest actor.",
+      "motivo": "Con dos o más sílabas se usa the most."
+     },
+     {
+      "pregunta": "Mejor que el tuyo",
+      "correcta": "Mine is better than yours.",
+      "incorrecta": "Mine is more good than yours.",
+      "motivo": "Good es irregular: better, the best."
+     },
+     {
+      "pregunta": "Más feliz",
+      "correcta": "She's happier now.",
+      "incorrecta": "She's more happy now.",
+      "motivo": "Los de dos sílabas que acaban en -y cambian a -ier."
+     },
+     {
+      "pregunta": "El día más caluroso",
+      "correcta": "It's the hottest day.",
+      "incorrecta": "It's the hotest day.",
+      "motivo": "Consonante-vocal-consonante: se dobla la última letra."
+     },
+     {
+      "pregunta": "Más despacio",
+      "correcta": "Please drive more slowly.",
+      "incorrecta": "Please drive slowlier.",
+      "motivo": "Los adverbios en -ly usan more: more slowly."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Este carro es más barato que el mío.\", \"en\": [\"This car is cheaper than mine.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Este carro es más barato que el mío.",
+      "en": [
+       "This car is cheaper than mine."
+      ]
+     },
+     {
+      "es": "Es el día más caluroso del año.",
+      "en": [
+       "It's the hottest day of the year.",
+       "It is the hottest day of the year."
+      ]
+     },
+     {
+      "es": "Ella es más feliz que su hermana.",
+      "en": [
+       "She is happier than her sister.",
+       "She's happier than her sister."
+      ]
+     },
+     {
+      "es": "Es el actor más famoso del país.",
+      "en": [
+       "He is the most famous actor in the country.",
+       "He's the most famous actor in the country."
+      ]
+     },
+     {
+      "es": "Mi examen fue mejor que el tuyo.",
+      "en": [
+       "My test was better than yours.",
+       "My exam was better than yours."
+      ]
+     },
+     {
+      "es": "Es la peor película que he visto.",
+      "en": [
+       "It's the worst film I've seen.",
+       "It's the worst movie I've seen.",
+       "It is the worst film I have seen.",
+       "It's the worst film I've ever seen."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Más que, el más",
+    "contenido": {
+     "parrafos": [
+      "El **comparativo** compara dos cosas (**older than**). El **superlativo** dice cuál es el extremo de un grupo (**the oldest**)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se forman",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "1 sílaba",
+       "texto": "old → older → the oldest"
+      },
+      {
+       "etiqueta": "Consonante-vocal-consonante",
+       "texto": "hot → hotter → the hottest"
+      },
+      {
+       "etiqueta": "2 sílabas en -y",
+       "texto": "happy → happier → the happiest"
+      },
+      {
+       "etiqueta": "2 o más sílabas",
+       "texto": "famous → more famous → the most famous"
+      },
+      {
+       "etiqueta": "Irregulares",
+       "texto": "good → better → the best · bad → worse → the worst · far → farther/further → the farthest/furthest"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "This car is cheaper than mine.",
+       "es": "Este carro es más barato que el mío."
+      },
+      {
+       "en": "It's the hottest day of the year.",
+       "es": "Es el día más caluroso del año."
+      },
+      {
+       "en": "He's the most generous person I know.",
+       "es": "Es la persona más generosa que conozco."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Después del comparativo va **than**.",
+      "El superlativo lleva **the**.",
+      "Los adverbios en **-ly** usan **more**: more slowly (no slowlier)."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: more con adjetivos cortos",
+    "contenido": {
+     "texto": "Los cortos llevan -er, no more.",
+     "pares": [
+      {
+       "es": "Más grande",
+       "mal": "more big",
+       "bien": "bigger"
+      },
+      {
+       "es": "Mejor",
+       "mal": "more good",
+       "bien": "better"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

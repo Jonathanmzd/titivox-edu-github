@@ -1,0 +1,390 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "verbos-de-reporte",
+  "nombre_corto": "S27",
+  "titulo": "Verbos de reporte",
+  "descripcion": "Agree to, advise someone to, admit -ing, insist that...: los patrones de cada verbo al contar lo que alguien dijo.",
+  "orden": 27,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los patrones de los verbos de reporte: + to + infinitivo (agree, claim, offer, promise, refuse, swear, threaten), + persona + to (advise, ask, beg, convince, encourage, forbid, invite, order, persuade, recommend, remind, tell, warn), + (preposición) + -ing (accuse of, admit, apologise for, blame for, complain about, confess to, deny, insist on, recommend, regret, suggest) y + that + oración. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"They agreed ___ him the money.\", \"opciones\": [\"lend\", \"to lend\", \"lending\"], \"correcta\": \"to lend\", \"pista\": \"+ to\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "They agreed ___ him the money.",
+      "opciones": [
+       "lend",
+       "to lend",
+       "lending"
+      ],
+      "correcta": "to lend",
+      "pista": "+ to"
+     },
+     {
+      "frase": "She offered ___ help.",
+      "opciones": [
+       "to",
+       "for",
+       "of"
+      ],
+      "correcta": "to",
+      "pista": "+ to"
+     },
+     {
+      "frase": "He advised me ___ my diet.",
+      "opciones": [
+       "changing",
+       "change",
+       "to change"
+      ],
+      "correcta": "to change",
+      "pista": "persona + to"
+     },
+     {
+      "frase": "She persuaded me ___ up.",
+      "opciones": [
+       "to sign",
+       "signing",
+       "sign"
+      ],
+      "correcta": "to sign",
+      "pista": "persona + to"
+     },
+     {
+      "frase": "They accused me ___ cheating.",
+      "opciones": [
+       "about",
+       "for",
+       "of"
+      ],
+      "correcta": "of",
+      "pista": "accuse of"
+     },
+     {
+      "frase": "She admitted ___ a mistake.",
+      "opciones": [
+       "making",
+       "make",
+       "to make"
+      ],
+      "correcta": "making",
+      "pista": "+ -ing"
+     },
+     {
+      "frase": "He apologised ___ not calling.",
+      "opciones": [
+       "about",
+       "of",
+       "for"
+      ],
+      "correcta": "for",
+      "pista": "apologise for"
+     },
+     {
+      "frase": "They denied ___ anything wrong.",
+      "opciones": [
+       "doing",
+       "do",
+       "to do"
+      ],
+      "correcta": "doing",
+      "pista": "+ -ing"
+     },
+     {
+      "frase": "She insisted ___ calling a taxi.",
+      "opciones": [
+       "on",
+       "in",
+       "for"
+      ],
+      "correcta": "on",
+      "pista": "insist on"
+     },
+     {
+      "frase": "She suggested ___ a taxi.",
+      "opciones": [
+       "take",
+       "taking",
+       "to take"
+      ],
+      "correcta": "taking",
+      "pista": "+ -ing"
+     },
+     {
+      "frase": "He warned us not ___ the water.",
+      "opciones": [
+       "drinking",
+       "drink",
+       "to drink"
+      ],
+      "correcta": "to drink",
+      "pista": "persona + not to"
+     },
+     {
+      "frase": "He threatened ___ kill me.",
+      "opciones": [
+       "to",
+       "of",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "+ to"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Aceptaron prestarle el dinero\", \"en\": \"They agreed to lend him the money\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Aceptaron prestarle el dinero",
+      "en": "They agreed to lend him the money"
+     },
+     {
+      "es": "Ella se ofreció a ayudar",
+      "en": "She offered to help"
+     },
+     {
+      "es": "Me aconsejó cambiar mi dieta",
+      "en": "He advised me to change my diet"
+     },
+     {
+      "es": "Me acusaron de hacer trampa",
+      "en": "They accused me of cheating"
+     },
+     {
+      "es": "Ella admitió haber cometido un error",
+      "en": "She admitted making a mistake"
+     },
+     {
+      "es": "Se disculpó por no llamar",
+      "en": "He apologised for not calling"
+     },
+     {
+      "es": "Nos advirtió que no bebiéramos el agua",
+      "en": "He warned us not to drink the water"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Sugirió tomar un taxi\", \"correcta\": \"She suggested taking a taxi.\", \"incorrecta\": \"She suggested to take a taxi.\", \"motivo\": \"Suggest va con -ing o con that, nunca con to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Sugirió tomar un taxi",
+      "correcta": "She suggested taking a taxi.",
+      "incorrecta": "She suggested to take a taxi.",
+      "motivo": "Suggest va con -ing o con that, nunca con to."
+     },
+     {
+      "pregunta": "Negó haberlo robado",
+      "correcta": "He denied stealing it.",
+      "incorrecta": "He denied to steal it.",
+      "motivo": "Deny va seguido de -ing."
+     },
+     {
+      "pregunta": "Me convenció de aceptar",
+      "correcta": "She convinced me to accept.",
+      "incorrecta": "She convinced me accepting.",
+      "motivo": "Convince + persona + to + verbo."
+     },
+     {
+      "pregunta": "Me acusaron de mentir",
+      "correcta": "They accused me of lying.",
+      "incorrecta": "They accused me to lie.",
+      "motivo": "Accuse + persona + of + -ing."
+     },
+     {
+      "pregunta": "Se negó a responder",
+      "correcta": "She refused to answer.",
+      "incorrecta": "She refused answering.",
+      "motivo": "Refuse va con to + verbo."
+     },
+     {
+      "pregunta": "Insistió en verla",
+      "correcta": "He insisted on seeing her.",
+      "incorrecta": "He insisted to see her.",
+      "motivo": "Insist va con on + -ing (o that)."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Aceptaron prestarle el dinero.\", \"en\": [\"They agreed to lend him the money.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Aceptaron prestarle el dinero.",
+      "en": [
+       "They agreed to lend him the money."
+      ]
+     },
+     {
+      "es": "Me aconsejó cambiar mi dieta.",
+      "en": [
+       "He advised me to change my diet.",
+       "She advised me to change my diet."
+      ]
+     },
+     {
+      "es": "Me acusaron de hacer trampa.",
+      "en": [
+       "They accused me of cheating."
+      ]
+     },
+     {
+      "es": "Ella admitió haber cometido un error.",
+      "en": [
+       "She admitted making a mistake.",
+       "She admitted that she had made a mistake.",
+       "She admitted having made a mistake."
+      ]
+     },
+     {
+      "es": "Insistió en llamar a un taxi.",
+      "en": [
+       "She insisted on calling a taxi.",
+       "He insisted on calling a taxi."
+      ]
+     },
+     {
+      "es": "Nos advirtió que no bebiéramos el agua.",
+      "en": [
+       "He warned us not to drink the water.",
+       "She warned us not to drink the water."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Contar con el verbo justo",
+    "contenido": {
+     "parrafos": [
+      "En vez de repetir **said**, el estilo indirecto usa verbos como **promise, admit, deny, suggest**. Cada uno tiene **su patrón**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "+ to + infinitivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Verbos",
+       "texto": "agree, claim, offer, promise, refuse, swear, threaten"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "She claims to be innocent. · He promised to call every day."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "+ persona + to + infinitivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Verbos",
+       "texto": "advise, ask, beg, convince, encourage, forbid, invite, order, persuade, recommend, remind, tell, warn"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "He advised me to change my diet. · He warned us not to drink the water."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "+ (preposición) + -ing y + that",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "-ing",
+       "texto": "accuse sb of, admit, apologise for, blame sb for, complain about, confess to, deny, insist on, regret, suggest"
+      },
+      {
+       "etiqueta": "Ejemplos con -ing",
+       "texto": "He admitted stealing the money. · She insisted on seeing her lawyer."
+      },
+      {
+       "etiqueta": "+ that + oración",
+       "texto": "admit, agree, claim, complain, confess, deny, explain, insist, promise, suggest"
+      },
+      {
+       "etiqueta": "Ejemplos con that",
+       "texto": "She claims that she is innocent. · He promised that he would call."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: suggest + to",
+    "contenido": {
+     "texto": "Suggest nunca va con to.",
+     "pares": [
+      {
+       "es": "Sugirió irnos",
+       "mal": "She suggested to leave.",
+       "bien": "She suggested leaving."
+      },
+      {
+       "es": "Negó mentir",
+       "mal": "He denied to lie.",
+       "bien": "He denied lying."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

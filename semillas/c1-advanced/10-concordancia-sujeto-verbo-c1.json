@@ -1,0 +1,394 @@
+{
+ "modulo": "c1-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "C1 Advanced",
+  "orden": 6
+ },
+ "seccion": {
+  "slug": "concordancia-sujeto-verbo-c1",
+  "nombre_corto": "S10",
+  "titulo": "Concordancia sujeto-verbo (C1)",
+  "descripcion": "The impact of the changes has..., a number of people have, the number has, news is, the police are...",
+  "orden": 10,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel C1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la concordancia sujeto-verbo avanzada: sujetos complejos (el verbo concuerda con el sustantivo principal, no con frases intercaladas; sujeto tras el verbo; one of those who are / the only one who is), cantidades (each/every + singular, neither of, none of, porcentajes, a number of + plural, the number of + singular, one in five, more than one + singular, cantidades como una unidad), sustantivos de forma engañosa (news, linguistics, statistics, series, criteria, scissors, data), colectivos y sujetos compuestos (the committee has/have, police/people/cattle + plural, A and B are, either...or) y oraciones como sujeto (-ing, infinitivo, what clauses). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The impact of the changes ___ been considerable.\", \"opciones\": [\"are\", \"have\", \"has\"], \"correcta\": \"has\", \"pista\": \"sustantivo principal\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The impact of the changes ___ been considerable.",
+      "opciones": [
+       "are",
+       "have",
+       "has"
+      ],
+      "correcta": "has",
+      "pista": "sustantivo principal"
+     },
+     {
+      "frase": "The director, together with her team, ___ presenting.",
+      "opciones": [
+       "is",
+       "are",
+       "were"
+      ],
+      "correcta": "is",
+      "pista": "frase intercalada"
+     },
+     {
+      "frase": "Hidden nearby ___ several files.",
+      "opciones": [
+       "were",
+       "was",
+       "is"
+      ],
+      "correcta": "were",
+      "pista": "sujeto tras el verbo"
+     },
+     {
+      "frase": "Every student ___ a laptop.",
+      "opciones": [
+       "has",
+       "have",
+       "are having"
+      ],
+      "correcta": "has",
+      "pista": "every + singular"
+     },
+     {
+      "frase": "A number of complaints ___ been made.",
+      "opciones": [
+       "have",
+       "has",
+       "is"
+      ],
+      "correcta": "have",
+      "pista": "a number of"
+     },
+     {
+      "frase": "The number of complaints ___ increased.",
+      "opciones": [
+       "have",
+       "are",
+       "has"
+      ],
+      "correcta": "has",
+      "pista": "the number of"
+     },
+     {
+      "frase": "More than one candidate ___ applied.",
+      "opciones": [
+       "has",
+       "are",
+       "have"
+      ],
+      "correcta": "has",
+      "pista": "more than one"
+     },
+     {
+      "frase": "Ten years ___ a long time.",
+      "opciones": [
+       "were",
+       "is",
+       "are"
+      ],
+      "correcta": "is",
+      "pista": "una unidad"
+     },
+     {
+      "frase": "The news ___ good.",
+      "opciones": [
+       "is",
+       "are",
+       "were"
+      ],
+      "correcta": "is",
+      "pista": "news"
+     },
+     {
+      "frase": "The police ___ investigating.",
+      "opciones": [
+       "is",
+       "was",
+       "are"
+      ],
+      "correcta": "are",
+      "pista": "police"
+     },
+     {
+      "frase": "Neither the teacher nor the students ___ ready.",
+      "opciones": [
+       "is",
+       "was",
+       "were"
+      ],
+      "correcta": "were",
+      "pista": "el más cercano"
+     },
+     {
+      "frase": "Working under pressure ___ judgement.",
+      "opciones": [
+       "affect",
+       "are affecting",
+       "affects"
+      ],
+      "correcta": "affects",
+      "pista": "-ing como sujeto"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"El impacto de los cambios ha sido grande\", \"en\": \"The impact of the changes has been big\"}}]"
+    },
+    "banco": [
+     {
+      "es": "El impacto de los cambios ha sido grande",
+      "en": "The impact of the changes has been big"
+     },
+     {
+      "es": "Cada estudiante tiene un portátil",
+      "en": "Every student has a laptop"
+     },
+     {
+      "es": "Varias personas se han quejado",
+      "en": "A number of people have complained"
+     },
+     {
+      "es": "El número de quejas ha aumentado",
+      "en": "The number of complaints has increased"
+     },
+     {
+      "es": "Las noticias son buenas",
+      "en": "The news is good"
+     },
+     {
+      "es": "La policía está investigando",
+      "en": "The police are investigating"
+     },
+     {
+      "es": "Lo que necesitamos es una respuesta",
+      "en": "What we need is one answer"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"El impacto de los cambios ha sido grande\", \"correcta\": \"The impact of the changes has been great.\", \"incorrecta\": \"The impact of the changes have been great.\", \"motivo\": \"El verbo concuerda con impact, el sustantivo principal.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "El impacto de los cambios ha sido grande",
+      "correcta": "The impact of the changes has been great.",
+      "incorrecta": "The impact of the changes have been great.",
+      "motivo": "El verbo concuerda con impact, el sustantivo principal."
+     },
+     {
+      "pregunta": "El número de quejas ha aumentado",
+      "correcta": "The number of complaints has increased.",
+      "incorrecta": "The number of complaints have increased.",
+      "motivo": "The number of va con verbo en singular."
+     },
+     {
+      "pregunta": "Varias personas se han quejado",
+      "correcta": "A number of people have complained.",
+      "incorrecta": "A number of people has complained.",
+      "motivo": "A number of va con verbo en plural."
+     },
+     {
+      "pregunta": "Las noticias son buenas",
+      "correcta": "The news is good.",
+      "incorrecta": "The news are good.",
+      "motivo": "News es incontable: verbo en singular."
+     },
+     {
+      "pregunta": "La policía está investigando",
+      "correcta": "The police are investigating.",
+      "incorrecta": "The police is investigating.",
+      "motivo": "Police lleva verbo en plural."
+     },
+     {
+      "pregunta": "Las estadísticas son preocupantes",
+      "correcta": "The statistics are worrying.",
+      "incorrecta": "The statistics is worrying.",
+      "motivo": "Statistics como datos concretos va en plural."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"El impacto de los cambios ha sido considerable.\", \"en\": [\"The impact of the changes has been considerable.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "El impacto de los cambios ha sido considerable.",
+      "en": [
+       "The impact of the changes has been considerable."
+      ]
+     },
+     {
+      "es": "La directora, junto con su equipo, está presentando.",
+      "en": [
+       "The director, together with her team, is presenting."
+      ]
+     },
+     {
+      "es": "Varias quejas han sido presentadas.",
+      "en": [
+       "A number of complaints have been made.",
+       "A number of complaints have been filed."
+      ]
+     },
+     {
+      "es": "El número de quejas ha aumentado.",
+      "en": [
+       "The number of complaints has increased."
+      ]
+     },
+     {
+      "es": "La policía está investigando el caso.",
+      "en": [
+       "The police are investigating the case."
+      ]
+     },
+     {
+      "es": "Trabajar bajo presión afecta al juicio.",
+      "en": [
+       "Working under pressure affects judgement.",
+       "Working under pressure affects judgment."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Singular o plural?",
+    "contenido": {
+     "parrafos": [
+      "En C1 la concordancia se complica: el verbo concuerda con el **sustantivo principal**, y hay cantidades, palabras y colectivos con reglas propias."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Sujetos complejos y cantidades",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sustantivo principal",
+       "texto": "The impact of the changes has been considerable. · The director, together with her team, is presenting."
+      },
+      {
+       "etiqueta": "Sujeto tras el verbo · relativas",
+       "texto": "Hidden nearby were several files. · one of the researchers who are... · the only researcher who is..."
+      },
+      {
+       "etiqueta": "each / every / everyone + singular",
+       "texto": "Every student has a laptop. · neither of / none of: según el sustantivo"
+      },
+      {
+       "etiqueta": "a number of / the number of",
+       "texto": "A number of complaints have... · The number has..."
+      },
+      {
+       "etiqueta": "Porcentajes y unidades",
+       "texto": "75% of the land is... / 75% of the homes are... · one in five students work... · more than one candidate has... · Ten years is one period."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Formas engañosas, colectivos y oraciones",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sustantivos engañosos",
+       "texto": "Linguistics / news is · The Maldives is · One criterion is / Several criteria are · This series is / Both series are · Scissors are / A pair of scissors is"
+      },
+      {
+       "etiqueta": "Colectivos",
+       "texto": "The committee has approved its report. (una unidad) · The committee have returned to their seats. (miembros) · police / people / cattle + plural"
+      },
+      {
+       "etiqueta": "Compuestos",
+       "texto": "A and B are · Every A and B is · either...or / neither...nor: con el más cercano"
+      },
+      {
+       "etiqueta": "Oraciones como sujeto",
+       "texto": "Working under pressure affects judgement. · What we need is one answer. / What we need is/are more resources."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**a number of** + plural · **the number of** + singular.",
+      "**news** es singular; **police** es plural.",
+      "Con **be**, el verbo concuerda con el sujeto: The problem **is** the delays."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: concordar con el sustantivo más cercano",
+    "contenido": {
+     "texto": "El verbo va con el núcleo del sujeto.",
+     "pares": [
+      {
+       "es": "La calidad de los productos es alta",
+       "mal": "The quality of the products are high.",
+       "bien": "The quality of the products is high."
+      },
+      {
+       "es": "El número de alumnos ha subido",
+       "mal": "The number of students have risen.",
+       "bien": "The number of students has risen."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

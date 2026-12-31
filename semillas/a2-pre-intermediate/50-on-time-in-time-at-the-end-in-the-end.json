@@ -1,0 +1,379 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "on-time-in-time-at-the-end-in-the-end",
+  "nombre_corto": "S50",
+  "titulo": "On time, in time, at the end, in the end",
+  "descripcion": "A tiempo y con tiempo suficiente; al final de algo y por fin.",
+  "orden": 50,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: on time (puntualmente, según el horario) frente a in time (con tiempo suficiente, no demasiado tarde para algo), y at the end of (el final de algo: tiempo o lugar) frente a in the end (por fin, finalmente). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I hope the flight arrives ___.\", \"opciones\": [\"on time\", \"in time\", \"at the end\"], \"correcta\": \"on time\", \"pista\": \"puntual, según horario\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I hope the flight arrives ___.",
+      "opciones": [
+       "on time",
+       "in time",
+       "at the end"
+      ],
+      "correcta": "on time",
+      "pista": "puntual, según horario"
+     },
+     {
+      "frase": "The card arrived ___ for his birthday.",
+      "opciones": [
+       "in time",
+       "on time",
+       "in the end"
+      ],
+      "correcta": "in time",
+      "pista": "con tiempo suficiente"
+     },
+     {
+      "frase": "The meeting started ___.",
+      "opciones": [
+       "on time",
+       "in time",
+       "in the end"
+      ],
+      "correcta": "on time",
+      "pista": "puntual"
+     },
+     {
+      "frase": "We arrived at the theatre ___ to get good seats.",
+      "opciones": [
+       "in time",
+       "on time",
+       "at the end"
+      ],
+      "correcta": "in time",
+      "pista": "con tiempo para algo"
+     },
+     {
+      "frase": "There is a gift shop ___ of the road.",
+      "opciones": [
+       "at the end",
+       "in the end",
+       "on time"
+      ],
+      "correcta": "at the end",
+      "pista": "el final de un lugar"
+     },
+     {
+      "frase": "The school year finishes ___ of June.",
+      "opciones": [
+       "at the end",
+       "in the end",
+       "in time"
+      ],
+      "correcta": "at the end",
+      "pista": "el final de un tiempo"
+     },
+     {
+      "frase": "___, we decided to go for the cheaper option.",
+      "opciones": [
+       "In the end",
+       "At the end",
+       "On time"
+      ],
+      "correcta": "In the end",
+      "pista": "finalmente"
+     },
+     {
+      "frase": "We did our best, and ___ we succeeded.",
+      "opciones": [
+       "in the end",
+       "at the end",
+       "in time"
+      ],
+      "correcta": "in the end",
+      "pista": "por fin"
+     },
+     {
+      "frase": "The train left ___. It was exactly 9:00.",
+      "opciones": [
+       "on time",
+       "in time",
+       "in the end"
+      ],
+      "correcta": "on time",
+      "pista": "puntual"
+     },
+     {
+      "frase": "I got home ___ for dinner.",
+      "opciones": [
+       "in time",
+       "on time",
+       "in the end"
+      ],
+      "correcta": "in time",
+      "pista": "con tiempo suficiente"
+     },
+     {
+      "frase": "Don't be late. Be ___.",
+      "opciones": [
+       "on time",
+       "in time",
+       "at the end"
+      ],
+      "correcta": "on time",
+      "pista": "puntual"
+     },
+     {
+      "frase": "She was waiting ___ of the corridor.",
+      "opciones": [
+       "at the end",
+       "in the end",
+       "on time"
+      ],
+      "correcta": "at the end",
+      "pista": "el final de un lugar"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Espero que el vuelo llegue a tiempo\", \"en\": \"I hope the flight arrives on time\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Espero que el vuelo llegue a tiempo",
+      "en": "I hope the flight arrives on time"
+     },
+     {
+      "es": "La tarjeta llegó a tiempo para su cumpleaños",
+      "en": "The card arrived in time for his birthday"
+     },
+     {
+      "es": "La reunión empezó puntual",
+      "en": "The meeting started on time"
+     },
+     {
+      "es": "Hay una tienda al final de la calle",
+      "en": "There is a shop at the end of the road"
+     },
+     {
+      "es": "El año escolar termina a finales de junio",
+      "en": "The school year finishes at the end of June"
+     },
+     {
+      "es": "Al final elegimos la opción más barata",
+      "en": "In the end we chose the cheaper option"
+     },
+     {
+      "es": "Hicimos lo mejor y al final lo logramos",
+      "en": "We did our best and in the end we succeeded"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"El vuelo llega puntual\", \"correcta\": \"I hope the flight arrives on time.\", \"incorrecta\": \"I hope the flight arrives in time.\", \"motivo\": \"Puntual, según el horario, se dice on time.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "El vuelo llega puntual",
+      "correcta": "I hope the flight arrives on time.",
+      "incorrecta": "I hope the flight arrives in time.",
+      "motivo": "Puntual, según el horario, se dice on time."
+     },
+     {
+      "pregunta": "La tarjeta llegó a tiempo para su cumpleaños",
+      "correcta": "The card arrived in time for his birthday.",
+      "incorrecta": "The card arrived on time for his birthday.",
+      "motivo": "Con tiempo suficiente para algo se dice in time."
+     },
+     {
+      "pregunta": "Al final de la calle",
+      "correcta": "There is a shop at the end of the road.",
+      "incorrecta": "There is a shop in the end of the road.",
+      "motivo": "El final de algo se dice at the end of."
+     },
+     {
+      "pregunta": "Al final decidimos",
+      "correcta": "In the end, we decided to go for the cheaper option.",
+      "incorrecta": "At the end, we decided to go for the cheaper option.",
+      "motivo": "Para «finalmente» se usa in the end, sin of."
+     },
+     {
+      "pregunta": "A finales de junio",
+      "correcta": "The school year finishes at the end of June.",
+      "incorrecta": "The school year finishes in the end of June.",
+      "motivo": "El final de un periodo se dice at the end of."
+     },
+     {
+      "pregunta": "Por fin lo logramos",
+      "correcta": "In the end, we succeeded.",
+      "incorrecta": "At the end of, we succeeded.",
+      "motivo": "Para «por fin» se usa in the end, sin of."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Espero que el vuelo llegue a tiempo.\", \"en\": [\"I hope the flight arrives on time.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Espero que el vuelo llegue a tiempo.",
+      "en": [
+       "I hope the flight arrives on time."
+      ]
+     },
+     {
+      "es": "La tarjeta llegó a tiempo para su cumpleaños.",
+      "en": [
+       "The card arrived in time for his birthday."
+      ]
+     },
+     {
+      "es": "La reunión empezó puntual.",
+      "en": [
+       "The meeting started on time."
+      ]
+     },
+     {
+      "es": "Hay una tienda de regalos al final de la calle.",
+      "en": [
+       "There is a gift shop at the end of the road.",
+       "There's a gift shop at the end of the road.",
+       "There is a gift shop at the end of the street.",
+       "There's a gift shop at the end of the street."
+      ]
+     },
+     {
+      "es": "El año escolar termina a finales de junio.",
+      "en": [
+       "The school year finishes at the end of June.",
+       "The school year ends at the end of June."
+      ]
+     },
+     {
+      "es": "Al final decidimos la opción más barata.",
+      "en": [
+       "In the end, we decided to go for the cheaper option.",
+       "In the end we decided to go for the cheaper option.",
+       "In the end, we chose the cheaper option.",
+       "In the end we chose the cheaper option."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cuatro expresiones parecidas",
+    "contenido": {
+     "parrafos": [
+      "**On time** y **in time**, y **at the end** e **in the end**, se parecen mucho pero **no significan lo mismo**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "On time e in time",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "on time: puntual, según el horario",
+       "texto": "I hope the flight arrives on time.  ·  The meeting started on time."
+      },
+      {
+       "etiqueta": "in time: con tiempo suficiente (para algo)",
+       "texto": "The card arrived in time for his birthday.  ·  We arrived at the theatre in time to get good seats."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "At the end e in the end",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "at the end of: el final de algo",
+       "texto": "There is a gift shop at the end of the road.  ·  The school year finishes at the end of June."
+      },
+      {
+       "etiqueta": "in the end: finalmente, por fin",
+       "texto": "In the end, we decided to go for the cheaper option.  ·  We did our best, and in the end, we succeeded."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**On time** = a la hora exacta; **in time** = con margen suficiente.",
+      "**At the end of** va siempre con **of**; **in the end** va **sin of**.",
+      "**In the end** habla de lo que pasó al final de un proceso."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: in the end of",
+    "contenido": {
+     "texto": "In the end no lleva of; at the end sí.",
+     "pares": [
+      {
+       "es": "Al final de la calle",
+       "mal": "There is a shop in the end of the road.",
+       "bien": "There is a shop at the end of the road."
+      },
+      {
+       "es": "Al final decidimos",
+       "mal": "At the end, we decided to go for the cheaper option.",
+       "bien": "In the end, we decided to go for the cheaper option."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "pasado-simple-forma",
+  "nombre_corto": "S8",
+  "titulo": "Pasado simple: la forma",
+  "descripcion": "Afirmativas, negativas, preguntas y respuestas cortas en pasado, con did y didn't y los verbos regulares e irregulares.",
+  "orden": 8,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el pasado simple: afirmativa (worked, went), negativa (didn't + infinitivo), pregunta (Did + sujeto + infinitivo) y respuestas cortas (Yes, I did. / No, I didn't.). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We ___ pizza last night.\", \"opciones\": [\"ordered\", \"order\", \"ordereded\"], \"correcta\": \"ordered\", \"pista\": \"order\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We ___ pizza last night.",
+      "opciones": [
+       "ordered",
+       "order",
+       "ordereded"
+      ],
+      "correcta": "ordered",
+      "pista": "order"
+     },
+     {
+      "frase": "He ___ to Rome last year.",
+      "opciones": [
+       "went",
+       "goed",
+       "go"
+      ],
+      "correcta": "went",
+      "pista": "go"
+     },
+     {
+      "frase": "She didn't ___ the film.",
+      "opciones": [
+       "like",
+       "liked",
+       "likes"
+      ],
+      "correcta": "like",
+      "pista": "después de didn't"
+     },
+     {
+      "frase": "___ they arrive on time?",
+      "opciones": [
+       "Did",
+       "Do",
+       "Were"
+      ],
+      "correcta": "Did",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "Yes, he ___.",
+      "opciones": [
+       "did",
+       "does",
+       "was"
+      ],
+      "correcta": "did",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, we ___.",
+      "opciones": [
+       "didn't",
+       "don't",
+       "weren't"
+      ],
+      "correcta": "didn't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "I ___ not see her.",
+      "opciones": [
+       "did",
+       "do",
+       "was"
+      ],
+      "correcta": "did",
+      "pista": "negativa"
+     },
+     {
+      "frase": "She ___ a cake.",
+      "opciones": [
+       "made",
+       "maked",
+       "make"
+      ],
+      "correcta": "made",
+      "pista": "make"
+     },
+     {
+      "frase": "Did you ___ the door?",
+      "opciones": [
+       "close",
+       "closed",
+       "closes"
+      ],
+      "correcta": "close",
+      "pista": "después de did"
+     },
+     {
+      "frase": "He ___ a letter.",
+      "opciones": [
+       "wrote",
+       "writed",
+       "written"
+      ],
+      "correcta": "wrote",
+      "pista": "write"
+     },
+     {
+      "frase": "We didn't ___ anything.",
+      "opciones": [
+       "buy",
+       "bought",
+       "buys"
+      ],
+      "correcta": "buy",
+      "pista": "después de didn't"
+     },
+     {
+      "frase": "___ she call you?",
+      "opciones": [
+       "Did",
+       "Does",
+       "Was"
+      ],
+      "correcta": "Did",
+      "pista": "pregunta"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Pedimos pizza anoche\", \"en\": \"We ordered pizza last night\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Pedimos pizza anoche",
+      "en": "We ordered pizza last night"
+     },
+     {
+      "es": "Él fue a Roma el año pasado",
+      "en": "He went to Rome last year"
+     },
+     {
+      "es": "A ella no le gustó la película",
+      "en": "She didn't like the film"
+     },
+     {
+      "es": "¿Llegaron a tiempo?",
+      "en": "Did they arrive on time"
+     },
+     {
+      "es": "Ella hizo un pastel",
+      "en": "She made a cake"
+     },
+     {
+      "es": "Él escribió una carta",
+      "en": "He wrote a letter"
+     },
+     {
+      "es": "No compramos nada",
+      "en": "We didn't buy anything"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Él no fue\", \"correcta\": \"He didn't go.\", \"incorrecta\": \"He didn't went.\", \"motivo\": \"Después de didn't el verbo va en infinitivo: go.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Él no fue",
+      "correcta": "He didn't go.",
+      "incorrecta": "He didn't went.",
+      "motivo": "Después de didn't el verbo va en infinitivo: go."
+     },
+     {
+      "pregunta": "¿Ella trabajó?",
+      "correcta": "Did she work?",
+      "incorrecta": "Did she worked?",
+      "motivo": "Después de did el verbo va en infinitivo: work."
+     },
+     {
+      "pregunta": "Ella hizo un pastel",
+      "correcta": "She made a cake.",
+      "incorrecta": "She did made a cake.",
+      "motivo": "En una afirmativa no hace falta did: She made a cake."
+     },
+     {
+      "pregunta": "No compramos nada",
+      "correcta": "We didn't buy anything.",
+      "incorrecta": "We didn't bought anything.",
+      "motivo": "Después de didn't el verbo va en infinitivo: buy."
+     },
+     {
+      "pregunta": "Responde: sí, él sí",
+      "correcta": "Yes, he did.",
+      "incorrecta": "Yes, he was.",
+      "motivo": "La respuesta corta repite el auxiliar de la pregunta: Did…? → Yes, he did."
+     },
+     {
+      "pregunta": "¿Lo viste?",
+      "correcta": "Did you see him?",
+      "incorrecta": "Do you saw him?",
+      "motivo": "En pasado se usa did + infinitivo: Did you see him?"
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Pedimos pizza anoche.\", \"en\": [\"We ordered pizza last night.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Pedimos pizza anoche.",
+      "en": [
+       "We ordered pizza last night."
+      ]
+     },
+     {
+      "es": "Él fue a Roma el año pasado.",
+      "en": [
+       "He went to Rome last year."
+      ]
+     },
+     {
+      "es": "A ella no le gustó la película.",
+      "en": [
+       "She didn't like the film.",
+       "She did not like the film.",
+       "She didn't like the movie.",
+       "She did not like the movie."
+      ]
+     },
+     {
+      "es": "¿Llegaron a tiempo?",
+      "en": [
+       "Did they arrive on time?"
+      ]
+     },
+     {
+      "es": "Ella hizo un pastel.",
+      "en": [
+       "She made a cake."
+      ]
+     },
+     {
+      "es": "No compramos nada.",
+      "en": [
+       "We didn't buy anything.",
+       "We did not buy anything."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "El pasado simple",
+    "contenido": {
+     "parrafos": [
+      "Habla de acciones **terminadas** en el pasado. La afirmativa usa el verbo en pasado (**went**, **worked**); la negativa y la pregunta usan **did**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Afirmativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Todas las personas",
+       "texto": "I worked  ·  she went  ·  they made"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Negativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Todas las personas",
+       "texto": "did not work  ·  didn't work"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pregunta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Todas las personas",
+       "texto": "Did she work?"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Respuesta corta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sí",
+       "texto": "Yes, I did.  ·  Yes, she did."
+      },
+      {
+       "etiqueta": "No",
+       "texto": "No, I didn't.  ·  No, she didn't."
+      }
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Did** sirve para todas las personas: no cambia.",
+      "Con **did y didn't** el verbo vuelve al infinitivo: Did she **go**? · He didn't **go**.",
+      "En la afirmativa **no** se usa did."
+     ]
+    },
+    "orden": 6
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el pasado dos veces",
+    "contenido": {
+     "texto": "Si ya está did o didn't, el verbo no va en pasado.",
+     "pares": [
+      {
+       "es": "Él no fue",
+       "mal": "He didn't went.",
+       "bien": "He didn't go."
+      },
+      {
+       "es": "¿Ella trabajó?",
+       "mal": "Did she worked?",
+       "bien": "Did she work?"
+      }
+     ]
+    },
+    "orden": 7
+   }
+  ]
+ }
+}

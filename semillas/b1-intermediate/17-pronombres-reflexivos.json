@@ -1,0 +1,396 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "pronombres-reflexivos",
+  "nombre_corto": "S17",
+  "titulo": "Pronombres reflexivos y recíprocos",
+  "descripcion": "Myself, yourself, himself...; by myself / on my own; each other y one another.",
+  "orden": 17,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los pronombres reflexivos (myself, yourself, himself, herself, itself, ourselves, yourselves, themselves) cuando sujeto y objeto son iguales, después de preposición y para enfatizar; by myself / on my own (solo, sin ayuda) y los recíprocos each other / one another. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She cut ___ chopping the onions.\", \"opciones\": [\"her\", \"himself\", \"herself\"], \"correcta\": \"herself\", \"pista\": \"sujeto = objeto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She cut ___ chopping the onions.",
+      "opciones": [
+       "her",
+       "himself",
+       "herself"
+      ],
+      "correcta": "herself",
+      "pista": "sujeto = objeto"
+     },
+     {
+      "frase": "You should be proud of ___.",
+      "opciones": [
+       "yourselves",
+       "you",
+       "yourself"
+      ],
+      "correcta": "yourself",
+      "pista": "después de preposición"
+     },
+     {
+      "frase": "Tom finished it ___.",
+      "opciones": [
+       "itself",
+       "him",
+       "himself"
+      ],
+      "correcta": "himself",
+      "pista": "él mismo"
+     },
+     {
+      "frase": "We enjoyed ___ at the party.",
+      "opciones": [
+       "us",
+       "ourselves",
+       "ourself"
+      ],
+      "correcta": "ourselves",
+      "pista": "we"
+     },
+     {
+      "frase": "They built the house ___.",
+      "opciones": [
+       "them",
+       "themself",
+       "themselves"
+      ],
+      "correcta": "themselves",
+      "pista": "ellos mismos"
+     },
+     {
+      "frase": "She was all day by ___.",
+      "opciones": [
+       "herself",
+       "her",
+       "she"
+      ],
+      "correcta": "herself",
+      "pista": "sola"
+     },
+     {
+      "frase": "He did it on his ___.",
+      "opciones": [
+       "alone",
+       "self",
+       "own"
+      ],
+      "correcta": "own",
+      "pista": "sin ayuda"
+     },
+     {
+      "frase": "Try to understand ___ other.",
+      "opciones": [
+       "each",
+       "every",
+       "one"
+      ],
+      "correcta": "each",
+      "pista": "recíproco"
+     },
+     {
+      "frase": "I hurt ___ playing football.",
+      "opciones": [
+       "me",
+       "mine",
+       "myself"
+      ],
+      "correcta": "myself",
+      "pista": "I"
+     },
+     {
+      "frase": "The door opened by ___.",
+      "opciones": [
+       "itself",
+       "it",
+       "himself"
+      ],
+      "correcta": "itself",
+      "pista": "it"
+     },
+     {
+      "frase": "Did you paint it ___, kids?",
+      "opciones": [
+       "you",
+       "yourselves",
+       "yourself"
+      ],
+      "correcta": "yourselves",
+      "pista": "vosotros"
+     },
+     {
+      "frase": "They love one ___.",
+      "opciones": [
+       "other",
+       "another",
+       "each"
+      ],
+      "correcta": "another",
+      "pista": "recíproco"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella se cortó\", \"en\": \"She cut herself\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella se cortó",
+      "en": "She cut herself"
+     },
+     {
+      "es": "Deberías estar orgulloso de ti mismo",
+      "en": "You should be proud of yourself"
+     },
+     {
+      "es": "Tom lo terminó él mismo",
+      "en": "Tom finished it himself"
+     },
+     {
+      "es": "Nos divertimos mucho",
+      "en": "We enjoyed ourselves a lot"
+     },
+     {
+      "es": "Ella pasó el día sola",
+      "en": "She was all day by herself"
+     },
+     {
+      "es": "Lo hizo solo sin ayuda",
+      "en": "He did it on his own"
+     },
+     {
+      "es": "Se quieren el uno al otro",
+      "en": "They love each other"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella se cortó\", \"correcta\": \"She cut herself.\", \"incorrecta\": \"She cut her.\", \"motivo\": \"Si el sujeto y el objeto son la misma persona se usa el reflexivo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella se cortó",
+      "correcta": "She cut herself.",
+      "incorrecta": "She cut her.",
+      "motivo": "Si el sujeto y el objeto son la misma persona se usa el reflexivo."
+     },
+     {
+      "pregunta": "Ellos mismos la construyeron",
+      "correcta": "They built it themselves.",
+      "incorrecta": "They built it themself.",
+      "motivo": "El plural de they es themselves."
+     },
+     {
+      "pregunta": "Se ayudan el uno al otro",
+      "correcta": "They help each other.",
+      "incorrecta": "They help themselves.",
+      "motivo": "Si A ayuda a B y B a A, es each other."
+     },
+     {
+      "pregunta": "Lo hice solo",
+      "correcta": "I did it by myself.",
+      "incorrecta": "I did it by me.",
+      "motivo": "Solo, sin ayuda, se dice by myself u on my own."
+     },
+     {
+      "pregunta": "Nos divertimos",
+      "correcta": "We enjoyed ourselves.",
+      "incorrecta": "We enjoyed.",
+      "motivo": "Enjoy necesita objeto: enjoy ourselves."
+     },
+     {
+      "pregunta": "Me relajo después del trabajo",
+      "correcta": "I relax after work.",
+      "incorrecta": "I relax myself after work.",
+      "motivo": "Relax no lleva reflexivo en inglés."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella se cortó picando las cebollas.\", \"en\": [\"She cut herself chopping the onions.\", \"She cut herself cutting the onions.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella se cortó picando las cebollas.",
+      "en": [
+       "She cut herself chopping the onions.",
+       "She cut herself cutting the onions."
+      ]
+     },
+     {
+      "es": "Deberías estar orgulloso de ti mismo.",
+      "en": [
+       "You should be proud of yourself.",
+       "You should be really proud of yourself."
+      ]
+     },
+     {
+      "es": "Tom lo terminó él mismo.",
+      "en": [
+       "Tom finished it himself.",
+       "Tom himself finished it."
+      ]
+     },
+     {
+      "es": "Ella pasó todo el día sola.",
+      "en": [
+       "She was all day by herself.",
+       "She was all day on her own.",
+       "She spent all day by herself.",
+       "She spent the whole day alone."
+      ]
+     },
+     {
+      "es": "Deberían intentar entenderse el uno al otro.",
+      "en": [
+       "They should try to understand each other.",
+       "They should try to understand one another."
+      ]
+     },
+     {
+      "es": "Nos divertimos mucho en la fiesta.",
+      "en": [
+       "We enjoyed ourselves a lot at the party.",
+       "We really enjoyed ourselves at the party."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Uno mismo",
+    "contenido": {
+     "parrafos": [
+      "Los **reflexivos** terminan en **-self** (singular) o **-selves** (plural) y se usan cuando la acción **vuelve sobre quien la hace**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Los pronombres",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I · you · he",
+       "texto": "myself · yourself · himself"
+      },
+      {
+       "etiqueta": "she · it",
+       "texto": "herself · itself"
+      },
+      {
+       "etiqueta": "we · you · they",
+       "texto": "ourselves · yourselves · themselves"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuándo se usan",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sujeto = objeto",
+       "texto": "She cut herself chopping the onions."
+      },
+      {
+       "etiqueta": "Después de preposición",
+       "texto": "You should be really proud of yourself."
+      },
+      {
+       "etiqueta": "Para enfatizar",
+       "texto": "Tom finished it himself. · Tom himself finished it."
+      },
+      {
+       "etiqueta": "Solo, sin ayuda",
+       "texto": "by myself / on my own"
+      },
+      {
+       "etiqueta": "Recíproco (A↔B)",
+       "texto": "each other / one another"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Themselves** y **ourselves** van en plural, nunca themself.",
+      "Si A hace algo a B y B a A: **each other**, no themselves.",
+      "Verbos como **relax, feel, meet, concentrate** no llevan reflexivo en inglés."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: reflexivo en vez de recíproco",
+    "contenido": {
+     "texto": "Each other es mutuo; themselves es a uno mismo.",
+     "pares": [
+      {
+       "es": "Se miraron (uno al otro)",
+       "mal": "They looked at themselves.",
+       "bien": "They looked at each other."
+      },
+      {
+       "es": "Ella se lastimó",
+       "mal": "She hurt her.",
+       "bien": "She hurt herself."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

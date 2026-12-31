@@ -1,0 +1,388 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "tiempos-narrativos-y-used-to-would",
+  "nombre_corto": "S6",
+  "titulo": "Tiempos narrativos, used to y would",
+  "descripcion": "Los cuatro pasados para contar una historia, y used to o would para lo que pasaba antes.",
+  "orden": 6,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los tiempos narrativos (pasado simple, pasado continuo, pasado perfecto simple y continuo) y la diferencia entre used to (estados que ya no son y acciones repetidas) y would (sólo acciones repetidas del pasado, nunca estados). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She opened the door, ___ at us and left.\", \"opciones\": [\"was looking\", \"looked\", \"had looked\"], \"correcta\": \"looked\", \"pista\": \"secuencia\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She opened the door, ___ at us and left.",
+      "opciones": [
+       "was looking",
+       "looked",
+       "had looked"
+      ],
+      "correcta": "looked",
+      "pista": "secuencia"
+     },
+     {
+      "frase": "Yesterday at 10 p.m. I ___ sleeping.",
+      "opciones": [
+       "did",
+       "was",
+       "had been"
+      ],
+      "correcta": "was",
+      "pista": "en curso"
+     },
+     {
+      "frase": "He noticed that I ___ cleaned the car.",
+      "opciones": [
+       "was",
+       "had",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "antes"
+     },
+     {
+      "frase": "I was furious. I had been ___ for an hour.",
+      "opciones": [
+       "waited",
+       "waiting",
+       "wait"
+      ],
+      "correcta": "waiting",
+      "pista": "duración"
+     },
+     {
+      "frase": "She ___ always hated her sister.",
+      "opciones": [
+       "had",
+       "has",
+       "was"
+      ],
+      "correcta": "had",
+      "pista": "estado hasta entonces"
+     },
+     {
+      "frase": "How many hours had he ___ when you woke him?",
+      "opciones": [
+       "sleep",
+       "slept",
+       "sleeping"
+      ],
+      "correcta": "slept",
+      "pista": "cuánto"
+     },
+     {
+      "frase": "As a child, I ___ blond.",
+      "opciones": [
+       "used to be",
+       "use to be",
+       "would be"
+      ],
+      "correcta": "used to be",
+      "pista": "estado"
+     },
+     {
+      "frase": "When I was a child, we ___ go shopping every weekend.",
+      "opciones": [
+       "used",
+       "use",
+       "would"
+      ],
+      "correcta": "would",
+      "pista": "repetido"
+     },
+     {
+      "frase": "I ___ with my mum when I was a child.",
+      "opciones": [
+       "would live",
+       "used to live",
+       "was used to live"
+      ],
+      "correcta": "used to live",
+      "pista": "situación"
+     },
+     {
+      "frase": "My teacher would ___ me to shut up every class.",
+      "opciones": [
+       "tell",
+       "told",
+       "telling"
+      ],
+      "correcta": "tell",
+      "pista": "would + verbo"
+     },
+     {
+      "frase": "It was getting dark, and I ___ walking to the pub.",
+      "opciones": [
+       "had",
+       "did",
+       "was"
+      ],
+      "correcta": "was",
+      "pista": "escena"
+     },
+     {
+      "frase": "I ___ football for 20 years.",
+      "opciones": [
+       "was playing",
+       "played",
+       "had been play"
+      ],
+      "correcta": "played",
+      "pista": "duración terminada"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Abrió la puerta y nos miró\", \"en\": \"She opened the door and looked at us\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Abrió la puerta y nos miró",
+      "en": "She opened the door and looked at us"
+     },
+     {
+      "es": "Estaba durmiendo a las diez",
+      "en": "I was sleeping at 10 p.m."
+     },
+     {
+      "es": "Notó que había limpiado el carro",
+      "en": "He noticed that I had cleaned the car"
+     },
+     {
+      "es": "Llevaba una hora esperando",
+      "en": "I had been waiting for an hour"
+     },
+     {
+      "es": "De niño era rubio",
+      "en": "As a child I used to be blond"
+     },
+     {
+      "es": "Íbamos de compras cada fin de semana",
+      "en": "We would go shopping every weekend"
+     },
+     {
+      "es": "Siempre había odiado a su hermana",
+      "en": "She had always hated her sister"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"De niño era rubio\", \"correcta\": \"As a child, I used to be blond.\", \"incorrecta\": \"As a child, I would be blond.\", \"motivo\": \"Would no se usa con estados como be.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "De niño era rubio",
+      "correcta": "As a child, I used to be blond.",
+      "incorrecta": "As a child, I would be blond.",
+      "motivo": "Would no se usa con estados como be."
+     },
+     {
+      "pregunta": "Llevaba una hora esperando",
+      "correcta": "I had been waiting for an hour.",
+      "incorrecta": "I was waiting since an hour.",
+      "motivo": "La duración hasta un momento pasado va en pasado perfecto continuo."
+     },
+     {
+      "pregunta": "Notó que había limpiado el carro",
+      "correcta": "He noticed I had cleaned the car.",
+      "incorrecta": "He noticed I have cleaned the car.",
+      "motivo": "Lo anterior a otro hecho pasado va en pasado perfecto."
+     },
+     {
+      "pregunta": "Vivía con mi madre",
+      "correcta": "I used to live with my mum.",
+      "incorrecta": "I would live with my mum.",
+      "motivo": "Una situación (no una acción repetida) va con used to."
+     },
+     {
+      "pregunta": "Llevaban 48 años casados",
+      "correcta": "They had been married for 48 years.",
+      "incorrecta": "They had been being married for 48 years.",
+      "motivo": "Con verbos de estado se usa el pasado perfecto simple."
+     },
+     {
+      "pregunta": "Abrió la puerta y salió",
+      "correcta": "She opened the door and went out.",
+      "incorrecta": "She was opening the door and went out.",
+      "motivo": "La secuencia de la historia va en pasado simple."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Cuando la conocí, nunca había tenido una relación seria.\", \"en\": [\"When I met her, I had never been in a serious relationship.\", \"When I met her I had never been in a serious relationship.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Cuando la conocí, nunca había tenido una relación seria.",
+      "en": [
+       "When I met her, I had never been in a serious relationship.",
+       "When I met her I had never been in a serious relationship."
+      ]
+     },
+     {
+      "es": "Estaba furioso. Llevaba una hora esperándolo.",
+      "en": [
+       "I was furious. I had been waiting for him for an hour."
+      ]
+     },
+     {
+      "es": "Estaba oscureciendo y yo caminaba hacia el bar.",
+      "en": [
+       "It was getting dark, and I was walking to the pub.",
+       "It was getting dark and I was walking to the pub."
+      ]
+     },
+     {
+      "es": "De niño era rubio.",
+      "en": [
+       "As a child, I used to be blond.",
+       "When I was a child, I used to be blond."
+      ]
+     },
+     {
+      "es": "Cuando era niño, íbamos de compras cada fin de semana.",
+      "en": [
+       "When I was a child, we would go shopping every weekend.",
+       "When I was a child, we used to go shopping every weekend."
+      ]
+     },
+     {
+      "es": "Mi profesor me mandaba callar al principio de cada clase.",
+      "en": [
+       "My teacher would tell me to shut up at the beginning of every class.",
+       "My teacher used to tell me to shut up at the beginning of every class."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Contar el pasado",
+    "contenido": {
+     "parrafos": [
+      "Para contar una historia se combinan los cuatro pasados. Para lo que pasaba **habitualmente** antes, se usa **used to** o **would**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Los cuatro pasados",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Pasado simple",
+       "texto": "terminado, hábitos, secuencia · She opened the door, looked at us and went to her room."
+      },
+      {
+       "etiqueta": "Pasado continuo",
+       "texto": "en curso, la escena · It was getting dark, and I was walking to the pub..."
+      },
+      {
+       "etiqueta": "Pasado perfecto simple",
+       "texto": "lo anterior, cuánto · We had driven 500 miles and were tired."
+      },
+      {
+       "etiqueta": "Pasado perfecto continuo",
+       "texto": "duración, repetición · I had been waiting for him for an hour."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "used to vs would",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "used to · estados que ya no son",
+       "texto": "As a child, I used to be blond. · I used to live with my mum."
+      },
+      {
+       "etiqueta": "used to · acciones repetidas",
+       "texto": "When I was a child, I used to go skiing every winter."
+      },
+      {
+       "etiqueta": "would · sólo acciones repetidas",
+       "texto": "When I was a child, we would go shopping every weekend."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Con verbos de estado: pasado perfecto **simple** y **used to**.",
+      "**Would** para hábitos pasados, nunca para estados."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: would con estados",
+    "contenido": {
+     "texto": "Para estados sólo vale used to.",
+     "pares": [
+      {
+       "es": "Era rubio",
+       "mal": "I would be blond.",
+       "bien": "I used to be blond."
+      },
+      {
+       "es": "Tenía un perro",
+       "mal": "I would have a dog.",
+       "bien": "I used to have a dog."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

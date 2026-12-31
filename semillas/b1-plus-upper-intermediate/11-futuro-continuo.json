@@ -1,0 +1,389 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "futuro-continuo",
+  "nombre_corto": "S11",
+  "titulo": "Futuro continuo",
+  "descripcion": "Will be + -ing: lo que estará pasando en un momento del futuro y planes ya decididos.",
+  "orden": 11,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el futuro continuo will be + -ing para acciones en curso en un momento del futuro (this time tomorrow, at 9 tomorrow, in two weeks, when...) y para planes y arreglos (como el presente continuo o be going to). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"This time next week, I ___ travelling to Paris.\", \"opciones\": [\"will be\", \"am\", \"will\"], \"correcta\": \"will be\", \"pista\": \"will be + -ing\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "This time next week, I ___ travelling to Paris.",
+      "opciones": [
+       "will be",
+       "am",
+       "will"
+      ],
+      "correcta": "will be",
+      "pista": "will be + -ing"
+     },
+     {
+      "frase": "Tomorrow at 10, you'll be ___ your exam.",
+      "opciones": [
+       "done",
+       "doing",
+       "do"
+      ],
+      "correcta": "doing",
+      "pista": "-ing"
+     },
+     {
+      "frase": "When you get off the train, I'll be ___.",
+      "opciones": [
+       "waiting",
+       "wait",
+       "waited"
+      ],
+      "correcta": "waiting",
+      "pista": "-ing"
+     },
+     {
+      "frase": "We'll be ___ next weekend.",
+      "opciones": [
+       "came",
+       "coming",
+       "come"
+      ],
+      "correcta": "coming",
+      "pista": "plan"
+     },
+     {
+      "frase": "I will be ___ tomorrow at 8 a.m.",
+      "opciones": [
+       "leaving",
+       "leave",
+       "left"
+      ],
+      "correcta": "leaving",
+      "pista": "plan"
+     },
+     {
+      "frase": "This time tomorrow I'll ___ lying on the beach.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "be",
+      "pista": "will be"
+     },
+     {
+      "frase": "At 9 tomorrow, she'll be ___ a meeting.",
+      "opciones": [
+       "have",
+       "had",
+       "having"
+      ],
+      "correcta": "having",
+      "pista": "en curso"
+     },
+     {
+      "frase": "Don't call at 8. We ___ be having dinner.",
+      "opciones": [
+       "have",
+       "will",
+       "are"
+      ],
+      "correcta": "will",
+      "pista": "en curso"
+     },
+     {
+      "frase": "In two years, I'll be ___ in London.",
+      "opciones": [
+       "live",
+       "lived",
+       "living"
+      ],
+      "correcta": "living",
+      "pista": "en curso"
+     },
+     {
+      "frase": "___ you be using the car tonight?",
+      "opciones": [
+       "Are",
+       "Will",
+       "Do"
+      ],
+      "correcta": "Will",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "I won't be ___ to the party.",
+      "opciones": [
+       "gone",
+       "go",
+       "going"
+      ],
+      "correcta": "going",
+      "pista": "negativa"
+     },
+     {
+      "frase": "Yesterday at this time I ___ dancing.",
+      "opciones": [
+       "am",
+       "will be",
+       "was"
+      ],
+      "correcta": "was",
+      "pista": "pasado continuo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"La semana que viene estaré viajando a París\", \"en\": \"This time next week I'll be travelling to Paris\"}}]"
+    },
+    "banco": [
+     {
+      "es": "La semana que viene estaré viajando a París",
+      "en": "This time next week I'll be travelling to Paris"
+     },
+     {
+      "es": "Mañana a las diez estarás haciendo el examen",
+      "en": "Tomorrow at 10 you'll be doing your exam"
+     },
+     {
+      "es": "Te estaré esperando en el andén",
+      "en": "I'll be waiting at the platform"
+     },
+     {
+      "es": "Vendremos el próximo fin de semana",
+      "en": "We'll be coming next weekend"
+     },
+     {
+      "es": "Saldré mañana a las ocho",
+      "en": "I will be leaving tomorrow at 8"
+     },
+     {
+      "es": "¿Vas a usar el carro esta noche?",
+      "en": "Will you be using the car tonight?"
+     },
+     {
+      "es": "No iré a la fiesta",
+      "en": "I won't be going to the party"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Mañana a esta hora estaré viajando\", \"correcta\": \"This time tomorrow I'll be travelling.\", \"incorrecta\": \"This time tomorrow I'll travelling.\", \"motivo\": \"El futuro continuo es will be + -ing.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Mañana a esta hora estaré viajando",
+      "correcta": "This time tomorrow I'll be travelling.",
+      "incorrecta": "This time tomorrow I'll travelling.",
+      "motivo": "El futuro continuo es will be + -ing."
+     },
+     {
+      "pregunta": "A las ocho estaremos cenando",
+      "correcta": "At 8 we'll be having dinner.",
+      "incorrecta": "At 8 we'll be have dinner.",
+      "motivo": "Después de will be va el verbo con -ing."
+     },
+     {
+      "pregunta": "Te estaré esperando",
+      "correcta": "I'll be waiting for you.",
+      "incorrecta": "I'll waiting for you.",
+      "motivo": "Falta be: I'll be waiting."
+     },
+     {
+      "pregunta": "¿Usarás el carro esta noche?",
+      "correcta": "Will you be using the car tonight?",
+      "incorrecta": "Will you using the car tonight?",
+      "motivo": "La pregunta es Will + sujeto + be + -ing."
+     },
+     {
+      "pregunta": "No estaré trabajando mañana",
+      "correcta": "I won't be working tomorrow.",
+      "incorrecta": "I won't be work tomorrow.",
+      "motivo": "El verbo va con -ing."
+     },
+     {
+      "pregunta": "Mañana a esta hora estaré en la playa",
+      "correcta": "This time tomorrow I'll be lying on the beach.",
+      "incorrecta": "This time tomorrow I'm lying on the beach.",
+      "motivo": "Algo en curso en un momento del futuro va con will be + -ing."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"La semana que viene a esta hora estaré viajando a París.\", \"en\": [\"This time next week, I'll be travelling to Paris.\", \"This time next week, I will be travelling to Paris.\", \"This time next week I'll be traveling to Paris.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "La semana que viene a esta hora estaré viajando a París.",
+      "en": [
+       "This time next week, I'll be travelling to Paris.",
+       "This time next week, I will be travelling to Paris.",
+       "This time next week I'll be traveling to Paris."
+      ]
+     },
+     {
+      "es": "Mañana a las diez estarás haciendo el examen.",
+      "en": [
+       "Tomorrow at 10, you'll be doing your exam.",
+       "Tomorrow at 10 you will be doing your exam.",
+       "At 10 tomorrow, you'll be doing your exam."
+      ]
+     },
+     {
+      "es": "Cuando bajes del tren, te estaré esperando en el andén.",
+      "en": [
+       "When you get off the train, I'll be waiting at the platform.",
+       "When you get off the train, I'll be waiting on the platform."
+      ]
+     },
+     {
+      "es": "Vendremos el próximo fin de semana.",
+      "en": [
+       "We'll be coming next weekend.",
+       "We're coming next weekend.",
+       "We will be coming next weekend."
+      ]
+     },
+     {
+      "es": "¿Vas a usar el carro esta noche?",
+      "en": [
+       "Will you be using the car tonight?"
+      ]
+     },
+     {
+      "es": "No llames a las ocho; estaremos cenando.",
+      "en": [
+       "Don't call at 8; we'll be having dinner.",
+       "Don't call at 8. We'll be having dinner.",
+       "Don't call at eight. We'll be having dinner."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Will be + -ing",
+    "contenido": {
+     "parrafos": [
+      "El **futuro continuo** describe lo que **estará pasando** en un momento del futuro, igual que el pasado continuo lo hace con el pasado."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Tres continuos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Pasado",
+       "texto": "Yesterday at this time, I was dancing."
+      },
+      {
+       "etiqueta": "Presente",
+       "texto": "Now I am dancing."
+      },
+      {
+       "etiqueta": "Futuro",
+       "texto": "This time tomorrow, I will be dancing."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Usos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "En curso en un momento futuro",
+       "texto": "This time next week, I'll be travelling to Paris."
+      },
+      {
+       "etiqueta": "Con when",
+       "texto": "When you get off the train, I'll be waiting at the platform."
+      },
+      {
+       "etiqueta": "Planes y arreglos",
+       "texto": "We'll be coming next weekend. · I will be leaving tomorrow at 8 a.m."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Expresiones típicas",
+    "contenido": {
+     "items": [
+      "**this time tomorrow / next week**",
+      "**at 9 tomorrow**, **in two weeks**, **in five years' time**",
+      "**when** + presente: When you arrive, I'll be..."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: olvidar be",
+    "contenido": {
+     "texto": "Will + -ing no existe: hace falta be.",
+     "pares": [
+      {
+       "es": "Estaré esperando",
+       "mal": "I'll waiting.",
+       "bien": "I'll be waiting."
+      },
+      {
+       "es": "¿Estarás trabajando?",
+       "mal": "Will you working?",
+       "bien": "Will you be working?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "verbos-de-los-sentidos-estativos-y-dinamicos",
+  "nombre_corto": "S18",
+  "titulo": "Verbos de los sentidos: estado y acción",
+  "descripcion": "Smell, taste, look, feel, see, hear como impresión (sin continuo) o como acción voluntaria (con continuo).",
+  "orden": 18,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los verbos de los sentidos (see, feel, hear, smell, taste, look, sound) con uso estativo (impresiones de los sentidos, sin forma continua; can/can't para hablar de ahora) y dinámico (acciones voluntarias o significados distintos, con continuo: smelling the milk, tasting the food, seeing Jerry = quedar, have been seeing = salir con alguien, hearing = enterarse); y look/sound/feel + adjetivo, like + sustantivo, as if + oración. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"You ___ nice.\", \"opciones\": [\"are smelling\", \"smells\", \"smell\"], \"correcta\": \"smell\", \"pista\": \"impresión\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "You ___ nice.",
+      "opciones": [
+       "are smelling",
+       "smells",
+       "smell"
+      ],
+      "correcta": "smell",
+      "pista": "impresión"
+     },
+     {
+      "frase": "This soup ___ fantastic.",
+      "opciones": [
+       "tastes",
+       "is tasting",
+       "taste"
+      ],
+      "correcta": "tastes",
+      "pista": "impresión"
+     },
+     {
+      "frase": "I ___ hear you.",
+      "opciones": [
+       "am not",
+       "don't can",
+       "can't"
+      ],
+      "correcta": "can't",
+      "pista": "can para ahora"
+     },
+     {
+      "frase": "I can ___ someone in the distance.",
+      "opciones": [
+       "see",
+       "to see",
+       "seeing"
+      ],
+      "correcta": "see",
+      "pista": "can + verbo"
+     },
+     {
+      "frase": "Why are you ___ the milk?",
+      "opciones": [
+       "smell",
+       "smelling",
+       "smelled"
+      ],
+      "correcta": "smelling",
+      "pista": "acción voluntaria"
+     },
+     {
+      "frase": "He is ___ the food to see if it's OK.",
+      "opciones": [
+       "taste",
+       "tasting",
+       "tastes"
+      ],
+      "correcta": "tasting",
+      "pista": "acción voluntaria"
+     },
+     {
+      "frase": "I'm ___ the fabric to see if it's soft.",
+      "opciones": [
+       "feeling",
+       "feel",
+       "felt"
+      ],
+      "correcta": "feeling",
+      "pista": "tocar"
+     },
+     {
+      "frase": "I am not ___ OK.",
+      "opciones": [
+       "feel",
+       "feeling",
+       "felt"
+      ],
+      "correcta": "feeling",
+      "pista": "estado físico"
+     },
+     {
+      "frase": "I am ___ Jerry for lunch.",
+      "opciones": [
+       "seeing",
+       "see",
+       "seen"
+      ],
+      "correcta": "seeing",
+      "pista": "quedar"
+     },
+     {
+      "frase": "We have been ___ each other.",
+      "opciones": [
+       "see",
+       "seen",
+       "seeing"
+      ],
+      "correcta": "seeing",
+      "pista": "salir juntos"
+     },
+     {
+      "frase": "I have been ___ bad things about him.",
+      "opciones": [
+       "heard",
+       "hear",
+       "hearing"
+      ],
+      "correcta": "hearing",
+      "pista": "enterarse"
+     },
+     {
+      "frase": "You look as ___ you've seen a ghost.",
+      "opciones": [
+       "though as",
+       "like if",
+       "if"
+      ],
+      "correcta": "if",
+      "pista": "+ oración"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Hueles bien\", \"en\": \"You smell nice\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Hueles bien",
+      "en": "You smell nice"
+     },
+     {
+      "es": "Esta sopa sabe fantástica",
+      "en": "This soup tastes fantastic"
+     },
+     {
+      "es": "No te oigo",
+      "en": "I can't hear you"
+     },
+     {
+      "es": "¿Por qué hueles la leche?",
+      "en": "Why are you smelling the milk?"
+     },
+     {
+      "es": "Hoy no me encuentro bien",
+      "en": "I am not feeling OK today"
+     },
+     {
+      "es": "Quedo con Jerry para comer",
+      "en": "I am seeing Jerry for lunch"
+     },
+     {
+      "es": "Llevamos un tiempo saliendo",
+      "en": "We have been seeing each other"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Hueles bien\", \"correcta\": \"You smell nice.\", \"incorrecta\": \"You are smelling nice.\", \"motivo\": \"Una impresión de los sentidos no va en continuo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Hueles bien",
+      "correcta": "You smell nice.",
+      "incorrecta": "You are smelling nice.",
+      "motivo": "Una impresión de los sentidos no va en continuo."
+     },
+     {
+      "pregunta": "No te oigo",
+      "correcta": "I can't hear you.",
+      "incorrecta": "I'm not hearing you.",
+      "motivo": "Para hablar de ahora se usa can/can't + verbo."
+     },
+     {
+      "pregunta": "¿Por qué hueles la leche?",
+      "correcta": "Why are you smelling the milk?",
+      "incorrecta": "Why do you smell the milk now?",
+      "motivo": "Una acción voluntaria en curso va en continuo."
+     },
+     {
+      "pregunta": "Quedo con Jerry para comer",
+      "correcta": "I'm seeing Jerry for lunch.",
+      "incorrecta": "I see Jerry for lunch.",
+      "motivo": "See = quedar con alguien va en continuo."
+     },
+     {
+      "pregunta": "Esta sopa sabe genial",
+      "correcta": "This soup tastes great.",
+      "incorrecta": "This soup is tasting great.",
+      "motivo": "La impresión del sabor no va en continuo."
+     },
+     {
+      "pregunta": "Parece que has visto un fantasma",
+      "correcta": "You look as if you've seen a ghost.",
+      "incorrecta": "You look as you've seen a ghost.",
+      "motivo": "Con una oración se usa as if."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Esta sopa sabe fantástica.\", \"en\": [\"This soup tastes fantastic.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Esta sopa sabe fantástica.",
+      "en": [
+       "This soup tastes fantastic."
+      ]
+     },
+     {
+      "es": "No te oigo.",
+      "en": [
+       "I can't hear you.",
+       "I cannot hear you."
+      ]
+     },
+     {
+      "es": "¿Por qué estás oliendo la leche?",
+      "en": [
+       "Why are you smelling the milk?"
+      ]
+     },
+     {
+      "es": "Está probando la comida para ver si está bien.",
+      "en": [
+       "He is tasting the food to see if it's OK.",
+       "He's tasting the food to see if it's OK.",
+       "She's tasting the food to see if it's OK."
+      ]
+     },
+     {
+      "es": "Llevan un tiempo saliendo.",
+      "en": [
+       "They have been seeing each other.",
+       "They've been seeing each other."
+      ]
+     },
+     {
+      "es": "Hablas como si hubieras tenido una fiesta larga.",
+      "en": [
+       "You sound as if you had a long party.",
+       "You sound like you had a long party.",
+       "You sound as though you had a long party."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Sentir o hacer",
+    "contenido": {
+     "parrafos": [
+      "Los verbos de los sentidos tienen dos usos: como **impresión** (estativo, sin continuo) o como **acción voluntaria** o con otro significado (dinámico, con continuo)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Estativo: sin continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Impresiones",
+       "texto": "You smell nice. · This soup tastes fantastic. · She looks old. · You sound happy."
+      },
+      {
+       "etiqueta": "can / can't para ahora",
+       "texto": "I can't hear you. · I can see someone in the distance. · I can smell petrol."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Dinámico: con continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Acciones voluntarias",
+       "texto": "Why are you smelling the milk? · He is tasting the food. · I am feeling the fabric."
+      },
+      {
+       "etiqueta": "Otros significados",
+       "texto": "I am not feeling OK. (física o emocionalmente) · I am seeing Jerry for lunch. (quedar)"
+      },
+      {
+       "etiqueta": "Salir con alguien · enterarse",
+       "texto": "We have been seeing each other. · I have been hearing bad things about him."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Con lo que va después",
+    "contenido": {
+     "items": [
+      "**+ adjetivo**: You look tired.",
+      "**+ like + sustantivo**: You sound like your mother.",
+      "**+ as if / as though + oración**: You look as if you've seen a ghost."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: continuo para impresiones",
+    "contenido": {
+     "texto": "Lo que perciben los sentidos va en simple o con can.",
+     "pares": [
+      {
+       "es": "Huele a gas",
+       "mal": "It's smelling of gas.",
+       "bien": "It smells of gas."
+      },
+      {
+       "es": "No oigo nada",
+       "mal": "I'm not hearing anything.",
+       "bien": "I can't hear anything."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

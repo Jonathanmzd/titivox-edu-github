@@ -1,0 +1,391 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "pronombres-reflexivos-y-reciprocos",
+  "nombre_corto": "S4",
+  "titulo": "Pronombres reflexivos y recíprocos",
+  "descripcion": "Myself... oneself, el reflexivo para enfatizar, by myself, each other, y cuándo no se usa tras preposición.",
+  "orden": 4,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los reflexivos (myself... themselves, oneself) cuando sujeto y objeto coinciden, para enfatizar quién lo hizo (al final o tras el sujeto) y tras preposición, excepto con preposiciones de lugar y with (= acompañado de): He put their luggage behind him; by myself/on my own (solo, sin ayuda) y los recíprocos each other/one another. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She cut ___ chopping the onions.\", \"opciones\": [\"her\", \"himself\", \"herself\"], \"correcta\": \"herself\", \"pista\": \"sujeto = objeto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She cut ___ chopping the onions.",
+      "opciones": [
+       "her",
+       "himself",
+       "herself"
+      ],
+      "correcta": "herself",
+      "pista": "sujeto = objeto"
+     },
+     {
+      "frase": "Tom finished it ___.",
+      "opciones": [
+       "itself",
+       "him",
+       "himself"
+      ],
+      "correcta": "himself",
+      "pista": "énfasis al final"
+     },
+     {
+      "frase": "Tom ___ finished it.",
+      "opciones": [
+       "himself",
+       "him",
+       "his"
+      ],
+      "correcta": "himself",
+      "pista": "énfasis tras el sujeto"
+     },
+     {
+      "frase": "You should be really proud of ___.",
+      "opciones": [
+       "yourselves",
+       "you",
+       "yourself"
+      ],
+      "correcta": "yourself",
+      "pista": "tras preposición"
+     },
+     {
+      "frase": "Talking to ___ is not uncommon.",
+      "opciones": [
+       "oneselves",
+       "one",
+       "oneself"
+      ],
+      "correcta": "oneself",
+      "pista": "genérico"
+     },
+     {
+      "frase": "He put their luggage behind ___.",
+      "opciones": [
+       "himself",
+       "his",
+       "him"
+      ],
+      "correcta": "him",
+      "pista": "preposición de lugar"
+     },
+     {
+      "frase": "He took his son with ___.",
+      "opciones": [
+       "his",
+       "himself",
+       "him"
+      ],
+      "correcta": "him",
+      "pista": "with = acompañado"
+     },
+     {
+      "frase": "She was all day by ___.",
+      "opciones": [
+       "herself",
+       "her",
+       "she"
+      ],
+      "correcta": "herself",
+      "pista": "sola"
+     },
+     {
+      "frase": "Tom finished it on his ___.",
+      "opciones": [
+       "alone",
+       "own",
+       "self"
+      ],
+      "correcta": "own",
+      "pista": "sin ayuda"
+     },
+     {
+      "frase": "You should try to understand one ___.",
+      "opciones": [
+       "others",
+       "other",
+       "another"
+      ],
+      "correcta": "another",
+      "pista": "recíproco"
+     },
+     {
+      "frase": "They looked at ___ and smiled.",
+      "opciones": [
+       "themself",
+       "themselves",
+       "each other"
+      ],
+      "correcta": "each other",
+      "pista": "uno al otro"
+     },
+     {
+      "frase": "We enjoyed ___ at the party.",
+      "opciones": [
+       "us",
+       "ourselves",
+       "ourself"
+      ],
+      "correcta": "ourselves",
+      "pista": "enjoy + reflexivo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella se cortó picando cebolla\", \"en\": \"She cut herself chopping the onions\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella se cortó picando cebolla",
+      "en": "She cut herself chopping the onions"
+     },
+     {
+      "es": "Tom lo terminó él mismo",
+      "en": "Tom finished it himself"
+     },
+     {
+      "es": "Deberías estar orgulloso de ti",
+      "en": "You should be really proud of yourself"
+     },
+     {
+      "es": "Puso el equipaje detrás de él",
+      "en": "He put the luggage behind him"
+     },
+     {
+      "es": "Se llevó a su hijo con él",
+      "en": "He took his son with him"
+     },
+     {
+      "es": "Ella pasó el día sola",
+      "en": "She was all day on her own"
+     },
+     {
+      "es": "Intenten entenderse el uno al otro",
+      "en": "Try to understand each other"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Puso el equipaje detrás de él\", \"correcta\": \"He put the luggage behind him.\", \"incorrecta\": \"He put the luggage behind himself.\", \"motivo\": \"Con preposiciones de lugar no se usa el reflexivo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Puso el equipaje detrás de él",
+      "correcta": "He put the luggage behind him.",
+      "incorrecta": "He put the luggage behind himself.",
+      "motivo": "Con preposiciones de lugar no se usa el reflexivo."
+     },
+     {
+      "pregunta": "Se llevó a su hijo con él",
+      "correcta": "He took his son with him.",
+      "incorrecta": "He took his son with himself.",
+      "motivo": "With en el sentido de acompañado no lleva reflexivo."
+     },
+     {
+      "pregunta": "Deberías estar orgulloso de ti",
+      "correcta": "You should be proud of yourself.",
+      "incorrecta": "You should be proud of you.",
+      "motivo": "Si el sujeto y el objeto son la misma persona, va el reflexivo."
+     },
+     {
+      "pregunta": "Se miraron el uno al otro",
+      "correcta": "They looked at each other.",
+      "incorrecta": "They looked at themselves.",
+      "motivo": "Si A mira a B y B a A, es each other."
+     },
+     {
+      "pregunta": "Lo hizo solo",
+      "correcta": "She did it by herself.",
+      "incorrecta": "She did it by her own.",
+      "motivo": "Se dice by herself u on her own."
+     },
+     {
+      "pregunta": "Hablar con uno mismo",
+      "correcta": "Talking to oneself is common.",
+      "incorrecta": "Talking to oneselves is common.",
+      "motivo": "El reflexivo de one es oneself."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella se cortó picando las cebollas.\", \"en\": [\"She cut herself chopping the onions.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella se cortó picando las cebollas.",
+      "en": [
+       "She cut herself chopping the onions."
+      ]
+     },
+     {
+      "es": "Tom lo terminó él mismo.",
+      "en": [
+       "Tom finished it himself.",
+       "Tom himself finished it."
+      ]
+     },
+     {
+      "es": "Hablar con uno mismo no es raro.",
+      "en": [
+       "Talking to oneself is not uncommon.",
+       "Talking to oneself isn't uncommon."
+      ]
+     },
+     {
+      "es": "Puso el equipaje detrás de él.",
+      "en": [
+       "He put the luggage behind him.",
+       "He put their luggage behind him."
+      ]
+     },
+     {
+      "es": "Se llevó a su hijo con él.",
+      "en": [
+       "He took his son with him."
+      ]
+     },
+     {
+      "es": "Deberían intentar entenderse el uno al otro.",
+      "en": [
+       "They should try to understand each other.",
+       "They should try to understand one another."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Reflexivos en B2",
+    "contenido": {
+     "parrafos": [
+      "A los usos conocidos se suman **oneself**, la posición para **enfatizar** y una **excepción** importante: tras preposiciones de lugar y **with** no va el reflexivo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuándo se usan",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sujeto = objeto",
+       "texto": "She cut herself chopping the onions."
+      },
+      {
+       "etiqueta": "Énfasis, al final",
+       "texto": "Tom finished it himself."
+      },
+      {
+       "etiqueta": "Énfasis, tras el sujeto",
+       "texto": "Tom himself finished it."
+      },
+      {
+       "etiqueta": "Tras preposición",
+       "texto": "You should be proud of yourself. · Talking to oneself is not uncommon."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Excepciones y recíprocos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Preposición de lugar",
+       "texto": "He put their luggage behind him."
+      },
+      {
+       "etiqueta": "with = acompañado de",
+       "texto": "He took his son with him."
+      },
+      {
+       "etiqueta": "by myself / on my own",
+       "texto": "She was all day by herself / on her own."
+      },
+      {
+       "etiqueta": "each other / one another",
+       "texto": "You should try to understand one another / each other."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Los pronombres",
+    "contenido": {
+     "items": [
+      "myself · yourself · himself · herself · itself · **oneself**",
+      "ourselves · yourselves · themselves"
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: reflexivo tras preposición de lugar",
+    "contenido": {
+     "texto": "Con lugar o compañía va el pronombre normal.",
+     "pares": [
+      {
+       "es": "Detrás de él",
+       "mal": "behind himself",
+       "bien": "behind him"
+      },
+      {
+       "es": "Con ella",
+       "mal": "She took the dog with herself.",
+       "bien": "She took the dog with her."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

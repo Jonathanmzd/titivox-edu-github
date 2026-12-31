@@ -1,0 +1,391 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "deduccion-en-pasado-y-probabilidad",
+  "nombre_corto": "S9",
+  "titulo": "Deducción en pasado y probabilidad",
+  "descripcion": "Must/can't/might/should have (been -ing) y bound, likely, definitely, probably.",
+  "orden": 9,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los modales de deducción (must, can't, may/might, should/ought to) con infinitivo (presente), have + participio (pasado) y have been + -ing (acción en curso en el pasado), y las expresiones de probabilidad: be bound/sure to, definitely/probably y it's (un)likely that / be (un)likely to. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She must have ___ in the garden when I called.\", \"opciones\": [\"be\", \"being\", \"been\"], \"correcta\": \"been\", \"pista\": \"pasado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She must have ___ in the garden when I called.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "been",
+      "pista": "pasado"
+     },
+     {
+      "frase": "He must have been ___ when the fire started.",
+      "opciones": [
+       "sleep",
+       "sleeping",
+       "slept"
+      ],
+      "correcta": "sleeping",
+      "pista": "en curso"
+     },
+     {
+      "frase": "She can't have been ___ long.",
+      "opciones": [
+       "wait",
+       "waiting",
+       "waited"
+      ],
+      "correcta": "waiting",
+      "pista": "en curso"
+     },
+     {
+      "frase": "She might have been ___ a shower.",
+      "opciones": [
+       "had",
+       "have",
+       "having"
+      ],
+      "correcta": "having",
+      "pista": "en curso"
+     },
+     {
+      "frase": "He should have been ___ for his exams, but he wasn't.",
+      "opciones": [
+       "studied",
+       "study",
+       "studying"
+      ],
+      "correcta": "studying",
+      "pista": "lo esperado"
+     },
+     {
+      "frase": "He ___ be far. He's just left.",
+      "opciones": [
+       "can't",
+       "mightn't to",
+       "mustn't"
+      ],
+      "correcta": "can't",
+      "pista": "presente"
+     },
+     {
+      "frase": "You ___ have seen her. She was at home.",
+      "opciones": [
+       "mustn't",
+       "couldn't",
+       "shouldn't"
+      ],
+      "correcta": "couldn't",
+      "pista": "imposible"
+     },
+     {
+      "frase": "He is bound ___ win the final.",
+      "opciones": [
+       "to",
+       "for",
+       "that"
+      ],
+      "correcta": "to",
+      "pista": "bound to"
+     },
+     {
+      "frase": "They ___ won't find anything.",
+      "opciones": [
+       "will probably",
+       "probably",
+       "probable"
+      ],
+      "correcta": "probably",
+      "pista": "antes de won't"
+     },
+     {
+      "frase": "It's unlikely ___ they will find out.",
+      "opciones": [
+       "to",
+       "that",
+       "for"
+      ],
+      "correcta": "that",
+      "pista": "it's unlikely that"
+     },
+     {
+      "frase": "He is unlikely ___ win.",
+      "opciones": [
+       "that",
+       "for",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "be unlikely to"
+     },
+     {
+      "frase": "You will ___ get the job.",
+      "opciones": [
+       "definitely",
+       "definitive",
+       "definite"
+      ],
+      "correcta": "definitely",
+      "pista": "después del auxiliar"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Debía de estar durmiendo\", \"en\": \"He must have been sleeping\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Debía de estar durmiendo",
+      "en": "He must have been sleeping"
+     },
+     {
+      "es": "No puede haber esperado mucho",
+      "en": "She can't have been waiting long"
+     },
+     {
+      "es": "Puede que se estuviera duchando",
+      "en": "She might have been having a shower"
+     },
+     {
+      "es": "Debería haber estado estudiando",
+      "en": "He should have been studying"
+     },
+     {
+      "es": "Seguro que gana la final",
+      "en": "He is bound to win the final"
+     },
+     {
+      "es": "Probablemente no encuentren nada",
+      "en": "They probably won't find anything"
+     },
+     {
+      "es": "Es poco probable que lo descubran",
+      "en": "They are unlikely to find out"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Debía de estar durmiendo\", \"correcta\": \"He must have been sleeping.\", \"incorrecta\": \"He must be sleeping yesterday.\", \"motivo\": \"Para una acción en curso en el pasado: must have been + -ing.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Debía de estar durmiendo",
+      "correcta": "He must have been sleeping.",
+      "incorrecta": "He must be sleeping yesterday.",
+      "motivo": "Para una acción en curso en el pasado: must have been + -ing."
+     },
+     {
+      "pregunta": "No puede estar lejos",
+      "correcta": "He can't be far.",
+      "incorrecta": "He mustn't be far.",
+      "motivo": "Para seguro que no se usa can't, no mustn't."
+     },
+     {
+      "pregunta": "Es poco probable que gane",
+      "correcta": "He is unlikely to win.",
+      "incorrecta": "He will unlikely win.",
+      "motivo": "No se dice will unlikely: be unlikely to."
+     },
+     {
+      "pregunta": "Probablemente no venga",
+      "correcta": "He probably won't come.",
+      "incorrecta": "He won't probably come.",
+      "motivo": "Probably va antes de won't."
+     },
+     {
+      "pregunta": "Deberías haber estudiado",
+      "correcta": "You should have studied.",
+      "incorrecta": "You should studied.",
+      "motivo": "Should have + participio."
+     },
+     {
+      "pregunta": "Puede que se estuviera duchando",
+      "correcta": "She might have been having a shower.",
+      "incorrecta": "She might have having a shower.",
+      "motivo": "Falta been: might have been + -ing."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Debía de estar durmiendo cuando empezó el incendio.\", \"en\": [\"He must have been sleeping when the fire started.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Debía de estar durmiendo cuando empezó el incendio.",
+      "en": [
+       "He must have been sleeping when the fire started."
+      ]
+     },
+     {
+      "es": "No puede haber estado esperando mucho tiempo.",
+      "en": [
+       "She can't have been waiting long.",
+       "She couldn't have been waiting long.",
+       "She can't have been waiting for long."
+      ]
+     },
+     {
+      "es": "No contestó. Puede que se estuviera duchando.",
+      "en": [
+       "She didn't answer. She might have been having a shower.",
+       "She didn't answer. She may have been having a shower."
+      ]
+     },
+     {
+      "es": "Debería haber estado estudiando, pero no lo estaba.",
+      "en": [
+       "He should have been studying, but he wasn't.",
+       "He ought to have been studying, but he wasn't."
+      ]
+     },
+     {
+      "es": "Seguro que habrá problemas.",
+      "en": [
+       "There are bound to be problems.",
+       "There are sure to be problems."
+      ]
+     },
+     {
+      "es": "Es poco probable que gane el partido.",
+      "en": [
+       "He is unlikely to win the game.",
+       "It's unlikely that he will win the game.",
+       "He's unlikely to win the match."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Qué tan seguro estoy",
+    "contenido": {
+     "parrafos": [
+      "Los modales de deducción dicen **qué tan seguro** está quien habla. En B2 se suma la forma **have been + -ing** para algo que **estaba pasando**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Modales: presente, pasado, en curso",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "must · 90-100 % sí",
+       "texto": "She must be in the garden. · She must have been... · He must have been sleeping."
+      },
+      {
+       "etiqueta": "can't · 90-100 % no",
+       "texto": "He can't be far. · You can't have seen her. · She can't have been waiting long."
+      },
+      {
+       "etiqueta": "may / might · 30-50 %",
+       "texto": "He may take the next train. · He might have taken... · She might have been having a shower."
+      },
+      {
+       "etiqueta": "should / ought to · lo esperado",
+       "texto": "He should be at work. · You should have done that. · He should have been studying."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Probabilidad",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "be bound / sure to",
+       "texto": "He is bound to win. · There are bound to be problems."
+      },
+      {
+       "etiqueta": "definitely / probably",
+       "texto": "You will definitely get the job. · They probably won't find anything."
+      },
+      {
+       "etiqueta": "it's (un)likely that · be (un)likely to",
+       "texto": "It's likely that he will win. · They are unlikely to find out."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Contrario de must: **can't**, nunca mustn't.",
+      "**Couldn't have** también sirve para imposible.",
+      "No se dice **will unlikely**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mustn't para deducir",
+    "contenido": {
+     "texto": "Para seguro que no, can't.",
+     "pares": [
+      {
+       "es": "No puede haberla visto",
+       "mal": "You mustn't have seen her.",
+       "bien": "You can't have seen her."
+      },
+      {
+       "es": "Es poco probable que gane",
+       "mal": "He will unlikely win.",
+       "bien": "He is unlikely to win."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

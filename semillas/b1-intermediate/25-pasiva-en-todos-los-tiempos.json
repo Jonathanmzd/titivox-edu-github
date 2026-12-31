@@ -1,0 +1,399 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "pasiva-en-todos-los-tiempos",
+  "nombre_corto": "S25",
+  "titulo": "La pasiva en todos los tiempos",
+  "descripcion": "Be en el tiempo que toque + participio: are taken, are being taken, have been taken, were taken...",
+  "orden": 25,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la voz pasiva en todos los tiempos: be conjugado + participio (are taken, are being taken, have been taken, were taken, were being taken, had been taken, will be taken, are going to be taken, to be taken, being taken). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The photos ___ taken every day.\", \"opciones\": [\"were being\", \"is\", \"are\"], \"correcta\": \"are\", \"pista\": \"presente simple\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The photos ___ taken every day.",
+      "opciones": [
+       "were being",
+       "is",
+       "are"
+      ],
+      "correcta": "are",
+      "pista": "presente simple"
+     },
+     {
+      "frase": "The photos are ___ taken right now.",
+      "opciones": [
+       "been",
+       "being",
+       "be"
+      ],
+      "correcta": "being",
+      "pista": "presente continuo"
+     },
+     {
+      "frase": "The photos have ___ taken.",
+      "opciones": [
+       "been",
+       "being",
+       "be"
+      ],
+      "correcta": "been",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "The photos ___ taken yesterday.",
+      "opciones": [
+       "were",
+       "have been",
+       "are"
+      ],
+      "correcta": "were",
+      "pista": "pasado simple"
+     },
+     {
+      "frase": "The photos were ___ taken when I arrived.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "being",
+      "pista": "pasado continuo"
+     },
+     {
+      "frase": "The photos had ___ taken before the party.",
+      "opciones": [
+       "be",
+       "been",
+       "being"
+      ],
+      "correcta": "been",
+      "pista": "pasado perfecto"
+     },
+     {
+      "frase": "The photos will ___ taken tomorrow.",
+      "opciones": [
+       "be",
+       "being",
+       "been"
+      ],
+      "correcta": "be",
+      "pista": "futuro"
+     },
+     {
+      "frase": "The photos are going to ___ taken.",
+      "opciones": [
+       "being",
+       "been",
+       "be"
+      ],
+      "correcta": "be",
+      "pista": "be going to"
+     },
+     {
+      "frase": "I want ___ be taken to the hospital.",
+      "opciones": [
+       "being",
+       "to",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "infinitivo"
+     },
+     {
+      "frase": "I hate ___ taken photos of.",
+      "opciones": [
+       "being",
+       "be",
+       "been"
+      ],
+      "correcta": "being",
+      "pista": "gerundio"
+     },
+     {
+      "frase": "The house ___ built in 1990.",
+      "opciones": [
+       "was",
+       "is",
+       "has"
+      ],
+      "correcta": "was",
+      "pista": "pasado simple"
+     },
+     {
+      "frase": "English ___ spoken all over the world.",
+      "opciones": [
+       "was being",
+       "is",
+       "are"
+      ],
+      "correcta": "is",
+      "pista": "presente simple"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Las fotos se toman cada día\", \"en\": \"The photos are taken every day\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Las fotos se toman cada día",
+      "en": "The photos are taken every day"
+     },
+     {
+      "es": "Las fotos se están tomando",
+      "en": "The photos are being taken"
+     },
+     {
+      "es": "Las fotos han sido tomadas",
+      "en": "The photos have been taken"
+     },
+     {
+      "es": "Las fotos fueron tomadas ayer",
+      "en": "The photos were taken yesterday"
+     },
+     {
+      "es": "Las fotos serán tomadas mañana",
+      "en": "The photos will be taken tomorrow"
+     },
+     {
+      "es": "La casa fue construida en 1990",
+      "en": "The house was built in 1990"
+     },
+     {
+      "es": "El inglés se habla en todo el mundo",
+      "en": "English is spoken all over the world"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Las fotos han sido tomadas\", \"correcta\": \"The photos have been taken.\", \"incorrecta\": \"The photos have being taken.\", \"motivo\": \"Presente perfecto pasivo: have been + participio.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Las fotos han sido tomadas",
+      "correcta": "The photos have been taken.",
+      "incorrecta": "The photos have being taken.",
+      "motivo": "Presente perfecto pasivo: have been + participio."
+     },
+     {
+      "pregunta": "Se están tomando las fotos",
+      "correcta": "The photos are being taken.",
+      "incorrecta": "The photos are been taken.",
+      "motivo": "Presente continuo pasivo: are being + participio."
+     },
+     {
+      "pregunta": "La casa fue construida en 1990",
+      "correcta": "The house was built in 1990.",
+      "incorrecta": "The house was build in 1990.",
+      "motivo": "La pasiva lleva el participio: built."
+     },
+     {
+      "pregunta": "Las fotos serán tomadas",
+      "correcta": "The photos will be taken.",
+      "incorrecta": "The photos will taken.",
+      "motivo": "Futuro pasivo: will be + participio."
+     },
+     {
+      "pregunta": "Las fotos ya habían sido tomadas",
+      "correcta": "The photos had been taken.",
+      "incorrecta": "The photos had taken.",
+      "motivo": "Pasado perfecto pasivo: had been + participio."
+     },
+     {
+      "pregunta": "Se habla inglés",
+      "correcta": "English is spoken here.",
+      "incorrecta": "English speaks here.",
+      "motivo": "Cuando no importa quién lo hace, se usa la pasiva: is spoken."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Las fotos se toman cada día.\", \"en\": [\"The photos are taken every day.\", \"Photos are taken every day.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Las fotos se toman cada día.",
+      "en": [
+       "The photos are taken every day.",
+       "Photos are taken every day."
+      ]
+     },
+     {
+      "es": "Las fotos se están tomando ahora.",
+      "en": [
+       "The photos are being taken now.",
+       "The photos are being taken right now."
+      ]
+     },
+     {
+      "es": "Las fotos ya han sido tomadas.",
+      "en": [
+       "The photos have already been taken."
+      ]
+     },
+     {
+      "es": "Las fotos fueron tomadas ayer.",
+      "en": [
+       "The photos were taken yesterday."
+      ]
+     },
+     {
+      "es": "Las fotos serán tomadas mañana.",
+      "en": [
+       "The photos will be taken tomorrow.",
+       "The photos are going to be taken tomorrow."
+      ]
+     },
+     {
+      "es": "El inglés se habla en todo el mundo.",
+      "en": [
+       "English is spoken all over the world.",
+       "English is spoken around the world."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "La pasiva en cualquier tiempo",
+    "contenido": {
+     "parrafos": [
+      "La pasiva se forma con el verbo **be** en el tiempo que toque y el **participio** del verbo principal. El participio no cambia; lo que cambia es **be**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Activa → pasiva",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente simple",
+       "texto": "They take the photos → The photos are taken"
+      },
+      {
+       "etiqueta": "Presente continuo",
+       "texto": "are taking → are being taken"
+      },
+      {
+       "etiqueta": "Presente perfecto",
+       "texto": "have taken → have been taken"
+      },
+      {
+       "etiqueta": "Pasado simple",
+       "texto": "took → were taken"
+      },
+      {
+       "etiqueta": "Pasado continuo",
+       "texto": "were taking → were being taken"
+      },
+      {
+       "etiqueta": "Pasado perfecto",
+       "texto": "had taken → had been taken"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Futuro, infinitivo y gerundio",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "will",
+       "texto": "will take → will be taken"
+      },
+      {
+       "etiqueta": "be going to",
+       "texto": "are going to take → are going to be taken"
+      },
+      {
+       "etiqueta": "Infinitivo",
+       "texto": "to take → to be taken"
+      },
+      {
+       "etiqueta": "Gerundio",
+       "texto": "taking → being taken"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Being** va en los tiempos continuos; **been** en los perfectos.",
+      "El verbo principal siempre va en **participio**: taken, built, spoken."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: being y been",
+    "contenido": {
+     "texto": "Continuo → being; perfecto → been.",
+     "pares": [
+      {
+       "es": "Se está pintando",
+       "mal": "It is been painted.",
+       "bien": "It is being painted."
+      },
+      {
+       "es": "Ha sido vendido",
+       "mal": "It has being sold.",
+       "bien": "It has been sold."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

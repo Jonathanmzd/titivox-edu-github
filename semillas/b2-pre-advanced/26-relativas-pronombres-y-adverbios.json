@@ -1,0 +1,402 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "relativas-pronombres-y-adverbios",
+  "nombre_corto": "S26",
+  "titulo": "Relativas: pronombres y adverbios",
+  "descripcion": "Especificativas y explicativas; who, whom, which, that, whose, of which; when, where, why y preposición + which.",
+  "orden": 26,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las relativas especificativas (sin comas, se puede usar that y omitir el relativo objeto) y explicativas (entre comas, sin that, sin omitir); los pronombres who/that (sujeto), who/whom/that (objeto, whom formal), whose y whose/of which (posesión), which/that; y los adverbios relativos when, where y why, sus equivalentes preposición + which (in which, at which, for which, formal) y that informal. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"That's the man ___ stole the money.\", \"opciones\": [\"who\", \"whom\", \"whose\"], \"correcta\": \"who\", \"pista\": \"sujeto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "That's the man ___ stole the money.",
+      "opciones": [
+       "who",
+       "whom",
+       "whose"
+      ],
+      "correcta": "who",
+      "pista": "sujeto"
+     },
+     {
+      "frase": "We need people ___ we can trust.",
+      "opciones": [
+       "whom",
+       "whose",
+       "which"
+      ],
+      "correcta": "whom",
+      "pista": "objeto formal"
+     },
+     {
+      "frase": "This is the story of a man ___ ideas saved lives.",
+      "opciones": [
+       "who",
+       "whom",
+       "whose"
+      ],
+      "correcta": "whose",
+      "pista": "posesión"
+     },
+     {
+      "frase": "The film, the title ___ is unknown, is set in the '60s.",
+      "opciones": [
+       "whose of",
+       "which of",
+       "of which"
+      ],
+      "correcta": "of which",
+      "pista": "posesión formal"
+     },
+     {
+      "frase": "1978 was the year ___ he joined the army.",
+      "opciones": [
+       "where",
+       "which",
+       "when"
+      ],
+      "correcta": "when",
+      "pista": "tiempo"
+     },
+     {
+      "frase": "1978 was the year in ___ he joined the army.",
+      "opciones": [
+       "which",
+       "that",
+       "when"
+      ],
+      "correcta": "which",
+      "pista": "preposición + which"
+     },
+     {
+      "frase": "That's the restaurant ___ we ate last Friday.",
+      "opciones": [
+       "where",
+       "when",
+       "which"
+      ],
+      "correcta": "where",
+      "pista": "lugar"
+     },
+     {
+      "frase": "That's the restaurant ___ which we ate last Friday.",
+      "opciones": [
+       "on",
+       "for",
+       "in"
+      ],
+      "correcta": "in",
+      "pista": "preposición + which"
+     },
+     {
+      "frase": "He didn't explain the reason ___ he did that.",
+      "opciones": [
+       "why",
+       "where",
+       "which"
+      ],
+      "correcta": "why",
+      "pista": "razón"
+     },
+     {
+      "frase": "He didn't explain the reason for ___ he did that.",
+      "opciones": [
+       "which",
+       "why",
+       "that"
+      ],
+      "correcta": "which",
+      "pista": "formal"
+     },
+     {
+      "frase": "My brother, ___ lives in Ontario, is older.",
+      "opciones": [
+       "who",
+       "that",
+       "whom"
+      ],
+      "correcta": "who",
+      "pista": "explicativa"
+     },
+     {
+      "frase": "These bikes, ___ cost a fortune, are Japanese.",
+      "opciones": [
+       "which",
+       "what",
+       "that"
+      ],
+      "correcta": "which",
+      "pista": "explicativa"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"El hombre que robó el dinero\", \"en\": \"The man who stole the money\"}}]"
+    },
+    "banco": [
+     {
+      "es": "El hombre que robó el dinero",
+      "en": "The man who stole the money"
+     },
+     {
+      "es": "Gente en la que podamos confiar",
+      "en": "People whom we can trust"
+     },
+     {
+      "es": "Un hombre cuyas ideas salvaron vidas",
+      "en": "A man whose ideas saved lives"
+     },
+     {
+      "es": "El año en que se alistó",
+      "en": "The year in which he joined the army"
+     },
+     {
+      "es": "El restaurante donde comimos",
+      "en": "The restaurant where we ate"
+     },
+     {
+      "es": "La razón por la que lo hizo",
+      "en": "The reason for which he did it"
+     },
+     {
+      "es": "Me gusta la canción que escribiste",
+      "en": "I like the song you wrote"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Estas bicis, que cuestan una fortuna\", \"correcta\": \"These bikes, which cost a fortune, are Japanese.\", \"incorrecta\": \"These bikes, that cost a fortune, are Japanese.\", \"motivo\": \"En una explicativa no se usa that.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Estas bicis, que cuestan una fortuna",
+      "correcta": "These bikes, which cost a fortune, are Japanese.",
+      "incorrecta": "These bikes, that cost a fortune, are Japanese.",
+      "motivo": "En una explicativa no se usa that."
+     },
+     {
+      "pregunta": "Me presentaron a John, que me cayó bien",
+      "correcta": "They introduced me to John, who I liked.",
+      "incorrecta": "They introduced me to John, I liked.",
+      "motivo": "En una explicativa no se puede omitir who/which."
+     },
+     {
+      "pregunta": "El hombre que robó el dinero",
+      "correcta": "That's the man who stole the money.",
+      "incorrecta": "That's the man stole the money.",
+      "motivo": "El relativo sujeto no se puede omitir."
+     },
+     {
+      "pregunta": "El año en que se alistó",
+      "correcta": "the year in which he joined",
+      "incorrecta": "the year in when he joined",
+      "motivo": "Con preposición se usa which, nunca when."
+     },
+     {
+      "pregunta": "La razón por la que lo hizo",
+      "correcta": "the reason for which he did it",
+      "incorrecta": "the reason for why he did it",
+      "motivo": "Con preposición se usa which: for which."
+     },
+     {
+      "pregunta": "Un hombre cuyas ideas salvaron vidas",
+      "correcta": "a man whose ideas saved lives",
+      "incorrecta": "a man who's ideas saved lives",
+      "motivo": "La posesión es whose, no who's (= who is)."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ese es el hombre que robó el dinero.\", \"en\": [\"That's the man who stole the money.\", \"That's the man that stole the money.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ese es el hombre que robó el dinero.",
+      "en": [
+       "That's the man who stole the money.",
+       "That's the man that stole the money."
+      ]
+     },
+     {
+      "es": "Necesitamos encontrar gente en la que podamos confiar.",
+      "en": [
+       "We need to find people whom we can trust.",
+       "We need to find people who we can trust.",
+       "We need to find people that we can trust.",
+       "We need to find people we can trust."
+      ]
+     },
+     {
+      "es": "1978 fue el año en que se alistó en el ejército.",
+      "en": [
+       "1978 was the year when he joined the army.",
+       "1978 was the year in which he joined the army.",
+       "1978 was the year he joined the army."
+      ]
+     },
+     {
+      "es": "Ese es el restaurante donde comimos el viernes pasado.",
+      "en": [
+       "That's the restaurant where we ate last Friday.",
+       "That's the restaurant in which we ate last Friday.",
+       "That's the restaurant we ate in last Friday."
+      ]
+     },
+     {
+      "es": "No explicó la razón por la que lo hizo.",
+      "en": [
+       "He didn't explain the reason why he did that.",
+       "He didn't explain the reason for which he did that.",
+       "He didn't explain why he did that."
+      ]
+     },
+     {
+      "es": "Mi hermano, que vive en Ontario, es mayor.",
+      "en": [
+       "My brother, who lives in Ontario, is older."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Relativas en B2",
+    "contenido": {
+     "parrafos": [
+      "A lo visto se suman **whom** (formal), **of which**, y los adverbios relativos con su forma formal: **preposición + which**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Especificativas y explicativas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Especificativa · sin comas",
+       "texto": "I called my brother who lives in Ontario. · That's the mug which/that she likes best."
+      },
+      {
+       "etiqueta": "Se puede omitir el relativo objeto",
+       "texto": "Do you like the song (which/that) I wrote?"
+      },
+      {
+       "etiqueta": "Explicativa · entre comas",
+       "texto": "My brother, who lives in Ontario, is older."
+      },
+      {
+       "etiqueta": "Sin that y sin omitir",
+       "texto": "These bikes, which cost a fortune, are made in Japan."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pronombres y adverbios",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Personas: who / that · who / whom / that · whose",
+       "texto": "That's the man who stole the money. · people whom we can trust · a man whose ideas saved lives"
+      },
+      {
+       "etiqueta": "Cosas: which / that · whose / of which",
+       "texto": "The film, whose title (= the title of which) is unknown..."
+      },
+      {
+       "etiqueta": "Tiempo: when · at/in/on which · that",
+       "texto": "1978 was the year when / in which / (that) he joined the army."
+      },
+      {
+       "etiqueta": "Lugar: where · in which · (that) ... in",
+       "texto": "That's the restaurant where / in which / (that) we ate in last Friday."
+      },
+      {
+       "etiqueta": "Razón: why · for which · that",
+       "texto": "He didn't explain the reason why / for which / (that) he did that."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Whom** es formal y se usa poco en el habla.",
+      "**Whose** = cuyo; **who's** = who is.",
+      "Con preposición delante, nunca **that**: in which, no in that."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: preposición + when o why",
+    "contenido": {
+     "texto": "Con preposición va which.",
+     "pares": [
+      {
+       "es": "El año en que",
+       "mal": "the year in when",
+       "bien": "the year in which"
+      },
+      {
+       "es": "La razón por la que",
+       "mal": "the reason for why",
+       "bien": "the reason for which"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

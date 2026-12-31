@@ -1,0 +1,377 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "adverbios-de-modo",
+  "nombre_corto": "S38",
+  "titulo": "Adjetivos y adverbios de modo",
+  "descripcion": "Cómo se hace algo: careful → carefully, quick → quickly, good → well, y los que no cambian (hard, fast, early, late).",
+  "orden": 38,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los adverbios de modo: adjetivo + -ly (carefully), -y → -ily (happily), -le → -ly (reasonably), el irregular good → well y los que tienen la misma forma (hard, fast, early, late, right, wrong). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She drives ___.\", \"opciones\": [\"carefully\", \"careful\", \"carefuly\"], \"correcta\": \"carefully\", \"pista\": \"careful\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She drives ___.",
+      "opciones": [
+       "carefully",
+       "careful",
+       "carefuly"
+      ],
+      "correcta": "carefully",
+      "pista": "careful"
+     },
+     {
+      "frase": "He runs ___.",
+      "opciones": [
+       "quickly",
+       "quick",
+       "quickely"
+      ],
+      "correcta": "quickly",
+      "pista": "quick"
+     },
+     {
+      "frase": "They walk ___.",
+      "opciones": [
+       "slowly",
+       "slow",
+       "slowy"
+      ],
+      "correcta": "slowly",
+      "pista": "slow"
+     },
+     {
+      "frase": "He plays ___.",
+      "opciones": [
+       "badly",
+       "bad",
+       "badely"
+      ],
+      "correcta": "badly",
+      "pista": "bad"
+     },
+     {
+      "frase": "She sings ___.",
+      "opciones": [
+       "happily",
+       "happyly",
+       "happy"
+      ],
+      "correcta": "happily",
+      "pista": "happy → -ily"
+     },
+     {
+      "frase": "He passed the test ___.",
+      "opciones": [
+       "easily",
+       "easyly",
+       "easy"
+      ],
+      "correcta": "easily",
+      "pista": "easy → -ily"
+     },
+     {
+      "frase": "She speaks English ___.",
+      "opciones": [
+       "well",
+       "good",
+       "goodly"
+      ],
+      "correcta": "well",
+      "pista": "good: irregular"
+     },
+     {
+      "frase": "He works ___.",
+      "opciones": [
+       "hard",
+       "hardly",
+       "harder"
+      ],
+      "correcta": "hard",
+      "pista": "no cambia"
+     },
+     {
+      "frase": "He drives ___.",
+      "opciones": [
+       "fast",
+       "fastly",
+       "quick"
+      ],
+      "correcta": "fast",
+      "pista": "no cambia"
+     },
+     {
+      "frase": "We arrived ___.",
+      "opciones": [
+       "early",
+       "earlyly",
+       "earlily"
+      ],
+      "correcta": "early",
+      "pista": "no cambia"
+     },
+     {
+      "frase": "She came ___.",
+      "opciones": [
+       "late",
+       "lately",
+       "latelly"
+      ],
+      "correcta": "late",
+      "pista": "no cambia"
+     },
+     {
+      "frase": "The team played ___.",
+      "opciones": [
+       "well",
+       "good",
+       "goodly"
+      ],
+      "correcta": "well",
+      "pista": "good: irregular"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella conduce con cuidado\", \"en\": \"She drives carefully\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella conduce con cuidado",
+      "en": "She drives carefully"
+     },
+     {
+      "es": "Él corre rápido",
+      "en": "He runs quickly"
+     },
+     {
+      "es": "Ellos caminan despacio",
+      "en": "They walk slowly"
+     },
+     {
+      "es": "Él juega mal",
+      "en": "He plays badly"
+     },
+     {
+      "es": "Ella canta felizmente",
+      "en": "She sings happily"
+     },
+     {
+      "es": "Él habla bien inglés",
+      "en": "He speaks English well"
+     },
+     {
+      "es": "Él trabaja duro",
+      "en": "He works hard"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Conduce con cuidado\", \"correcta\": \"She drives carefully.\", \"incorrecta\": \"She drives careful.\", \"motivo\": \"Para decir cómo se hace algo se usa un adverbio: carefully.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Conduce con cuidado",
+      "correcta": "She drives carefully.",
+      "incorrecta": "She drives careful.",
+      "motivo": "Para decir cómo se hace algo se usa un adverbio: carefully."
+     },
+     {
+      "pregunta": "Habla bien",
+      "correcta": "He speaks well.",
+      "incorrecta": "He speaks good.",
+      "motivo": "El adverbio de good es well."
+     },
+     {
+      "pregunta": "Trabaja duro",
+      "correcta": "He works hard.",
+      "incorrecta": "He works hardly.",
+      "motivo": "Hard no cambia como adverbio; hardly significa «casi nunca»."
+     },
+     {
+      "pregunta": "Canta felizmente",
+      "correcta": "She sings happily.",
+      "incorrecta": "She sings happyly.",
+      "motivo": "Los adjetivos en -y cambian la y por -ily: happily."
+     },
+     {
+      "pregunta": "Llegó tarde",
+      "correcta": "He arrived late.",
+      "incorrecta": "He arrived lately.",
+      "motivo": "Late no cambia como adverbio; lately significa «últimamente»."
+     },
+     {
+      "pregunta": "Corre rápido",
+      "correcta": "He runs fast.",
+      "incorrecta": "He runs fastly.",
+      "motivo": "Fast no cambia como adverbio: fast, no fastly."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella conduce con cuidado.\", \"en\": [\"She drives carefully.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella conduce con cuidado.",
+      "en": [
+       "She drives carefully."
+      ]
+     },
+     {
+      "es": "Él corre rápido.",
+      "en": [
+       "He runs quickly.",
+       "He runs fast."
+      ]
+     },
+     {
+      "es": "Ellos caminan despacio.",
+      "en": [
+       "They walk slowly."
+      ]
+     },
+     {
+      "es": "Él juega mal.",
+      "en": [
+       "He plays badly."
+      ]
+     },
+     {
+      "es": "Él habla bien inglés.",
+      "en": [
+       "He speaks English well."
+      ]
+     },
+     {
+      "es": "Él trabaja duro.",
+      "en": [
+       "He works hard."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cómo se hace algo",
+    "contenido": {
+     "parrafos": [
+      "Un **adjetivo** describe a una persona o cosa (**careful**). Un **adverbio de modo** dice **cómo** se hace una acción (**carefully**). Casi siempre se forma agregando **-ly**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Regla general: + ly",
+       "texto": "careful → carefully  ·  quick → quickly  ·  slow → slowly  ·  bad → badly"
+      },
+      {
+       "etiqueta": "-y → -ily",
+       "texto": "happy → happily  ·  easy → easily  ·  noisy → noisily"
+      },
+      {
+       "etiqueta": "-le → -ly",
+       "texto": "reasonable → reasonably"
+      },
+      {
+       "etiqueta": "Irregular",
+       "texto": "good → well"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Adjetivo y adverbio iguales",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Misma forma",
+       "texto": "hard  ·  fast  ·  early  ·  late  ·  right  ·  wrong"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Well** es el adverbio de **good**: She speaks English **well**.",
+      "**Hard** y **late** no cambian; **hardly** y **lately** significan otra cosa.",
+      "El adjetivo describe un sustantivo; el adverbio describe un verbo."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: good en lugar de well",
+    "contenido": {
+     "texto": "Good es adjetivo; para un verbo se usa well.",
+     "pares": [
+      {
+       "es": "Habla bien",
+       "mal": "He speaks good.",
+       "bien": "He speaks well."
+      },
+      {
+       "es": "Trabaja duro",
+       "mal": "He works hardly.",
+       "bien": "He works hard."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

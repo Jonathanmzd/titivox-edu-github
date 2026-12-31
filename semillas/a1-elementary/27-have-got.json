@@ -1,0 +1,410 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "have-got",
+  "nombre_corto": "S27",
+  "titulo": "Have got",
+  "descripcion": "Tener algo con have got: afirmativas, negativas, preguntas y respuestas cortas (I've got, she hasn't got, Have you got…?).",
+  "orden": 27,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: have got para decir lo que tienes: afirmativa (have got / has got), negativa (haven't got / hasn't got), pregunta (Have you got…? Has she got…?) y respuestas cortas (Yes, I have.). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ got a car.\", \"opciones\": [\"have\", \"has\", \"am\"], \"correcta\": \"have\", \"pista\": \"I\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ got a car.",
+      "opciones": [
+       "have",
+       "has",
+       "am"
+      ],
+      "correcta": "have",
+      "pista": "I"
+     },
+     {
+      "frase": "She ___ got a dog.",
+      "opciones": [
+       "has",
+       "have",
+       "is"
+      ],
+      "correcta": "has",
+      "pista": "she"
+     },
+     {
+      "frase": "___ you got a pen?",
+      "opciones": [
+       "Have",
+       "Has",
+       "Do"
+      ],
+      "correcta": "Have",
+      "pista": "you"
+     },
+     {
+      "frase": "___ he got a bike?",
+      "opciones": [
+       "Has",
+       "Have",
+       "Does"
+      ],
+      "correcta": "Has",
+      "pista": "he"
+     },
+     {
+      "frase": "Yes, I ___.",
+      "opciones": [
+       "have",
+       "has",
+       "do"
+      ],
+      "correcta": "have",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, she ___.",
+      "opciones": [
+       "hasn't",
+       "haven't",
+       "doesn't"
+      ],
+      "correcta": "hasn't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "We ___ got any money.",
+      "opciones": [
+       "haven't",
+       "hasn't",
+       "don't"
+      ],
+      "correcta": "haven't",
+      "pista": "negativa"
+     },
+     {
+      "frase": "He ___ got a car.",
+      "opciones": [
+       "has",
+       "have",
+       "is"
+      ],
+      "correcta": "has",
+      "pista": "he"
+     },
+     {
+      "frase": "They ___ got two children.",
+      "opciones": [
+       "have",
+       "has",
+       "are"
+      ],
+      "correcta": "have",
+      "pista": "they"
+     },
+     {
+      "frase": "It ___ got four legs.",
+      "opciones": [
+       "has",
+       "have",
+       "is"
+      ],
+      "correcta": "has",
+      "pista": "it"
+     },
+     {
+      "frase": "___ they got a house?",
+      "opciones": [
+       "Have",
+       "Has",
+       "Do"
+      ],
+      "correcta": "Have",
+      "pista": "they"
+     },
+     {
+      "frase": "You ___ got a nice house.",
+      "opciones": [
+       "have",
+       "has",
+       "are"
+      ],
+      "correcta": "have",
+      "pista": "you"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Tengo un coche\", \"en\": \"I have got a car\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Tengo un coche",
+      "en": "I have got a car"
+     },
+     {
+      "es": "Ella tiene un perro",
+      "en": "She has got a dog"
+     },
+     {
+      "es": "No tenemos dinero",
+      "en": "We haven't got any money"
+     },
+     {
+      "es": "¿Tienes un bolígrafo?",
+      "en": "Have you got a pen"
+     },
+     {
+      "es": "Él tiene una bicicleta",
+      "en": "He has got a bike"
+     },
+     {
+      "es": "Ellos tienen dos hijos",
+      "en": "They have got two children"
+     },
+     {
+      "es": "Ella no tiene hermanos",
+      "en": "She hasn't got any brothers"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella tiene un perro\", \"correcta\": \"She has got a dog.\", \"incorrecta\": \"She have got a dog.\", \"motivo\": \"Con he, she e it se usa has got.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella tiene un perro",
+      "correcta": "She has got a dog.",
+      "incorrecta": "She have got a dog.",
+      "motivo": "Con he, she e it se usa has got."
+     },
+     {
+      "pregunta": "¿Tienes un bolígrafo?",
+      "correcta": "Have you got a pen?",
+      "incorrecta": "Do you got a pen?",
+      "motivo": "Con have got no se usa do: Have you got…?"
+     },
+     {
+      "pregunta": "Él no tiene coche",
+      "correcta": "He hasn't got a car.",
+      "incorrecta": "He haven't got a car.",
+      "motivo": "Con he, she e it se usa hasn't got."
+     },
+     {
+      "pregunta": "Tengo un coche",
+      "correcta": "I've got a car.",
+      "incorrecta": "I'm got a car.",
+      "motivo": "'ve es la contracción de have, no de am."
+     },
+     {
+      "pregunta": "¿Ella tiene una bici?",
+      "correcta": "Has she got a bike?",
+      "incorrecta": "Does she got a bike?",
+      "motivo": "Con have got no se usa does: Has she got…?"
+     },
+     {
+      "pregunta": "Responde: Sí, tengo",
+      "correcta": "Yes, I have.",
+      "incorrecta": "Yes, I do.",
+      "motivo": "La respuesta corta repite el auxiliar de la pregunta: Have you got…? → Yes, I have."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Tengo un coche.\", \"en\": [\"I have got a car.\", \"I've got a car.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Tengo un coche.",
+      "en": [
+       "I have got a car.",
+       "I've got a car."
+      ]
+     },
+     {
+      "es": "Ella tiene un perro.",
+      "en": [
+       "She has got a dog.",
+       "She's got a dog."
+      ]
+     },
+     {
+      "es": "No tenemos dinero.",
+      "en": [
+       "We haven't got any money.",
+       "We have not got any money."
+      ]
+     },
+     {
+      "es": "¿Tienes un bolígrafo?",
+      "en": [
+       "Have you got a pen?"
+      ]
+     },
+     {
+      "es": "Él no tiene bicicleta.",
+      "en": [
+       "He hasn't got a bike.",
+       "He has not got a bike."
+      ]
+     },
+     {
+      "es": "Responde con sí a «Has she got a car?».",
+      "en": [
+       "Yes, she has."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tener: have got",
+    "contenido": {
+     "parrafos": [
+      "**Have got** significa **tener**, igual que **have**. Es muy común en inglés británico: **He's got** a car."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Afirmativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I · you · we · they",
+       "texto": "have got  ·  've got"
+      },
+      {
+       "etiqueta": "he · she · it",
+       "texto": "has got  ·  's got"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Negativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I · you · we · they",
+       "texto": "have not got  ·  haven't got"
+      },
+      {
+       "etiqueta": "he · she · it",
+       "texto": "has not got  ·  hasn't got"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pregunta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I · you · we · they",
+       "texto": "Have you got…?"
+      },
+      {
+       "etiqueta": "he · she · it",
+       "texto": "Has she got…?"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Respuesta corta",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sí",
+       "texto": "Yes, I have.  ·  Yes, she has."
+      },
+      {
+       "etiqueta": "No",
+       "texto": "No, I haven't.  ·  No, she hasn't."
+      }
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Has** va con he, she, it; **have** con los demás.",
+      "Con have got **no se usa do**: **Have** you got a pen?",
+      "'**s got** es **has got**, no is got."
+     ]
+    },
+    "orden": 6
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: do con have got",
+    "contenido": {
+     "texto": "Have got ya hace sola la pregunta y la negativa.",
+     "pares": [
+      {
+       "es": "¿Tienes un bolígrafo?",
+       "mal": "Do you got a pen?",
+       "bien": "Have you got a pen?"
+      },
+      {
+       "es": "Ella tiene un perro",
+       "mal": "She have got a dog.",
+       "bien": "She has got a dog."
+      }
+     ]
+    },
+    "orden": 7
+   }
+  ]
+ }
+}

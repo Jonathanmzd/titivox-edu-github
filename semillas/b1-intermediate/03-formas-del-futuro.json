@@ -1,0 +1,402 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "formas-del-futuro",
+  "nombre_corto": "S3",
+  "titulo": "Formas del futuro",
+  "descripcion": "Will, be going to, presente continuo, presente simple y may/might para hablar del futuro.",
+  "orden": 3,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las formas del futuro: will (predicciones, decisiones al momento, promesas, ofertas), be going to (evidencia e intenciones), presente continuo (planes acordados), presente simple (horarios) y may/might (posibilidad). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Look at the clouds. It's ___ to rain.\", \"opciones\": [\"going\", \"might\", \"will\"], \"correcta\": \"going\", \"pista\": \"lo que se ve\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Look at the clouds. It's ___ to rain.",
+      "opciones": [
+       "going",
+       "might",
+       "will"
+      ],
+      "correcta": "going",
+      "pista": "lo que se ve"
+     },
+     {
+      "frase": "We don't have sugar? I ___ buy some.",
+      "opciones": [
+       "'m going to",
+       "buy",
+       "'ll"
+      ],
+      "correcta": "'ll",
+      "pista": "decisión al momento"
+     },
+     {
+      "frase": "I ___ the dentist at 6 tomorrow.",
+      "opciones": [
+       "'m seeing",
+       "will see",
+       "see"
+      ],
+      "correcta": "'m seeing",
+      "pista": "cita acordada"
+     },
+     {
+      "frase": "The exams ___ next week.",
+      "opciones": [
+       "will starting",
+       "start",
+       "are start"
+      ],
+      "correcta": "start",
+      "pista": "horario"
+     },
+     {
+      "frase": "I ___ go to the party; I'm not sure.",
+      "opciones": [
+       "might",
+       "am going",
+       "will"
+      ],
+      "correcta": "might",
+      "pista": "posibilidad"
+     },
+     {
+      "frase": "___ I carry your bag?",
+      "opciones": [
+       "Shall",
+       "Will",
+       "Am"
+      ],
+      "correcta": "Shall",
+      "pista": "ofrecer ayuda"
+     },
+     {
+      "frase": "I promise I ___ tell anyone.",
+      "opciones": [
+       "don't",
+       "won't",
+       "'m not"
+      ],
+      "correcta": "won't",
+      "pista": "promesa"
+     },
+     {
+      "frase": "Slow down! We're going ___ crash!",
+      "opciones": [
+       "for",
+       "will",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "evidencia"
+     },
+     {
+      "frase": "___ you open the door, please?",
+      "opciones": [
+       "Will",
+       "Are",
+       "Shall"
+      ],
+      "correcta": "Will",
+      "pista": "pedir algo"
+     },
+     {
+      "frase": "I'll call you as soon as I ___.",
+      "opciones": [
+       "arriving",
+       "will arrive",
+       "arrive"
+      ],
+      "correcta": "arrive",
+      "pista": "después de as soon as"
+     },
+     {
+      "frase": "He ___ be a good doctor.",
+      "opciones": [
+       "shall",
+       "is",
+       "will"
+      ],
+      "correcta": "will",
+      "pista": "predicción"
+     },
+     {
+      "frase": "Are you going to ___ the game tonight?",
+      "opciones": [
+       "watches",
+       "watch",
+       "watching"
+      ],
+      "correcta": "watch",
+      "pista": "intención"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Va a llover\", \"en\": \"It's going to rain\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Va a llover",
+      "en": "It's going to rain"
+     },
+     {
+      "es": "Yo te ayudo",
+      "en": "I will help you"
+     },
+     {
+      "es": "Mañana vuelo a Nueva York",
+      "en": "I'm flying to New York tomorrow"
+     },
+     {
+      "es": "El tren sale a las cuatro",
+      "en": "The train leaves at four"
+     },
+     {
+      "es": "Quizás vaya a la fiesta",
+      "en": "I might go to the party"
+     },
+     {
+      "es": "¿Salimos a comer hoy?",
+      "en": "Shall we eat out today?"
+     },
+     {
+      "es": "Llámame en cuanto llegues",
+      "en": "Call me as soon as you arrive"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Me jubilaré cuando tenga 70\", \"correcta\": \"I'll retire when I am 70.\", \"incorrecta\": \"I'll retire when I'll be 70.\", \"motivo\": \"Después de when, as soon as o until se usa presente, no will.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Me jubilaré cuando tenga 70",
+      "correcta": "I'll retire when I am 70.",
+      "incorrecta": "I'll retire when I'll be 70.",
+      "motivo": "Después de when, as soon as o until se usa presente, no will."
+     },
+     {
+      "pregunta": "Mira las nubes, va a llover",
+      "correcta": "Look at the clouds. It's going to rain.",
+      "incorrecta": "Look at the clouds. It will raining.",
+      "motivo": "Con evidencia presente se usa be going to + verbo."
+     },
+     {
+      "pregunta": "¿Te llevo la maleta?",
+      "correcta": "Shall I carry your bag?",
+      "incorrecta": "Do I carry your bag?",
+      "motivo": "Para ofrecer ayuda se usa Shall I...? o I'll..."
+     },
+     {
+      "pregunta": "Mañana me caso",
+      "correcta": "I'm getting married tomorrow.",
+      "incorrecta": "I get married tomorrow.",
+      "motivo": "Un plan acordado va en presente continuo."
+     },
+     {
+      "pregunta": "No te prestaré dinero",
+      "correcta": "I won't lend you any money.",
+      "incorrecta": "I don't lend you any money.",
+      "motivo": "Una negativa a futuro se dice con won't."
+     },
+     {
+      "pregunta": "Quizás no venga",
+      "correcta": "He might not come.",
+      "incorrecta": "He might not to come.",
+      "motivo": "Después de might va el verbo sin to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Va a llover.\", \"en\": [\"It's going to rain.\", \"It is going to rain.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Va a llover.",
+      "en": [
+       "It's going to rain.",
+       "It is going to rain."
+      ]
+     },
+     {
+      "es": "Te ayudaré.",
+      "en": [
+       "I will help you.",
+       "I'll help you."
+      ]
+     },
+     {
+      "es": "Mañana vuelo a Nueva York.",
+      "en": [
+       "I'm flying to New York tomorrow.",
+       "I am flying to New York tomorrow."
+      ]
+     },
+     {
+      "es": "Llámame en cuanto llegues.",
+      "en": [
+       "Call me as soon as you arrive.",
+       "Call me as soon as you get here."
+      ]
+     },
+     {
+      "es": "Quizás vaya a la fiesta.",
+      "en": [
+       "I might go to the party.",
+       "I may go to the party."
+      ]
+     },
+     {
+      "es": "¿Abres la puerta, por favor?",
+      "en": [
+       "Will you open the door, please?",
+       "Can you open the door, please?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Varias formas para el futuro",
+    "contenido": {
+     "parrafos": [
+      "En inglés no hay un solo futuro: la forma depende de **si es una decisión, un plan, una evidencia, un horario o una posibilidad**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuál usar",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "will",
+       "texto": "predicciones, decisiones al momento, promesas, ofertas, pedidos"
+      },
+      {
+       "etiqueta": "be going to",
+       "texto": "lo que se ve venir e intenciones ya pensadas"
+      },
+      {
+       "etiqueta": "presente continuo",
+       "texto": "planes con hora y lugar acordados"
+      },
+      {
+       "etiqueta": "presente simple",
+       "texto": "horarios: trenes, clases, exámenes"
+      },
+      {
+       "etiqueta": "may / might",
+       "texto": "algo posible, sin seguridad"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "I believe they will win.",
+       "es": "Creo que ganarán."
+      },
+      {
+       "en": "I'll buy some then.",
+       "es": "Entonces compro."
+      },
+      {
+       "en": "We're going to have an accident!",
+       "es": "¡Vamos a tener un accidente!"
+      },
+      {
+       "en": "I'm seeing the dentist at 6.",
+       "es": "Veo al dentista a las 6."
+      },
+      {
+       "en": "The exams start next week.",
+       "es": "Los exámenes empiezan la próxima semana."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Después de **when, as soon as, until, before, after** va **presente**, no will.",
+      "**Shall I/we...?** sirve para ofrecer y sugerir.",
+      "**Might** va sin **to**: I might go."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will después de when",
+    "contenido": {
+     "texto": "En la oración de tiempo va el presente.",
+     "pares": [
+      {
+       "es": "Cuando tenga 70",
+       "mal": "when I will be 70",
+       "bien": "when I am 70"
+      },
+      {
+       "es": "En cuanto llegues",
+       "mal": "as soon as you will arrive",
+       "bien": "as soon as you arrive"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

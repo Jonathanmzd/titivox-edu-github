@@ -1,0 +1,373 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "preguntas-en-pasado-simple",
+  "nombre_corto": "S24",
+  "titulo": "Preguntas en pasado simple",
+  "descripcion": "Preguntas con was/were y con did: Where did you park? What time did he leave?",
+  "orden": 24,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las preguntas del pasado simple: con was/were (Was Thomas at the party? Where were you?) y con did (What time did he leave? When did they arrive?). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ Thomas at the party?\", \"opciones\": [\"Was\", \"Were\", \"Did\"], \"correcta\": \"Was\", \"pista\": \"con to be\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ Thomas at the party?",
+      "opciones": [
+       "Was",
+       "Were",
+       "Did"
+      ],
+      "correcta": "Was",
+      "pista": "con to be"
+     },
+     {
+      "frase": "How old ___ your aunt?",
+      "opciones": [
+       "was",
+       "were",
+       "did"
+      ],
+      "correcta": "was",
+      "pista": "con to be"
+     },
+     {
+      "frase": "What ___ those noises?",
+      "opciones": [
+       "was",
+       "were",
+       "did"
+      ],
+      "correcta": "were",
+      "pista": "con to be · plural"
+     },
+     {
+      "frase": "Where ___ you at 10?",
+      "opciones": [
+       "was",
+       "were",
+       "did"
+      ],
+      "correcta": "were",
+      "pista": "con to be"
+     },
+     {
+      "frase": "___ you eat pizza?",
+      "opciones": [
+       "Did",
+       "Do",
+       "Were"
+      ],
+      "correcta": "Did",
+      "pista": "con did"
+     },
+     {
+      "frase": "Where ___ you park?",
+      "opciones": [
+       "did",
+       "do",
+       "were"
+      ],
+      "correcta": "did",
+      "pista": "con did"
+     },
+     {
+      "frase": "What time ___ he leave?",
+      "opciones": [
+       "did",
+       "does",
+       "was"
+      ],
+      "correcta": "did",
+      "pista": "con did"
+     },
+     {
+      "frase": "When ___ they arrive?",
+      "opciones": [
+       "did",
+       "do",
+       "were"
+      ],
+      "correcta": "did",
+      "pista": "con did"
+     },
+     {
+      "frase": "What ___ you do?",
+      "opciones": [
+       "did",
+       "do",
+       "were"
+      ],
+      "correcta": "did",
+      "pista": "con did"
+     },
+     {
+      "frase": "Where ___ she go yesterday?",
+      "opciones": [
+       "did",
+       "does",
+       "was"
+      ],
+      "correcta": "did",
+      "pista": "con did"
+     },
+     {
+      "frase": "___ it a good party?",
+      "opciones": [
+       "Was",
+       "Were",
+       "Did"
+      ],
+      "correcta": "Was",
+      "pista": "con to be"
+     },
+     {
+      "frase": "___ they late?",
+      "opciones": [
+       "Were",
+       "Was",
+       "Did"
+      ],
+      "correcta": "Were",
+      "pista": "con to be"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"¿Thomas estaba en la fiesta?\", \"en\": \"Was Thomas at the party\"}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Thomas estaba en la fiesta?",
+      "en": "Was Thomas at the party"
+     },
+     {
+      "es": "¿Cuántos años tenía tu tía?",
+      "en": "How old was your aunt"
+     },
+     {
+      "es": "¿Dónde estabas a las diez?",
+      "en": "Where were you at 10"
+     },
+     {
+      "es": "¿Comiste pizza?",
+      "en": "Did you eat pizza"
+     },
+     {
+      "es": "¿Dónde estacionaste?",
+      "en": "Where did you park"
+     },
+     {
+      "es": "¿A qué hora se fue él?",
+      "en": "What time did he leave"
+     },
+     {
+      "es": "¿Cuándo llegaron ellos?",
+      "en": "When did they arrive"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"¿Dónde estacionaste?\", \"correcta\": \"Where did you park?\", \"incorrecta\": \"Where did you parked?\", \"motivo\": \"Después de did el verbo va en infinitivo: park.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "¿Dónde estacionaste?",
+      "correcta": "Where did you park?",
+      "incorrecta": "Where did you parked?",
+      "motivo": "Después de did el verbo va en infinitivo: park."
+     },
+     {
+      "pregunta": "¿Dónde estabas?",
+      "correcta": "Where were you?",
+      "incorrecta": "Where did you were?",
+      "motivo": "Con was y were no se usa did."
+     },
+     {
+      "pregunta": "¿A qué hora se fue?",
+      "correcta": "What time did he leave?",
+      "incorrecta": "What time he left?",
+      "motivo": "En una pregunta hace falta did antes del sujeto: What time did he leave?"
+     },
+     {
+      "pregunta": "¿Comiste pizza?",
+      "correcta": "Did you eat pizza?",
+      "incorrecta": "Did you ate pizza?",
+      "motivo": "Después de did el verbo va en infinitivo: eat."
+     },
+     {
+      "pregunta": "¿Cuántos años tenía tu tía?",
+      "correcta": "How old was your aunt?",
+      "incorrecta": "How old did your aunt?",
+      "motivo": "Con la edad se usa to be: was."
+     },
+     {
+      "pregunta": "¿Cuándo llegaron?",
+      "correcta": "When did they arrive?",
+      "incorrecta": "When they did arrive?",
+      "motivo": "El orden es palabra de pregunta + did + sujeto + verbo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"¿Dónde estabas a las diez?\", \"en\": [\"Where were you at 10?\", \"Where were you at ten?\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "¿Dónde estabas a las diez?",
+      "en": [
+       "Where were you at 10?",
+       "Where were you at ten?"
+      ]
+     },
+     {
+      "es": "¿Comiste pizza?",
+      "en": [
+       "Did you eat pizza?"
+      ]
+     },
+     {
+      "es": "¿Dónde estacionaste?",
+      "en": [
+       "Where did you park?"
+      ]
+     },
+     {
+      "es": "¿A qué hora se fue él?",
+      "en": [
+       "What time did he leave?"
+      ]
+     },
+     {
+      "es": "¿Cuándo llegaron ellos?",
+      "en": [
+       "When did they arrive?"
+      ]
+     },
+     {
+      "es": "¿Cuántos años tenía tu tía?",
+      "en": [
+       "How old was your aunt?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos clases de preguntas",
+    "contenido": {
+     "parrafos": [
+      "Con **to be**, la pregunta usa **was / were**. Con cualquier otro verbo, usa **did** y el verbo queda en infinitivo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con was / were",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden",
+       "texto": "palabra de pregunta + was/were + sujeto + resto"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "Was Thomas at the party?  ·  How old was your aunt?  ·  What were those noises?  ·  Where were you at 10?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Con did",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Orden",
+       "texto": "palabra de pregunta + did + sujeto + verbo"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "Did you eat pizza?  ·  Where did you park?  ·  What time did he leave?  ·  When did they arrive?  ·  What did you do?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Did** no cambia: sirve para todas las personas.",
+      "Después de **did** el verbo va en **infinitivo**: Where did you **park**?",
+      "Con **was / were** no se usa did."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: did con was y were",
+    "contenido": {
+     "texto": "Con to be no hace falta did.",
+     "pares": [
+      {
+       "es": "¿Dónde estabas?",
+       "mal": "Where did you were?",
+       "bien": "Where were you?"
+      },
+      {
+       "es": "¿Dónde estacionaste?",
+       "mal": "Where did you parked?",
+       "bien": "Where did you park?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

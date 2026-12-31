@@ -1,0 +1,393 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "verbos-modales-de-deduccion",
+  "nombre_corto": "S27",
+  "titulo": "Verbos modales de deducción",
+  "descripcion": "Must (seguro que sí), can't (seguro que no), may/might (quizás) y + be + -ing.",
+  "orden": 27,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los modales de deducción en presente: must (estoy seguro de que es verdad), can't (estoy seguro de que no es verdad), may/might (quizás sí) y may/might not (quizás no); con be + -ing para acciones en curso; no se usa mustn't ni can con este sentido. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She ___ be in the garden. I can hear her.\", \"opciones\": [\"must\", \"can't\", \"mustn't\"], \"correcta\": \"must\", \"pista\": \"seguro que sí\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She ___ be in the garden. I can hear her.",
+      "opciones": [
+       "must",
+       "can't",
+       "mustn't"
+      ],
+      "correcta": "must",
+      "pista": "seguro que sí"
+     },
+     {
+      "frase": "She ___ be his mother. She's too young.",
+      "opciones": [
+       "mustn't",
+       "can't",
+       "must"
+      ],
+      "correcta": "can't",
+      "pista": "seguro que no"
+     },
+     {
+      "frase": "He ___ be dead. Nobody knows.",
+      "opciones": [
+       "might",
+       "can't",
+       "must"
+      ],
+      "correcta": "might",
+      "pista": "quizás"
+     },
+     {
+      "frase": "They ___ know each other. They're hugging.",
+      "opciones": [
+       "must",
+       "can't",
+       "might not"
+      ],
+      "correcta": "must",
+      "pista": "seguro que sí"
+     },
+     {
+      "frase": "He's just left. He ___ be too far.",
+      "opciones": [
+       "can't",
+       "must",
+       "mustn't"
+      ],
+      "correcta": "can't",
+      "pista": "seguro que no"
+     },
+     {
+      "frase": "He isn't here. He ___ be at home.",
+      "opciones": [
+       "can",
+       "might",
+       "mustn't"
+      ],
+      "correcta": "might",
+      "pista": "quizás"
+     },
+     {
+      "frase": "He may not ___ who you are.",
+      "opciones": [
+       "remember",
+       "remembering",
+       "to remember"
+      ],
+      "correcta": "remember",
+      "pista": "+ verbo base"
+     },
+     {
+      "frase": "They're in Ibiza. They must be ___ a great time.",
+      "opciones": [
+       "having",
+       "have",
+       "had"
+      ],
+      "correcta": "having",
+      "pista": "+ be + -ing"
+     },
+     {
+      "frase": "You might not be ___ enough protein.",
+      "opciones": [
+       "eating",
+       "eaten",
+       "eat"
+      ],
+      "correcta": "eating",
+      "pista": "+ be + -ing"
+     },
+     {
+      "frase": "That ___ be John. He's in Paris.",
+      "opciones": [
+       "mustn't",
+       "must",
+       "can't"
+      ],
+      "correcta": "can't",
+      "pista": "seguro que no"
+     },
+     {
+      "frase": "You've worked all day. You ___ be tired.",
+      "opciones": [
+       "might not",
+       "can't",
+       "must"
+      ],
+      "correcta": "must",
+      "pista": "seguro que sí"
+     },
+     {
+      "frase": "Pollution ___ be making people unhappy.",
+      "opciones": [
+       "must not",
+       "may",
+       "can"
+      ],
+      "correcta": "may",
+      "pista": "quizás"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella debe de estar en el jardín\", \"en\": \"She must be in the garden\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella debe de estar en el jardín",
+      "en": "She must be in the garden"
+     },
+     {
+      "es": "No puede ser su madre",
+      "en": "She can't be his mother"
+     },
+     {
+      "es": "Puede que esté muerto",
+      "en": "He might be dead"
+     },
+     {
+      "es": "Deben de conocerse",
+      "en": "They must know each other"
+     },
+     {
+      "es": "Puede que no te recuerde",
+      "en": "He may not remember you"
+     },
+     {
+      "es": "Deben de estar pasándolo genial",
+      "en": "They must be having a great time"
+     },
+     {
+      "es": "No puede estar lejos",
+      "en": "He can't be too far"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No puede estar lejos\", \"correcta\": \"He can't be too far.\", \"incorrecta\": \"He mustn't be too far.\", \"motivo\": \"Para seguro que no, se usa can't, no mustn't.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No puede estar lejos",
+      "correcta": "He can't be too far.",
+      "incorrecta": "He mustn't be too far.",
+      "motivo": "Para seguro que no, se usa can't, no mustn't."
+     },
+     {
+      "pregunta": "Puede que esté en casa",
+      "correcta": "He might be at home.",
+      "incorrecta": "He can be at home.",
+      "motivo": "Para quizás se usa may/might, no can."
+     },
+     {
+      "pregunta": "Debe de estar cansado",
+      "correcta": "You must be tired.",
+      "incorrecta": "You must to be tired.",
+      "motivo": "Después de must va el verbo sin to."
+     },
+     {
+      "pregunta": "Deben de estar divirtiéndose",
+      "correcta": "They must be having fun.",
+      "incorrecta": "They must having fun.",
+      "motivo": "Para una acción en curso: must + be + -ing."
+     },
+     {
+      "pregunta": "No puede ser su madre",
+      "correcta": "She can't be his mother.",
+      "incorrecta": "She must not his mother.",
+      "motivo": "Seguro que no es can't + be."
+     },
+     {
+      "pregunta": "Quizás no recuerde",
+      "correcta": "He might not remember.",
+      "incorrecta": "He might not remembers.",
+      "motivo": "Después de might va el verbo base, sin -s."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella debe de estar en el jardín.\", \"en\": [\"She must be in the garden.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella debe de estar en el jardín.",
+      "en": [
+       "She must be in the garden."
+      ]
+     },
+     {
+      "es": "No puede ser su madre; es demasiado joven.",
+      "en": [
+       "She can't be his mother; she's too young.",
+       "She can't be his mother. She's too young.",
+       "She can't be his mother, she's too young."
+      ]
+     },
+     {
+      "es": "Puede que esté en casa.",
+      "en": [
+       "He might be at home.",
+       "He may be at home.",
+       "She might be at home.",
+       "She may be at home."
+      ]
+     },
+     {
+      "es": "Deben de estar pasándolo genial.",
+      "en": [
+       "They must be having a great time.",
+       "They must be having a good time."
+      ]
+     },
+     {
+      "es": "Acaba de irse; no puede estar lejos.",
+      "en": [
+       "He's just left; he can't be too far.",
+       "He's just left. He can't be too far.",
+       "He has just left. He can't be far."
+      ]
+     },
+     {
+      "es": "Puede que no recuerde quién eres.",
+      "en": [
+       "He may not remember who you are.",
+       "He might not remember who you are."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Deducir con modales",
+    "contenido": {
+     "parrafos": [
+      "Estos modales no hablan de obligación sino de **qué tan seguro** está quien habla."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Grado de seguridad",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "must · 90-100 % sí",
+       "texto": "She must be in the garden. (estoy seguro de que está)"
+      },
+      {
+       "etiqueta": "can't · 90-100 % no",
+       "texto": "She can't be his mother. (estoy seguro de que no)"
+      },
+      {
+       "etiqueta": "may / might · 30-50 % sí",
+       "texto": "He may/might be dead."
+      },
+      {
+       "etiqueta": "may / might not · 30-50 % no",
+       "texto": "He may/might not remember who you are."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Con be + -ing (algo en curso)",
+    "contenido": {
+     "items": [
+      {
+       "en": "They are in Ibiza. They must be having a great time.",
+       "es": "Están en Ibiza. Deben de estar pasándolo genial."
+      },
+      {
+       "en": "You might not be eating enough protein.",
+       "es": "Puede que no estés comiendo suficiente proteína."
+      },
+      {
+       "en": "Air pollution may be making people unhappy.",
+       "es": "La contaminación puede estar haciendo infeliz a la gente."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Lo contrario de **must** (deducción) es **can't**, no mustn't.",
+      "Para **quizás** se usa **may/might**, no can.",
+      "Después del modal va el verbo **sin to**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mustn't y can",
+    "contenido": {
+     "texto": "Con este sentido no se usan.",
+     "pares": [
+      {
+       "es": "No puede estar lejos",
+       "mal": "He mustn't be too far.",
+       "bien": "He can't be too far."
+      },
+      {
+       "es": "Puede que esté en casa",
+       "mal": "He can be at home.",
+       "bien": "He might be at home."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

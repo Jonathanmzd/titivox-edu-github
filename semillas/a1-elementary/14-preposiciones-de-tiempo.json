@@ -1,0 +1,412 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "preposiciones-de-tiempo",
+  "nombre_corto": "S14",
+  "titulo": "Preposiciones de tiempo",
+  "descripcion": "At, in y on para decir cuándo: horas, meses, años, días y fechas.",
+  "orden": 14,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las preposiciones de tiempo at (horas, comidas, fiestas, la noche), in (meses, estaciones, años, partes del día) y on (días y fechas). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I wake up ___ 7 o'clock.\", \"opciones\": [\"at\", \"in\", \"on\"], \"correcta\": \"at\", \"pista\": \"una hora\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I wake up ___ 7 o'clock.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "at",
+      "pista": "una hora"
+     },
+     {
+      "frase": "My birthday is ___ April.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "in",
+      "pista": "un mes"
+     },
+     {
+      "frase": "We have a party ___ Saturday.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "un día"
+     },
+     {
+      "frase": "I study ___ the evening.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "in",
+      "pista": "una parte del día"
+     },
+     {
+      "frase": "She sleeps ___ night.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "at",
+      "pista": "la noche"
+     },
+     {
+      "frase": "It is cold ___ winter.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "in",
+      "pista": "una estación"
+     },
+     {
+      "frase": "The test is ___ 15th June.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "una fecha"
+     },
+     {
+      "frase": "We eat ___ lunchtime.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "at",
+      "pista": "una comida"
+     },
+     {
+      "frase": "I see her ___ Friday evening.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "on",
+      "pista": "una parte de un día concreto"
+     },
+     {
+      "frase": "They travel ___ the weekend.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "at",
+      "pista": "el fin de semana"
+     },
+     {
+      "frase": "He was born ___ 1990.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "in",
+      "pista": "un año"
+     },
+     {
+      "frase": "We stay home ___ Christmas.",
+      "opciones": [
+       "at",
+       "in",
+       "on"
+      ],
+      "correcta": "at",
+      "pista": "una fiesta"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me levanto a las siete\", \"en\": \"I get up at seven\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me levanto a las siete",
+      "en": "I get up at seven"
+     },
+     {
+      "es": "Mi cumpleaños es en abril",
+      "en": "My birthday is in April"
+     },
+     {
+      "es": "Tenemos una fiesta el sábado",
+      "en": "We have a party on Saturday"
+     },
+     {
+      "es": "Estudio por la mañana",
+      "en": "I study in the morning"
+     },
+     {
+      "es": "Duermo de noche",
+      "en": "I sleep at night"
+     },
+     {
+      "es": "Hace frío en invierno",
+      "en": "It is cold in winter"
+     },
+     {
+      "es": "El examen es el 15 de junio",
+      "en": "The test is on 15th June"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"De noche\", \"correcta\": \"I sleep at night.\", \"incorrecta\": \"I sleep in the night.\", \"motivo\": \"Con night se usa at, no in: at night.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "De noche",
+      "correcta": "I sleep at night.",
+      "incorrecta": "I sleep in the night.",
+      "motivo": "Con night se usa at, no in: at night."
+     },
+     {
+      "pregunta": "El lunes por la mañana",
+      "correcta": "I work on Monday morning.",
+      "incorrecta": "I work in Monday morning.",
+      "motivo": "Una parte de un día concreto lleva on: on Monday morning."
+     },
+     {
+      "pregunta": "En abril",
+      "correcta": "My birthday is in April.",
+      "incorrecta": "My birthday is on April.",
+      "motivo": "Con los meses se usa in: in April."
+     },
+     {
+      "pregunta": "A las cuatro",
+      "correcta": "I leave at 4 o'clock.",
+      "incorrecta": "I leave in 4 o'clock.",
+      "motivo": "Con las horas se usa at: at 4 o'clock."
+     },
+     {
+      "pregunta": "El próximo fin de semana",
+      "correcta": "Call me next weekend.",
+      "incorrecta": "Call me at next weekend.",
+      "motivo": "Con next y last no se usa preposición."
+     },
+     {
+      "pregunta": "El viernes pasado",
+      "correcta": "I met her last Friday.",
+      "incorrecta": "I met her on last Friday.",
+      "motivo": "Con next y last no se usa preposición."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me levanto a las siete.\", \"en\": [\"I get up at seven.\", \"I get up at 7.\", \"I get up at seven o'clock.\", \"I get up at 7 o'clock.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me levanto a las siete.",
+      "en": [
+       "I get up at seven.",
+       "I get up at 7.",
+       "I get up at seven o'clock.",
+       "I get up at 7 o'clock."
+      ]
+     },
+     {
+      "es": "Mi cumpleaños es en abril.",
+      "en": [
+       "My birthday is in April."
+      ]
+     },
+     {
+      "es": "Tenemos una fiesta el sábado.",
+      "en": [
+       "We have a party on Saturday."
+      ]
+     },
+     {
+      "es": "Estudio por la mañana.",
+      "en": [
+       "I study in the morning."
+      ]
+     },
+     {
+      "es": "Duermo de noche.",
+      "en": [
+       "I sleep at night."
+      ]
+     },
+     {
+      "es": "Llámame el próximo fin de semana.",
+      "en": [
+       "Call me next weekend."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "At, in, on",
+    "contenido": {
+     "parrafos": [
+      "Para decir **cuándo**, se usa **at** para momentos exactos, **in** para periodos largos y **on** para días y fechas."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "AT: momentos exactos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Horas",
+       "texto": "at 4 o'clock  ·  at 10:30  ·  at noon  ·  at midnight"
+      },
+      {
+       "etiqueta": "Comidas",
+       "texto": "at lunchtime  ·  at dinnertime"
+      },
+      {
+       "etiqueta": "Fiestas",
+       "texto": "at Christmas  ·  at Easter  ·  at the weekend"
+      },
+      {
+       "etiqueta": "Expresiones",
+       "texto": "at present  ·  at the moment  ·  at night"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "IN: periodos largos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Meses y estaciones",
+       "texto": "in April  ·  in the summer  ·  in the spring"
+      },
+      {
+       "etiqueta": "Años y décadas",
+       "texto": "in 1990  ·  in the 80s"
+      },
+      {
+       "etiqueta": "Siglos y eras",
+       "texto": "in the 20th century  ·  in the ice age"
+      },
+      {
+       "etiqueta": "Partes del día",
+       "texto": "in the morning  ·  in the afternoon  ·  in the evening"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "ON: días y fechas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Días",
+       "texto": "on Tuesday  ·  on my birthday  ·  on Christmas day"
+      },
+      {
+       "etiqueta": "Fechas",
+       "texto": "on 15th June  ·  on 20th May"
+      },
+      {
+       "etiqueta": "Parte de un día concreto",
+       "texto": "on Monday morning  ·  on Friday evening  ·  on Saturday night"
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Se dice **at night**, pero **in the morning / afternoon / evening**.",
+      "Con **last** y **next** no se usa preposición: **next** weekend, **last** Friday.",
+      "Una parte de un día concreto lleva **on**: **on** Monday morning."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: preposición con next y last",
+    "contenido": {
+     "texto": "Con next y last no se agrega at, in ni on.",
+     "pares": [
+      {
+       "es": "El próximo fin de semana",
+       "mal": "Call me at next weekend.",
+       "bien": "Call me next weekend."
+      },
+      {
+       "es": "El viernes pasado",
+       "mal": "I met her on last Friday.",
+       "bien": "I met her last Friday."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

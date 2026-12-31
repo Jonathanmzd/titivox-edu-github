@@ -1,0 +1,378 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "used-to-vs-would",
+  "nombre_corto": "S18",
+  "titulo": "Used to vs would",
+  "descripcion": "Las dos sirven para hábitos repetidos del pasado; para estados que ya no son, sólo used to.",
+  "orden": 18,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: used to (situaciones o estados que ya no son verdad y acciones repetidas del pasado) frente a would (sólo acciones repetidas del pasado); would no se usa con estados: As a child, I used to be blond (no would be). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"As a child, I ___ blond.\", \"opciones\": [\"used to be\", \"was used\", \"would be\"], \"correcta\": \"used to be\", \"pista\": \"estado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "As a child, I ___ blond.",
+      "opciones": [
+       "used to be",
+       "was used",
+       "would be"
+      ],
+      "correcta": "used to be",
+      "pista": "estado"
+     },
+     {
+      "frase": "I ___ with my mum when I was a child.",
+      "opciones": [
+       "would live",
+       "used to live",
+       "use to live"
+      ],
+      "correcta": "used to live",
+      "pista": "estado"
+     },
+     {
+      "frase": "When I was a child, I ___ skiing every winter.",
+      "opciones": [
+       "was going to",
+       "used to go",
+       "use to go"
+      ],
+      "correcta": "used to go",
+      "pista": "repetido"
+     },
+     {
+      "frase": "From 12 to 16, I ___ dance at weekends.",
+      "opciones": [
+       "would",
+       "used",
+       "use"
+      ],
+      "correcta": "would",
+      "pista": "repetido"
+     },
+     {
+      "frase": "When I was a child, we ___ go shopping every weekend.",
+      "opciones": [
+       "used",
+       "use",
+       "would"
+      ],
+      "correcta": "would",
+      "pista": "repetido"
+     },
+     {
+      "frase": "My teacher would ___ me to shut up every day.",
+      "opciones": [
+       "telling",
+       "tell",
+       "told"
+      ],
+      "correcta": "tell",
+      "pista": "would + verbo"
+     },
+     {
+      "frase": "I ___ have a dog when I was young.",
+      "opciones": [
+       "used to",
+       "would",
+       "use to"
+      ],
+      "correcta": "used to",
+      "pista": "posesión"
+     },
+     {
+      "frase": "She ___ love chocolate, but now she hates it.",
+      "opciones": [
+       "use to",
+       "would",
+       "used to"
+      ],
+      "correcta": "used to",
+      "pista": "estado"
+     },
+     {
+      "frase": "Every summer we ___ visit our grandparents.",
+      "opciones": [
+       "would",
+       "used",
+       "were"
+      ],
+      "correcta": "would",
+      "pista": "repetido"
+     },
+     {
+      "frase": "He ___ like vegetables as a child.",
+      "opciones": [
+       "wouldn't",
+       "didn't use to",
+       "didn't used to"
+      ],
+      "correcta": "didn't use to",
+      "pista": "estado negativo"
+     },
+     {
+      "frase": "They ___ live in Rome.",
+      "opciones": [
+       "use to",
+       "would",
+       "used to"
+      ],
+      "correcta": "used to",
+      "pista": "estado"
+     },
+     {
+      "frase": "On Sundays my dad would ___ pancakes.",
+      "opciones": [
+       "making",
+       "made",
+       "make"
+      ],
+      "correcta": "make",
+      "pista": "would + verbo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"De niño era rubio\", \"en\": \"As a child I used to be blond\"}}]"
+    },
+    "banco": [
+     {
+      "es": "De niño era rubio",
+      "en": "As a child I used to be blond"
+     },
+     {
+      "es": "Vivía con mi madre de niño",
+      "en": "I used to live with my mum as a child"
+     },
+     {
+      "es": "Íbamos de compras cada fin de semana",
+      "en": "We would go shopping every weekend"
+     },
+     {
+      "es": "Iba a esquiar cada invierno",
+      "en": "I used to go skiing every winter"
+     },
+     {
+      "es": "Mi profesor me mandaba callar",
+      "en": "My teacher would tell me to shut up"
+     },
+     {
+      "es": "Tenía un perro de joven",
+      "en": "I used to have a dog when I was young"
+     },
+     {
+      "es": "Cada verano visitábamos a los abuelos",
+      "en": "Every summer we would visit our grandparents"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"De niño era rubio\", \"correcta\": \"As a child, I used to be blond.\", \"incorrecta\": \"As a child, I would be blond.\", \"motivo\": \"Would no se usa con estados como be.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "De niño era rubio",
+      "correcta": "As a child, I used to be blond.",
+      "incorrecta": "As a child, I would be blond.",
+      "motivo": "Would no se usa con estados como be."
+     },
+     {
+      "pregunta": "Vivía con mi madre",
+      "correcta": "I used to live with my mum.",
+      "incorrecta": "I would live with my mum.",
+      "motivo": "Live aquí es una situación, no una acción repetida: used to."
+     },
+     {
+      "pregunta": "Tenía un perro",
+      "correcta": "I used to have a dog.",
+      "incorrecta": "I would have a dog.",
+      "motivo": "Have (tener) es un estado: sólo used to."
+     },
+     {
+      "pregunta": "Íbamos de compras cada fin de semana",
+      "correcta": "We would go shopping every weekend.",
+      "incorrecta": "We would went shopping every weekend.",
+      "motivo": "Después de would va el verbo base."
+     },
+     {
+      "pregunta": "No le gustaban las verduras",
+      "correcta": "He didn't use to like vegetables.",
+      "incorrecta": "He wouldn't like vegetables as a child.",
+      "motivo": "Like es de estado: con used to."
+     },
+     {
+      "pregunta": "Cada verano visitábamos a los abuelos",
+      "correcta": "Every summer we would visit them.",
+      "incorrecta": "Every summer we use to visit them.",
+      "motivo": "En pasado es used to o would; use to sólo va con did."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"De niño era rubio.\", \"en\": [\"As a child, I used to be blond.\", \"When I was a child, I used to be blond.\", \"As a child I used to be blond.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "De niño era rubio.",
+      "en": [
+       "As a child, I used to be blond.",
+       "When I was a child, I used to be blond.",
+       "As a child I used to be blond."
+      ]
+     },
+     {
+      "es": "Vivía con mi madre cuando era niño.",
+      "en": [
+       "I used to live with my mum when I was a child.",
+       "I used to live with my mom when I was a child."
+      ]
+     },
+     {
+      "es": "Cuando era niño, iba a esquiar todos los inviernos.",
+      "en": [
+       "When I was a child, I used to go skiing every winter.",
+       "When I was a child, I would go skiing every winter."
+      ]
+     },
+     {
+      "es": "Cuando era niño, íbamos de compras cada fin de semana.",
+      "en": [
+       "When I was a child, we would go shopping every weekend.",
+       "When I was a child, we used to go shopping every weekend."
+      ]
+     },
+     {
+      "es": "Tenía un perro cuando era joven.",
+      "en": [
+       "I used to have a dog when I was young."
+      ]
+     },
+     {
+      "es": "Cada verano visitábamos a nuestros abuelos.",
+      "en": [
+       "Every summer we would visit our grandparents.",
+       "Every summer we used to visit our grandparents."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos formas para el pasado",
+    "contenido": {
+     "parrafos": [
+      "**Used to** y **would** hablan de lo que pasaba **repetidamente** en el pasado. Pero para **estados** que ya no son verdad, **sólo used to**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "used to",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Estados que ya no son",
+       "texto": "As a child, I used to be blond. · I used to live with my mum."
+      },
+      {
+       "etiqueta": "Acciones repetidas",
+       "texto": "When I was a child, I used to go skiing every winter."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "would",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sólo acciones repetidas",
+       "texto": "When I was a child, we would go shopping every weekend."
+      },
+      {
+       "etiqueta": "Ejemplo",
+       "texto": "My 5th-grade teacher would tell me to shut up at the beginning of every class."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para elegir",
+    "contenido": {
+     "items": [
+      "¿Es un **estado** (be, have, live, like, love)? → **used to**.",
+      "¿Es una **acción repetida**? → used to o would.",
+      "**Would** suele usarse una vez que ya está claro que se habla del pasado."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: would con estados",
+    "contenido": {
+     "texto": "Would no sirve para estados.",
+     "pares": [
+      {
+       "es": "Era rubio",
+       "mal": "I would be blond.",
+       "bien": "I used to be blond."
+      },
+      {
+       "es": "Tenía un perro",
+       "mal": "I would have a dog.",
+       "bien": "I used to have a dog."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

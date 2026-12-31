@@ -1,0 +1,397 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "oraciones-de-relativo-b1",
+  "nombre_corto": "S40",
+  "titulo": "Oraciones de relativo",
+  "descripcion": "Especificativas y explicativas; who, which, that, whose, where, when y why.",
+  "orden": 40,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las oraciones de relativo especificativas (sin comas, información necesaria, se puede usar that y omitir el pronombre si es objeto) y explicativas (entre comas, información extra, sin that y sin omitir), y los relativos who/that (personas), which/that (cosas), whose (posesión), where (lugar), when (tiempo) y why (razón). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"That's the man ___ stole the money.\", \"opciones\": [\"who\", \"which\", \"whose\"], \"correcta\": \"who\", \"pista\": \"persona · sujeto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "That's the man ___ stole the money.",
+      "opciones": [
+       "who",
+       "which",
+       "whose"
+      ],
+      "correcta": "who",
+      "pista": "persona · sujeto"
+     },
+     {
+      "frase": "That's the dog ___ attacked me.",
+      "opciones": [
+       "which",
+       "who",
+       "whose"
+      ],
+      "correcta": "which",
+      "pista": "animal"
+     },
+     {
+      "frase": "This is the story of a man ___ ideas saved lives.",
+      "opciones": [
+       "who",
+       "which",
+       "whose"
+      ],
+      "correcta": "whose",
+      "pista": "posesión"
+     },
+     {
+      "frase": "We went to the restaurant ___ we had met.",
+      "opciones": [
+       "which",
+       "where",
+       "when"
+      ],
+      "correcta": "where",
+      "pista": "lugar"
+     },
+     {
+      "frase": "I'll never forget the day ___ I met him.",
+      "opciones": [
+       "where",
+       "when",
+       "which"
+      ],
+      "correcta": "when",
+      "pista": "tiempo"
+     },
+     {
+      "frase": "That was the reason ___ I didn't call you.",
+      "opciones": [
+       "which",
+       "where",
+       "why"
+      ],
+      "correcta": "why",
+      "pista": "razón"
+     },
+     {
+      "frase": "My brother, ___ lives in Ontario, is older.",
+      "opciones": [
+       "who",
+       "that",
+       "which"
+      ],
+      "correcta": "who",
+      "pista": "explicativa"
+     },
+     {
+      "frase": "These bikes, ___ cost a fortune, are made in Japan.",
+      "opciones": [
+       "who",
+       "which",
+       "that"
+      ],
+      "correcta": "which",
+      "pista": "explicativa · cosa"
+     },
+     {
+      "frase": "Do you like the song ___ I wrote?",
+      "opciones": [
+       "who",
+       "whose",
+       "that"
+      ],
+      "correcta": "that",
+      "pista": "especificativa"
+     },
+     {
+      "frase": "I'll wear the trousers ___ I bought in Paris.",
+      "opciones": [
+       "which",
+       "who",
+       "where"
+      ],
+      "correcta": "which",
+      "pista": "cosa · objeto"
+     },
+     {
+      "frase": "I didn't know the man ___ was there.",
+      "opciones": [
+       "which",
+       "whose",
+       "who"
+      ],
+      "correcta": "who",
+      "pista": "persona"
+     },
+     {
+      "frase": "The film, ___ title is unknown, will be set in the 60s.",
+      "opciones": [
+       "which",
+       "who",
+       "whose"
+      ],
+      "correcta": "whose",
+      "pista": "posesión"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ese es el hombre que robó el dinero\", \"en\": \"That's the man who stole the money\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ese es el hombre que robó el dinero",
+      "en": "That's the man who stole the money"
+     },
+     {
+      "es": "Ese es el perro que me atacó",
+      "en": "That's the dog which attacked me"
+     },
+     {
+      "es": "Un hombre cuyas ideas salvaron vidas",
+      "en": "A man whose ideas saved lives"
+     },
+     {
+      "es": "Fuimos al restaurante donde nos conocimos",
+      "en": "We went to the restaurant where we met"
+     },
+     {
+      "es": "Nunca olvidaré el día en que lo conocí",
+      "en": "I'll never forget the day when I met him"
+     },
+     {
+      "es": "¿Te gusta la canción que escribí?",
+      "en": "Do you like the song I wrote?"
+     },
+     {
+      "es": "El hombre que vi era alto",
+      "en": "The man I saw was tall"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Estas bicis, que cuestan una fortuna,\", \"correcta\": \"These bikes, which cost a fortune, are Japanese.\", \"incorrecta\": \"These bikes, that cost a fortune, are Japanese.\", \"motivo\": \"En una explicativa (entre comas) no se usa that.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Estas bicis, que cuestan una fortuna,",
+      "correcta": "These bikes, which cost a fortune, are Japanese.",
+      "incorrecta": "These bikes, that cost a fortune, are Japanese.",
+      "motivo": "En una explicativa (entre comas) no se usa that."
+     },
+     {
+      "pregunta": "El hombre que robó el dinero",
+      "correcta": "That's the man who stole the money.",
+      "incorrecta": "That's the man which stole the money.",
+      "motivo": "Para personas se usa who o that, no which."
+     },
+     {
+      "pregunta": "Un hombre cuyas ideas...",
+      "correcta": "A man whose ideas saved lives.",
+      "incorrecta": "A man who his ideas saved lives.",
+      "motivo": "Para la posesión se usa whose."
+     },
+     {
+      "pregunta": "El restaurante donde nos conocimos",
+      "correcta": "The restaurant where we met.",
+      "incorrecta": "The restaurant which we met.",
+      "motivo": "Para un lugar se usa where."
+     },
+     {
+      "pregunta": "Me presentaron a John, que me cayó bien",
+      "correcta": "They introduced me to John, who I liked.",
+      "incorrecta": "They introduced me to John, I liked.",
+      "motivo": "En una explicativa no se puede omitir who/which."
+     },
+     {
+      "pregunta": "La canción que escribí",
+      "correcta": "The song I wrote.",
+      "incorrecta": "The song I wrote it.",
+      "motivo": "El relativo ya es el objeto: no se repite it."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ese es el hombre que robó el dinero.\", \"en\": [\"That's the man who stole the money.\", \"That's the man that stole the money.\", \"That is the man who stole the money.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ese es el hombre que robó el dinero.",
+      "en": [
+       "That's the man who stole the money.",
+       "That's the man that stole the money.",
+       "That is the man who stole the money."
+      ]
+     },
+     {
+      "es": "Esta es la historia de un hombre cuyas ideas salvaron muchas vidas.",
+      "en": [
+       "This is the story of a man whose ideas saved lots of lives.",
+       "This is the story of a man whose ideas saved many lives."
+      ]
+     },
+     {
+      "es": "Fuimos al restaurante donde nos conocimos.",
+      "en": [
+       "We went to the restaurant where we had met.",
+       "We went to the restaurant where we met."
+      ]
+     },
+     {
+      "es": "Nunca olvidaré el día en que lo conocí.",
+      "en": [
+       "I'll never forget the day when I first met him.",
+       "I'll never forget the day I met him.",
+       "I will never forget the day when I met him.",
+       "I'll never forget the day when I met him."
+      ]
+     },
+     {
+      "es": "Mi hermano, que vive en Ontario, es mayor.",
+      "en": [
+       "My brother, who lives in Ontario, is older."
+      ]
+     },
+     {
+      "es": "¿Te gusta la canción que escribí?",
+      "en": [
+       "Do you like the song that I wrote?",
+       "Do you like the song I wrote?",
+       "Do you like the song which I wrote?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dar información sobre algo",
+    "contenido": {
+     "parrafos": [
+      "Las oraciones de relativo añaden información sobre una persona, cosa, lugar o momento. Pueden ser **especificativas** (necesarias) o **explicativas** (extra, entre comas)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Especificativa o explicativa",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Especificativa · sin comas",
+       "texto": "I called my brother who lives in Ontario. (tengo más de un hermano)"
+      },
+      {
+       "etiqueta": "Puede usar that y omitirse si es objeto",
+       "texto": "That's the man (who/that) I like."
+      },
+      {
+       "etiqueta": "Explicativa · entre comas",
+       "texto": "My brother, who lives in Ontario, is older. (sólo tengo uno)"
+      },
+      {
+       "etiqueta": "Sin that y sin omitir",
+       "texto": "These bikes, which cost a fortune, are made in Japan."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pronombres y adverbios relativos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "who / that",
+       "texto": "personas · That's the man who stole the money."
+      },
+      {
+       "etiqueta": "which / that",
+       "texto": "cosas y animales · That's the dog which attacked me."
+      },
+      {
+       "etiqueta": "whose",
+       "texto": "posesión · a man whose ideas saved lives"
+      },
+      {
+       "etiqueta": "where · when · why",
+       "texto": "lugar · tiempo · razón"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**That** no va **entre comas**.",
+      "El relativo **sujeto** (antes del verbo) **no** se puede omitir.",
+      "El relativo **objeto** (antes de sujeto + verbo) se puede omitir en las especificativas."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: repetir el objeto",
+    "contenido": {
+     "texto": "El relativo ya ocupa el lugar del objeto.",
+     "pares": [
+      {
+       "es": "La canción que escribí",
+       "mal": "the song that I wrote it",
+       "bien": "the song that I wrote"
+      },
+      {
+       "es": "El hombre que vi",
+       "mal": "the man who I saw him",
+       "bien": "the man who I saw"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

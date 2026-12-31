@@ -1,0 +1,387 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "alternativas-a-if",
+  "nombre_corto": "S14",
+  "titulo": "Alternativas a if",
+  "descripcion": "Unless, in case, whether or not, even if, as long as, provided that, on condition that, suppose.",
+  "orden": 14,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las alternativas a if: unless (= if not), in case (= por si acaso, porque algo podría pasar), whether or not (pase lo que pase entre dos posibilidades), even if (más enfático), as long as / provided (that) / providing (that) / on condition (that) / only if (para recalcar la condición) y suppose/supposing (imaginar una situación). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I won't go to the party ___ you go too.\", \"opciones\": [\"even if\", \"in case\", \"unless\"], \"correcta\": \"unless\", \"pista\": \"= if not\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I won't go to the party ___ you go too.",
+      "opciones": [
+       "even if",
+       "in case",
+       "unless"
+      ],
+      "correcta": "unless",
+      "pista": "= if not"
+     },
+     {
+      "frase": "I'll take an umbrella ___ it rains.",
+      "opciones": [
+       "as long as",
+       "unless",
+       "in case"
+      ],
+      "correcta": "in case",
+      "pista": "por si acaso"
+     },
+     {
+      "frase": "I'll help him ___ he needs me.",
+      "opciones": [
+       "whether or not",
+       "in case",
+       "unless"
+      ],
+      "correcta": "whether or not",
+      "pista": "en los dos casos"
+     },
+     {
+      "frase": "___ you apologise, he'll never forgive you.",
+      "opciones": [
+       "In case",
+       "Unless",
+       "Even if"
+      ],
+      "correcta": "Even if",
+      "pista": "con énfasis"
+     },
+     {
+      "frase": "I'll tell you ___ you can keep the secret.",
+      "opciones": [
+       "as long as",
+       "unless",
+       "even if"
+      ],
+      "correcta": "as long as",
+      "pista": "con tal de que"
+     },
+     {
+      "frase": "I'll lend you the money ___ you pay me back.",
+      "opciones": [
+       "in case",
+       "provided that",
+       "unless"
+      ],
+      "correcta": "provided that",
+      "pista": "con la condición"
+     },
+     {
+      "frase": "I'll lend it on ___ that you pay me back.",
+      "opciones": [
+       "conditional",
+       "conditions",
+       "condition"
+      ],
+      "correcta": "condition",
+      "pista": "on condition"
+     },
+     {
+      "frase": "___ I got a job, I couldn't travel with you.",
+      "opciones": [
+       "Supposing",
+       "Even",
+       "Unless"
+      ],
+      "correcta": "Supposing",
+      "pista": "imaginar"
+     },
+     {
+      "frase": "___ she doesn't believe you, what would you do?",
+      "opciones": [
+       "Provided",
+       "Unless",
+       "Suppose"
+      ],
+      "correcta": "Suppose",
+      "pista": "imaginar"
+     },
+     {
+      "frase": "You can't come in ___ you have a ticket.",
+      "opciones": [
+       "unless",
+       "if",
+       "in case"
+      ],
+      "correcta": "unless",
+      "pista": "si no"
+     },
+     {
+      "frase": "Write it down ___ you forget.",
+      "opciones": [
+       "unless",
+       "provided",
+       "in case"
+      ],
+      "correcta": "in case",
+      "pista": "por si acaso"
+     },
+     {
+      "frase": "Only ___ you can keep the secret will I tell you.",
+      "opciones": [
+       "if",
+       "unless",
+       "in case"
+      ],
+      "correcta": "if",
+      "pista": "sólo si"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No iré a menos que vayas tú\", \"en\": \"I won't go unless you go too\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No iré a menos que vayas tú",
+      "en": "I won't go unless you go too"
+     },
+     {
+      "es": "Llevaré paraguas por si llueve",
+      "en": "I'll take an umbrella in case it rains"
+     },
+     {
+      "es": "Lo ayudaré lo necesite o no",
+      "en": "I'll help him whether or not he needs me"
+     },
+     {
+      "es": "Aunque te disculpes no te perdonará",
+      "en": "Even if you apologise he won't forgive you"
+     },
+     {
+      "es": "Te lo diré si guardas el secreto",
+      "en": "I'll tell you as long as you keep the secret"
+     },
+     {
+      "es": "Te presto el dinero si me lo devuelves",
+      "en": "I'll lend you money provided you pay me back"
+     },
+     {
+      "es": "Supón que no te cree",
+      "en": "Suppose she doesn't believe you"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Por si llueve\", \"correcta\": \"I'll take an umbrella in case it rains.\", \"incorrecta\": \"I'll take an umbrella in case it will rain.\", \"motivo\": \"Después de in case va el presente.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Por si llueve",
+      "correcta": "I'll take an umbrella in case it rains.",
+      "incorrecta": "I'll take an umbrella in case it will rain.",
+      "motivo": "Después de in case va el presente."
+     },
+     {
+      "pregunta": "A menos que vengas",
+      "correcta": "I won't go unless you come.",
+      "incorrecta": "I won't go unless you don't come.",
+      "motivo": "Unless ya significa if not: no se añade otra negación."
+     },
+     {
+      "pregunta": "Llevo paraguas por si acaso llueve",
+      "correcta": "I'll take it in case it rains.",
+      "incorrecta": "I'll take it if it rains.",
+      "motivo": "If: sólo si llueve. In case: porque podría llover."
+     },
+     {
+      "pregunta": "Aunque te disculpes",
+      "correcta": "Even if you apologise, he won't forgive you.",
+      "incorrecta": "Even you apologise, he won't forgive you.",
+      "motivo": "Falta if: even if."
+     },
+     {
+      "pregunta": "Con tal de que me lo devuelvas",
+      "correcta": "provided that you pay me back",
+      "incorrecta": "provided that you will pay me back",
+      "motivo": "Después de provided (that) va el presente."
+     },
+     {
+      "pregunta": "Lo necesite o no",
+      "correcta": "whether or not he needs me",
+      "incorrecta": "whether or no he needs me",
+      "motivo": "La expresión es whether or not."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"No iré a la fiesta a menos que vayas tú también.\", \"en\": [\"I won't go to the party unless you go too.\", \"I will not go to the party unless you go too.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "No iré a la fiesta a menos que vayas tú también.",
+      "en": [
+       "I won't go to the party unless you go too.",
+       "I will not go to the party unless you go too."
+      ]
+     },
+     {
+      "es": "Llevaré un paraguas por si llueve.",
+      "en": [
+       "I'll take an umbrella in case it rains.",
+       "I will take an umbrella in case it rains."
+      ]
+     },
+     {
+      "es": "Lo ayudaré, me necesite o no.",
+      "en": [
+       "I'll help him whether or not he needs me.",
+       "I'll help him whether he needs me or not."
+      ]
+     },
+     {
+      "es": "Aunque te disculpes, nunca te perdonará.",
+      "en": [
+       "Even if you apologise, he'll never forgive you.",
+       "Even if you apologize, he'll never forgive you.",
+       "Even if you apologise, he will never forgive you."
+      ]
+     },
+     {
+      "es": "Te prestaré el dinero con la condición de que me lo devuelvas.",
+      "en": [
+       "I'll lend you the money provided that you pay me back.",
+       "I'll lend you the money on condition that you pay me back.",
+       "I'll lend you the money as long as you pay me back."
+      ]
+     },
+     {
+      "es": "Supón que no te cree, ¿qué harías entonces?",
+      "en": [
+       "Suppose she doesn't believe you, what would you do then?",
+       "Supposing she doesn't believe you, what would you do then?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Más allá de if",
+    "contenido": {
+     "parrafos": [
+      "Varias expresiones funcionan como **if** pero añaden un matiz: negación, precaución, énfasis o una condición estricta."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Los matices",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "unless = if not",
+       "texto": "I won't go to the party unless you go too."
+      },
+      {
+       "etiqueta": "in case = porque podría pasar",
+       "texto": "I'll take an umbrella in case it rains. (≠ if it rains: sólo si llueve)"
+      },
+      {
+       "etiqueta": "whether or not",
+       "texto": "I'll help him whether or not he needs me. (en los dos casos)"
+      },
+      {
+       "etiqueta": "even if = whether or not, con énfasis",
+       "texto": "Even if you apologise, he'll never forgive you."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Condición y suposición",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "as long as · provided / providing (that) · on condition (that) · only if",
+       "texto": "recalcan la condición · I'll tell you as long as you can keep the secret."
+      },
+      {
+       "etiqueta": "suppose / supposing",
+       "texto": "imaginar una situación · Supposing I got a job, I wouldn't be able to travel with you."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Todas van con **presente** para el futuro, nunca will.",
+      "**Unless** ya es negativo: no se añade otra negación."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: doble negación con unless",
+    "contenido": {
+     "texto": "Unless equivale a if not.",
+     "pares": [
+      {
+       "es": "A menos que no venga",
+       "mal": "unless he doesn't come",
+       "bien": "unless he comes"
+      },
+      {
+       "es": "Por si llueve",
+       "mal": "in case it will rain",
+       "bien": "in case it rains"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

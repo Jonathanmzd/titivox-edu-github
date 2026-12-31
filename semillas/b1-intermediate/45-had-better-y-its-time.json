@@ -1,0 +1,391 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "had-better-y-its-time",
+  "nombre_corto": "S45",
+  "titulo": "Had better e It's time",
+  "descripcion": "Consejo fuerte con had better (+ verbo sin to) e It's time to / It's time + sujeto + pasado.",
+  "orden": 45,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: had better + infinitivo sin to ('d better, had better not) para consejos fuertes o advertencias en presente o futuro, e it's time + to-infinitivo (o for + persona + to) y it's time + sujeto + pasado simple para decir que algo ya debería hacerse. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"It's freezing. You'd better ___ a coat.\", \"opciones\": [\"to wear\", \"wear\", \"wearing\"], \"correcta\": \"wear\", \"pista\": \"+ verbo sin to\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "It's freezing. You'd better ___ a coat.",
+      "opciones": [
+       "to wear",
+       "wear",
+       "wearing"
+      ],
+      "correcta": "wear",
+      "pista": "+ verbo sin to"
+     },
+     {
+      "frase": "We'd better ___ now to catch the train.",
+      "opciones": [
+       "to leave",
+       "left",
+       "leave"
+      ],
+      "correcta": "leave",
+      "pista": "+ verbo sin to"
+     },
+     {
+      "frase": "You'd better ___ say a word about this.",
+      "opciones": [
+       "not",
+       "don't",
+       "no"
+      ],
+      "correcta": "not",
+      "pista": "negativa"
+     },
+     {
+      "frase": "I'd better not ___ to lock the door.",
+      "opciones": [
+       "to forget",
+       "forgetting",
+       "forget"
+      ],
+      "correcta": "forget",
+      "pista": "+ verbo sin to"
+     },
+     {
+      "frase": "It's time ___ go to bed.",
+      "opciones": [
+       "that",
+       "for",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "+ to"
+     },
+     {
+      "frase": "It's time for you ___ go to the doctor.",
+      "opciones": [
+       "for",
+       "that",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "for + persona + to"
+     },
+     {
+      "frase": "It's time you ___ to the doctor.",
+      "opciones": [
+       "will go",
+       "go",
+       "went"
+      ],
+      "correcta": "went",
+      "pista": "+ pasado"
+     },
+     {
+      "frase": "It's time you ___ me what you owe me.",
+      "opciones": [
+       "will pay",
+       "paid",
+       "pay"
+      ],
+      "correcta": "paid",
+      "pista": "+ pasado"
+     },
+     {
+      "frase": "You ___ better hurry or you'll be late.",
+      "opciones": [
+       "would",
+       "had",
+       "have"
+      ],
+      "correcta": "had",
+      "pista": "had better"
+     },
+     {
+      "frase": "It's late. It's time we ___ home.",
+      "opciones": [
+       "going",
+       "go",
+       "went"
+      ],
+      "correcta": "went",
+      "pista": "+ pasado"
+     },
+     {
+      "frase": "You'd better ___ your homework.",
+      "opciones": [
+       "did",
+       "to do",
+       "do"
+      ],
+      "correcta": "do",
+      "pista": "+ verbo sin to"
+     },
+     {
+      "frase": "It's time ___ the kids to sleep.",
+      "opciones": [
+       "of",
+       "for",
+       "to"
+      ],
+      "correcta": "for",
+      "pista": "for + persona"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Hace mucho frío mejor ponte un abrigo\", \"en\": \"It's freezing you'd better wear a coat\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Hace mucho frío mejor ponte un abrigo",
+      "en": "It's freezing you'd better wear a coat"
+     },
+     {
+      "es": "Mejor nos vamos ya",
+      "en": "We'd better leave now"
+     },
+     {
+      "es": "Mejor no digas nada",
+      "en": "You'd better not say anything"
+     },
+     {
+      "es": "Es hora de irse a la cama",
+      "en": "It's time to go to bed"
+     },
+     {
+      "es": "Ya es hora de que vayas al médico",
+      "en": "It's time you went to the doctor"
+     },
+     {
+      "es": "Mejor no olvido cerrar la puerta",
+      "en": "I'd better not forget to lock the door"
+     },
+     {
+      "es": "Es hora de que los niños duerman",
+      "en": "It's time for the kids to sleep"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Mejor ponte un abrigo\", \"correcta\": \"You'd better wear a coat.\", \"incorrecta\": \"You'd better to wear a coat.\", \"motivo\": \"Después de had better va el verbo sin to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Mejor ponte un abrigo",
+      "correcta": "You'd better wear a coat.",
+      "incorrecta": "You'd better to wear a coat.",
+      "motivo": "Después de had better va el verbo sin to."
+     },
+     {
+      "pregunta": "Mejor no digas nada",
+      "correcta": "You'd better not say anything.",
+      "incorrecta": "You'd better don't say anything.",
+      "motivo": "La negativa es had better not + verbo."
+     },
+     {
+      "pregunta": "Ya es hora de que vayas al médico",
+      "correcta": "It's time you went to the doctor.",
+      "incorrecta": "It's time you go to the doctor.",
+      "motivo": "It's time + sujeto va con pasado simple."
+     },
+     {
+      "pregunta": "Es hora de dormir",
+      "correcta": "It's time to go to bed.",
+      "incorrecta": "It's time going to bed.",
+      "motivo": "It's time va con to + verbo."
+     },
+     {
+      "pregunta": "Mejor nos vamos",
+      "correcta": "We'd better leave.",
+      "incorrecta": "We'd better leaving.",
+      "motivo": "Had better + verbo base."
+     },
+     {
+      "pregunta": "Mejor hazlo ahora",
+      "correcta": "You had better do it now.",
+      "incorrecta": "You have better do it now.",
+      "motivo": "La expresión es had better, aunque hable del presente."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Hace mucho frío. Mejor ponte un abrigo.\", \"en\": [\"It's freezing. You'd better wear a coat.\", \"It's freezing. You had better wear a coat.\", \"It's very cold. You'd better wear a coat.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Hace mucho frío. Mejor ponte un abrigo.",
+      "en": [
+       "It's freezing. You'd better wear a coat.",
+       "It's freezing. You had better wear a coat.",
+       "It's very cold. You'd better wear a coat."
+      ]
+     },
+     {
+      "es": "Mejor nos vamos ya si queremos alcanzar el tren.",
+      "en": [
+       "We'd better leave now if we want to catch the train.",
+       "We had better leave now if we want to catch the train."
+      ]
+     },
+     {
+      "es": "Mejor no digas ni una palabra de esto.",
+      "en": [
+       "You'd better not say a word about this.",
+       "You had better not say a word about this."
+      ]
+     },
+     {
+      "es": "Es hora de irse a la cama.",
+      "en": [
+       "It's time to go to bed.",
+       "It is time to go to bed."
+      ]
+     },
+     {
+      "es": "Ya es hora de que vayas al médico.",
+      "en": [
+       "It's time you went to the doctor.",
+       "It's time for you to go to the doctor."
+      ]
+     },
+     {
+      "es": "Ya es hora de que me pagues lo que me debes.",
+      "en": [
+       "It's time you paid me what you owe me.",
+       "It is time you paid me what you owe me."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Consejo fuerte y ya es hora",
+    "contenido": {
+     "parrafos": [
+      "**Had better** da un **consejo fuerte** o una **advertencia**. **It's time** dice que **ya debería** hacerse algo."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "had better",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Forma",
+       "texto": "had better + verbo sin to · You'd better do · You'd better not do"
+      },
+      {
+       "etiqueta": "Consejo fuerte",
+       "texto": "It's freezing. You'd better wear a coat."
+      },
+      {
+       "etiqueta": "Advertencia",
+       "texto": "We'd better leave now if we want to catch the train."
+      },
+      {
+       "etiqueta": "Tiempo",
+       "texto": "presente o futuro, nunca pasado"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "It's time",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "+ to + verbo",
+       "texto": "It's time to go to bed."
+      },
+      {
+       "etiqueta": "+ for + persona + to",
+       "texto": "It's time for you to go to the doctor."
+      },
+      {
+       "etiqueta": "+ sujeto + pasado simple",
+       "texto": "It's time you went to the doctor. (crítica o queja)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**'d better** es **had better**, aunque hable de ahora.",
+      "Sin **to** después de had better.",
+      "**It's time you went**: el pasado aquí habla del **presente**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: to después de had better",
+    "contenido": {
+     "texto": "Had better va con el verbo base.",
+     "pares": [
+      {
+       "es": "Mejor vete",
+       "mal": "You'd better to go.",
+       "bien": "You'd better go."
+      },
+      {
+       "es": "Mejor no lo hagas",
+       "mal": "You'd better don't do it.",
+       "bien": "You'd better not do it."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

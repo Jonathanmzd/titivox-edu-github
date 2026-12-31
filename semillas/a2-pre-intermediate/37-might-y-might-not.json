@@ -1,0 +1,377 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "might-y-might-not",
+  "nombre_corto": "S37",
+  "titulo": "Might y might not",
+  "descripcion": "Hablar de lo que quizá es verdad o quizá pase: might + verbo, might not + verbo.",
+  "orden": 37,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: might y might not para posibilidades: might + infinitivo (She might be in the garden, They might win) y might not + infinitivo (It might not rain); igual para todas las personas, sin -s ni to. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She ___ be in the garden.\", \"opciones\": [\"might\", \"mights\", \"might to\"], \"correcta\": \"might\", \"pista\": \"quizá está\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She ___ be in the garden.",
+      "opciones": [
+       "might",
+       "mights",
+       "might to"
+      ],
+      "correcta": "might",
+      "pista": "quizá está"
+     },
+     {
+      "frase": "They ___ win the competition.",
+      "opciones": [
+       "might",
+       "mights",
+       "would"
+      ],
+      "correcta": "might",
+      "pista": "quizá ganen"
+     },
+     {
+      "frase": "I ___ go for a run this afternoon.",
+      "opciones": [
+       "might",
+       "mights",
+       "will"
+      ],
+      "correcta": "might",
+      "pista": "quizá vaya"
+     },
+     {
+      "frase": "It ___ not rain this afternoon.",
+      "opciones": [
+       "might",
+       "mights",
+       "doesn't"
+      ],
+      "correcta": "might",
+      "pista": "quizá no llueva"
+     },
+     {
+      "frase": "He might ___ another great job.",
+      "opciones": [
+       "find",
+       "finds",
+       "to find"
+      ],
+      "correcta": "find",
+      "pista": "después de might"
+     },
+     {
+      "frase": "I might not ___ to the party.",
+      "opciones": [
+       "come",
+       "comes",
+       "to come"
+      ],
+      "correcta": "come",
+      "pista": "después de might not"
+     },
+     {
+      "frase": "He ___ not go to work tomorrow.",
+      "opciones": [
+       "might",
+       "mights",
+       "does"
+      ],
+      "correcta": "might",
+      "pista": "quizá no vaya"
+     },
+     {
+      "frase": "She might ___ to the conference.",
+      "opciones": [
+       "come",
+       "comes",
+       "to come"
+      ],
+      "correcta": "come",
+      "pista": "después de might"
+     },
+     {
+      "frase": "We ___ be late.",
+      "opciones": [
+       "might",
+       "mights",
+       "are"
+      ],
+      "correcta": "might",
+      "pista": "quizá lleguemos tarde"
+     },
+     {
+      "frase": "It ___ be true.",
+      "opciones": [
+       "might",
+       "mights",
+       "does"
+      ],
+      "correcta": "might",
+      "pista": "quizá sea verdad"
+     },
+     {
+      "frase": "They might not ___ it.",
+      "opciones": [
+       "like",
+       "likes",
+       "to like"
+      ],
+      "correcta": "like",
+      "pista": "después de might not"
+     },
+     {
+      "frase": "You ___ need help.",
+      "opciones": [
+       "might",
+       "mights",
+       "are"
+      ],
+      "correcta": "might",
+      "pista": "quizá necesites"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Quizá esté en el jardín\", \"en\": \"She might be in the garden\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Quizá esté en el jardín",
+      "en": "She might be in the garden"
+     },
+     {
+      "es": "Quizá ganen la competencia este año",
+      "en": "They might win the competition this year"
+     },
+     {
+      "es": "Quizá vaya a correr esta tarde",
+      "en": "I might go for a run this afternoon"
+     },
+     {
+      "es": "Quizá venga a la conferencia",
+      "en": "She might come to the conference"
+     },
+     {
+      "es": "Quizá no llueva esta tarde",
+      "en": "It might not rain this afternoon"
+     },
+     {
+      "es": "Quizá él no encuentre otro gran trabajo",
+      "en": "He might not find another great job"
+     },
+     {
+      "es": "Quizá no vaya a la fiesta",
+      "en": "I might not come to the party"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Quizá esté en el jardín\", \"correcta\": \"She might be in the garden.\", \"incorrecta\": \"She mights be in the garden.\", \"motivo\": \"Might no cambia: no lleva -s con he, she ni it.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Quizá esté en el jardín",
+      "correcta": "She might be in the garden.",
+      "incorrecta": "She mights be in the garden.",
+      "motivo": "Might no cambia: no lleva -s con he, she ni it."
+     },
+     {
+      "pregunta": "Quizá venga",
+      "correcta": "She might come.",
+      "incorrecta": "She might to come.",
+      "motivo": "Después de might el verbo va sin to."
+     },
+     {
+      "pregunta": "Quizá no llueva",
+      "correcta": "It might not rain.",
+      "incorrecta": "It doesn't might rain.",
+      "motivo": "Might ya tiene su negativa: might not, sin doesn't."
+     },
+     {
+      "pregunta": "Quizá no vaya",
+      "correcta": "He might not go to work.",
+      "incorrecta": "He might not goes to work.",
+      "motivo": "Después de might not el verbo va sin -s."
+     },
+     {
+      "pregunta": "Quizá ganen",
+      "correcta": "They might win.",
+      "incorrecta": "They might winning.",
+      "motivo": "Después de might el verbo va en infinitivo, sin -ing."
+     },
+     {
+      "pregunta": "Quizá venga a la fiesta",
+      "correcta": "I might come to the party.",
+      "incorrecta": "I might coming to the party.",
+      "motivo": "Después de might el verbo va en infinitivo, sin -ing."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Quizá esté en el jardín.\", \"en\": [\"She might be in the garden.\", \"He might be in the garden.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Quizá esté en el jardín.",
+      "en": [
+       "She might be in the garden.",
+       "He might be in the garden."
+      ]
+     },
+     {
+      "es": "Quizá ganen la competencia este año.",
+      "en": [
+       "They might win the competition this year.",
+       "They might win the competition this year."
+      ]
+     },
+     {
+      "es": "Quizá vaya a correr esta tarde.",
+      "en": [
+       "I might go for a run this afternoon.",
+       "I might go running this afternoon."
+      ]
+     },
+     {
+      "es": "Quizá venga a la conferencia.",
+      "en": [
+       "She might come to the conference.",
+       "He might come to the conference."
+      ]
+     },
+     {
+      "es": "Quizá no llueva esta tarde.",
+      "en": [
+       "It might not rain this afternoon."
+      ]
+     },
+     {
+      "es": "Quizá no vaya a la fiesta.",
+      "en": [
+       "I might not come to the party.",
+       "I might not go to the party."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Quizá",
+    "contenido": {
+     "parrafos": [
+      "**Might** habla de lo que **quizá es verdad** o **quizá pase**. Es igual para todas las personas y el verbo que le sigue va **sin to y sin -s**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Might",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Quizá algo es o será verdad",
+       "texto": "“Where's Susan?” “She might be in the garden.”  ·  They might win the competition this year."
+      },
+      {
+       "etiqueta": "Quizá alguien haga algo",
+       "texto": "I might go for a run this afternoon.  ·  She might come to the conference."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Might not",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Quizá algo no es o no será verdad",
+       "texto": "The sky is clearing up. It might not rain this afternoon.  ·  He might not find another great job."
+      },
+      {
+       "etiqueta": "Quizá alguien no haga algo",
+       "texto": "I might not come to the party.  ·  He might not go to work tomorrow."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Might** no cambia con he, she, it: **she might go**, no she mights.",
+      "Después de might va el verbo **sin to**: I might **come**.",
+      "La negativa es **might not**; **no se usa don't ni doesn't**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: doesn't might",
+    "contenido": {
+     "texto": "Might ya hace sola la negativa.",
+     "pares": [
+      {
+       "es": "Quizá no llueva",
+       "mal": "It doesn't might rain.",
+       "bien": "It might not rain."
+      },
+      {
+       "es": "Quizá venga",
+       "mal": "She might to come.",
+       "bien": "She might come."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

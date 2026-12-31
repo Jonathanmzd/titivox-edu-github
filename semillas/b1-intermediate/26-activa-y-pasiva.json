@@ -1,0 +1,386 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "activa-y-pasiva",
+  "nombre_corto": "S26",
+  "titulo": "Activa y pasiva: cuándo usarla",
+  "descripcion": "El sujeto de la pasiva recibe la acción; se usa cuando no se sabe, no importa o es obvio quién la hace.",
+  "orden": 26,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la diferencia entre oración activa (sujeto = quien hace la acción) y pasiva (sujeto = quien la recibe), y cuándo se usa la pasiva: no se sabe quién lo hizo, es obvio, no se quiere decir o se habla de la cosa y no de quien la hizo (by + agente). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Tom cleaned the room. The room ___ cleaned.\", \"opciones\": [\"is\", \"was\", \"were\"], \"correcta\": \"was\", \"pista\": \"pasado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Tom cleaned the room. The room ___ cleaned.",
+      "opciones": [
+       "is",
+       "was",
+       "were"
+      ],
+      "correcta": "was",
+      "pista": "pasado"
+     },
+     {
+      "frase": "A bank ___ robbed yesterday.",
+      "opciones": [
+       "has",
+       "was",
+       "is"
+      ],
+      "correcta": "was",
+      "pista": "no se sabe quién"
+     },
+     {
+      "frase": "The robber was ___ last night.",
+      "opciones": [
+       "arrest",
+       "arrested",
+       "arresting"
+      ],
+      "correcta": "arrested",
+      "pista": "participio"
+     },
+     {
+      "frase": "Jurassic Park was filmed ___ Spielberg.",
+      "opciones": [
+       "from",
+       "by",
+       "of"
+      ],
+      "correcta": "by",
+      "pista": "quién lo hizo"
+     },
+     {
+      "frase": "I ___ told that you insulted my brother.",
+      "opciones": [
+       "am",
+       "did",
+       "was"
+      ],
+      "correcta": "was",
+      "pista": "no se quiere decir quién"
+     },
+     {
+      "frase": "The letters ___ delivered every morning.",
+      "opciones": [
+       "are",
+       "is",
+       "were being"
+      ],
+      "correcta": "are",
+      "pista": "presente"
+     },
+     {
+      "frase": "This song was written ___ my father.",
+      "opciones": [
+       "with",
+       "by",
+       "for"
+      ],
+      "correcta": "by",
+      "pista": "agente"
+     },
+     {
+      "frase": "The windows ___ broken last night.",
+      "opciones": [
+       "were",
+       "are",
+       "was"
+      ],
+      "correcta": "were",
+      "pista": "plural pasado"
+     },
+     {
+      "frase": "Rice ___ grown in Asia.",
+      "opciones": [
+       "is",
+       "are",
+       "grows"
+      ],
+      "correcta": "is",
+      "pista": "presente pasivo"
+     },
+     {
+      "frase": "The thief ___ seen by a neighbour.",
+      "opciones": [
+       "has",
+       "were",
+       "was"
+      ],
+      "correcta": "was",
+      "pista": "pasado"
+     },
+     {
+      "frase": "Mobile phones ___ invented in the 1970s.",
+      "opciones": [
+       "are",
+       "was",
+       "were"
+      ],
+      "correcta": "were",
+      "pista": "pasado"
+     },
+     {
+      "frase": "The car is ___ repaired now.",
+      "opciones": [
+       "be",
+       "been",
+       "being"
+      ],
+      "correcta": "being",
+      "pista": "presente continuo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Tom limpió la habitación\", \"en\": \"Tom cleaned the room\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Tom limpió la habitación",
+      "en": "Tom cleaned the room"
+     },
+     {
+      "es": "La habitación fue limpiada",
+      "en": "The room was cleaned"
+     },
+     {
+      "es": "Robaron un banco ayer",
+      "en": "A bank was robbed yesterday"
+     },
+     {
+      "es": "El ladrón fue detenido anoche",
+      "en": "The robber was arrested last night"
+     },
+     {
+      "es": "La filmó Spielberg en 1993",
+      "en": "It was filmed by Spielberg in 1993"
+     },
+     {
+      "es": "Me dijeron que insultaste a mi hermano",
+      "en": "I was told that you insulted my brother"
+     },
+     {
+      "es": "El arroz se cultiva en Asia",
+      "en": "Rice is grown in Asia"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Robaron un banco ayer\", \"correcta\": \"A bank was robbed yesterday.\", \"incorrecta\": \"A bank robbed yesterday.\", \"motivo\": \"Si el banco recibe la acción, hace falta be + participio.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Robaron un banco ayer",
+      "correcta": "A bank was robbed yesterday.",
+      "incorrecta": "A bank robbed yesterday.",
+      "motivo": "Si el banco recibe la acción, hace falta be + participio."
+     },
+     {
+      "pregunta": "Fue filmada por Spielberg",
+      "correcta": "It was filmed by Spielberg.",
+      "incorrecta": "It was filmed from Spielberg.",
+      "motivo": "Quien hace la acción en la pasiva va con by."
+     },
+     {
+      "pregunta": "Me dijeron que...",
+      "correcta": "I was told that...",
+      "incorrecta": "I was said that...",
+      "motivo": "Con personas como sujeto se dice I was told, no I was said."
+     },
+     {
+      "pregunta": "Las ventanas fueron rotas",
+      "correcta": "The windows were broken.",
+      "incorrecta": "The windows was broken.",
+      "motivo": "Con un sujeto plural se usa were."
+     },
+     {
+      "pregunta": "El arroz se cultiva en Asia",
+      "correcta": "Rice is grown in Asia.",
+      "incorrecta": "Rice grows by people in Asia.",
+      "motivo": "Cuando quién lo hace es obvio, se usa la pasiva sin agente."
+     },
+     {
+      "pregunta": "Arrestaron al ladrón",
+      "correcta": "The robber was arrested.",
+      "incorrecta": "The robber was arrest.",
+      "motivo": "La pasiva usa el participio: arrested."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"La habitación fue limpiada ayer.\", \"en\": [\"The room was cleaned yesterday.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "La habitación fue limpiada ayer.",
+      "en": [
+       "The room was cleaned yesterday."
+      ]
+     },
+     {
+      "es": "Robaron un banco ayer.",
+      "en": [
+       "A bank was robbed yesterday."
+      ]
+     },
+     {
+      "es": "El ladrón fue detenido anoche.",
+      "en": [
+       "The robber was arrested last night.",
+       "The thief was arrested last night."
+      ]
+     },
+     {
+      "es": "Jurassic Park fue filmada por Spielberg en 1993.",
+      "en": [
+       "Jurassic Park was filmed by Spielberg in 1993."
+      ]
+     },
+     {
+      "es": "Me dijeron que insultaste a mi hermano.",
+      "en": [
+       "I was told that you insulted my brother.",
+       "I was told you insulted my brother."
+      ]
+     },
+     {
+      "es": "El arroz se cultiva en Asia.",
+      "en": [
+       "Rice is grown in Asia."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "¿Quién hace y quién recibe?",
+    "contenido": {
+     "parrafos": [
+      "En la **activa**, el sujeto **hace** la acción. En la **pasiva**, el sujeto **recibe** la acción y quien la hace puede desaparecer o ir con **by**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "De activa a pasiva",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Activa",
+       "texto": "Tom (sujeto) cleaned (verbo) the room (objeto) yesterday."
+      },
+      {
+       "etiqueta": "Pasiva",
+       "texto": "The room (sujeto) was cleaned (be + participio) yesterday."
+      },
+      {
+       "etiqueta": "Con agente",
+       "texto": "...was cleaned by Tom."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cuándo se usa la pasiva",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "No se sabe quién",
+       "texto": "A bank was robbed yesterday."
+      },
+      {
+       "etiqueta": "Es obvio quién",
+       "texto": "The robber was arrested last night."
+      },
+      {
+       "etiqueta": "No se quiere decir quién",
+       "texto": "I was told that you insulted my brother."
+      },
+      {
+       "etiqueta": "Se habla de la cosa",
+       "texto": "Jurassic Park was filmed by Spielberg in 1993."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El objeto de la activa pasa a ser el **sujeto** de la pasiva.",
+      "Quien hace la acción, si se dice, va con **by**.",
+      "En español muchas veces usamos **se**: se habla, se cultiva."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: olvidar be",
+    "contenido": {
+     "texto": "Sin be no hay pasiva.",
+     "pares": [
+      {
+       "es": "Robaron el banco",
+       "mal": "The bank robbed.",
+       "bien": "The bank was robbed."
+      },
+      {
+       "es": "Se habla inglés",
+       "mal": "English speaks here.",
+       "bien": "English is spoken here."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

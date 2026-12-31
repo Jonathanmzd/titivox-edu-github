@@ -1,0 +1,390 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "repaso-pasado-simple-continuo-y-perfecto",
+  "nombre_corto": "S22",
+  "titulo": "Repaso: pasado simple, continuo y perfecto",
+  "descripcion": "Los tres pasados con sus palabras clave: ago, while, when, by the time, already.",
+  "orden": 22,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: repaso del pasado simple (yesterday, ago, last week, hábitos y duraciones terminadas), del pasado continuo (while, when, at three o'clock) y del pasado perfecto (by the time, already, just, never, for, since, en el pasado). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We ___ last Friday.\", \"opciones\": [\"had arrived\", \"arrived\", \"were arriving\"], \"correcta\": \"arrived\", \"pista\": \"momento terminado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We ___ last Friday.",
+      "opciones": [
+       "had arrived",
+       "arrived",
+       "were arriving"
+      ],
+      "correcta": "arrived",
+      "pista": "momento terminado"
+     },
+     {
+      "frase": "When she arrived, we ___ dinner.",
+      "opciones": [
+       "were cooking",
+       "cooked",
+       "had cooked"
+      ],
+      "correcta": "were cooking",
+      "pista": "en curso"
+     },
+     {
+      "frase": "When Anne arrived, the party had already ___.",
+      "opciones": [
+       "finishing",
+       "finished",
+       "finish"
+      ],
+      "correcta": "finished",
+      "pista": "antes"
+     },
+     {
+      "frase": "By the time the police arrived, he ___ left.",
+      "opciones": [
+       "was",
+       "had",
+       "did"
+      ],
+      "correcta": "had",
+      "pista": "by the time"
+     },
+     {
+      "frase": "She always ___ on time.",
+      "opciones": [
+       "had arrived",
+       "arrived",
+       "was arriving"
+      ],
+      "correcta": "arrived",
+      "pista": "hábito pasado"
+     },
+     {
+      "frase": "Where were you ___ when I saw you?",
+      "opciones": [
+       "going",
+       "gone",
+       "go"
+      ],
+      "correcta": "going",
+      "pista": "en curso"
+     },
+     {
+      "frase": "In 1995, I had never ___ a plane.",
+      "opciones": [
+       "took",
+       "taken",
+       "take"
+      ],
+      "correcta": "taken",
+      "pista": "nunca antes"
+     },
+     {
+      "frase": "I ___ the train two hours ago.",
+      "opciones": [
+       "was missing",
+       "missed",
+       "had missed"
+      ],
+      "correcta": "missed",
+      "pista": "ago"
+     },
+     {
+      "frase": "He ___ like coffee when he was young.",
+      "opciones": [
+       "wasn't",
+       "hadn't",
+       "didn't"
+      ],
+      "correcta": "didn't",
+      "pista": "estado pasado"
+     },
+     {
+      "frase": "When I met them, they had been married ___ 10 years.",
+      "opciones": [
+       "for",
+       "since",
+       "ago"
+      ],
+      "correcta": "for",
+      "pista": "periodo"
+     },
+     {
+      "frase": "I opened the door, walked in and ___ him.",
+      "opciones": [
+       "had seen",
+       "was seeing",
+       "saw"
+      ],
+      "correcta": "saw",
+      "pista": "secuencia"
+     },
+     {
+      "frase": "When he called, we had not finished ___.",
+      "opciones": [
+       "just",
+       "yet",
+       "already"
+      ],
+      "correcta": "yet",
+      "pista": "todavía no"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Llegamos el viernes pasado\", \"en\": \"We arrived last Friday\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Llegamos el viernes pasado",
+      "en": "We arrived last Friday"
+     },
+     {
+      "es": "Cuando llegó estábamos cocinando",
+      "en": "When she arrived we were cooking"
+     },
+     {
+      "es": "La fiesta ya había terminado",
+      "en": "The party had already finished"
+     },
+     {
+      "es": "Perdí el tren",
+      "en": "I missed the train"
+     },
+     {
+      "es": "A las diez dormía como un bebé",
+      "en": "At 10 p.m. I was sleeping like a baby"
+     },
+     {
+      "es": "Nunca había tomado un avión",
+      "en": "I had never taken a plane"
+     },
+     {
+      "es": "Ella siempre llegaba a tiempo",
+      "en": "She always arrived on time"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Cuando llegó Ana, la fiesta ya había terminado\", \"correcta\": \"When Anne arrived, it had already finished.\", \"incorrecta\": \"When Anne arrived, it has already finished.\", \"motivo\": \"Lo que pasó antes de otro hecho pasado va en pasado perfecto.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Cuando llegó Ana, la fiesta ya había terminado",
+      "correcta": "When Anne arrived, it had already finished.",
+      "incorrecta": "When Anne arrived, it has already finished.",
+      "motivo": "Lo que pasó antes de otro hecho pasado va en pasado perfecto."
+     },
+     {
+      "pregunta": "Llegamos hace dos días",
+      "correcta": "We arrived two days ago.",
+      "incorrecta": "We have arrived two days ago.",
+      "motivo": "Con ago se usa pasado simple."
+     },
+     {
+      "pregunta": "Cocinábamos cuando llegó",
+      "correcta": "We were cooking when she arrived.",
+      "incorrecta": "We cooked when she was arriving.",
+      "motivo": "La acción larga va en continuo; la corta que interrumpe, en simple."
+     },
+     {
+      "pregunta": "Para cuando llegó la policía, se había ido",
+      "correcta": "By the time the police came, he had left.",
+      "incorrecta": "By the time the police came, he left already.",
+      "motivo": "Con by the time, lo anterior va en pasado perfecto."
+     },
+     {
+      "pregunta": "¿Dónde ibas cuando te vi?",
+      "correcta": "Where were you going when I saw you?",
+      "incorrecta": "Where did you go when I was seeing you?",
+      "motivo": "La acción en curso va en pasado continuo y see en simple."
+     },
+     {
+      "pregunta": "Nunca había tomado un avión",
+      "correcta": "I had never taken a plane.",
+      "incorrecta": "I had never took a plane.",
+      "motivo": "Después de had va el participio: taken."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Llegamos el viernes pasado.\", \"en\": [\"We arrived last Friday.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Llegamos el viernes pasado.",
+      "en": [
+       "We arrived last Friday."
+      ]
+     },
+     {
+      "es": "Cuando ella llegó, estábamos cocinando la cena.",
+      "en": [
+       "When she arrived, we were cooking dinner.",
+       "When she arrived, we were making dinner."
+      ]
+     },
+     {
+      "es": "Cuando Ana llegó a la fiesta, ya había terminado.",
+      "en": [
+       "When Anne arrived at the party, it had already finished.",
+       "When Ana arrived at the party, it had already finished.",
+       "When Anne got to the party, it had already finished."
+      ]
+     },
+     {
+      "es": "Para cuando llegó la policía, él ya se había ido.",
+      "en": [
+       "By the time the police arrived, he had already left.",
+       "By the time the police arrived, he had left."
+      ]
+     },
+     {
+      "es": "En 1995 nunca había tomado un avión.",
+      "en": [
+       "In 1995, I had never taken a plane.",
+       "In 1995 I had never taken a plane.",
+       "In 1995, I had never flown."
+      ]
+     },
+     {
+      "es": "Perdí el tren hace dos horas.",
+      "en": [
+       "I missed the train two hours ago."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Repaso de los tres pasados",
+    "contenido": {
+     "parrafos": [
+      "El pasado simple cuenta, el continuo describe lo que **estaba pasando** y el perfecto señala lo que **ya había pasado**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Palabras clave",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Pasado simple",
+       "texto": "yesterday, last week, in 2010, an hour ago, always, how long, for"
+      },
+      {
+       "etiqueta": "Pasado continuo",
+       "texto": "while..., when..., at three o'clock yesterday"
+      },
+      {
+       "etiqueta": "Pasado perfecto",
+       "texto": "when, by the time..., already, just, never, ever, for, since"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "I opened the door, walked into the room and saw him.",
+       "es": "Abrí la puerta, entré y lo vi."
+      },
+      {
+       "en": "When she arrived, we were cooking dinner.",
+       "es": "Cuando llegó, estábamos cocinando."
+      },
+      {
+       "en": "By the time the police arrived, he had already left.",
+       "es": "Cuando llegó la policía, él ya se había ido."
+      },
+      {
+       "en": "She had just arrived when she noticed something was missing.",
+       "es": "Acababa de llegar cuando notó que faltaba algo."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Ago** y una fecha → pasado simple.",
+      "Acción larga + interrupción → **was/were -ing** + **pasado simple**.",
+      "**Had + participio** para lo que pasó **antes** de otro momento pasado."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: pasado simple para lo anterior",
+    "contenido": {
+     "texto": "Si hace falta marcar que pasó antes, va el pasado perfecto.",
+     "pares": [
+      {
+       "es": "Ya se había ido",
+       "mal": "When I arrived, he already left.",
+       "bien": "When I arrived, he had already left."
+      },
+      {
+       "es": "Nunca había visto el mar",
+       "mal": "I never saw the sea before that trip.",
+       "bien": "I had never seen the sea before that trip."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

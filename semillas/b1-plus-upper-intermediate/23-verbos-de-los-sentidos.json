@@ -1,0 +1,385 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "verbos-de-los-sentidos",
+  "nombre_corto": "S23",
+  "titulo": "Verbos de los sentidos",
+  "descripcion": "Look, smell, taste, sound, feel + adjetivo, + like + sustantivo y + as if / as though + oración.",
+  "orden": 23,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los verbos de los sentidos look, smell, taste, sound y feel: + adjetivo (You look tired), + like + sustantivo (You sound like your mother) y + as if / as though / like (informal) + sujeto + verbo (You look as if you've seen a ghost). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"You look ___.\", \"opciones\": [\"tiredly\", \"tired\", \"like tired\"], \"correcta\": \"tired\", \"pista\": \"+ adjetivo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "You look ___.",
+      "opciones": [
+       "tiredly",
+       "tired",
+       "like tired"
+      ],
+      "correcta": "tired",
+      "pista": "+ adjetivo"
+     },
+     {
+      "frase": "Your skin feels really ___.",
+      "opciones": [
+       "smoothly",
+       "smooth",
+       "like smooth"
+      ],
+      "correcta": "smooth",
+      "pista": "+ adjetivo"
+     },
+     {
+      "frase": "When he talked to us, he sounded ___.",
+      "opciones": [
+       "nervously",
+       "like nervous",
+       "nervous"
+      ],
+      "correcta": "nervous",
+      "pista": "+ adjetivo"
+     },
+     {
+      "frase": "You sound ___ your mother.",
+      "opciones": [
+       "as if",
+       "like",
+       "as"
+      ],
+      "correcta": "like",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "This tastes ___ chicken.",
+      "opciones": [
+       "like",
+       "as if",
+       "as"
+      ],
+      "correcta": "like",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "The new model looks ___ a futuristic car.",
+      "opciones": [
+       "as though",
+       "like",
+       "as"
+      ],
+      "correcta": "like",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "You sound as ___ you had a long party.",
+      "opciones": [
+       "though if",
+       "like",
+       "if"
+      ],
+      "correcta": "if",
+      "pista": "+ oración"
+     },
+     {
+      "frase": "You look as if you've ___ a ghost.",
+      "opciones": [
+       "see",
+       "seen",
+       "saw"
+      ],
+      "correcta": "seen",
+      "pista": "+ oración"
+     },
+     {
+      "frase": "I feel as ___ I can still improve a lot.",
+      "opciones": [
+       "like if",
+       "though",
+       "as"
+      ],
+      "correcta": "though",
+      "pista": "as though"
+     },
+     {
+      "frase": "This soup smells ___.",
+      "opciones": [
+       "deliciously",
+       "like delicious",
+       "delicious"
+      ],
+      "correcta": "delicious",
+      "pista": "+ adjetivo"
+     },
+     {
+      "frase": "It looks ___ it's going to rain.",
+      "opciones": [
+       "as if",
+       "like as",
+       "as"
+      ],
+      "correcta": "as if",
+      "pista": "+ oración"
+     },
+     {
+      "frase": "That music sounds ___.",
+      "opciones": [
+       "great",
+       "like great",
+       "greatly"
+      ],
+      "correcta": "great",
+      "pista": "+ adjetivo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Pareces cansado\", \"en\": \"You look tired\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Pareces cansado",
+      "en": "You look tired"
+     },
+     {
+      "es": "Tu piel está muy suave",
+      "en": "Your skin feels really smooth"
+     },
+     {
+      "es": "Sonaba nervioso",
+      "en": "He sounded nervous"
+     },
+     {
+      "es": "Hablas como tu madre",
+      "en": "You sound like your mother"
+     },
+     {
+      "es": "Esto sabe a pollo",
+      "en": "This tastes like chicken"
+     },
+     {
+      "es": "Parece que has visto un fantasma",
+      "en": "You look as if you've seen a ghost"
+     },
+     {
+      "es": "Esta sopa huele deliciosa",
+      "en": "This soup smells delicious"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Pareces cansado\", \"correcta\": \"You look tired.\", \"incorrecta\": \"You look tiredly.\", \"motivo\": \"Después de los verbos de los sentidos va un adjetivo, no un adverbio.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Pareces cansado",
+      "correcta": "You look tired.",
+      "incorrecta": "You look tiredly.",
+      "motivo": "Después de los verbos de los sentidos va un adjetivo, no un adverbio."
+     },
+     {
+      "pregunta": "Hablas como tu madre",
+      "correcta": "You sound like your mother.",
+      "incorrecta": "You sound your mother.",
+      "motivo": "Con un sustantivo hace falta like."
+     },
+     {
+      "pregunta": "Sabe a pollo",
+      "correcta": "It tastes like chicken.",
+      "incorrecta": "It tastes chicken.",
+      "motivo": "Con un sustantivo se usa like."
+     },
+     {
+      "pregunta": "Parece que has visto un fantasma",
+      "correcta": "You look as if you've seen a ghost.",
+      "incorrecta": "You look as you've seen a ghost.",
+      "motivo": "Con una oración se usa as if / as though."
+     },
+     {
+      "pregunta": "Huele genial",
+      "correcta": "It smells great.",
+      "incorrecta": "It smells like great.",
+      "motivo": "Con un adjetivo no se usa like."
+     },
+     {
+      "pregunta": "Me siento como si pudiera mejorar",
+      "correcta": "I feel as though I can improve.",
+      "incorrecta": "I feel as though can I improve.",
+      "motivo": "Después de as though va sujeto + verbo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Pareces cansado.\", \"en\": [\"You look tired.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Pareces cansado.",
+      "en": [
+       "You look tired."
+      ]
+     },
+     {
+      "es": "Con esa crema tu piel está muy suave.",
+      "en": [
+       "With that cream, your skin feels really smooth.",
+       "With that cream your skin feels really smooth."
+      ]
+     },
+     {
+      "es": "Hablas como tu madre.",
+      "en": [
+       "You sound like your mother."
+      ]
+     },
+     {
+      "es": "Esto sabe a pollo.",
+      "en": [
+       "This tastes like chicken."
+      ]
+     },
+     {
+      "es": "Parece que has visto un fantasma.",
+      "en": [
+       "You look as if you've seen a ghost.",
+       "You look like you've seen a ghost.",
+       "You look as though you've seen a ghost."
+      ]
+     },
+     {
+      "es": "Siento que todavía puedo mejorar mucho.",
+      "en": [
+       "I feel as though I can still improve a lot.",
+       "I feel as if I can still improve a lot.",
+       "I feel like I can still improve a lot."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Look, smell, taste, sound, feel",
+    "contenido": {
+     "parrafos": [
+      "Estos verbos describen **cómo parece** algo a los sentidos. Lo que va después decide la forma: **adjetivo**, **like + sustantivo** o **as if + oración**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Tres patrones",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "+ adjetivo",
+       "texto": "You look tired. · With that cream, your skin feels really smooth. · He sounded nervous."
+      },
+      {
+       "etiqueta": "+ like + sustantivo",
+       "texto": "You sound like your mother. · This tastes like chicken. · It looks like a futuristic car."
+      },
+      {
+       "etiqueta": "+ as if / as though / like + oración",
+       "texto": "You sound as if you had a long party. · I feel as though I can still improve a lot."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "You look as if you've seen a ghost.",
+       "es": "Parece que has visto un fantasma."
+      },
+      {
+       "en": "You look like you've seen a ghost.",
+       "es": "Lo mismo, más informal."
+      },
+      {
+       "en": "This soup smells delicious.",
+       "es": "Esta sopa huele deliciosa."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Va un **adjetivo**, no un adverbio: look **tired**, no tiredly.",
+      "**Like** antes de un sustantivo; **as if / as though** antes de una oración.",
+      "**Like + oración** es informal."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: adverbio o like con adjetivo",
+    "contenido": {
+     "texto": "Con adjetivo, ni adverbio ni like.",
+     "pares": [
+      {
+       "es": "Pareces feliz",
+       "mal": "You look happily.",
+       "bien": "You look happy."
+      },
+      {
+       "es": "Huele bien",
+       "mal": "It smells like good.",
+       "bien": "It smells good."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

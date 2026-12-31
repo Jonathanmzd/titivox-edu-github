@@ -1,0 +1,389 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "presente-continuo-forma",
+  "nombre_corto": "S6",
+  "titulo": "Presente continuo: la forma",
+  "descripcion": "Lo que está pasando ahora: am/is/are + -ing, con su ortografía, negativas, preguntas y respuestas cortas.",
+  "orden": 6,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el presente continuo: am/is/are + verbo con -ing, negativa (isn't working), pregunta (Are you working?), respuestas cortas y la ortografía del -ing (cooking, writing, sitting). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She is ___ dinner.\", \"opciones\": [\"cooking\", \"cookking\", \"cookeing\"], \"correcta\": \"cooking\", \"pista\": \"cook + -ing\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She is ___ dinner.",
+      "opciones": [
+       "cooking",
+       "cookking",
+       "cookeing"
+      ],
+      "correcta": "cooking",
+      "pista": "cook + -ing"
+     },
+     {
+      "frase": "I am ___ a book.",
+      "opciones": [
+       "reading",
+       "readding",
+       "readeing"
+      ],
+      "correcta": "reading",
+      "pista": "read + -ing"
+     },
+     {
+      "frase": "They are ___ on the sofa.",
+      "opciones": [
+       "sitting",
+       "siting",
+       "sitiing"
+      ],
+      "correcta": "sitting",
+      "pista": "sit: se duplica la t"
+     },
+     {
+      "frase": "He is ___ a letter.",
+      "opciones": [
+       "writing",
+       "writeing",
+       "writting"
+      ],
+      "correcta": "writing",
+      "pista": "write: se quita la e"
+     },
+     {
+      "frase": "We are ___.",
+      "opciones": [
+       "dancing",
+       "danceing",
+       "dancring"
+      ],
+      "correcta": "dancing",
+      "pista": "dance: se quita la e"
+     },
+     {
+      "frase": "___ you listening?",
+      "opciones": [
+       "Are",
+       "Is",
+       "Do"
+      ],
+      "correcta": "Are",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "She ___ not sleeping.",
+      "opciones": [
+       "is",
+       "are",
+       "does"
+      ],
+      "correcta": "is",
+      "pista": "she"
+     },
+     {
+      "frase": "I ___ waiting for a bus.",
+      "opciones": [
+       "am",
+       "is",
+       "are"
+      ],
+      "correcta": "am",
+      "pista": "I"
+     },
+     {
+      "frase": "Yes, they ___.",
+      "opciones": [
+       "are",
+       "do",
+       "is"
+      ],
+      "correcta": "are",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "No, he ___.",
+      "opciones": [
+       "isn't",
+       "doesn't",
+       "aren't"
+      ],
+      "correcta": "isn't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "The kids are ___.",
+      "opciones": [
+       "playing",
+       "plaiing",
+       "playying"
+      ],
+      "correcta": "playing",
+      "pista": "play + -ing"
+     },
+     {
+      "frase": "It is ___.",
+      "opciones": [
+       "raining",
+       "rainning",
+       "raineing"
+      ],
+      "correcta": "raining",
+      "pista": "rain + -ing"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella está cocinando la cena\", \"en\": \"She is cooking dinner\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella está cocinando la cena",
+      "en": "She is cooking dinner"
+     },
+     {
+      "es": "Estoy leyendo un libro",
+      "en": "I am reading a book"
+     },
+     {
+      "es": "Ellos están sentados en el sofá",
+      "en": "They are sitting on the sofa"
+     },
+     {
+      "es": "Él está escribiendo una carta",
+      "en": "He is writing a letter"
+     },
+     {
+      "es": "¿Estás escuchando?",
+      "en": "Are you listening"
+     },
+     {
+      "es": "Los niños están jugando",
+      "en": "The kids are playing"
+     },
+     {
+      "es": "Está lloviendo",
+      "en": "It is raining"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella está cocinando\", \"correcta\": \"She is cooking dinner.\", \"incorrecta\": \"She cooking dinner.\", \"motivo\": \"Hace falta am, is o are antes del verbo con -ing.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella está cocinando",
+      "correcta": "She is cooking dinner.",
+      "incorrecta": "She cooking dinner.",
+      "motivo": "Hace falta am, is o are antes del verbo con -ing."
+     },
+     {
+      "pregunta": "¿Estás escuchando?",
+      "correcta": "Are you listening?",
+      "incorrecta": "Do you listening?",
+      "motivo": "La pregunta empieza con am, is o are, no con do."
+     },
+     {
+      "pregunta": "Él está escribiendo",
+      "correcta": "He is writing a letter.",
+      "incorrecta": "He is writeing a letter.",
+      "motivo": "Si el verbo termina en -e, se quita la e antes de -ing: writing."
+     },
+     {
+      "pregunta": "Están sentados",
+      "correcta": "They are sitting.",
+      "incorrecta": "They are siting.",
+      "motivo": "Consonante + vocal + consonante: se duplica la última: sitting."
+     },
+     {
+      "pregunta": "Ella no está durmiendo",
+      "correcta": "She isn't sleeping.",
+      "incorrecta": "She doesn't sleeping.",
+      "motivo": "Con -ing se niega con isn't, no con doesn't."
+     },
+     {
+      "pregunta": "Responde: no, él no",
+      "correcta": "No, he isn't.",
+      "incorrecta": "No, he doesn't.",
+      "motivo": "La respuesta corta repite el verbo to be de la pregunta: Is he…? → No, he isn't."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella está cocinando la cena.\", \"en\": [\"She is cooking dinner.\", \"She's cooking dinner.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella está cocinando la cena.",
+      "en": [
+       "She is cooking dinner.",
+       "She's cooking dinner."
+      ]
+     },
+     {
+      "es": "Estoy leyendo un libro.",
+      "en": [
+       "I am reading a book.",
+       "I'm reading a book."
+      ]
+     },
+     {
+      "es": "¿Estás escuchando?",
+      "en": [
+       "Are you listening?"
+      ]
+     },
+     {
+      "es": "Él está escribiendo una carta.",
+      "en": [
+       "He is writing a letter.",
+       "He's writing a letter."
+      ]
+     },
+     {
+      "es": "Los niños no están jugando.",
+      "en": [
+       "The kids aren't playing.",
+       "The kids are not playing."
+      ]
+     },
+     {
+      "es": "Está lloviendo.",
+      "en": [
+       "It is raining.",
+       "It's raining."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Lo que pasa ahora",
+    "contenido": {
+     "parrafos": [
+      "El presente continuo habla de lo que **está pasando ahora**. Se forma con **am / is / are + verbo con -ing**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I am working  ·  She is working  ·  They are working"
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "I'm not working  ·  He isn't working  ·  They aren't working"
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Am I working?  ·  Is she working?  ·  Are they working?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I am.  ·  No, he isn't.  ·  Yes, they are."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se escribe el -ing",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Regla general: + ing",
+       "texto": "work → working  ·  study → studying"
+      },
+      {
+       "etiqueta": "consonante + e: se quita la e",
+       "texto": "live → living  ·  make → making"
+      },
+      {
+       "etiqueta": "consonante + vocal + consonante: se duplica",
+       "texto": "run → running  ·  swim → swimming"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Hacen falta las dos partes: **am/is/are** y el verbo con **-ing**.",
+      "En la pregunta, **am/is/are** va antes del sujeto.",
+      "En la negativa se agrega **not** a am/is/are, no do."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: olvidar am, is o are",
+    "contenido": {
+     "texto": "Sin to be la frase está incompleta.",
+     "pares": [
+      {
+       "es": "Ella está cocinando",
+       "mal": "She cooking dinner.",
+       "bien": "She is cooking dinner."
+      },
+      {
+       "es": "¿Estás escuchando?",
+       "mal": "Do you listening?",
+       "bien": "Are you listening?"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

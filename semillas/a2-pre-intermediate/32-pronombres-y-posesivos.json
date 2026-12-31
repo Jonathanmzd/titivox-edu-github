@@ -1,0 +1,400 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "pronombres-y-posesivos",
+  "nombre_corto": "S32",
+  "titulo": "Pronombres sujeto, objeto y posesivos",
+  "descripcion": "Los cuatro juegos de palabras: I, me, my y mine; you, you, your y yours; he, him, his y his; y los demás.",
+  "orden": 32,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los pronombres sujeto (I), los pronombres objeto (me), los adjetivos posesivos (my) y los pronombres posesivos (mine, yours, his, hers, ours, theirs), que van sin sustantivo. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"This pen is ___.\", \"opciones\": [\"mine\", \"my\", \"me\"], \"correcta\": \"mine\", \"pista\": \"mío, sin sustantivo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "This pen is ___.",
+      "opciones": [
+       "mine",
+       "my",
+       "me"
+      ],
+      "correcta": "mine",
+      "pista": "mío, sin sustantivo"
+     },
+     {
+      "frase": "This jacket is ___.",
+      "opciones": [
+       "his",
+       "he",
+       "him"
+      ],
+      "correcta": "his",
+      "pista": "de él, sin sustantivo"
+     },
+     {
+      "frase": "Those shoes are ___.",
+      "opciones": [
+       "hers",
+       "her",
+       "she"
+      ],
+      "correcta": "hers",
+      "pista": "de ella, sin sustantivo"
+     },
+     {
+      "frase": "This area is ___.",
+      "opciones": [
+       "ours",
+       "our",
+       "us"
+      ],
+      "correcta": "ours",
+      "pista": "nuestra, sin sustantivo"
+     },
+     {
+      "frase": "Is this book ___?",
+      "opciones": [
+       "yours",
+       "your",
+       "you"
+      ],
+      "correcta": "yours",
+      "pista": "tuyo, sin sustantivo"
+     },
+     {
+      "frase": "The decision is ___.",
+      "opciones": [
+       "theirs",
+       "their",
+       "them"
+      ],
+      "correcta": "theirs",
+      "pista": "de ellos, sin sustantivo"
+     },
+     {
+      "frase": "He calls ___ every day.",
+      "opciones": [
+       "me",
+       "I",
+       "mine"
+      ],
+      "correcta": "me",
+      "pista": "pronombre objeto"
+     },
+     {
+      "frase": "___ is a teacher.",
+      "opciones": [
+       "She",
+       "Her",
+       "Hers"
+      ],
+      "correcta": "She",
+      "pista": "pronombre sujeto"
+     },
+     {
+      "frase": "This is ___ brother.",
+      "opciones": [
+       "my",
+       "mine",
+       "me"
+      ],
+      "correcta": "my",
+      "pista": "va antes del sustantivo"
+     },
+     {
+      "frase": "I like ___ cars.",
+      "opciones": [
+       "your",
+       "yours",
+       "you"
+      ],
+      "correcta": "your",
+      "pista": "va antes del sustantivo"
+     },
+     {
+      "frase": "That's ___ house.",
+      "opciones": [
+       "his",
+       "he",
+       "him"
+      ],
+      "correcta": "his",
+      "pista": "de él, antes del sustantivo"
+     },
+     {
+      "frase": "I'll call ___ tomorrow.",
+      "opciones": [
+       "you",
+       "your",
+       "yours"
+      ],
+      "correcta": "you",
+      "pista": "pronombre objeto"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Este bolígrafo es mío\", \"en\": \"This pen is mine\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Este bolígrafo es mío",
+      "en": "This pen is mine"
+     },
+     {
+      "es": "Esta chaqueta es de él",
+      "en": "This jacket is his"
+     },
+     {
+      "es": "Esos zapatos son de ella",
+      "en": "Those shoes are hers"
+     },
+     {
+      "es": "Esta zona es nuestra",
+      "en": "This area is ours"
+     },
+     {
+      "es": "¿Es tuyo este libro?",
+      "en": "Is this book yours"
+     },
+     {
+      "es": "La decisión es de ellos",
+      "en": "The decision is theirs"
+     },
+     {
+      "es": "Él me llama todos los días",
+      "en": "He calls me every day"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Este bolígrafo es mío\", \"correcta\": \"This pen is mine.\", \"incorrecta\": \"This pen is my.\", \"motivo\": \"Sin sustantivo detrás se usa el pronombre posesivo: mine.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Este bolígrafo es mío",
+      "correcta": "This pen is mine.",
+      "incorrecta": "This pen is my.",
+      "motivo": "Sin sustantivo detrás se usa el pronombre posesivo: mine."
+     },
+     {
+      "pregunta": "¿Es tuyo este libro?",
+      "correcta": "Is this book yours?",
+      "incorrecta": "Is this book your?",
+      "motivo": "Sin sustantivo detrás se usa el pronombre posesivo: yours."
+     },
+     {
+      "pregunta": "Esos zapatos son de ella",
+      "correcta": "Those shoes are hers.",
+      "incorrecta": "Those shoes are her.",
+      "motivo": "Sin sustantivo detrás se usa hers, no her."
+     },
+     {
+      "pregunta": "La decisión es de ellos",
+      "correcta": "The decision is theirs.",
+      "incorrecta": "The decision is their.",
+      "motivo": "Sin sustantivo detrás se usa theirs, no their."
+     },
+     {
+      "pregunta": "Este es mi hermano",
+      "correcta": "This is my brother.",
+      "incorrecta": "This is mine brother.",
+      "motivo": "Antes de un sustantivo va el adjetivo posesivo: my."
+     },
+     {
+      "pregunta": "Él me llama",
+      "correcta": "He calls me every day.",
+      "incorrecta": "He calls I every day.",
+      "motivo": "Después del verbo va el pronombre objeto: me."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Este bolígrafo es mío.\", \"en\": [\"This pen is mine.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Este bolígrafo es mío.",
+      "en": [
+       "This pen is mine."
+      ]
+     },
+     {
+      "es": "Esta chaqueta es de él.",
+      "en": [
+       "This jacket is his."
+      ]
+     },
+     {
+      "es": "Esos zapatos son de ella.",
+      "en": [
+       "Those shoes are hers."
+      ]
+     },
+     {
+      "es": "Esta zona es nuestra.",
+      "en": [
+       "This area is ours."
+      ]
+     },
+     {
+      "es": "¿Es tuyo este libro?",
+      "en": [
+       "Is this book yours?"
+      ]
+     },
+     {
+      "es": "La decisión es de ellos.",
+      "en": [
+       "The decision is theirs."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Cuatro juegos de palabras",
+    "contenido": {
+     "parrafos": [
+      "Cada persona tiene cuatro formas: **sujeto** (I), **objeto** (me), **adjetivo posesivo** (my) y **pronombre posesivo** (mine). Se usan en lugares distintos de la frase."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Las cuatro formas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "I",
+       "texto": "me  ·  my  ·  mine"
+      },
+      {
+       "etiqueta": "you",
+       "texto": "you  ·  your  ·  yours"
+      },
+      {
+       "etiqueta": "he",
+       "texto": "him  ·  his  ·  his"
+      },
+      {
+       "etiqueta": "she",
+       "texto": "her  ·  her  ·  hers"
+      },
+      {
+       "etiqueta": "it",
+       "texto": "it  ·  its  ·  —"
+      },
+      {
+       "etiqueta": "we",
+       "texto": "us  ·  our  ·  ours"
+      },
+      {
+       "etiqueta": "they",
+       "texto": "them  ·  their  ·  theirs"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Dónde va cada una",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Sujeto: antes del verbo",
+       "texto": "I play football.  ·  She is a teacher."
+      },
+      {
+       "etiqueta": "Objeto: después del verbo o una preposición",
+       "texto": "He calls me every day.  ·  I'll send them an email."
+      },
+      {
+       "etiqueta": "Adjetivo posesivo: antes del sustantivo",
+       "texto": "This is my brother.  ·  Give me your book."
+      },
+      {
+       "etiqueta": "Pronombre posesivo: sin sustantivo",
+       "texto": "This pen is mine.  ·  Is this book yours?"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**My, your, his, her, our, their** van **antes** de un sustantivo; **mine, yours, hers, ours, theirs**, **solos**.",
+      "**His** sirve para las dos formas; **its** no tiene pronombre posesivo.",
+      "Después del verbo o de una preposición va el pronombre **objeto**: with **us**, to **them**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: my y mine",
+    "contenido": {
+     "texto": "Con sustantivo, my; sin sustantivo, mine.",
+     "pares": [
+      {
+       "es": "Este bolígrafo es mío",
+       "mal": "This pen is my.",
+       "bien": "This pen is mine."
+      },
+      {
+       "es": "Este es mi hermano",
+       "mal": "This is mine brother.",
+       "bien": "This is my brother."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

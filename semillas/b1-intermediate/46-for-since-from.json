@@ -1,0 +1,383 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "for-since-from",
+  "nombre_corto": "S46",
+  "titulo": "For, since y from",
+  "descripcion": "For + periodo, since + punto de partida (con perfectos) y from en los demás casos.",
+  "orden": 46,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: for + periodo de tiempo y since + punto de partida con los tiempos perfectos (presente y pasado perfecto), y from + punto de partida en los demás casos (Masks will be compulsory from tomorrow, I'm usually here from six). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We've been here ___ a few hours.\", \"opciones\": [\"since\", \"from\", \"for\"], \"correcta\": \"for\", \"pista\": \"periodo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We've been here ___ a few hours.",
+      "opciones": [
+       "since",
+       "from",
+       "for"
+      ],
+      "correcta": "for",
+      "pista": "periodo"
+     },
+     {
+      "frase": "We've been here ___ four o'clock.",
+      "opciones": [
+       "since",
+       "from",
+       "for"
+      ],
+      "correcta": "since",
+      "pista": "punto de partida"
+     },
+     {
+      "frase": "They had been married ___ ten years.",
+      "opciones": [
+       "since",
+       "for",
+       "from"
+      ],
+      "correcta": "for",
+      "pista": "periodo"
+     },
+     {
+      "frase": "They had been married ___ 2010.",
+      "opciones": [
+       "for",
+       "from",
+       "since"
+      ],
+      "correcta": "since",
+      "pista": "punto de partida"
+     },
+     {
+      "frase": "I have known John ___ I was a child.",
+      "opciones": [
+       "from",
+       "for",
+       "since"
+      ],
+      "correcta": "since",
+      "pista": "perfecto + inicio"
+     },
+     {
+      "frase": "I'd been at work ___ six a.m.",
+      "opciones": [
+       "for",
+       "from",
+       "since"
+      ],
+      "correcta": "since",
+      "pista": "pasado perfecto"
+     },
+     {
+      "frase": "Masks will be compulsory ___ tomorrow.",
+      "opciones": [
+       "since",
+       "for",
+       "from"
+      ],
+      "correcta": "from",
+      "pista": "no es perfecto"
+     },
+     {
+      "frase": "I'm usually here ___ six o'clock.",
+      "opciones": [
+       "from",
+       "since",
+       "for"
+      ],
+      "correcta": "from",
+      "pista": "no es perfecto"
+     },
+     {
+      "frase": "She's lived here ___ two weeks.",
+      "opciones": [
+       "since",
+       "from",
+       "for"
+      ],
+      "correcta": "for",
+      "pista": "periodo"
+     },
+     {
+      "frase": "I haven't seen him ___ Wednesday.",
+      "opciones": [
+       "from",
+       "for",
+       "since"
+      ],
+      "correcta": "since",
+      "pista": "punto de partida"
+     },
+     {
+      "frase": "The shop is open ___ 9 to 5.",
+      "opciones": [
+       "for",
+       "since",
+       "from"
+      ],
+      "correcta": "from",
+      "pista": "de... a"
+     },
+     {
+      "frase": "He's worked here ___ ages.",
+      "opciones": [
+       "from",
+       "for",
+       "since"
+      ],
+      "correcta": "for",
+      "pista": "periodo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Llevamos aquí unas horas\", \"en\": \"We've been here for a few hours\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Llevamos aquí unas horas",
+      "en": "We've been here for a few hours"
+     },
+     {
+      "es": "Estamos aquí desde las cuatro",
+      "en": "We've been here since four o'clock"
+     },
+     {
+      "es": "Llevaban diez años casados",
+      "en": "They had been married for ten years"
+     },
+     {
+      "es": "Conozco a John desde niño",
+      "en": "I have known John since I was a child"
+     },
+     {
+      "es": "Las mascarillas serán obligatorias desde mañana",
+      "en": "Masks will be compulsory from tomorrow"
+     },
+     {
+      "es": "Suelo estar aquí desde las seis",
+      "en": "I'm usually here from six"
+     },
+     {
+      "es": "No lo veo desde el miércoles",
+      "en": "I haven't seen him since Wednesday"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Desde las cuatro\", \"correcta\": \"We've been here since four.\", \"incorrecta\": \"We've been here for four.\", \"motivo\": \"Since va con el punto de partida (una hora).\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Desde las cuatro",
+      "correcta": "We've been here since four.",
+      "incorrecta": "We've been here for four.",
+      "motivo": "Since va con el punto de partida (una hora)."
+     },
+     {
+      "pregunta": "Desde hace tres horas",
+      "correcta": "We've been here for three hours.",
+      "incorrecta": "We've been here since three hours.",
+      "motivo": "For va con un periodo."
+     },
+     {
+      "pregunta": "Desde mañana será obligatorio",
+      "correcta": "It will be compulsory from tomorrow.",
+      "incorrecta": "It will be compulsory since tomorrow.",
+      "motivo": "Sin tiempo perfecto, el punto de partida va con from."
+     },
+     {
+      "pregunta": "Lo conozco desde niño",
+      "correcta": "I've known him since I was a child.",
+      "incorrecta": "I know him since I was a child.",
+      "motivo": "Con since se usa un tiempo perfecto: I've known."
+     },
+     {
+      "pregunta": "Estoy aquí desde las seis (todos los días)",
+      "correcta": "I'm usually here from six.",
+      "incorrecta": "I'm usually here since six.",
+      "motivo": "En presente simple el inicio va con from."
+     },
+     {
+      "pregunta": "No lo veo desde 2019",
+      "correcta": "I haven't seen him since 2019.",
+      "incorrecta": "I haven't seen him from 2019.",
+      "motivo": "Con presente perfecto el inicio va con since."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Llevamos aquí unas horas.\", \"en\": [\"We've been here for a few hours.\", \"We have been here for a few hours.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Llevamos aquí unas horas.",
+      "en": [
+       "We've been here for a few hours.",
+       "We have been here for a few hours."
+      ]
+     },
+     {
+      "es": "Estamos aquí desde las cuatro.",
+      "en": [
+       "We've been here since four o'clock.",
+       "We have been here since four o'clock.",
+       "We've been here since four."
+      ]
+     },
+     {
+      "es": "Llevaban casados desde 2010.",
+      "en": [
+       "They had been married since 2010."
+      ]
+     },
+     {
+      "es": "Conozco a John desde que era niño.",
+      "en": [
+       "I have known John since I was a child.",
+       "I've known John since I was a child."
+      ]
+     },
+     {
+      "es": "Las mascarillas serán obligatorias desde mañana.",
+      "en": [
+       "Masks will be compulsory from tomorrow.",
+       "Masks will be mandatory from tomorrow."
+      ]
+     },
+     {
+      "es": "Normalmente estoy aquí desde las seis.",
+      "en": [
+       "I'm usually here from six o'clock.",
+       "I'm usually here from six.",
+       "I am usually here from six o'clock."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Desde y durante",
+    "contenido": {
+     "parrafos": [
+      "En español decimos **desde** y **hace** para todo. En inglés la palabra depende de si es un **periodo** o un **punto de partida**, y del **tiempo verbal**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "for y since (con perfectos)",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "for + periodo",
+       "texto": "for two weeks, for ten years, for a few hours"
+      },
+      {
+       "etiqueta": "since + punto de partida",
+       "texto": "since I was born, since ten o'clock, since Wednesday"
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "We've been here for a few hours. · They had been married since 2010."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "since y from",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "since · con presente y pasado perfecto",
+       "texto": "I have known John since I was a child. · I had been at work since six a.m."
+      },
+      {
+       "etiqueta": "from · en los demás casos",
+       "texto": "Masks will be compulsory from tomorrow. · I'm usually here from six o'clock."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "¿Cuánto tiempo? → **for**.",
+      "¿Desde cuándo, con un perfecto? → **since**.",
+      "¿Desde cuándo, con otro tiempo? → **from**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: since con un periodo",
+    "contenido": {
+     "texto": "Since marca el inicio; for mide.",
+     "pares": [
+      {
+       "es": "Hace tres años",
+       "mal": "since three years",
+       "bien": "for three years"
+      },
+      {
+       "es": "Desde mañana",
+       "mal": "since tomorrow",
+       "bien": "from tomorrow"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

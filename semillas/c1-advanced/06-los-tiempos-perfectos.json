@@ -1,0 +1,385 @@
+{
+ "modulo": "c1-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "C1 Advanced",
+  "orden": 6
+ },
+ "seccion": {
+  "slug": "los-tiempos-perfectos",
+  "nombre_corto": "S6",
+  "titulo": "Los tiempos perfectos",
+  "descripcion": "Presente, pasado y futuro perfecto, simples y continuos: has finished, had been studying, will have finished.",
+  "orden": 6,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel C1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los seis tiempos perfectos: presente perfecto (have/has + participio) y presente perfecto continuo (have/has been + -ing), pasado perfecto (had + participio) y pasado perfecto continuo (had been + -ing), futuro perfecto (will have + participio) y futuro perfecto continuo (will have been + -ing); el simple mira el resultado y el continuo la duración. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She ___ finished.\", \"opciones\": [\"have\", \"has\", \"had been\"], \"correcta\": \"has\", \"pista\": \"presente perfecto\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She ___ finished.",
+      "opciones": [
+       "have",
+       "has",
+       "had been"
+      ],
+      "correcta": "has",
+      "pista": "presente perfecto"
+     },
+     {
+      "frase": "She has been ___.",
+      "opciones": [
+       "study",
+       "studying",
+       "studied"
+      ],
+      "correcta": "studying",
+      "pista": "presente perfecto continuo"
+     },
+     {
+      "frase": "She ___ finished when I arrived.",
+      "opciones": [
+       "has",
+       "will have",
+       "had"
+      ],
+      "correcta": "had",
+      "pista": "pasado perfecto"
+     },
+     {
+      "frase": "She had ___ studying for hours.",
+      "opciones": [
+       "been",
+       "be",
+       "being"
+      ],
+      "correcta": "been",
+      "pista": "pasado perfecto continuo"
+     },
+     {
+      "frase": "She will ___ finished by six.",
+      "opciones": [
+       "has",
+       "had",
+       "have"
+      ],
+      "correcta": "have",
+      "pista": "futuro perfecto"
+     },
+     {
+      "frase": "She will have been ___ for ten years.",
+      "opciones": [
+       "studying",
+       "studied",
+       "study"
+      ],
+      "correcta": "studying",
+      "pista": "futuro perfecto continuo"
+     },
+     {
+      "frase": "I've ___ three books this month.",
+      "opciones": [
+       "been reading",
+       "read",
+       "reading"
+      ],
+      "correcta": "read",
+      "pista": "resultado"
+     },
+     {
+      "frase": "I've been ___ this book all morning.",
+      "opciones": [
+       "read",
+       "reading",
+       "reads"
+      ],
+      "correcta": "reading",
+      "pista": "duración"
+     },
+     {
+      "frase": "By next June, we'll have ___ here for five years.",
+      "opciones": [
+       "live",
+       "living",
+       "lived"
+      ],
+      "correcta": "lived",
+      "pista": "futuro perfecto"
+     },
+     {
+      "frase": "He was tired because he ___ been running.",
+      "opciones": [
+       "will have",
+       "has",
+       "had"
+      ],
+      "correcta": "had",
+      "pista": "causa pasada"
+     },
+     {
+      "frase": "How long ___ you been waiting?",
+      "opciones": [
+       "have",
+       "has",
+       "had been"
+      ],
+      "correcta": "have",
+      "pista": "presente perfecto continuo"
+     },
+     {
+      "frase": "By the time we arrived, the film ___ started.",
+      "opciones": [
+       "has",
+       "will have",
+       "had"
+      ],
+      "correcta": "had",
+      "pista": "anterior"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella ha terminado\", \"en\": \"She has finished\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ha terminado",
+      "en": "She has finished"
+     },
+     {
+      "es": "Ella ha estado estudiando",
+      "en": "She has been studying"
+     },
+     {
+      "es": "Ella había terminado",
+      "en": "She had finished"
+     },
+     {
+      "es": "Ella había estado estudiando",
+      "en": "She had been studying"
+     },
+     {
+      "es": "Ella habrá terminado",
+      "en": "She will have finished"
+     },
+     {
+      "es": "Llevará diez años estudiando",
+      "en": "She will have been studying for ten years"
+     },
+     {
+      "es": "La película ya había empezado",
+      "en": "The film had already started"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"He leído tres libros\", \"correcta\": \"I've read three books.\", \"incorrecta\": \"I've been reading three books.\", \"motivo\": \"Si se cuentan resultados, va el perfecto simple.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "He leído tres libros",
+      "correcta": "I've read three books.",
+      "incorrecta": "I've been reading three books.",
+      "motivo": "Si se cuentan resultados, va el perfecto simple."
+     },
+     {
+      "pregunta": "Habrá terminado a las seis",
+      "correcta": "She will have finished by six.",
+      "incorrecta": "She will finished by six.",
+      "motivo": "Futuro perfecto: will have + participio."
+     },
+     {
+      "pregunta": "Había estado estudiando",
+      "correcta": "She had been studying.",
+      "incorrecta": "She had being studying.",
+      "motivo": "Pasado perfecto continuo: had been + -ing."
+     },
+     {
+      "pregunta": "Ella ha terminado",
+      "correcta": "She has finished.",
+      "incorrecta": "She have finished.",
+      "motivo": "Con she se usa has."
+     },
+     {
+      "pregunta": "¿Cuánto llevas esperando?",
+      "correcta": "How long have you been waiting?",
+      "incorrecta": "How long are you waiting?",
+      "motivo": "Duración hasta ahora: presente perfecto continuo."
+     },
+     {
+      "pregunta": "Cuando llegamos, ya había empezado",
+      "correcta": "When we arrived, it had already started.",
+      "incorrecta": "When we arrived, it has already started.",
+      "motivo": "Lo anterior a un hecho pasado va en pasado perfecto."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella ya ha terminado.\", \"en\": [\"She has already finished.\", \"She's already finished.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ya ha terminado.",
+      "en": [
+       "She has already finished.",
+       "She's already finished."
+      ]
+     },
+     {
+      "es": "Ella ha estado estudiando toda la tarde.",
+      "en": [
+       "She has been studying all afternoon.",
+       "She's been studying all afternoon."
+      ]
+     },
+     {
+      "es": "Cuando llegué, ella ya había terminado.",
+      "en": [
+       "When I arrived, she had already finished."
+      ]
+     },
+     {
+      "es": "Estaba cansado porque había estado corriendo.",
+      "en": [
+       "He was tired because he had been running."
+      ]
+     },
+     {
+      "es": "Para las seis, ella habrá terminado.",
+      "en": [
+       "By six, she will have finished.",
+       "She will have finished by six.",
+       "She'll have finished by six."
+      ]
+     },
+     {
+      "es": "El año que viene llevará diez años estudiando inglés.",
+      "en": [
+       "Next year, she will have been studying English for ten years.",
+       "By next year, she will have been studying English for ten years."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Mirar hacia atrás desde un momento",
+    "contenido": {
+     "parrafos": [
+      "Todos los tiempos **perfectos** miran **hacia atrás** desde un momento: **ahora** (presente), un momento **pasado** o uno **futuro**. El **simple** se fija en el **resultado**; el **continuo**, en la **duración**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Simples · resultado",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente perfecto",
+       "texto": "have/has + participio · She has finished."
+      },
+      {
+       "etiqueta": "Pasado perfecto",
+       "texto": "had + participio · She had finished."
+      },
+      {
+       "etiqueta": "Futuro perfecto",
+       "texto": "will have + participio · She will have finished."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Continuos · duración",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Presente perfecto continuo",
+       "texto": "have/has been + -ing · She has been studying."
+      },
+      {
+       "etiqueta": "Pasado perfecto continuo",
+       "texto": "had been + -ing · She had been studying."
+      },
+      {
+       "etiqueta": "Futuro perfecto continuo",
+       "texto": "will have been + -ing · She will have been studying."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para elegir",
+    "contenido": {
+     "items": [
+      "¿Cuántos, cuántas veces, terminado? → **simple**.",
+      "¿Cuánto tiempo lleva la actividad? → **continuo**.",
+      "Verbos de estado (know, be, have = tener) → siempre **simple**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: being y been",
+    "contenido": {
+     "texto": "En los perfectos continuos va been.",
+     "pares": [
+      {
+       "es": "Había estado estudiando",
+       "mal": "She had being studying.",
+       "bien": "She had been studying."
+      },
+      {
+       "es": "Habrá estado trabajando",
+       "mal": "She will have being working.",
+       "bien": "She will have been working."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

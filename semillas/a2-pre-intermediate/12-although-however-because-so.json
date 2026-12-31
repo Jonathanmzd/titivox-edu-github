@@ -1,0 +1,401 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "although-however-because-so",
+  "nombre_corto": "S12",
+  "titulo": "Although, however, because y so",
+  "descripcion": "Unir ideas: contraste (although, however), razón (because, because of) y resultado (so).",
+  "orden": 12,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los conectores: although (contraste, con sujeto y verbo), however (contraste, entre punto o punto y coma y coma), because + frase y because of + sustantivo (razón), so (resultado). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"We had fun, ___ we didn't like the hotel.\", \"opciones\": [\"although\", \"however\", \"because of\", \"so\"], \"correcta\": \"although\", \"pista\": \"contraste\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "We had fun, ___ we didn't like the hotel.",
+      "opciones": [
+       "although",
+       "however",
+       "because of",
+       "so"
+      ],
+      "correcta": "although",
+      "pista": "contraste"
+     },
+     {
+      "frase": "They played well. ___, they lost.",
+      "opciones": [
+       "However",
+       "Although",
+       "Because",
+       "So"
+      ],
+      "correcta": "However",
+      "pista": "contraste en otra frase"
+     },
+     {
+      "frase": "They cancelled the concert ___ it was raining.",
+      "opciones": [
+       "because",
+       "because of",
+       "so",
+       "however"
+      ],
+      "correcta": "because",
+      "pista": "razón + frase"
+     },
+     {
+      "frase": "They cancelled the concert ___ the rain.",
+      "opciones": [
+       "because of",
+       "because",
+       "so",
+       "although"
+      ],
+      "correcta": "because of",
+      "pista": "razón + sustantivo"
+     },
+     {
+      "frase": "It was very late, ___ we took a taxi home.",
+      "opciones": [
+       "so",
+       "because",
+       "however",
+       "although"
+      ],
+      "correcta": "so",
+      "pista": "resultado"
+     },
+     {
+      "frase": "I'm fit ___ I work out.",
+      "opciones": [
+       "because",
+       "because of",
+       "so",
+       "however"
+      ],
+      "correcta": "because",
+      "pista": "razón + frase"
+     },
+     {
+      "frase": "They had to close ___ the crisis.",
+      "opciones": [
+       "because of",
+       "because",
+       "so",
+       "although"
+      ],
+      "correcta": "because of",
+      "pista": "razón + sustantivo"
+     },
+     {
+      "frase": "___ they played well, they lost.",
+      "opciones": [
+       "Although",
+       "However",
+       "So",
+       "Because of"
+      ],
+      "correcta": "Although",
+      "pista": "contraste"
+     },
+     {
+      "frase": "He was tired. ___, he went to the party.",
+      "opciones": [
+       "However",
+       "Although",
+       "Because",
+       "So"
+      ],
+      "correcta": "However",
+      "pista": "contraste en otra frase"
+     },
+     {
+      "frase": "She is ill, ___ she can't come.",
+      "opciones": [
+       "so",
+       "because",
+       "although",
+       "however"
+      ],
+      "correcta": "so",
+      "pista": "resultado"
+     },
+     {
+      "frase": "I stayed home ___ the weather.",
+      "opciones": [
+       "because of",
+       "because",
+       "so",
+       "although"
+      ],
+      "correcta": "because of",
+      "pista": "razón + sustantivo"
+     },
+     {
+      "frase": "I stayed home ___ it was cold.",
+      "opciones": [
+       "because",
+       "because of",
+       "so",
+       "however"
+      ],
+      "correcta": "because",
+      "pista": "razón + frase"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Nos divertimos aunque no nos gustó el hotel\", \"en\": \"We had fun although we didn't like the hotel\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Nos divertimos aunque no nos gustó el hotel",
+      "en": "We had fun although we didn't like the hotel"
+     },
+     {
+      "es": "Jugaron bien. Sin embargo, perdieron",
+      "en": "They played well. However, they lost"
+     },
+     {
+      "es": "Cancelaron el concierto porque llovía",
+      "en": "They cancelled the concert because it was raining"
+     },
+     {
+      "es": "Cancelaron el concierto por la lluvia",
+      "en": "They cancelled the concert because of the rain"
+     },
+     {
+      "es": "Era muy tarde, así que tomamos un taxi",
+      "en": "It was very late, so we took a taxi"
+     },
+     {
+      "es": "Estoy en forma porque hago ejercicio",
+      "en": "I'm fit because I work out"
+     },
+     {
+      "es": "Tuvieron que cerrar por la crisis",
+      "en": "They had to close because of the crisis"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Por la lluvia\", \"correcta\": \"They cancelled the concert because of the rain.\", \"incorrecta\": \"They cancelled the concert because the rain.\", \"motivo\": \"Con un sustantivo se usa because of.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Por la lluvia",
+      "correcta": "They cancelled the concert because of the rain.",
+      "incorrecta": "They cancelled the concert because the rain.",
+      "motivo": "Con un sustantivo se usa because of."
+     },
+     {
+      "pregunta": "Porque llovía",
+      "correcta": "They cancelled the concert because it was raining.",
+      "incorrecta": "They cancelled the concert because of it was raining.",
+      "motivo": "Con sujeto y verbo se usa because, sin of."
+     },
+     {
+      "pregunta": "Aunque jugaron bien, perdieron",
+      "correcta": "Although they played well, they lost.",
+      "incorrecta": "Although they played well, but they lost.",
+      "motivo": "Con although no se usa but en la otra parte."
+     },
+     {
+      "pregunta": "Sin embargo",
+      "correcta": "They played well. However, they lost.",
+      "incorrecta": "They played well, however they lost.",
+      "motivo": "However va después de punto (o punto y coma) y lleva coma detrás."
+     },
+     {
+      "pregunta": "Era tarde, así que…",
+      "correcta": "It was late, so we took a taxi.",
+      "incorrecta": "It was late, because we took a taxi.",
+      "motivo": "So introduce el resultado; because, la razón."
+     },
+     {
+      "pregunta": "Aunque no nos gustó el hotel",
+      "correcta": "We had fun although we didn't like the hotel.",
+      "incorrecta": "We had fun although of the hotel.",
+      "motivo": "Although va con sujeto y verbo, no con of."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Nos divertimos aunque no nos gustó el hotel.\", \"en\": [\"We had fun although we didn't like the hotel.\", \"We had fun, although we didn't like the hotel.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Nos divertimos aunque no nos gustó el hotel.",
+      "en": [
+       "We had fun although we didn't like the hotel.",
+       "We had fun, although we didn't like the hotel."
+      ]
+     },
+     {
+      "es": "Cancelaron el concierto porque llovía.",
+      "en": [
+       "They cancelled the concert because it was raining.",
+       "They canceled the concert because it was raining."
+      ]
+     },
+     {
+      "es": "Cancelaron el concierto por la lluvia.",
+      "en": [
+       "They cancelled the concert because of the rain.",
+       "They canceled the concert because of the rain."
+      ]
+     },
+     {
+      "es": "Era muy tarde, así que tomamos un taxi.",
+      "en": [
+       "It was very late, so we took a taxi."
+      ]
+     },
+     {
+      "es": "Estoy en forma porque hago ejercicio.",
+      "en": [
+       "I'm fit because I work out.",
+       "I am fit because I work out."
+      ]
+     },
+     {
+      "es": "Tuvieron que cerrar por la crisis.",
+      "en": [
+       "They had to close because of the crisis."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Unir ideas",
+    "contenido": {
+     "parrafos": [
+      "Estos conectores unen dos ideas: **contraste** (although, however), **razón** (because, because of) y **resultado** (so)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Contraste",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "although + sujeto + verbo",
+       "texto": "We had fun, although we didn't like the hotel.  ·  Although they played well, they lost."
+      },
+      {
+       "etiqueta": "however, (en otra frase)",
+       "texto": "They played well. However, they lost."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Razón",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "because + sujeto + verbo",
+       "texto": "They cancelled the concert because it was raining."
+      },
+      {
+       "etiqueta": "because of + sustantivo",
+       "texto": "They cancelled the concert because of the rain.  ·  They had to close because of the crisis."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Resultado",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "so + sujeto + verbo",
+       "texto": "It was very late, so we took a taxi home."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Because** va con una frase (sujeto + verbo); **because of**, con un sustantivo.",
+      "**Although** no lleva **but**: Although they played well, they lost.",
+      "**However** va después de un punto o punto y coma, y lleva coma detrás."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: because con un sustantivo",
+    "contenido": {
+     "texto": "Si lo que sigue es un sustantivo, hace falta of.",
+     "pares": [
+      {
+       "es": "Por la lluvia",
+       "mal": "because the rain.",
+       "bien": "because of the rain."
+      },
+      {
+       "es": "Aunque…, pero…",
+       "mal": "Although they played well, but they lost.",
+       "bien": "Although they played well, they lost."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}

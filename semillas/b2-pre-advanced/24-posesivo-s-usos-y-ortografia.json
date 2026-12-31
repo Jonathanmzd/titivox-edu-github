@@ -1,0 +1,396 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "posesivo-s-usos-y-ortografia",
+  "nombre_corto": "S24",
+  "titulo": "Posesivo 's: usos y ortografía",
+  "descripcion": "My father's car, the boys' school, people's problems, yesterday's party, the baker's, Anna and Tom's car.",
+  "orden": 24,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: los usos del posesivo 's con personas y animales (posesión, relación, quién usa algo: a boys' school, qué produce algo: cow's milk) y con cosas (tiempo: yesterday's party, two hours' walk; tiendas y casas: the baker's, I'm at John's; lugares y organizaciones: the company's decision), y su ortografía ('s en singular y plural irregular, ' en plural en -s, 's o ' en nombres en -s, y 's en el último o en cada uno de varios sustantivos). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"My ___ car is new.\", \"opciones\": [\"fathers'\", \"father's\", \"fathers\"], \"correcta\": \"father's\", \"pista\": \"singular\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "My ___ car is new.",
+      "opciones": [
+       "fathers'",
+       "father's",
+       "fathers"
+      ],
+      "correcta": "father's",
+      "pista": "singular"
+     },
+     {
+      "frase": "This is the ___ room.",
+      "opciones": [
+       "mens'",
+       "men's",
+       "mens"
+      ],
+      "correcta": "men's",
+      "pista": "plural irregular"
+     },
+     {
+      "frase": "The ___ restroom is upstairs.",
+      "opciones": [
+       "boys'",
+       "boys's",
+       "boy's"
+      ],
+      "correcta": "boys'",
+      "pista": "plural en -s"
+     },
+     {
+      "frase": "The ___ lounge is closed.",
+      "opciones": [
+       "teacher's",
+       "teachers'",
+       "teachers's"
+      ],
+      "correcta": "teachers'",
+      "pista": "plural en -s"
+     },
+     {
+      "frase": "That's ___ computer.",
+      "opciones": [
+       "Chris",
+       "Chris'is",
+       "Chris's"
+      ],
+      "correcta": "Chris's",
+      "pista": "nombre en -s"
+     },
+     {
+      "frase": "___ problems are not ours.",
+      "opciones": [
+       "People's",
+       "Peoples'",
+       "Peoples"
+      ],
+      "correcta": "People's",
+      "pista": "plural irregular"
+     },
+     {
+      "frase": "Did you go to ___ party?",
+      "opciones": [
+       "yesterday's",
+       "yesterday",
+       "yesterdays'"
+      ],
+      "correcta": "yesterday's",
+      "pista": "tiempo"
+     },
+     {
+      "frase": "It's a two ___ walk.",
+      "opciones": [
+       "hour's",
+       "hours'",
+       "hours"
+      ],
+      "correcta": "hours'",
+      "pista": "duración"
+     },
+     {
+      "frase": "I bought it at the ___.",
+      "opciones": [
+       "bakers'",
+       "baker's",
+       "baker"
+      ],
+      "correcta": "baker's",
+      "pista": "tienda"
+     },
+     {
+      "frase": "Anna and ___ car is red. (comparten)",
+      "opciones": [
+       "Toms'",
+       "Tom's",
+       "Tom"
+      ],
+      "correcta": "Tom's",
+      "pista": "uno compartido"
+     },
+     {
+      "frase": "___ and Tom's cars are red. (uno cada uno)",
+      "opciones": [
+       "Anna's",
+       "Anna",
+       "Annas'"
+      ],
+      "correcta": "Anna's",
+      "pista": "cada uno"
+     },
+     {
+      "frase": "I love ___ cheese.",
+      "opciones": [
+       "goats'",
+       "goat",
+       "goat's"
+      ],
+      "correcta": "goat's",
+      "pista": "producido por"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"El carro de mi padre\", \"en\": \"My father's car\"}}]"
+    },
+    "banco": [
+     {
+      "es": "El carro de mi padre",
+      "en": "My father's car"
+     },
+     {
+      "es": "Los juguetes del perro",
+      "en": "The dog's toys"
+     },
+     {
+      "es": "Los problemas de la gente",
+      "en": "People's problems"
+     },
+     {
+      "es": "La fiesta de ayer",
+      "en": "Yesterday's party"
+     },
+     {
+      "es": "Un paseo de dos horas",
+      "en": "A two hours' walk"
+     },
+     {
+      "es": "Estoy en casa de John",
+      "en": "I'm at John's"
+     },
+     {
+      "es": "La decisión de la empresa",
+      "en": "The company's decision"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"El baño de los chicos\", \"correcta\": \"the boys' restroom\", \"incorrecta\": \"the boys's restroom\", \"motivo\": \"En plurales en -s sólo se añade el apóstrofo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "El baño de los chicos",
+      "correcta": "the boys' restroom",
+      "incorrecta": "the boys's restroom",
+      "motivo": "En plurales en -s sólo se añade el apóstrofo."
+     },
+     {
+      "pregunta": "La habitación de los hombres",
+      "correcta": "the men's room",
+      "incorrecta": "the mens' room",
+      "motivo": "Men es plural irregular: se añade 's."
+     },
+     {
+      "pregunta": "El carro de Anna y Tom (compartido)",
+      "correcta": "Anna and Tom's car",
+      "incorrecta": "Anna's and Tom's car",
+      "motivo": "Si comparten una cosa, 's va sólo en el último."
+     },
+     {
+      "pregunta": "Los carros de Anna y de Tom",
+      "correcta": "Anna's and Tom's cars",
+      "incorrecta": "Anna and Tom cars",
+      "motivo": "Si cada uno tiene el suyo, 's va en los dos."
+     },
+     {
+      "pregunta": "Estoy en la peluquería",
+      "correcta": "I'm at the hairdresser's.",
+      "incorrecta": "I'm at the hairdresser.",
+      "motivo": "Con tiendas se usa el posesivo: the hairdresser's."
+     },
+     {
+      "pregunta": "Las noticias de hoy",
+      "correcta": "today's news",
+      "incorrecta": "the news of today's",
+      "motivo": "Con expresiones de tiempo: today's news."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Los juguetes del perro están en el jardín.\", \"en\": [\"The dog's toys are in the garden.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Los juguetes del perro están en el jardín.",
+      "en": [
+       "The dog's toys are in the garden."
+      ]
+     },
+     {
+      "es": "Los problemas de la gente son importantes.",
+      "en": [
+       "People's problems are important."
+      ]
+     },
+     {
+      "es": "¿Fuiste a la fiesta de ayer?",
+      "en": [
+       "Did you go to yesterday's party?"
+      ]
+     },
+     {
+      "es": "Estoy en casa de John.",
+      "en": [
+       "I'm at John's.",
+       "I am at John's."
+      ]
+     },
+     {
+      "es": "Los pasaportes de los turistas están aquí.",
+      "en": [
+       "The tourists' passports are here."
+      ]
+     },
+     {
+      "es": "El carro de Anna y Tom es rojo.",
+      "en": [
+       "Anna and Tom's car is red."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "El genitivo sajón",
+    "contenido": {
+     "parrafos": [
+      "El **'s** indica posesión y muchas otras relaciones. Se usa sobre todo con **personas y animales**, pero también con **tiempo, tiendas y organizaciones**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Usos",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Posesión y relación",
+       "texto": "my father's car · the dog's toys · John's friends · Peter's brother"
+      },
+      {
+       "etiqueta": "Quién lo usa · qué lo produce",
+       "texto": "a boys' school · men's clothes · cow's milk · goat's cheese"
+      },
+      {
+       "etiqueta": "Tiempo",
+       "texto": "yesterday's party · last year's conference · two hours' walk · one month's salary"
+      },
+      {
+       "etiqueta": "Tiendas y casas",
+       "texto": "the hairdresser's · the baker's · I'm at John's"
+      },
+      {
+       "etiqueta": "Lugares y organizaciones",
+       "texto": "the company's decision · London's airports"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Ortografía",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Singular → 's",
+       "texto": "my father's car · the president's suspicions"
+      },
+      {
+       "etiqueta": "Plural irregular → 's",
+       "texto": "a children's story · the men's room · people's problems"
+      },
+      {
+       "etiqueta": "Plural en -s → '",
+       "texto": "the boys' restroom · the teachers' lounge"
+      },
+      {
+       "etiqueta": "Nombre en -s → 's o '",
+       "texto": "Chris's (o Chris') computer · Douglas's house"
+      },
+      {
+       "etiqueta": "Dos o más sustantivos",
+       "texto": "Anna and Tom's car (compartido) · Anna's and Tom's cars (uno cada uno)"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Plural en -s: **sólo apóstrofo** (the boys').",
+      "Plural irregular: **'s** (the men's)."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: el apóstrofo en el plural",
+    "contenido": {
+     "texto": "Depende de cómo se forma el plural.",
+     "pares": [
+      {
+       "es": "De los niños",
+       "mal": "the childrens' story",
+       "bien": "the children's story"
+      },
+      {
+       "es": "De los profesores",
+       "mal": "the teachers's lounge",
+       "bien": "the teachers' lounge"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

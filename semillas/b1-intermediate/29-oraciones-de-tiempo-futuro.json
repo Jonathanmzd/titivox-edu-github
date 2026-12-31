@@ -1,0 +1,393 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "oraciones-de-tiempo-futuro",
+  "nombre_corto": "S29",
+  "titulo": "Oraciones de tiempo en futuro",
+  "descripcion": "When, as soon as, until, once, before, after, while + presente para hablar del futuro.",
+  "orden": 29,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las oraciones de tiempo en futuro: después de when, as soon as, until, once, before, after y while se usa el presente (no will) y en la oración principal will, un imperativo o un modal; coma sólo si la de tiempo va primero. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"When I ___ 69, I will retire.\", \"opciones\": [\"will be\", \"was\", \"am\"], \"correcta\": \"am\", \"pista\": \"después de when\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "When I ___ 69, I will retire.",
+      "opciones": [
+       "will be",
+       "was",
+       "am"
+      ],
+      "correcta": "am",
+      "pista": "después de when"
+     },
+     {
+      "frase": "As soon as you ___, call me.",
+      "opciones": [
+       "arrived",
+       "arrive",
+       "will arrive"
+      ],
+      "correcta": "arrive",
+      "pista": "as soon as"
+     },
+     {
+      "frase": "Until you all ___, nobody can leave.",
+      "opciones": [
+       "will finish",
+       "finished",
+       "finish"
+      ],
+      "correcta": "finish",
+      "pista": "until"
+     },
+     {
+      "frase": "Before you ___, you should text me.",
+      "opciones": [
+       "came",
+       "will come",
+       "come"
+      ],
+      "correcta": "come",
+      "pista": "before"
+     },
+     {
+      "frase": "Once you ___ there, you might need help.",
+      "opciones": [
+       "were",
+       "will be",
+       "are"
+      ],
+      "correcta": "are",
+      "pista": "once"
+     },
+     {
+      "frase": "I ___ retire when I am 69.",
+      "opciones": [
+       "would",
+       "will",
+       "am"
+      ],
+      "correcta": "will",
+      "pista": "oración principal"
+     },
+     {
+      "frase": "I'll wait here until you ___ back.",
+      "opciones": [
+       "came",
+       "come",
+       "will come"
+      ],
+      "correcta": "come",
+      "pista": "until"
+     },
+     {
+      "frase": "After we ___ dinner, we'll watch a film.",
+      "opciones": [
+       "will have",
+       "had",
+       "have"
+      ],
+      "correcta": "have",
+      "pista": "after"
+     },
+     {
+      "frase": "Call me ___ you get home.",
+      "opciones": [
+       "as soon as",
+       "until",
+       "while"
+      ],
+      "correcta": "as soon as",
+      "pista": "en cuanto"
+     },
+     {
+      "frase": "Don't go out ___ the rain stops.",
+      "opciones": [
+       "before",
+       "while",
+       "until"
+      ],
+      "correcta": "until",
+      "pista": "hasta que"
+     },
+     {
+      "frase": "I'll cook ___ you're doing your homework.",
+      "opciones": [
+       "before",
+       "until",
+       "while"
+      ],
+      "correcta": "while",
+      "pista": "mientras"
+     },
+     {
+      "frase": "When she ___ the results, she'll tell us.",
+      "opciones": [
+       "will get",
+       "got",
+       "gets"
+      ],
+      "correcta": "gets",
+      "pista": "después de when"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Cuando tenga 69 me jubilaré\", \"en\": \"When I am 69 I will retire\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Cuando tenga 69 me jubilaré",
+      "en": "When I am 69 I will retire"
+     },
+     {
+      "es": "Llámame en cuanto llegues",
+      "en": "Call me as soon as you arrive"
+     },
+     {
+      "es": "Nadie puede irse hasta que terminen",
+      "en": "Nobody can leave until you finish"
+     },
+     {
+      "es": "Escríbeme antes de venir",
+      "en": "Text me before you come"
+     },
+     {
+      "es": "Esperaré hasta que vuelvas",
+      "en": "I'll wait until you come back"
+     },
+     {
+      "es": "Después de cenar veremos una película",
+      "en": "After we have dinner we'll watch a film"
+     },
+     {
+      "es": "Me jubilaré cuando tenga 69",
+      "en": "I will retire when I am 69"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Cuando tenga 69\", \"correcta\": \"When I am 69, I will retire.\", \"incorrecta\": \"When I will be 69, I will retire.\", \"motivo\": \"Después de when se usa presente, aunque hable del futuro.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Cuando tenga 69",
+      "correcta": "When I am 69, I will retire.",
+      "incorrecta": "When I will be 69, I will retire.",
+      "motivo": "Después de when se usa presente, aunque hable del futuro."
+     },
+     {
+      "pregunta": "En cuanto llegues, llámame",
+      "correcta": "As soon as you arrive, call me.",
+      "incorrecta": "As soon as you will arrive, call me.",
+      "motivo": "Después de as soon as va el presente."
+     },
+     {
+      "pregunta": "Esperaré hasta que vuelvas",
+      "correcta": "I'll wait until you come back.",
+      "incorrecta": "I'll wait until you will come back.",
+      "motivo": "Después de until no se usa will."
+     },
+     {
+      "pregunta": "Me jubilaré cuando tenga 69",
+      "correcta": "I will retire when I am 69.",
+      "incorrecta": "I will retire, when I am 69.",
+      "motivo": "Si la oración principal va primero, no lleva coma."
+     },
+     {
+      "pregunta": "Una vez que estés allí",
+      "correcta": "Once you are there, you might need help.",
+      "incorrecta": "Once you will be there, you might need help.",
+      "motivo": "Después de once va el presente."
+     },
+     {
+      "pregunta": "Antes de venir, escríbeme",
+      "correcta": "Before you come, text me.",
+      "incorrecta": "Before you will come, text me.",
+      "motivo": "Después de before va el presente."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Cuando tenga 69, me jubilaré.\", \"en\": [\"When I am 69, I will retire.\", \"When I'm 69, I'll retire.\", \"When I am 69, I'll retire.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Cuando tenga 69, me jubilaré.",
+      "en": [
+       "When I am 69, I will retire.",
+       "When I'm 69, I'll retire.",
+       "When I am 69, I'll retire."
+      ]
+     },
+     {
+      "es": "Llámame en cuanto llegues.",
+      "en": [
+       "Call me as soon as you arrive.",
+       "Call me as soon as you get there."
+      ]
+     },
+     {
+      "es": "Hasta que no terminen todos, nadie puede irse.",
+      "en": [
+       "Until you all finish, nobody can leave.",
+       "Until you all finish, no one can leave.",
+       "Nobody can leave until you all finish."
+      ]
+     },
+     {
+      "es": "Antes de venir, deberías escribirme.",
+      "en": [
+       "Before you come, you should text me.",
+       "Before you come, you should write to me."
+      ]
+     },
+     {
+      "es": "Esperaré aquí hasta que vuelvas.",
+      "en": [
+       "I'll wait here until you come back.",
+       "I will wait here until you come back.",
+       "I'll wait here until you get back."
+      ]
+     },
+     {
+      "es": "Después de cenar veremos una película.",
+      "en": [
+       "After we have dinner, we'll watch a film.",
+       "After we have dinner, we will watch a movie.",
+       "After dinner, we'll watch a film."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tiempo en futuro, verbo en presente",
+    "contenido": {
+     "parrafos": [
+      "Después de **when, as soon as, until, once, before, after, while** se usa el **presente** aunque se hable del **futuro**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Las dos partes",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Oración de tiempo",
+       "texto": "presente · When I am 69,"
+      },
+      {
+       "etiqueta": "Oración principal",
+       "texto": "will / imperativo / modal · I will retire."
+      },
+      {
+       "etiqueta": "Ejemplos",
+       "texto": "As soon as you arrive, call me. · Until you all finish, nobody can leave."
+      },
+      {
+       "etiqueta": "Sin coma",
+       "texto": "I will retire when I am 69."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Más ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "Before you come, you should text me.",
+       "es": "Antes de venir, deberías escribirme."
+      },
+      {
+       "en": "Once you are there, you might need help.",
+       "es": "Una vez allí, puede que necesites ayuda."
+      },
+      {
+       "en": "I'll wait here until you come back.",
+       "es": "Esperaré aquí hasta que vuelvas."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "Funciona igual que el **primer condicional**: sin will en la parte de tiempo.",
+      "La coma va **sólo** si la oración de tiempo va **primero**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will después de when",
+    "contenido": {
+     "texto": "En español usamos subjuntivo (cuando tenga); en inglés, presente.",
+     "pares": [
+      {
+       "es": "Cuando tenga 69",
+       "mal": "When I will be 69",
+       "bien": "When I am 69"
+      },
+      {
+       "es": "En cuanto llegues",
+       "mal": "as soon as you will arrive",
+       "bien": "as soon as you arrive"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

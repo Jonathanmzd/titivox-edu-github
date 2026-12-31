@@ -1,0 +1,387 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "verbos-con-preposicion",
+  "nombre_corto": "S43",
+  "titulo": "Verbos con preposición",
+  "descripcion": "Belong to, ask for, look at, believe in, depend on, think of, agree with, dream about...",
+  "orden": 43,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: verbos seguidos de preposición: to (belong, get married, listen, look forward, say, talk, write), for (ask, apply, look, pay, wait), at (arrive at, look, laugh, shout, smile), in (arrive in, believe, invest, succeed), on (insist, depend, spend money), of (remind, think), with (argue, agree, compare, spend time, stay) y about (argue, complain, dream, talk, think). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"This book belongs ___ me.\", \"opciones\": [\"to\", \"for\", \"of\"], \"correcta\": \"to\", \"pista\": \"pertenecer a\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "This book belongs ___ me.",
+      "opciones": [
+       "to",
+       "for",
+       "of"
+      ],
+      "correcta": "to",
+      "pista": "pertenecer a"
+     },
+     {
+      "frase": "I'm waiting ___ the bus.",
+      "opciones": [
+       "to",
+       "for",
+       "at"
+      ],
+      "correcta": "for",
+      "pista": "esperar"
+     },
+     {
+      "frase": "Look ___ that bird!",
+      "opciones": [
+       "to",
+       "at",
+       "for"
+      ],
+      "correcta": "at",
+      "pista": "mirar"
+     },
+     {
+      "frase": "Do you believe ___ ghosts?",
+      "opciones": [
+       "in",
+       "on",
+       "at"
+      ],
+      "correcta": "in",
+      "pista": "creer en"
+     },
+     {
+      "frase": "It depends ___ the weather.",
+      "opciones": [
+       "on",
+       "of",
+       "from"
+      ],
+      "correcta": "on",
+      "pista": "depender de"
+     },
+     {
+      "frase": "I agree ___ you.",
+      "opciones": [
+       "with",
+       "on",
+       "to"
+      ],
+      "correcta": "with",
+      "pista": "estar de acuerdo con"
+     },
+     {
+      "frase": "She complained ___ the noise.",
+      "opciones": [
+       "for",
+       "on",
+       "about"
+      ],
+      "correcta": "about",
+      "pista": "quejarse de"
+     },
+     {
+      "frase": "I'm looking forward ___ the party.",
+      "opciones": [
+       "to",
+       "at",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "tener ganas de"
+     },
+     {
+      "frase": "We arrived ___ Paris at night.",
+      "opciones": [
+       "to",
+       "at",
+       "in"
+      ],
+      "correcta": "in",
+      "pista": "llegar a una ciudad"
+     },
+     {
+      "frase": "We arrived ___ the airport late.",
+      "opciones": [
+       "to",
+       "at",
+       "in"
+      ],
+      "correcta": "at",
+      "pista": "llegar a un lugar"
+     },
+     {
+      "frase": "He paid ___ the drinks.",
+      "opciones": [
+       "on",
+       "to",
+       "for"
+      ],
+      "correcta": "for",
+      "pista": "pagar"
+     },
+     {
+      "frase": "You remind me ___ my brother.",
+      "opciones": [
+       "about",
+       "to",
+       "of"
+      ],
+      "correcta": "of",
+      "pista": "recordar a alguien"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Este libro es mío\", \"en\": \"This book belongs to me\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Este libro es mío",
+      "en": "This book belongs to me"
+     },
+     {
+      "es": "Estoy esperando el bus",
+      "en": "I'm waiting for the bus"
+     },
+     {
+      "es": "¿Crees en los fantasmas?",
+      "en": "Do you believe in ghosts?"
+     },
+     {
+      "es": "Depende del tiempo",
+      "en": "It depends on the weather"
+     },
+     {
+      "es": "Estoy de acuerdo contigo",
+      "en": "I agree with you"
+     },
+     {
+      "es": "Llegamos a París de noche",
+      "en": "We arrived in Paris at night"
+     },
+     {
+      "es": "Me recuerdas a mi hermano",
+      "en": "You remind me of my brother"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Depende del tiempo\", \"correcta\": \"It depends on the weather.\", \"incorrecta\": \"It depends of the weather.\", \"motivo\": \"Depend va con on, no con of.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Depende del tiempo",
+      "correcta": "It depends on the weather.",
+      "incorrecta": "It depends of the weather.",
+      "motivo": "Depend va con on, no con of."
+     },
+     {
+      "pregunta": "Estoy esperando el bus",
+      "correcta": "I'm waiting for the bus.",
+      "incorrecta": "I'm waiting the bus.",
+      "motivo": "Wait necesita for antes de lo que se espera."
+     },
+     {
+      "pregunta": "Llegamos a Londres",
+      "correcta": "We arrived in London.",
+      "incorrecta": "We arrived to London.",
+      "motivo": "Arrive va con in (ciudad, país) o at (lugar), nunca con to."
+     },
+     {
+      "pregunta": "Escúchame",
+      "correcta": "Listen to me.",
+      "incorrecta": "Listen me.",
+      "motivo": "Listen va con to."
+     },
+     {
+      "pregunta": "Estoy de acuerdo contigo",
+      "correcta": "I agree with you.",
+      "incorrecta": "I am agree with you.",
+      "motivo": "Agree es un verbo: no lleva am."
+     },
+     {
+      "pregunta": "Pagó la cena",
+      "correcta": "He paid for the dinner.",
+      "incorrecta": "He paid the dinner for.",
+      "motivo": "Pagar algo se dice pay for + lo que se paga."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Este libro me pertenece.\", \"en\": [\"This book belongs to me.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Este libro me pertenece.",
+      "en": [
+       "This book belongs to me."
+      ]
+     },
+     {
+      "es": "Estoy esperando el bus.",
+      "en": [
+       "I'm waiting for the bus.",
+       "I am waiting for the bus."
+      ]
+     },
+     {
+      "es": "¿Crees en los fantasmas?",
+      "en": [
+       "Do you believe in ghosts?"
+      ]
+     },
+     {
+      "es": "Depende del tiempo.",
+      "en": [
+       "It depends on the weather."
+      ]
+     },
+     {
+      "es": "Llegamos a París de noche.",
+      "en": [
+       "We arrived in Paris at night."
+      ]
+     },
+     {
+      "es": "Tengo muchas ganas de verte.",
+      "en": [
+       "I'm looking forward to seeing you.",
+       "I am looking forward to seeing you.",
+       "I'm really looking forward to seeing you."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Verbo + preposición fija",
+    "contenido": {
+     "parrafos": [
+      "Muchos verbos van con una **preposición fija** que no siempre coincide con la del español. Hay que aprenderlos **en pareja**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Por preposición",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "to",
+       "texto": "belong to, get married to, listen to, look forward to, say sth to, talk to, write to"
+      },
+      {
+       "etiqueta": "for",
+       "texto": "ask for, apply for, look for, pay for, wait for"
+      },
+      {
+       "etiqueta": "at",
+       "texto": "arrive at (lugar), look at, laugh at, shout at, smile at"
+      },
+      {
+       "etiqueta": "in",
+       "texto": "arrive in (ciudad, país), believe in, invest in, succeed in"
+      },
+      {
+       "etiqueta": "on · of",
+       "texto": "insist on, depend on, spend money on · remind of, think of"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "with y about",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "with",
+       "texto": "argue with sb, agree with, compare sth with, spend time with, stay with"
+      },
+      {
+       "etiqueta": "about",
+       "texto": "argue about, complain about, dream about, talk about, think about"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Arrive** nunca va con to: **in** una ciudad, **at** un lugar.",
+      "**Look forward to** va seguido de **-ing**: looking forward to **seeing** you.",
+      "**Depend on**, no depend of."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: traducir la preposición",
+    "contenido": {
+     "texto": "La preposición del español no sirve.",
+     "pares": [
+      {
+       "es": "Depende de ti",
+       "mal": "It depends of you.",
+       "bien": "It depends on you."
+      },
+      {
+       "es": "Llegamos a Roma",
+       "mal": "We arrived to Rome.",
+       "bien": "We arrived in Rome."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

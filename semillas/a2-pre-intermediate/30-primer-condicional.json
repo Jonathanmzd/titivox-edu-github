@@ -1,0 +1,396 @@
+{
+ "modulo": "a2-pre-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A2 Pre-intermediate",
+  "orden": 2
+ },
+ "seccion": {
+  "slug": "primer-condicional",
+  "nombre_corto": "S30",
+  "titulo": "Primer condicional",
+  "descripcion": "Hablar de lo que puede pasar si se cumple una condición: if + presente, will + verbo.",
+  "orden": 30,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el primer condicional: if + presente simple para la condición y will / imperativo / modal para el resultado (If you study, you will pass the exam), sin will después de if y sin coma si la frase principal va primero. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"If you study, you ___ pass the exam.\", \"opciones\": [\"will\", \"would\", \"are\"], \"correcta\": \"will\", \"pista\": \"el resultado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "If you study, you ___ pass the exam.",
+      "opciones": [
+       "will",
+       "would",
+       "are"
+      ],
+      "correcta": "will",
+      "pista": "el resultado"
+     },
+     {
+      "frase": "If he ___ call, tell me.",
+      "opciones": [
+       "doesn't",
+       "won't",
+       "don't"
+      ],
+      "correcta": "doesn't",
+      "pista": "la condición"
+     },
+     {
+      "frase": "If we ___, we will celebrate.",
+      "opciones": [
+       "win",
+       "will win",
+       "won"
+      ],
+      "correcta": "win",
+      "pista": "la condición: presente"
+     },
+     {
+      "frase": "If it rains, I ___ stay at home.",
+      "opciones": [
+       "will",
+       "would",
+       "am"
+      ],
+      "correcta": "will",
+      "pista": "el resultado"
+     },
+     {
+      "frase": "If your room ___ tidy, you can leave.",
+      "opciones": [
+       "is",
+       "will be",
+       "was"
+      ],
+      "correcta": "is",
+      "pista": "la condición: presente"
+     },
+     {
+      "frase": "I'll help you if you ___ me.",
+      "opciones": [
+       "need",
+       "will need",
+       "needed"
+      ],
+      "correcta": "need",
+      "pista": "la condición: presente"
+     },
+     {
+      "frase": "If you ___ late, call me.",
+      "opciones": [
+       "are",
+       "will be",
+       "were"
+      ],
+      "correcta": "are",
+      "pista": "la condición: presente"
+     },
+     {
+      "frase": "If she ___ the job, she will move.",
+      "opciones": [
+       "gets",
+       "will get",
+       "got"
+      ],
+      "correcta": "gets",
+      "pista": "la condición: presente"
+     },
+     {
+      "frase": "We ___ go out if the weather is good.",
+      "opciones": [
+       "will",
+       "would",
+       "are"
+      ],
+      "correcta": "will",
+      "pista": "el resultado"
+     },
+     {
+      "frase": "If he ___ hard, he'll succeed.",
+      "opciones": [
+       "works",
+       "will work",
+       "worked"
+      ],
+      "correcta": "works",
+      "pista": "la condición: presente"
+     },
+     {
+      "frase": "If I ___ time, I'll visit you.",
+      "opciones": [
+       "have",
+       "will have",
+       "had"
+      ],
+      "correcta": "have",
+      "pista": "la condición: presente"
+     },
+     {
+      "frase": "If they arrive late, we ___ wait.",
+      "opciones": [
+       "will",
+       "would",
+       "are"
+      ],
+      "correcta": "will",
+      "pista": "el resultado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Si estudias, aprobarás el examen\", \"en\": \"If you study you will pass the exam\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Si estudias, aprobarás el examen",
+      "en": "If you study you will pass the exam"
+     },
+     {
+      "es": "Si él no llama, avísame",
+      "en": "If he doesn't call tell me"
+     },
+     {
+      "es": "Si ganamos, celebraremos",
+      "en": "If we win we will celebrate"
+     },
+     {
+      "es": "Si llueve, me quedaré en casa",
+      "en": "If it rains I will stay at home"
+     },
+     {
+      "es": "Te ayudaré si me necesitas",
+      "en": "I'll help you if you need me"
+     },
+     {
+      "es": "Si tengo tiempo, te visitaré",
+      "en": "If I have time I'll visit you"
+     },
+     {
+      "es": "Saldremos si hace buen tiempo",
+      "en": "We will go out if the weather is good"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Si estudias, aprobarás\", \"correcta\": \"If you study, you will pass.\", \"incorrecta\": \"If you will study, you will pass.\", \"motivo\": \"En la parte con if se usa presente, no will.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Si estudias, aprobarás",
+      "correcta": "If you study, you will pass.",
+      "incorrecta": "If you will study, you will pass.",
+      "motivo": "En la parte con if se usa presente, no will."
+     },
+     {
+      "pregunta": "Si llueve, me quedo",
+      "correcta": "If it rains, I'll stay.",
+      "incorrecta": "If it will rain, I'll stay.",
+      "motivo": "En la parte con if se usa presente, no will."
+     },
+     {
+      "pregunta": "Te ayudaré si me necesitas",
+      "correcta": "I'll help you if you need me.",
+      "incorrecta": "I'll help you if you will need me.",
+      "motivo": "Con if se usa presente: if you need me."
+     },
+     {
+      "pregunta": "Si ganamos, celebraremos",
+      "correcta": "If we win, we will celebrate.",
+      "incorrecta": "If we won, we will celebrate.",
+      "motivo": "En el primer condicional, la parte con if va en presente, no en pasado."
+     },
+     {
+      "pregunta": "Si tengo tiempo, te visito",
+      "correcta": "If I have time, I'll visit you.",
+      "incorrecta": "If I would have time, I'll visit you.",
+      "motivo": "Con if no se usa would en el primer condicional."
+     },
+     {
+      "pregunta": "Si trabaja duro, tendrá éxito",
+      "correcta": "If he works hard, he'll succeed.",
+      "incorrecta": "If he work hard, he'll succeed.",
+      "motivo": "En presente, con he, she e it el verbo lleva -s: works."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Si estudias, aprobarás el examen.\", \"en\": [\"If you study, you will pass the exam.\", \"If you study you will pass the exam.\", \"If you study, you'll pass the exam.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Si estudias, aprobarás el examen.",
+      "en": [
+       "If you study, you will pass the exam.",
+       "If you study you will pass the exam.",
+       "If you study, you'll pass the exam."
+      ]
+     },
+     {
+      "es": "Si llueve, me quedaré en casa.",
+      "en": [
+       "If it rains, I will stay at home.",
+       "If it rains, I'll stay at home.",
+       "If it rains I will stay at home."
+      ]
+     },
+     {
+      "es": "Te ayudaré si me necesitas.",
+      "en": [
+       "I'll help you if you need me.",
+       "I will help you if you need me."
+      ]
+     },
+     {
+      "es": "Si ganamos, celebraremos pronto.",
+      "en": [
+       "If we win, we will celebrate soon.",
+       "If we win, we'll celebrate soon."
+      ]
+     },
+     {
+      "es": "Si tengo tiempo, te visitaré.",
+      "en": [
+       "If I have time, I'll visit you.",
+       "If I have time, I will visit you."
+      ]
+     },
+     {
+      "es": "Saldremos si hace buen tiempo.",
+      "en": [
+       "We will go out if the weather is good.",
+       "We'll go out if the weather is good."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Si pasa esto, pasará aquello",
+    "contenido": {
+     "parrafos": [
+      "El **primer condicional** habla de algo que **puede pasar en el futuro** si se cumple una condición."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Cómo se arma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Parte con if (condición)",
+       "texto": "presente simple  ·  If you study…"
+      },
+      {
+       "etiqueta": "Parte principal (resultado)",
+       "texto": "will + verbo, imperativo o modal  ·  …you will pass the exam."
+      },
+      {
+       "etiqueta": "Con coma",
+       "texto": "If you study, you will pass the exam."
+      },
+      {
+       "etiqueta": "Sin coma",
+       "texto": "You will pass the exam if you study."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Con distintos resultados",
+    "contenido": {
+     "items": [
+      {
+       "en": "If you study, you will pass the exam.",
+       "es": "Si estudias, aprobarás el examen."
+      },
+      {
+       "en": "If he doesn't call, you should tell me immediately.",
+       "es": "Si no llama, deberías decírmelo enseguida."
+      },
+      {
+       "en": "If your room is tidy, you can leave.",
+       "es": "Si tu cuarto está ordenado, puedes salir."
+      },
+      {
+       "en": "If we win, we will celebrate soon.",
+       "es": "Si ganamos, celebraremos pronto."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "En la parte con **if** va **presente**, **nunca will**.",
+      "La coma sólo va si la parte con **if** va primero.",
+      "El resultado puede ser **will**, un **imperativo** o un **modal** (can, should)."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: will después de if",
+    "contenido": {
+     "texto": "Con if se usa el presente.",
+     "pares": [
+      {
+       "es": "Si llueve, me quedo",
+       "mal": "If it will rain, I'll stay.",
+       "bien": "If it rains, I'll stay."
+      },
+      {
+       "es": "Si ganamos",
+       "mal": "If we won, we will celebrate.",
+       "bien": "If we win, we will celebrate."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

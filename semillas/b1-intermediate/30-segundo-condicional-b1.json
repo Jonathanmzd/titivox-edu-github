@@ -1,0 +1,391 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "segundo-condicional-b1",
+  "nombre_corto": "S30",
+  "titulo": "Segundo condicional",
+  "descripcion": "If + pasado, would / could / might + verbo: situaciones imaginarias del presente o del futuro.",
+  "orden": 30,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el segundo condicional: if + pasado simple para una condición irreal o hipotética del presente o futuro, y would/could/might + infinitivo en el resultado; If I were you (no was) para dar consejos. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"If I won the lottery, I ___ buy a yacht.\", \"opciones\": [\"would\", \"will\", \"did\"], \"correcta\": \"would\", \"pista\": \"resultado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "If I won the lottery, I ___ buy a yacht.",
+      "opciones": [
+       "would",
+       "will",
+       "did"
+      ],
+      "correcta": "would",
+      "pista": "resultado"
+     },
+     {
+      "frase": "If I ___ a better salary, I could travel more.",
+      "opciones": [
+       "had",
+       "have",
+       "would have"
+      ],
+      "correcta": "had",
+      "pista": "condición en pasado"
+     },
+     {
+      "frase": "If I ___ you, I might wait.",
+      "opciones": [
+       "would be",
+       "am",
+       "were"
+      ],
+      "correcta": "were",
+      "pista": "If I were you"
+     },
+     {
+      "frase": "If it ___ for his help, I might be dead.",
+      "opciones": [
+       "isn't",
+       "wouldn't be",
+       "weren't"
+      ],
+      "correcta": "weren't",
+      "pista": "condición negativa"
+     },
+     {
+      "frase": "I would buy a yacht if I ___ the lottery.",
+      "opciones": [
+       "would win",
+       "won",
+       "win"
+      ],
+      "correcta": "won",
+      "pista": "sin coma"
+     },
+     {
+      "frase": "If she ___ more time, she'd learn Chinese.",
+      "opciones": [
+       "has",
+       "had",
+       "would have"
+      ],
+      "correcta": "had",
+      "pista": "condición"
+     },
+     {
+      "frase": "If we lived by the sea, we ___ swim every day.",
+      "opciones": [
+       "can",
+       "could",
+       "will"
+      ],
+      "correcta": "could",
+      "pista": "posibilidad"
+     },
+     {
+      "frase": "What ___ you do if you saw a ghost?",
+      "opciones": [
+       "did",
+       "would",
+       "will"
+      ],
+      "correcta": "would",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "If I ___ how to cook, I'd make dinner.",
+      "opciones": [
+       "knew",
+       "would know",
+       "know"
+      ],
+      "correcta": "knew",
+      "pista": "condición"
+     },
+     {
+      "frase": "He'd be happier if he ___ less.",
+      "opciones": [
+       "works",
+       "would work",
+       "worked"
+      ],
+      "correcta": "worked",
+      "pista": "condición"
+     },
+     {
+      "frase": "If you ___ harder, you'd pass.",
+      "opciones": [
+       "study",
+       "would study",
+       "studied"
+      ],
+      "correcta": "studied",
+      "pista": "condición"
+     },
+     {
+      "frase": "If I were rich, I ___ travel the world.",
+      "opciones": [
+       "would",
+       "will",
+       "am"
+      ],
+      "correcta": "would",
+      "pista": "resultado"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Si ganara la lotería compraría un yate\", \"en\": \"If I won the lottery I would buy a yacht\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Si ganara la lotería compraría un yate",
+      "en": "If I won the lottery I would buy a yacht"
+     },
+     {
+      "es": "Si tuviera mejor sueldo podría viajar más",
+      "en": "If I had a better salary I could travel more"
+     },
+     {
+      "es": "Si fuera tú esperaría",
+      "en": "If I were you I would wait"
+     },
+     {
+      "es": "Compraría un yate si ganara",
+      "en": "I would buy a yacht if I won"
+     },
+     {
+      "es": "¿Qué harías si vieras un fantasma?",
+      "en": "What would you do if you saw a ghost?"
+     },
+     {
+      "es": "Si supiera cocinar haría la cena",
+      "en": "If I knew how to cook I'd make dinner"
+     },
+     {
+      "es": "Sería más feliz si trabajara menos",
+      "en": "He'd be happier if he worked less"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Si ganara la lotería\", \"correcta\": \"If I won the lottery, I'd buy a yacht.\", \"incorrecta\": \"If I would win the lottery, I'd buy a yacht.\", \"motivo\": \"En la parte con if va el pasado, no would.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Si ganara la lotería",
+      "correcta": "If I won the lottery, I'd buy a yacht.",
+      "incorrecta": "If I would win the lottery, I'd buy a yacht.",
+      "motivo": "En la parte con if va el pasado, no would."
+     },
+     {
+      "pregunta": "Yo que tú, esperaría",
+      "correcta": "If I were you, I'd wait.",
+      "incorrecta": "If I was you, I'd wait.",
+      "motivo": "En el consejo If I were you siempre se usa were."
+     },
+     {
+      "pregunta": "Si tuviera tiempo, viajaría",
+      "correcta": "If I had time, I would travel.",
+      "incorrecta": "If I have time, I would travel.",
+      "motivo": "Para algo irreal la condición va en pasado: had."
+     },
+     {
+      "pregunta": "Compraría un yate si ganara",
+      "correcta": "I would buy a yacht if I won.",
+      "incorrecta": "I would buy a yacht, if I won.",
+      "motivo": "Si la oración principal va primero, no lleva coma."
+     },
+     {
+      "pregunta": "Podría viajar más",
+      "correcta": "I could travel more.",
+      "incorrecta": "I could to travel more.",
+      "motivo": "Después de could va el verbo sin to."
+     },
+     {
+      "pregunta": "¿Qué harías?",
+      "correcta": "What would you do?",
+      "incorrecta": "What will you do if you were rich?",
+      "motivo": "El resultado irreal va con would, no will."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Si ganara la lotería, compraría un yate.\", \"en\": [\"If I won the lottery, I would buy a yacht.\", \"If I won the lottery, I'd buy a yacht.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Si ganara la lotería, compraría un yate.",
+      "en": [
+       "If I won the lottery, I would buy a yacht.",
+       "If I won the lottery, I'd buy a yacht."
+      ]
+     },
+     {
+      "es": "Si tuviera un mejor sueldo, podría viajar más.",
+      "en": [
+       "If I had a better salary, I could travel more.",
+       "If I had a better salary I could travel more."
+      ]
+     },
+     {
+      "es": "Yo que tú, esperaría antes de decidir.",
+      "en": [
+       "If I were you, I would wait before deciding.",
+       "If I were you, I'd wait before deciding.",
+       "If I were you, I might wait before making a decision."
+      ]
+     },
+     {
+      "es": "¿Qué harías si vieras un fantasma?",
+      "en": [
+       "What would you do if you saw a ghost?"
+      ]
+     },
+     {
+      "es": "Si supiera cocinar, haría la cena.",
+      "en": [
+       "If I knew how to cook, I would make dinner.",
+       "If I knew how to cook, I'd make dinner.",
+       "If I could cook, I'd make dinner."
+      ]
+     },
+     {
+      "es": "Él sería más feliz si trabajara menos.",
+      "en": [
+       "He would be happier if he worked less.",
+       "He'd be happier if he worked less."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Situaciones imaginarias",
+    "contenido": {
+     "parrafos": [
+      "El **segundo condicional** habla de situaciones **irreales o hipotéticas** del **presente o el futuro**: lo que pasaría si las cosas fueran distintas."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Las dos partes",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Condición (if)",
+       "texto": "pasado simple · If a condition existed,"
+      },
+      {
+       "etiqueta": "Resultado",
+       "texto": "would / could / might + verbo · the result would be true."
+      },
+      {
+       "etiqueta": "Ejemplo",
+       "texto": "If I won the lottery, I would buy a yacht."
+      },
+      {
+       "etiqueta": "Sin coma",
+       "texto": "I would buy a yacht if I won the lottery."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "If I had a better salary, I could travel more.",
+       "es": "Si tuviera mejor sueldo, podría viajar más."
+      },
+      {
+       "en": "If I were you, I might wait before making a decision.",
+       "es": "Yo que tú, esperaría antes de decidir."
+      },
+      {
+       "en": "If it weren't for his help, I might be dead now.",
+       "es": "Si no fuera por su ayuda, quizás estaría muerto."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El pasado aquí **no habla del pasado**: marca que es **irreal**.",
+      "Con I/he/she/it se puede decir **was** o **were**, pero en **If I were you** sólo **were**.",
+      "Nunca **would** en la parte con if."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: would en la condición",
+    "contenido": {
+     "texto": "En español: si tuviera; en inglés: if I had.",
+     "pares": [
+      {
+       "es": "Si tuviera dinero",
+       "mal": "If I would have money",
+       "bien": "If I had money"
+      },
+      {
+       "es": "Yo que tú",
+       "mal": "If I was you",
+       "bien": "If I were you"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

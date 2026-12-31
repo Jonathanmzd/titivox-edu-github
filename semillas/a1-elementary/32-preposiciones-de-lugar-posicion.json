@@ -1,0 +1,392 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "preposiciones-de-lugar-posicion",
+  "nombre_corto": "S32",
+  "titulo": "Preposiciones de lugar: posición",
+  "descripcion": "Dónde está una cosa respecto de otra: next to, between, opposite, in front of, behind, above y under.",
+  "orden": 32,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las preposiciones de posición: next to / beside (al lado), between (entre), opposite (frente a), in front of (delante de), behind (detrás de), above / over (encima de), under (debajo de). Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"The alien is ___ the dragon.\", \"opciones\": [\"next to\", \"between\", \"behind\", \"under\"], \"correcta\": \"next to\", \"pista\": \"al lado\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "The alien is ___ the dragon.",
+      "opciones": [
+       "next to",
+       "between",
+       "behind",
+       "under"
+      ],
+      "correcta": "next to",
+      "pista": "al lado"
+     },
+     {
+      "frase": "The alien is ___ the dragons.",
+      "opciones": [
+       "between",
+       "opposite",
+       "next to",
+       "over"
+      ],
+      "correcta": "between",
+      "pista": "en medio de dos"
+     },
+     {
+      "frase": "The alien is ___ the dragon.",
+      "opciones": [
+       "opposite",
+       "behind",
+       "beside",
+       "under"
+      ],
+      "correcta": "opposite",
+      "pista": "frente a frente"
+     },
+     {
+      "frase": "The alien is ___ the dragon.",
+      "opciones": [
+       "in front of",
+       "behind",
+       "above",
+       "between"
+      ],
+      "correcta": "in front of",
+      "pista": "delante"
+     },
+     {
+      "frase": "The dragon is ___ the alien.",
+      "opciones": [
+       "behind",
+       "in front of",
+       "under",
+       "opposite"
+      ],
+      "correcta": "behind",
+      "pista": "detrás"
+     },
+     {
+      "frase": "The dragon is ___ the alien.",
+      "opciones": [
+       "above",
+       "under",
+       "between",
+       "next to"
+      ],
+      "correcta": "above",
+      "pista": "arriba"
+     },
+     {
+      "frase": "The alien is ___ the dragon.",
+      "opciones": [
+       "under",
+       "over",
+       "behind",
+       "between"
+      ],
+      "correcta": "under",
+      "pista": "debajo"
+     },
+     {
+      "frase": "The cat is ___ the sofa.",
+      "opciones": [
+       "under",
+       "over",
+       "between"
+      ],
+      "correcta": "under",
+      "pista": "debajo"
+     },
+     {
+      "frase": "The lamp is ___ the table.",
+      "opciones": [
+       "above",
+       "under",
+       "next to"
+      ],
+      "correcta": "above",
+      "pista": "arriba, sin tocar"
+     },
+     {
+      "frase": "I sit ___ my friend.",
+      "opciones": [
+       "next to",
+       "between",
+       "behind"
+      ],
+      "correcta": "next to",
+      "pista": "a su lado"
+     },
+     {
+      "frase": "The bank is ___ the cinema.",
+      "opciones": [
+       "opposite",
+       "behind",
+       "under"
+      ],
+      "correcta": "opposite",
+      "pista": "al otro lado de la calle"
+     },
+     {
+      "frase": "She is ___ her two brothers.",
+      "opciones": [
+       "between",
+       "beside",
+       "over"
+      ],
+      "correcta": "between",
+      "pista": "en medio de dos"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"El alien está al lado del dragón\", \"en\": \"The alien is next to the dragon\"}}]"
+    },
+    "banco": [
+     {
+      "es": "El alien está al lado del dragón",
+      "en": "The alien is next to the dragon"
+     },
+     {
+      "es": "El alien está entre los dragones",
+      "en": "The alien is between the dragons"
+     },
+     {
+      "es": "El alien está frente al dragón",
+      "en": "The alien is opposite the dragon"
+     },
+     {
+      "es": "El alien está delante del dragón",
+      "en": "The alien is in front of the dragon"
+     },
+     {
+      "es": "El dragón está detrás del alien",
+      "en": "The dragon is behind the alien"
+     },
+     {
+      "es": "El dragón está sobre el alien",
+      "en": "The dragon is above the alien"
+     },
+     {
+      "es": "El alien está debajo del dragón",
+      "en": "The alien is under the dragon"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Al lado del dragón\", \"correcta\": \"The alien is next to the dragon.\", \"incorrecta\": \"The alien is next the dragon.\", \"motivo\": \"Next lleva to: next to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Al lado del dragón",
+      "correcta": "The alien is next to the dragon.",
+      "incorrecta": "The alien is next the dragon.",
+      "motivo": "Next lleva to: next to."
+     },
+     {
+      "pregunta": "Delante del dragón",
+      "correcta": "The alien is in front of the dragon.",
+      "incorrecta": "The alien is in front the dragon.",
+      "motivo": "In front lleva of: in front of."
+     },
+     {
+      "pregunta": "Entre los dragones",
+      "correcta": "The alien is between the dragons.",
+      "incorrecta": "The alien is between to the dragons.",
+      "motivo": "Between no lleva to después."
+     },
+     {
+      "pregunta": "Detrás del alien",
+      "correcta": "The dragon is behind the alien.",
+      "incorrecta": "The dragon is behind of the alien.",
+      "motivo": "Behind no lleva of después."
+     },
+     {
+      "pregunta": "Debajo del dragón",
+      "correcta": "The alien is under the dragon.",
+      "incorrecta": "The alien is under of the dragon.",
+      "motivo": "Under no lleva of después."
+     },
+     {
+      "pregunta": "Arriba del alien",
+      "correcta": "The dragon is above the alien.",
+      "incorrecta": "The dragon is above to the alien.",
+      "motivo": "Above no lleva to después."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"El alien está al lado del dragón.\", \"en\": [\"The alien is next to the dragon.\", \"The alien is beside the dragon.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "El alien está al lado del dragón.",
+      "en": [
+       "The alien is next to the dragon.",
+       "The alien is beside the dragon."
+      ]
+     },
+     {
+      "es": "El alien está entre los dragones.",
+      "en": [
+       "The alien is between the dragons."
+      ]
+     },
+     {
+      "es": "El alien está frente al dragón.",
+      "en": [
+       "The alien is opposite the dragon."
+      ]
+     },
+     {
+      "es": "El alien está delante del dragón.",
+      "en": [
+       "The alien is in front of the dragon."
+      ]
+     },
+     {
+      "es": "El dragón está detrás del alien.",
+      "en": [
+       "The dragon is behind the alien."
+      ]
+     },
+     {
+      "es": "El alien está debajo del dragón.",
+      "en": [
+       "The alien is under the dragon."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dónde está cada cosa",
+    "contenido": {
+     "parrafos": [
+      "Estas preposiciones dicen la **posición** de una cosa respecto de otra. Con un alien y un dragón se entienden enseguida."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Al lado, entre y enfrente",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "next to / beside",
+       "texto": "The alien is next to the dragon."
+      },
+      {
+       "etiqueta": "between",
+       "texto": "The alien is between the dragons."
+      },
+      {
+       "etiqueta": "opposite",
+       "texto": "The alien is opposite the dragon."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Delante, detrás, arriba y abajo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "in front of",
+       "texto": "The alien is in front of the dragon."
+      },
+      {
+       "etiqueta": "behind",
+       "texto": "The dragon is behind the alien."
+      },
+      {
+       "etiqueta": "above / over",
+       "texto": "The dragon is above the alien."
+      },
+      {
+       "etiqueta": "under",
+       "texto": "The alien is under the dragon."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Next to** y **in front of** terminan en una preposición (to, of); las demás no llevan nada después de ellas.",
+      "**Above** y **over** significan «encima de»; **under** es lo contrario.",
+      "**Between** se usa con dos cosas o personas: entre dos."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: la preposición que sobra",
+    "contenido": {
+     "texto": "Con behind, under y between no se agrega of ni to.",
+     "pares": [
+      {
+       "es": "Detrás del alien",
+       "mal": "The dragon is behind of the alien.",
+       "bien": "The dragon is behind the alien."
+      },
+      {
+       "es": "Delante del dragón",
+       "mal": "The alien is in front the dragon.",
+       "bien": "The alien is in front of the dragon."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

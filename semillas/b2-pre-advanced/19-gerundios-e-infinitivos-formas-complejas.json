@@ -1,0 +1,383 @@
+{
+ "modulo": "b2-pre-advanced",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B2 Pre advanced",
+  "orden": 5
+ },
+ "seccion": {
+  "slug": "gerundios-e-infinitivos-formas-complejas",
+  "nombre_corto": "S19",
+  "titulo": "Gerundios e infinitivos: formas complejas",
+  "descripcion": "To be done, to be doing, to have done, to have been done, being done, having done, having been done.",
+  "orden": 19,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B2 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: las formas complejas del infinitivo y del gerundio: (to) do / (to) be done (presente o futuro), (to) be doing (en curso ahora), (to) have done / (to) have been done (anterior o terminada), (to) have been doing (duración desde antes); doing / being done, having done / having been done; y los usos de to + infinitivo, infinitivo sin to e -ing, con sus negativas not to y not + -ing. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"He wants to ___ sent home.\", \"opciones\": [\"being\", \"be\", \"been\"], \"correcta\": \"be\", \"pista\": \"infinitivo pasivo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "He wants to ___ sent home.",
+      "opciones": [
+       "being",
+       "be",
+       "been"
+      ],
+      "correcta": "be",
+      "pista": "infinitivo pasivo"
+     },
+     {
+      "frase": "He denied being ___ a bribe.",
+      "opciones": [
+       "offer",
+       "offered",
+       "offering"
+      ],
+      "correcta": "offered",
+      "pista": "gerundio pasivo"
+     },
+     {
+      "frase": "They seem to be ___ fun.",
+      "opciones": [
+       "having",
+       "had",
+       "have"
+      ],
+      "correcta": "having",
+      "pista": "en curso"
+     },
+     {
+      "frase": "I'm glad to ___ had the honour of meeting him.",
+      "opciones": [
+       "have",
+       "be",
+       "having"
+      ],
+      "correcta": "have",
+      "pista": "infinitivo perfecto"
+     },
+     {
+      "frase": "She claims to have been ___ for no reason.",
+      "opciones": [
+       "firing",
+       "fired",
+       "fire"
+      ],
+      "correcta": "fired",
+      "pista": "perfecto pasivo"
+     },
+     {
+      "frase": "He's accused of ___ robbed a bank.",
+      "opciones": [
+       "to have",
+       "have",
+       "having"
+      ],
+      "correcta": "having",
+      "pista": "gerundio perfecto"
+     },
+     {
+      "frase": "She did it after having been ___.",
+      "opciones": [
+       "warning",
+       "warned",
+       "warn"
+      ],
+      "correcta": "warned",
+      "pista": "perfecto pasivo"
+     },
+     {
+      "frase": "They're thought to have been ___ here.",
+      "opciones": [
+       "hidden",
+       "hiding",
+       "hide"
+      ],
+      "correcta": "hiding",
+      "pista": "perfecto continuo"
+     },
+     {
+      "frase": "She regretted ___ so young.",
+      "opciones": [
+       "marry",
+       "to marry",
+       "marrying"
+      ],
+      "correcta": "marrying",
+      "pista": "gerundio"
+     },
+     {
+      "frase": "He pretended ___ to see me.",
+      "opciones": [
+       "no",
+       "not",
+       "don't"
+      ],
+      "correcta": "not",
+      "pista": "negativa con to"
+     },
+     {
+      "frase": "Can you imagine ___ needing money to live?",
+      "opciones": [
+       "not",
+       "don't",
+       "no"
+      ],
+      "correcta": "not",
+      "pista": "negativa con -ing"
+     },
+     {
+      "frase": "I love not ___ to go to work.",
+      "opciones": [
+       "having",
+       "have",
+       "to have"
+      ],
+      "correcta": "having",
+      "pista": "not + -ing"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Quiere que lo envíen a casa\", \"en\": \"He wants to be sent home\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Quiere que lo envíen a casa",
+      "en": "He wants to be sent home"
+     },
+     {
+      "es": "Negó que le ofrecieran un soborno",
+      "en": "He denied being offered a bribe"
+     },
+     {
+      "es": "Parecen estar divirtiéndose",
+      "en": "They seem to be having fun"
+     },
+     {
+      "es": "Afirma que la despidieron sin motivo",
+      "en": "She claims to have been fired for no reason"
+     },
+     {
+      "es": "Lo acusan de haber robado un banco",
+      "en": "He's accused of having robbed a bank"
+     },
+     {
+      "es": "Lo hizo después de que la advirtieran",
+      "en": "She did it after having been warned"
+     },
+     {
+      "es": "Fingió no verme",
+      "en": "He pretended not to see me"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Quiere que lo manden a casa\", \"correcta\": \"He wants to be sent home.\", \"incorrecta\": \"He wants to send home.\", \"motivo\": \"Si él recibe la acción, va el infinitivo pasivo: to be sent.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Quiere que lo manden a casa",
+      "correcta": "He wants to be sent home.",
+      "incorrecta": "He wants to send home.",
+      "motivo": "Si él recibe la acción, va el infinitivo pasivo: to be sent."
+     },
+     {
+      "pregunta": "Negó que le ofrecieran dinero",
+      "correcta": "He denied being offered money.",
+      "incorrecta": "He denied offering money.",
+      "motivo": "Si él recibe la acción, va el gerundio pasivo: being offered."
+     },
+     {
+      "pregunta": "Afirma haber sido despedida",
+      "correcta": "She claims to have been fired.",
+      "incorrecta": "She claims to be fired yesterday.",
+      "motivo": "Para algo anterior: to have been + participio."
+     },
+     {
+      "pregunta": "Lo acusan de haber robado",
+      "correcta": "He's accused of having robbed a bank.",
+      "incorrecta": "He's accused of have robbed a bank.",
+      "motivo": "Después de una preposición: having + participio."
+     },
+     {
+      "pregunta": "Parecen estar divirtiéndose",
+      "correcta": "They seem to be having fun.",
+      "incorrecta": "They seem to having fun.",
+      "motivo": "En curso ahora: to be + -ing."
+     },
+     {
+      "pregunta": "Fingió no verme",
+      "correcta": "He pretended not to see me.",
+      "incorrecta": "He pretended to not see me.",
+      "motivo": "La negativa del infinitivo es not to."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Él quiere que lo manden a casa.\", \"en\": [\"He wants to be sent home.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Él quiere que lo manden a casa.",
+      "en": [
+       "He wants to be sent home."
+      ]
+     },
+     {
+      "es": "Negó que le hubieran ofrecido un soborno.",
+      "en": [
+       "He denied being offered a bribe.",
+       "He denied having been offered a bribe."
+      ]
+     },
+     {
+      "es": "Me alegra haber tenido el honor de conocerlo.",
+      "en": [
+       "I'm glad to have had the honour of meeting him.",
+       "I'm glad to have had the honor of meeting him."
+      ]
+     },
+     {
+      "es": "Afirma que la despidieron sin motivo.",
+      "en": [
+       "She claims to have been fired for no reason.",
+       "She claims that she was fired for no reason."
+      ]
+     },
+     {
+      "es": "Se cree que han estado escondiéndose aquí.",
+      "en": [
+       "They're thought to have been hiding here.",
+       "They are thought to have been hiding here."
+      ]
+     },
+     {
+      "es": "Prometo no volver a hacerlo.",
+      "en": [
+       "I promise not to do it again."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Más allá de to do y doing",
+    "contenido": {
+     "parrafos": [
+      "El infinitivo y el gerundio también tienen formas **pasivas**, **continuas** y **perfectas**. Sirven para decir si la acción es **anterior**, **está en curso** o la **recibe** el sujeto."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Infinitivo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "(to) do · (to) be done",
+       "texto": "presente o futuro · I need to talk to John. · He wants to be sent home."
+      },
+      {
+       "etiqueta": "(to) be doing",
+       "texto": "en curso ahora · They seem to be having fun."
+      },
+      {
+       "etiqueta": "(to) have done · (to) have been done",
+       "texto": "anterior o terminada · I'm glad to have had the honour... · She claims to have been fired."
+      },
+      {
+       "etiqueta": "(to) have been doing",
+       "texto": "duración desde antes · They're thought to have been hiding here."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Gerundio",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "doing · being done",
+       "texto": "en cualquier momento · She regretted marrying so young. · He denied being offered a bribe."
+      },
+      {
+       "etiqueta": "having done · having been done",
+       "texto": "anterior o terminada · He's accused of having robbed a bank. · She did it after having been warned."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Negativas",
+    "contenido": {
+     "items": [
+      "Infinitivo: **not to** + verbo · He pretended not to see me.",
+      "Gerundio: **not** + -ing · I love not having to go to work."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: activa en vez de pasiva",
+    "contenido": {
+     "texto": "Si el sujeto recibe la acción, va la forma pasiva.",
+     "pares": [
+      {
+       "es": "Quiere que lo manden a casa",
+       "mal": "He wants to send home.",
+       "bien": "He wants to be sent home."
+      },
+      {
+       "es": "Odia que lo critiquen",
+       "mal": "He hates criticising.",
+       "bien": "He hates being criticised."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

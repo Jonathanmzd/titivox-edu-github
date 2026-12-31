@@ -1,0 +1,388 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "during-for-while",
+  "nombre_corto": "S10",
+  "titulo": "During, for y while",
+  "descripcion": "During (cuándo, + sustantivo), for (cuánto tiempo) y while (al mismo tiempo, + sujeto y verbo).",
+  "orden": 10,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la diferencia entre during + sustantivo (cuándo pasa algo), for + periodo de tiempo (cuánto dura) y while + sujeto + verbo (dos cosas a la vez). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"Some people got lost ___ the journey.\", \"opciones\": [\"during\", \"for\", \"while\"], \"correcta\": \"during\", \"pista\": \"+ sustantivo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "Some people got lost ___ the journey.",
+      "opciones": [
+       "during",
+       "for",
+       "while"
+      ],
+      "correcta": "during",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "I waited ___ more than an hour.",
+      "opciones": [
+       "during",
+       "for",
+       "while"
+      ],
+      "correcta": "for",
+      "pista": "cuánto tiempo"
+     },
+     {
+      "frase": "I had tea ___ you were in the shower.",
+      "opciones": [
+       "while",
+       "during",
+       "for"
+      ],
+      "correcta": "while",
+      "pista": "+ sujeto + verbo"
+     },
+     {
+      "frase": "Most burglaries happen ___ the night.",
+      "opciones": [
+       "for",
+       "while",
+       "during"
+      ],
+      "correcta": "during",
+      "pista": "cuándo"
+     },
+     {
+      "frase": "He worked here ___ over 30 years.",
+      "opciones": [
+       "during",
+       "for",
+       "while"
+      ],
+      "correcta": "for",
+      "pista": "periodo"
+     },
+     {
+      "frase": "Don't use your phone ___ you are driving.",
+      "opciones": [
+       "during",
+       "while",
+       "for"
+      ],
+      "correcta": "while",
+      "pista": "a la vez"
+     },
+     {
+      "frase": "I'll finish it ___ the summer break.",
+      "opciones": [
+       "for",
+       "during",
+       "while"
+      ],
+      "correcta": "during",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "We have known each other ___ a long time.",
+      "opciones": [
+       "during",
+       "for",
+       "while"
+      ],
+      "correcta": "for",
+      "pista": "cuánto tiempo"
+     },
+     {
+      "frase": "I listen to music ___ I'm cleaning.",
+      "opciones": [
+       "for",
+       "during",
+       "while"
+      ],
+      "correcta": "while",
+      "pista": "+ sujeto + verbo"
+     },
+     {
+      "frase": "She slept ___ the film.",
+      "opciones": [
+       "for",
+       "while",
+       "during"
+      ],
+      "correcta": "during",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "They lived in Rome ___ two years.",
+      "opciones": [
+       "during",
+       "while",
+       "for"
+      ],
+      "correcta": "for",
+      "pista": "periodo"
+     },
+     {
+      "frase": "It started to rain ___ we were walking.",
+      "opciones": [
+       "during",
+       "for",
+       "while"
+      ],
+      "correcta": "while",
+      "pista": "+ sujeto + verbo"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Algunos se perdieron durante el viaje\", \"en\": \"Some people got lost during the journey\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Algunos se perdieron durante el viaje",
+      "en": "Some people got lost during the journey"
+     },
+     {
+      "es": "Esperé más de una hora",
+      "en": "I waited for more than an hour"
+     },
+     {
+      "es": "Tomé té mientras te duchabas",
+      "en": "I had tea while you were in the shower"
+     },
+     {
+      "es": "Él trabajó aquí durante treinta años",
+      "en": "He worked here for thirty years"
+     },
+     {
+      "es": "No uses el teléfono mientras conduces",
+      "en": "Don't use your phone while you are driving"
+     },
+     {
+      "es": "Ella se durmió durante la película",
+      "en": "She fell asleep during the film"
+     },
+     {
+      "es": "Escucho música mientras limpio",
+      "en": "I listen to music while I'm cleaning"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Durante la noche\", \"correcta\": \"Burglaries happen during the night.\", \"incorrecta\": \"Burglaries happen while the night.\", \"motivo\": \"Con un sustantivo (the night) se usa during, no while.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Durante la noche",
+      "correcta": "Burglaries happen during the night.",
+      "incorrecta": "Burglaries happen while the night.",
+      "motivo": "Con un sustantivo (the night) se usa during, no while."
+     },
+     {
+      "pregunta": "Esperé una hora",
+      "correcta": "I waited for an hour.",
+      "incorrecta": "I waited during an hour.",
+      "motivo": "Para decir cuánto dura algo se usa for."
+     },
+     {
+      "pregunta": "Mientras te duchabas",
+      "correcta": "I had tea while you were in the shower.",
+      "incorrecta": "I had tea during you were in the shower.",
+      "motivo": "Con sujeto + verbo se usa while, no during."
+     },
+     {
+      "pregunta": "Trabajó aquí 30 años",
+      "correcta": "He worked here for 30 years.",
+      "incorrecta": "He worked here during 30 years.",
+      "motivo": "Con un número de años (cuánto tiempo) se usa for."
+     },
+     {
+      "pregunta": "Durante las vacaciones",
+      "correcta": "I'll read it during the holidays.",
+      "incorrecta": "I'll read it for the holidays while.",
+      "motivo": "Para decir cuándo, con un sustantivo, se usa during."
+     },
+     {
+      "pregunta": "Mientras conduces",
+      "correcta": "Don't text while you are driving.",
+      "incorrecta": "Don't text during you are driving.",
+      "motivo": "While va seguido de sujeto + verbo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Algunas personas se perdieron durante el viaje.\", \"en\": [\"Some people got lost during the journey.\", \"Some people got lost during the trip.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Algunas personas se perdieron durante el viaje.",
+      "en": [
+       "Some people got lost during the journey.",
+       "Some people got lost during the trip."
+      ]
+     },
+     {
+      "es": "Esperé más de una hora.",
+      "en": [
+       "I waited for more than an hour.",
+       "I waited more than an hour."
+      ]
+     },
+     {
+      "es": "Tomé té mientras estabas en la ducha.",
+      "en": [
+       "I had tea while you were in the shower.",
+       "I drank tea while you were in the shower."
+      ]
+     },
+     {
+      "es": "Él trabajó en esta empresa durante 30 años.",
+      "en": [
+       "He worked in this company for 30 years.",
+       "He worked for this company for 30 years.",
+       "He worked in this company for thirty years."
+      ]
+     },
+     {
+      "es": "No uses el teléfono mientras conduces.",
+      "en": [
+       "Don't use your phone while you are driving.",
+       "Don't use your phone while you're driving.",
+       "Don't use your phone while driving."
+      ]
+     },
+     {
+      "es": "Terminaré la novela durante las vacaciones de verano.",
+      "en": [
+       "I will finish the novel during the summer break.",
+       "I'll finish the novel during the summer break.",
+       "I'll finish the novel during the summer holidays."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tres palabras, tres preguntas",
+    "contenido": {
+     "parrafos": [
+      "**During** responde **¿cuándo?**, **for** responde **¿cuánto tiempo?** y **while** dice que dos cosas pasan **al mismo tiempo**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Qué va después",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "during + sustantivo",
+       "texto": "during the journey · during the night"
+      },
+      {
+       "etiqueta": "for + periodo",
+       "texto": "for a long time · for over 30 years"
+      },
+      {
+       "etiqueta": "while + sujeto + verbo",
+       "texto": "while you were in the shower · while I'm cleaning"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Ejemplos",
+    "contenido": {
+     "items": [
+      {
+       "en": "Some people got lost during the journey.",
+       "es": "Algunos se perdieron durante el viaje."
+      },
+      {
+       "en": "I waited for more than an hour.",
+       "es": "Esperé más de una hora."
+      },
+      {
+       "en": "I always listen to the radio while I'm cleaning.",
+       "es": "Siempre escucho la radio mientras limpio."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "En español todo puede ser **durante**, pero en inglés **durante + número de tiempo** es **for**.",
+      "Si después viene un **sujeto y un verbo**, es **while**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: during con tiempo o con verbo",
+    "contenido": {
+     "texto": "During sólo va con un sustantivo.",
+     "pares": [
+      {
+       "es": "Durante dos horas",
+       "mal": "during two hours",
+       "bien": "for two hours"
+      },
+      {
+       "es": "Mientras dormía",
+       "mal": "during I was sleeping",
+       "bien": "while I was sleeping"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

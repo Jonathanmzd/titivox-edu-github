@@ -1,0 +1,382 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "dont-need-to-y-neednt-have",
+  "nombre_corto": "S32",
+  "titulo": "Don't need to, needn't, didn't need to y needn't have",
+  "descripcion": "No hace falta en general, dar permiso para no hacerlo, y lo que no hacía falta en el pasado.",
+  "orden": 32,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: don't need to (no hace falta, en general), needn't (dar permiso para no hacer algo; también don't need to), didn't need to (no hacía falta y no se hizo) y needn't have + participio (no hacía falta pero se hizo). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"People ___ to have a degree to get a good job.\", \"opciones\": [\"needn't\", \"don't need\", \"didn't need\"], \"correcta\": \"don't need\", \"pista\": \"en general\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "People ___ to have a degree to get a good job.",
+      "opciones": [
+       "needn't",
+       "don't need",
+       "didn't need"
+      ],
+      "correcta": "don't need",
+      "pista": "en general"
+     },
+     {
+      "frase": "You ___ clean the windows.",
+      "opciones": [
+       "don't need",
+       "needn't to",
+       "needn't"
+      ],
+      "correcta": "needn't",
+      "pista": "permiso"
+     },
+     {
+      "frase": "You don't need ___ clean the windows.",
+      "opciones": [
+       "to",
+       "for",
+       "(nada)"
+      ],
+      "correcta": "to",
+      "pista": "don't need to"
+     },
+     {
+      "frase": "He got better and ___ to go to the doctor.",
+      "opciones": [
+       "didn't need",
+       "needn't have",
+       "needn't"
+      ],
+      "correcta": "didn't need",
+      "pista": "no lo hizo"
+     },
+     {
+      "frase": "Thanks, but you ___ brought wine.",
+      "opciones": [
+       "don't need",
+       "didn't need",
+       "needn't have"
+      ],
+      "correcta": "needn't have",
+      "pista": "lo hizo"
+     },
+     {
+      "frase": "Thanks, but you didn't need ___ bring wine.",
+      "opciones": [
+       "to",
+       "(nada)",
+       "for"
+      ],
+      "correcta": "to",
+      "pista": "didn't need to"
+     },
+     {
+      "frase": "You needn't ___ worried. It was easy.",
+      "opciones": [
+       "had",
+       "have",
+       "has"
+      ],
+      "correcta": "have",
+      "pista": "needn't have"
+     },
+     {
+      "frase": "We ___ to hurry, so we walked slowly.",
+      "opciones": [
+       "didn't need",
+       "needn't have",
+       "needn't"
+      ],
+      "correcta": "didn't need",
+      "pista": "no lo hicimos"
+     },
+     {
+      "frase": "I needn't have ___ so much food.",
+      "opciones": [
+       "cook",
+       "cooked",
+       "cooking"
+      ],
+      "correcta": "cooked",
+      "pista": "participio"
+     },
+     {
+      "frase": "You ___ come if you don't want to.",
+      "opciones": [
+       "needn't have",
+       "didn't need",
+       "needn't"
+      ],
+      "correcta": "needn't",
+      "pista": "permiso"
+     },
+     {
+      "frase": "She ___ to work on Sundays.",
+      "opciones": [
+       "needn't",
+       "don't need",
+       "doesn't need"
+      ],
+      "correcta": "doesn't need",
+      "pista": "en general · she"
+     },
+     {
+      "frase": "We needn't have ___. The train was late.",
+      "opciones": [
+       "run",
+       "running",
+       "ran"
+      ],
+      "correcta": "run",
+      "pista": "participio"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"No hace falta tener un título\", \"en\": \"You don't need to have a degree\"}}]"
+    },
+    "banco": [
+     {
+      "es": "No hace falta tener un título",
+      "en": "You don't need to have a degree"
+     },
+     {
+      "es": "No hace falta que limpies las ventanas",
+      "en": "You needn't clean the windows"
+     },
+     {
+      "es": "No necesitó ir al médico",
+      "en": "He didn't need to go to the doctor"
+     },
+     {
+      "es": "No hacía falta que trajeras vino",
+      "en": "You needn't have brought wine"
+     },
+     {
+      "es": "No hacía falta que te preocuparas",
+      "en": "You needn't have worried"
+     },
+     {
+      "es": "No teníamos que darnos prisa",
+      "en": "We didn't need to hurry"
+     },
+     {
+      "es": "No hace falta que vengas",
+      "en": "You needn't come"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No hacía falta que trajeras vino (y lo trajiste)\", \"correcta\": \"You needn't have brought wine.\", \"incorrecta\": \"You needn't brought wine.\", \"motivo\": \"Para algo que se hizo sin hacer falta: needn't have + participio.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No hacía falta que trajeras vino (y lo trajiste)",
+      "correcta": "You needn't have brought wine.",
+      "incorrecta": "You needn't brought wine.",
+      "motivo": "Para algo que se hizo sin hacer falta: needn't have + participio."
+     },
+     {
+      "pregunta": "No necesitó ir (y no fue)",
+      "correcta": "He didn't need to go.",
+      "incorrecta": "He needn't have gone.",
+      "motivo": "Si no se hizo, se usa didn't need to."
+     },
+     {
+      "pregunta": "No hace falta que limpies",
+      "correcta": "You needn't clean it.",
+      "incorrecta": "You needn't to clean it.",
+      "motivo": "Needn't va con el verbo sin to."
+     },
+     {
+      "pregunta": "No hace falta que limpies",
+      "correcta": "You don't need to clean it.",
+      "incorrecta": "You don't need clean it.",
+      "motivo": "Don't need va con to."
+     },
+     {
+      "pregunta": "Ella no necesita trabajar",
+      "correcta": "She doesn't need to work.",
+      "incorrecta": "She don't need to work.",
+      "motivo": "Con she se usa doesn't."
+     },
+     {
+      "pregunta": "No hacía falta preocuparse",
+      "correcta": "You needn't have worried.",
+      "incorrecta": "You needn't have worry.",
+      "motivo": "Después de have va el participio."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"La gente no necesita un título para conseguir un buen trabajo.\", \"en\": [\"People don't need to have a degree to get a good job.\", \"People don't need a degree to get a good job.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "La gente no necesita un título para conseguir un buen trabajo.",
+      "en": [
+       "People don't need to have a degree to get a good job.",
+       "People don't need a degree to get a good job."
+      ]
+     },
+     {
+      "es": "No hace falta que limpies las ventanas.",
+      "en": [
+       "You needn't clean the windows.",
+       "You don't need to clean the windows."
+      ]
+     },
+     {
+      "es": "Se mejoró y no necesitó ir al médico.",
+      "en": [
+       "He got better and didn't need to go to the doctor.",
+       "He got better and he didn't need to go to the doctor."
+      ]
+     },
+     {
+      "es": "Gracias, pero no hacía falta que trajeras vino.",
+      "en": [
+       "Thanks, but you needn't have brought wine.",
+       "Thanks, but you didn't need to bring wine.",
+       "Thank you, but you needn't have brought wine."
+      ]
+     },
+     {
+      "es": "No hacía falta que te preocuparas.",
+      "en": [
+       "You needn't have worried.",
+       "You didn't need to worry."
+      ]
+     },
+     {
+      "es": "No hace falta que vengas si no quieres.",
+      "en": [
+       "You needn't come if you don't want to.",
+       "You don't need to come if you don't want to."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "No hace falta",
+    "contenido": {
+     "parrafos": [
+      "Las cuatro formas dicen que algo **no es necesario**. Cambian según si es **en general**, si es **dar permiso**, o si habla del **pasado**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "don't need to · en general",
+       "texto": "People don't need to have a degree to get a good job."
+      },
+      {
+       "etiqueta": "needn't · dar permiso para no hacerlo",
+       "texto": "You needn't clean the windows. (= You don't need to clean them.)"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Pasado",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "didn't need to · no se hizo",
+       "texto": "He got better and didn't need to go to the doctor."
+      },
+      {
+       "etiqueta": "needn't have + participio · se hizo igual",
+       "texto": "Thanks, but you needn't have brought wine."
+      },
+      {
+       "etiqueta": "didn't need to · también puede ser que se hizo",
+       "texto": "Thanks, but you didn't need to bring wine."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Needn't** va **sin to**; **don't need** va **con to**.",
+      "**Needn't have + participio** = lo hiciste y no hacía falta."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: needn't con to",
+    "contenido": {
+     "texto": "Needn't funciona como un modal.",
+     "pares": [
+      {
+       "es": "No hace falta que vengas",
+       "mal": "You needn't to come.",
+       "bien": "You needn't come."
+      },
+      {
+       "es": "No hacía falta traerlo",
+       "mal": "You needn't brought it.",
+       "bien": "You needn't have brought it."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

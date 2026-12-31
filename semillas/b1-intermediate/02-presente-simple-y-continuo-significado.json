@@ -1,0 +1,394 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "presente-simple-y-continuo-significado",
+  "nombre_corto": "S2",
+  "titulo": "Presente simple y continuo: significado",
+  "descripcion": "Cuándo usar cada presente: hábitos y hechos frente a acciones en curso, temporales o planes.",
+  "orden": 2,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: el uso del presente simple (hábitos, hechos, verbos de estado, horarios) frente al presente continuo (acciones en curso, temporales, cambios, planes decididos). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ my hair every day.\", \"opciones\": [\"am washing\", \"washes\", \"wash\"], \"correcta\": \"wash\", \"pista\": \"hábito\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ my hair every day.",
+      "opciones": [
+       "am washing",
+       "washes",
+       "wash"
+      ],
+      "correcta": "wash",
+      "pista": "hábito"
+     },
+     {
+      "frase": "Shh! I ___ a book.",
+      "opciones": [
+       "'m reading",
+       "reads",
+       "read"
+      ],
+      "correcta": "'m reading",
+      "pista": "ahora mismo"
+     },
+     {
+      "frase": "Water ___ at 100 degrees.",
+      "opciones": [
+       "boil",
+       "is boiling",
+       "boils"
+      ],
+      "correcta": "boils",
+      "pista": "un hecho"
+     },
+     {
+      "frase": "I ___ the answer now.",
+      "opciones": [
+       "know",
+       "am knowing",
+       "knows"
+      ],
+      "correcta": "know",
+      "pista": "know es de estado"
+     },
+     {
+      "frase": "The climate ___ very quickly.",
+      "opciones": [
+       "changes",
+       "change",
+       "is changing"
+      ],
+      "correcta": "is changing",
+      "pista": "algo que está cambiando"
+     },
+     {
+      "frase": "The train ___ at 4 tomorrow.",
+      "opciones": [
+       "leave",
+       "is leaving",
+       "leaves"
+      ],
+      "correcta": "leaves",
+      "pista": "horario"
+     },
+     {
+      "frase": "I ___ John this evening.",
+      "opciones": [
+       "meets",
+       "meet",
+       "'m meeting"
+      ],
+      "correcta": "'m meeting",
+      "pista": "plan acordado"
+     },
+     {
+      "frase": "He usually ___ up early.",
+      "opciones": [
+       "is getting",
+       "get",
+       "gets"
+      ],
+      "correcta": "gets",
+      "pista": "rutina"
+     },
+     {
+      "frase": "I ___ with my cousins this month.",
+      "opciones": [
+       "lives",
+       "live",
+       "'m living"
+      ],
+      "correcta": "'m living",
+      "pista": "algo temporal"
+     },
+     {
+      "frase": "She ___ chocolate.",
+      "opciones": [
+       "loves",
+       "love",
+       "is loving"
+      ],
+      "correcta": "loves",
+      "pista": "love es de estado"
+     },
+     {
+      "frase": "Your English ___.",
+      "opciones": [
+       "improve",
+       "improves",
+       "is improving"
+      ],
+      "correcta": "is improving",
+      "pista": "algo que va mejorando"
+     },
+     {
+      "frase": "We never ___ TV in the morning.",
+      "opciones": [
+       "watch",
+       "are watching",
+       "watches"
+      ],
+      "correcta": "watch",
+      "pista": "never: hábito"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me lavo el pelo todos los días\", \"en\": \"I wash my hair every day\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me lavo el pelo todos los días",
+      "en": "I wash my hair every day"
+     },
+     {
+      "es": "Estoy leyendo un libro nuevo",
+      "en": "I'm reading a new book"
+     },
+     {
+      "es": "El agua hierve a cien grados",
+      "en": "Water boils at 100 degrees"
+     },
+     {
+      "es": "El tren sale a las cuatro",
+      "en": "The train leaves at four"
+     },
+     {
+      "es": "Esta semana voy al trabajo en bus",
+      "en": "I'm going to work by bus this week"
+     },
+     {
+      "es": "Veo a Juan esta noche",
+      "en": "I'm meeting John this evening"
+     },
+     {
+      "es": "Necesito el dinero ahora",
+      "en": "I need the money now"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Necesito el dinero ahora\", \"correcta\": \"I need the money now.\", \"incorrecta\": \"I'm needing the money now.\", \"motivo\": \"Need es un verbo de estado: no se usa en continuo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Necesito el dinero ahora",
+      "correcta": "I need the money now.",
+      "incorrecta": "I'm needing the money now.",
+      "motivo": "Need es un verbo de estado: no se usa en continuo."
+     },
+     {
+      "pregunta": "No puedo hablar, me estoy lavando los dientes",
+      "correcta": "I can't talk. I'm brushing my teeth.",
+      "incorrecta": "I can't talk. I brush my teeth.",
+      "motivo": "Una acción que pasa ahora va en presente continuo."
+     },
+     {
+      "pregunta": "Él vive en París",
+      "correcta": "He lives in Paris.",
+      "incorrecta": "He is living in Paris.",
+      "motivo": "Una situación permanente va en presente simple."
+     },
+     {
+      "pregunta": "Pareces triste",
+      "correcta": "You look sad.",
+      "incorrecta": "You are looking sad.",
+      "motivo": "Look con el sentido de parecer es de estado: presente simple."
+     },
+     {
+      "pregunta": "El examen empieza el lunes",
+      "correcta": "The exam starts on Monday.",
+      "incorrecta": "The exam is starting on Monday.",
+      "motivo": "Un evento con horario fijo va en presente simple."
+     },
+     {
+      "pregunta": "Mañana me voy a las siete",
+      "correcta": "I'm leaving tomorrow at 7.",
+      "incorrecta": "I leave tomorrow at 7.",
+      "motivo": "Un plan personal decidido va en presente continuo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me lavo el pelo todos los días.\", \"en\": [\"I wash my hair every day.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me lavo el pelo todos los días.",
+      "en": [
+       "I wash my hair every day."
+      ]
+     },
+     {
+      "es": "Estoy leyendo un libro nuevo.",
+      "en": [
+       "I'm reading a new book.",
+       "I am reading a new book."
+      ]
+     },
+     {
+      "es": "El tren sale a las cuatro.",
+      "en": [
+       "The train leaves at four.",
+       "The train leaves at 4."
+      ]
+     },
+     {
+      "es": "Necesito el dinero ahora.",
+      "en": [
+       "I need the money now."
+      ]
+     },
+     {
+      "es": "El clima está cambiando muy rápido.",
+      "en": [
+       "The climate is changing very quickly.",
+       "The climate is changing very fast."
+      ]
+     },
+     {
+      "es": "Veo a Juan esta noche.",
+      "en": [
+       "I'm meeting John this evening.",
+       "I'm seeing John this evening.",
+       "I'm meeting John tonight."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Qué dice cada presente",
+    "contenido": {
+     "parrafos": [
+      "El **presente simple** habla de lo habitual, lo permanente y lo que siempre es verdad. El **presente continuo** habla de lo que pasa **ahora** o **estos días**, de lo temporal y de lo que cambia."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Hábitos",
+       "texto": "I wash my hair every day."
+      },
+      {
+       "etiqueta": "Hechos y situaciones permanentes",
+       "texto": "He lives in Paris. · Water boils at 100 degrees."
+      },
+      {
+       "etiqueta": "Verbos de estado",
+       "texto": "I need it now. · You look sad."
+      },
+      {
+       "etiqueta": "Horarios",
+       "texto": "The train leaves at 4."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Acciones en curso",
+       "texto": "I'm brushing my teeth."
+      },
+      {
+       "etiqueta": "Algo temporal",
+       "texto": "I'm living with my cousins until I find a flat."
+      },
+      {
+       "etiqueta": "Cambios",
+       "texto": "The climate is changing."
+      },
+      {
+       "etiqueta": "Planes decididos",
+       "texto": "I'm meeting John this evening."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Verbos de estado (no van en continuo)",
+    "contenido": {
+     "items": [
+      "Sentidos: **hear, see, smell, taste, look, seem, sound**.",
+      "Opinión: **believe, like, love, hate, prefer, think**.",
+      "Posesión: **have, own, belong**.",
+      "Otros: **agree, be, depend, need, mean, remember, want**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: verbos de estado en continuo",
+    "contenido": {
+     "texto": "Need, know, want o like no van en continuo.",
+     "pares": [
+      {
+       "es": "Necesito ayuda",
+       "mal": "I'm needing help.",
+       "bien": "I need help."
+      },
+      {
+       "es": "Lo sé",
+       "mal": "I'm knowing it.",
+       "bien": "I know it."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

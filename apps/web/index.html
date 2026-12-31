@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- viewport-fit=cover + las safe-area del CSS: sin esto, en iPhone la app
+         instalada queda tapada por el notch y la barra de gestos. -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <!-- El primario, igual que theme_color del manifest (vite.config.ts). -->
+    <meta name="theme-color" content="#3A83F7" />
+    <meta name="description" content="Practica inglés y sigue tu avance" />
+
+    <!-- iOS no lee el manifest para esto: necesita sus propias etiquetas -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Titivox Edu" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href="/icon-192.png" />
+
+    <!-- Inter: la letra de los títulos de los modales. Si no carga (sin red),
+         el título cae en la letra del sistema y nada se rompe. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap"
+    />
+
+    <title>Titivox Edu</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

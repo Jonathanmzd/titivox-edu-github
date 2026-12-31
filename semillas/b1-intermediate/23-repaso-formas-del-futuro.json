@@ -1,0 +1,402 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "repaso-formas-del-futuro",
+  "nombre_corto": "S23",
+  "titulo": "Repaso: formas del futuro",
+  "descripcion": "Will, be going to, presente continuo y presente simple: cuál usar en cada caso.",
+  "orden": 23,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: repaso del futuro: will (predicciones, decisiones instantáneas, promesas, sugerencias con Shall we, ofertas, pedidos con Will you), be going to (predicción con evidencia, intención), presente continuo (planes acordados) y presente simple (horarios públicos). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I think he ___ win the election.\", \"opciones\": [\"'ll\", \"wins\", \"'s going\"], \"correcta\": \"'ll\", \"pista\": \"predicción\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I think he ___ win the election.",
+      "opciones": [
+       "'ll",
+       "wins",
+       "'s going"
+      ],
+      "correcta": "'ll",
+      "pista": "predicción"
+     },
+     {
+      "frase": "Don't worry, I ___ ask our neighbour.",
+      "opciones": [
+       "'ll",
+       "ask",
+       "'m going to"
+      ],
+      "correcta": "'ll",
+      "pista": "decisión instantánea"
+     },
+     {
+      "frase": "I will always ___ you.",
+      "opciones": [
+       "to love",
+       "love",
+       "loving"
+      ],
+      "correcta": "love",
+      "pista": "promesa"
+     },
+     {
+      "frase": "___ we go to the cinema?",
+      "opciones": [
+       "Are",
+       "Will",
+       "Shall"
+      ],
+      "correcta": "Shall",
+      "pista": "sugerencia"
+     },
+     {
+      "frase": "___ you please pass the salt?",
+      "opciones": [
+       "Shall",
+       "Will",
+       "Are"
+      ],
+      "correcta": "Will",
+      "pista": "pedido"
+     },
+     {
+      "frase": "I don't know the answers; I'm ___ fail.",
+      "opciones": [
+       "will",
+       "going to",
+       "go to"
+      ],
+      "correcta": "going to",
+      "pista": "evidencia"
+     },
+     {
+      "frase": "After dinner, I'm going to ___ TV.",
+      "opciones": [
+       "watch",
+       "watched",
+       "watching"
+      ],
+      "correcta": "watch",
+      "pista": "intención"
+     },
+     {
+      "frase": "We ___ married next week.",
+      "opciones": [
+       "get",
+       "are getting",
+       "will getting"
+      ],
+      "correcta": "are getting",
+      "pista": "plan acordado"
+     },
+     {
+      "frase": "The train ___ at 7 a.m.",
+      "opciones": [
+       "will leaving",
+       "is leaving",
+       "leaves"
+      ],
+      "correcta": "leaves",
+      "pista": "horario"
+     },
+     {
+      "frase": "What time ___ the movie start?",
+      "opciones": [
+       "will",
+       "is",
+       "does"
+      ],
+      "correcta": "does",
+      "pista": "horario"
+     },
+     {
+      "frase": "I'll ___ you back next week.",
+      "opciones": [
+       "to pay",
+       "pay",
+       "paying"
+      ],
+      "correcta": "pay",
+      "pista": "promesa"
+     },
+     {
+      "frase": "___ I help you with those bags?",
+      "opciones": [
+       "Do",
+       "Shall",
+       "Am"
+      ],
+      "correcta": "Shall",
+      "pista": "oferta"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Creo que ganará las elecciones\", \"en\": \"I think he will win the election\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Creo que ganará las elecciones",
+      "en": "I think he will win the election"
+     },
+     {
+      "es": "Le pregunto al vecino",
+      "en": "I'll ask our neighbour"
+     },
+     {
+      "es": "¿Vamos al cine?",
+      "en": "Shall we go to the cinema?"
+     },
+     {
+      "es": "Voy a reprobar el examen",
+      "en": "I'm going to fail the test"
+     },
+     {
+      "es": "Me caso la semana que viene",
+      "en": "We are getting married next week"
+     },
+     {
+      "es": "El tren sale a las siete",
+      "en": "The train leaves at seven"
+     },
+     {
+      "es": "¿Me pasas la sal por favor?",
+      "en": "Will you please pass the salt?"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"No hay azúcar. —Le pido al vecino\", \"correcta\": \"I'll ask our neighbour.\", \"incorrecta\": \"I'm asking our neighbour.\", \"motivo\": \"Una decisión tomada en ese momento va con will.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "No hay azúcar. —Le pido al vecino",
+      "correcta": "I'll ask our neighbour.",
+      "incorrecta": "I'm asking our neighbour.",
+      "motivo": "Una decisión tomada en ese momento va con will."
+     },
+     {
+      "pregunta": "El médico dijo que voy a tener una niña",
+      "correcta": "I'm going to have a baby girl.",
+      "incorrecta": "I will have a baby girl.",
+      "motivo": "Una predicción con evidencia va con be going to."
+     },
+     {
+      "pregunta": "Mañana vuelo a Nueva York (ya tengo pasaje)",
+      "correcta": "I'm flying to New York tomorrow.",
+      "incorrecta": "I fly to New York tomorrow.",
+      "motivo": "Un plan personal acordado va en presente continuo."
+     },
+     {
+      "pregunta": "La película empieza a las ocho",
+      "correcta": "The movie starts at eight.",
+      "incorrecta": "The movie will starting at eight.",
+      "motivo": "Un horario público va en presente simple."
+     },
+     {
+      "pregunta": "¿Te ayudo con las bolsas?",
+      "correcta": "Shall I help you with those bags?",
+      "incorrecta": "Will I help you with those bags?",
+      "motivo": "Para ofrecer ayuda se usa Shall I...?"
+     },
+     {
+      "pregunta": "Te devolveré el dinero",
+      "correcta": "I will pay you back.",
+      "incorrecta": "I pay you back next week.",
+      "motivo": "Una promesa se hace con will."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Creo que ganará las elecciones.\", \"en\": [\"I think he will win the election.\", \"I think he'll win the election.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Creo que ganará las elecciones.",
+      "en": [
+       "I think he will win the election.",
+       "I think he'll win the election."
+      ]
+     },
+     {
+      "es": "No te preocupes, le preguntaré al vecino.",
+      "en": [
+       "Don't worry, I'll ask our neighbour.",
+       "Don't worry, I will ask our neighbour.",
+       "Don't worry, I'll ask our neighbor."
+      ]
+     },
+     {
+      "es": "¿Vamos al cine?",
+      "en": [
+       "Shall we go to the cinema?",
+       "Shall we go to the movies?"
+      ]
+     },
+     {
+      "es": "Después de cenar voy a ver un poco de televisión.",
+      "en": [
+       "After dinner, I'm going to watch a little TV.",
+       "After dinner I'm going to watch some TV.",
+       "After dinner, I'm going to watch a bit of TV."
+      ]
+     },
+     {
+      "es": "El tren sale a las siete de la mañana.",
+      "en": [
+       "The train leaves at 7 a.m.",
+       "The train leaves at seven in the morning.",
+       "The train leaves at 7 am."
+      ]
+     },
+     {
+      "es": "¿Me ayudas a mover este mueble?",
+      "en": [
+       "Will you help me move this furniture?",
+       "Can you help me move this furniture?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Repaso del futuro",
+    "contenido": {
+     "parrafos": [
+      "Cada forma del futuro tiene su función. La clave está en **cuándo se decidió** y **cuánta seguridad** hay."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "will",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Predicción",
+       "texto": "I think he'll win the election."
+      },
+      {
+       "etiqueta": "Decisión instantánea",
+       "texto": "Don't worry, I'll ask our neighbour."
+      },
+      {
+       "etiqueta": "Promesa",
+       "texto": "I will always love you."
+      },
+      {
+       "etiqueta": "Sugerencia y oferta",
+       "texto": "Shall we go to the cinema? · Shall I help you?"
+      },
+      {
+       "etiqueta": "Pedido",
+       "texto": "Will you please pass the salt?"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Las demás formas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "be going to · evidencia",
+       "texto": "I don't know the answers; I'm going to fail."
+      },
+      {
+       "etiqueta": "be going to · intención",
+       "texto": "After dinner, I'm going to watch TV."
+      },
+      {
+       "etiqueta": "presente continuo · plan acordado",
+       "texto": "I'm seeing the dentist at 6."
+      },
+      {
+       "etiqueta": "presente simple · horario",
+       "texto": "The train leaves at 7 a.m."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para elegir",
+    "contenido": {
+     "items": [
+      "¿Lo decides **ahora**? → will.",
+      "¿Ya lo **tenías pensado**? → be going to.",
+      "¿Ya está **acordado** con fecha y lugar? → presente continuo.",
+      "¿Es un **horario público**? → presente simple."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: going to para decisiones del momento",
+    "contenido": {
+     "texto": "Si lo decides al hablar, va will.",
+     "pares": [
+      {
+       "es": "—Suena el teléfono. —Yo contesto",
+       "mal": "I'm going to answer it.",
+       "bien": "I'll answer it."
+      },
+      {
+       "es": "Te devolveré el dinero",
+       "mal": "I pay you back.",
+       "bien": "I'll pay you back."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

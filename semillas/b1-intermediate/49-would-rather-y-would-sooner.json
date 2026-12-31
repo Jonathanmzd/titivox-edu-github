@@ -1,0 +1,397 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "would-rather-y-would-sooner",
+  "nombre_corto": "S49",
+  "titulo": "Would rather y would sooner",
+  "descripcion": "Preferir: 'd rather + verbo sin to, y 'd rather + otra persona + pasado simple.",
+  "orden": 49,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: would rather / would sooner (preferir) + infinitivo sin to ('d rather stay, 'd rather not, Would you rather go...?) y would rather + otro sujeto + pasado simple con sentido presente o futuro (I'd rather you sat with me, I'd rather you didn't come), sólo con sujeto distinto. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I would rather ___ inside.\", \"opciones\": [\"sitting\", \"sit\", \"to sit\"], \"correcta\": \"sit\", \"pista\": \"+ verbo sin to\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I would rather ___ inside.",
+      "opciones": [
+       "sitting",
+       "sit",
+       "to sit"
+      ],
+      "correcta": "sit",
+      "pista": "+ verbo sin to"
+     },
+     {
+      "frase": "He'd rather ___ home.",
+      "opciones": [
+       "stayed",
+       "to stay",
+       "stay"
+      ],
+      "correcta": "stay",
+      "pista": "+ verbo sin to"
+     },
+     {
+      "frase": "I'd ___ have tea.",
+      "opciones": [
+       "more",
+       "sooner",
+       "soon"
+      ],
+      "correcta": "sooner",
+      "pista": "would sooner"
+     },
+     {
+      "frase": "I'd rather ___ have chicken again.",
+      "opciones": [
+       "not",
+       "no",
+       "don't"
+      ],
+      "correcta": "not",
+      "pista": "negativa"
+     },
+     {
+      "frase": "Would you rather ___ by taxi?",
+      "opciones": [
+       "go",
+       "went",
+       "to go"
+      ],
+      "correcta": "go",
+      "pista": "pregunta"
+     },
+     {
+      "frase": "Thanks, but I'd rather ___.",
+      "opciones": [
+       "not",
+       "no",
+       "don't"
+      ],
+      "correcta": "not",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "I'd rather you ___ with me today.",
+      "opciones": [
+       "sit",
+       "sat",
+       "to sit"
+      ],
+      "correcta": "sat",
+      "pista": "otra persona + pasado"
+     },
+     {
+      "frase": "I'd rather we ___ tomorrow.",
+      "opciones": [
+       "leave",
+       "left",
+       "will leave"
+      ],
+      "correcta": "left",
+      "pista": "otra persona + pasado"
+     },
+     {
+      "frase": "I'd rather you ___ come over.",
+      "opciones": [
+       "not",
+       "didn't",
+       "don't"
+      ],
+      "correcta": "didn't",
+      "pista": "negativa con otra persona"
+     },
+     {
+      "frase": "Would you rather he ___ here?",
+      "opciones": [
+       "comes",
+       "come",
+       "came"
+      ],
+      "correcta": "came",
+      "pista": "pregunta + pasado"
+     },
+     {
+      "frase": "Would you rather we ___?",
+      "opciones": [
+       "to wait",
+       "waited",
+       "wait"
+      ],
+      "correcta": "waited",
+      "pista": "pregunta + pasado"
+     },
+     {
+      "frase": "I'd rather ___ here.",
+      "opciones": [
+       "to wait",
+       "wait",
+       "waited"
+      ],
+      "correcta": "wait",
+      "pista": "mismo sujeto"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Prefiero sentarme dentro\", \"en\": \"I would rather sit inside\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Prefiero sentarme dentro",
+      "en": "I would rather sit inside"
+     },
+     {
+      "es": "Él prefiere quedarse en casa",
+      "en": "He'd rather stay home"
+     },
+     {
+      "es": "Prefiero no comer pollo otra vez",
+      "en": "I'd rather not have chicken again"
+     },
+     {
+      "es": "¿Prefieres ir en taxi?",
+      "en": "Would you rather go by taxi?"
+     },
+     {
+      "es": "Prefiero que te sientes conmigo",
+      "en": "I'd rather you sat with me"
+     },
+     {
+      "es": "Prefiero que no vengas",
+      "en": "I'd rather you didn't come"
+     },
+     {
+      "es": "Prefiero que nos vayamos mañana",
+      "en": "I'd rather we left tomorrow"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Prefiero quedarme\", \"correcta\": \"I'd rather stay.\", \"incorrecta\": \"I'd rather to stay.\", \"motivo\": \"Después de would rather va el verbo sin to.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Prefiero quedarme",
+      "correcta": "I'd rather stay.",
+      "incorrecta": "I'd rather to stay.",
+      "motivo": "Después de would rather va el verbo sin to."
+     },
+     {
+      "pregunta": "Prefiero que te quedes",
+      "correcta": "I'd rather you stayed.",
+      "incorrecta": "I'd rather you stay.",
+      "motivo": "Con otra persona, el verbo va en pasado simple."
+     },
+     {
+      "pregunta": "Prefiero esperar aquí",
+      "correcta": "I'd rather wait here.",
+      "incorrecta": "I'd rather I waited here.",
+      "motivo": "Con el mismo sujeto no se usa pasado: I'd rather wait."
+     },
+     {
+      "pregunta": "Prefiero no ir",
+      "correcta": "I'd rather not go.",
+      "incorrecta": "I'd rather don't go.",
+      "motivo": "La negativa es 'd rather not + verbo."
+     },
+     {
+      "pregunta": "Preferiría que no vinieras",
+      "correcta": "I'd rather you didn't come.",
+      "incorrecta": "I'd rather you don't come.",
+      "motivo": "Con otra persona la negativa es didn't + verbo."
+     },
+     {
+      "pregunta": "¿Prefieres ir en taxi?",
+      "correcta": "Would you rather go by taxi?",
+      "incorrecta": "Do you rather go by taxi?",
+      "motivo": "La pregunta empieza con Would."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Prefiero sentarme dentro.\", \"en\": [\"I would rather sit inside.\", \"I'd rather sit inside.\", \"I would sooner sit inside.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Prefiero sentarme dentro.",
+      "en": [
+       "I would rather sit inside.",
+       "I'd rather sit inside.",
+       "I would sooner sit inside."
+      ]
+     },
+     {
+      "es": "Prefiero no comer pollo otra vez.",
+      "en": [
+       "I'd rather not have chicken again.",
+       "I would rather not have chicken again.",
+       "I'd rather not eat chicken again."
+      ]
+     },
+     {
+      "es": "¿Prefieres ir en taxi?",
+      "en": [
+       "Would you rather go by taxi?",
+       "Would you rather take a taxi?"
+      ]
+     },
+     {
+      "es": "Prefiero que te sientes conmigo hoy.",
+      "en": [
+       "I'd rather you sat with me today.",
+       "I would rather you sat with me today."
+      ]
+     },
+     {
+      "es": "Preferiría que no vinieras.",
+      "en": [
+       "I'd rather you didn't come.",
+       "I'd rather you didn't come over.",
+       "I would rather you didn't come."
+      ]
+     },
+     {
+      "es": "Gracias, pero prefiero no hacerlo.",
+      "en": [
+       "Thanks, but I'd rather not.",
+       "Thank you, but I'd rather not."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Preferir",
+    "contenido": {
+     "parrafos": [
+      "**Would rather** y **would sooner** significan **preferir**. La forma cambia si la preferencia es sobre **uno mismo** o sobre **otra persona**."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Mismo sujeto: + verbo sin to",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I would rather / sooner sit inside. · He'd rather stay home."
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "I'd rather not have chicken again."
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Would you rather go by taxi?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Thanks, but I'd rather not."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Otra persona: + sujeto + pasado simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I'd rather you sat with me today. · I'd rather we left tomorrow."
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "I'd rather you didn't come over."
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Would you rather he came here?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Thanks, but I'd rather you didn't."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "El pasado aquí habla del **presente o el futuro**.",
+      "Sólo se usa el pasado si el sujeto es **otro**: I'd rather **I waited** ✗ → I'd rather **wait**.",
+      "Nunca **to** después de would rather."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: presente con otra persona",
+    "contenido": {
+     "texto": "Con otra persona va el pasado.",
+     "pares": [
+      {
+       "es": "Prefiero que te quedes",
+       "mal": "I'd rather you stay.",
+       "bien": "I'd rather you stayed."
+      },
+      {
+       "es": "Prefiero ir",
+       "mal": "I'd rather to go.",
+       "bien": "I'd rather go."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

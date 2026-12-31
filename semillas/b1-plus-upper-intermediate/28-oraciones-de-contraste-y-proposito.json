@@ -1,0 +1,399 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "oraciones-de-contraste-y-proposito",
+  "nombre_corto": "S28",
+  "titulo": "Oraciones de contraste y propósito",
+  "descripcion": "Although, however, despite; to, in order to, so as not to, so that y for.",
+  "orden": 28,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: conectores de contraste (although/even though + sujeto + verbo, however entre oraciones con puntuación, in spite of/despite + sustantivo o -ing, the fact that + sujeto + verbo) y de propósito (to, in order to/in order not to, so as to/so as not to + infinitivo, so that + sujeto + verbo, for + sustantivo). Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"___ we played well, we lost.\", \"opciones\": [\"Despite\", \"However\", \"Although\"], \"correcta\": \"Although\", \"pista\": \"+ sujeto + verbo\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "___ we played well, we lost.",
+      "opciones": [
+       "Despite",
+       "However",
+       "Although"
+      ],
+      "correcta": "Although",
+      "pista": "+ sujeto + verbo"
+     },
+     {
+      "frase": "We played well. ___, we lost.",
+      "opciones": [
+       "However",
+       "Despite",
+       "Although"
+      ],
+      "correcta": "However",
+      "pista": "entre oraciones"
+     },
+     {
+      "frase": "I eat better. However, I keep ___ weight.",
+      "opciones": [
+       "to gain",
+       "gaining",
+       "gain"
+      ],
+      "correcta": "gaining",
+      "pista": "keep + -ing"
+     },
+     {
+      "frase": "We went out in spite of ___ rain.",
+      "opciones": [
+       "a",
+       "that",
+       "the"
+      ],
+      "correcta": "the",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "We went out despite the fact ___ it was raining.",
+      "opciones": [
+       "which",
+       "that",
+       "of"
+      ],
+      "correcta": "that",
+      "pista": "the fact that"
+     },
+     {
+      "frase": "He worked hard ___ pass the test.",
+      "opciones": [
+       "for",
+       "to",
+       "so that"
+      ],
+      "correcta": "to",
+      "pista": "propósito"
+     },
+     {
+      "frase": "I stayed in order ___ finish the report.",
+      "opciones": [
+       "that",
+       "for",
+       "to"
+      ],
+      "correcta": "to",
+      "pista": "in order to"
+     },
+     {
+      "frase": "We were quiet so as ___ to wake the baby.",
+      "opciones": [
+       "no",
+       "don't",
+       "not"
+      ],
+      "correcta": "not",
+      "pista": "so as not to"
+     },
+     {
+      "frase": "We left early so ___ we could park.",
+      "opciones": [
+       "that",
+       "to",
+       "as"
+      ],
+      "correcta": "that",
+      "pista": "so that"
+     },
+     {
+      "frase": "They went to the pub ___ a drink.",
+      "opciones": [
+       "for",
+       "to",
+       "so that"
+      ],
+      "correcta": "for",
+      "pista": "+ sustantivo"
+     },
+     {
+      "frase": "Even ___ he was tired, he kept working.",
+      "opciones": [
+       "despite",
+       "if",
+       "though"
+      ],
+      "correcta": "though",
+      "pista": "even though"
+     },
+     {
+      "frase": "I spoke slowly in order ___ to confuse them.",
+      "opciones": [
+       "don't",
+       "no",
+       "not"
+      ],
+      "correcta": "not",
+      "pista": "in order not to"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Aunque jugamos bien perdimos\", \"en\": \"Although we played well we lost\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Aunque jugamos bien perdimos",
+      "en": "Although we played well we lost"
+     },
+     {
+      "es": "Jugamos bien. Sin embargo perdimos",
+      "en": "We played well. However we lost"
+     },
+     {
+      "es": "Salimos a pesar de la lluvia",
+      "en": "We went out in spite of the rain"
+     },
+     {
+      "es": "Me quedé para terminar el informe",
+      "en": "I stayed in order to finish the report"
+     },
+     {
+      "es": "Estuvimos callados para no despertarlo",
+      "en": "We were quiet so as not to wake him"
+     },
+     {
+      "es": "Salimos temprano para poder aparcar",
+      "en": "We left early so that we could park"
+     },
+     {
+      "es": "Fueron al bar a tomar algo",
+      "en": "They went to the pub for a drink"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"A pesar de que llovía\", \"correcta\": \"despite the fact that it was raining\", \"incorrecta\": \"despite it was raining\", \"motivo\": \"Despite va con un sustantivo o con the fact that + oración.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "A pesar de que llovía",
+      "correcta": "despite the fact that it was raining",
+      "incorrecta": "despite it was raining",
+      "motivo": "Despite va con un sustantivo o con the fact that + oración."
+     },
+     {
+      "pregunta": "Para no despertar al bebé",
+      "correcta": "so as not to wake the baby",
+      "incorrecta": "so as to not wake the baby",
+      "motivo": "La negativa es so as not to."
+     },
+     {
+      "pregunta": "Fuimos a tomar algo",
+      "correcta": "We went for a drink.",
+      "incorrecta": "We went for have a drink.",
+      "motivo": "For va con sustantivo; con verbo, to."
+     },
+     {
+      "pregunta": "Para poder aparcar",
+      "correcta": "so that we could park",
+      "incorrecta": "so that to park",
+      "motivo": "So that va seguido de sujeto + verbo."
+     },
+     {
+      "pregunta": "Sin embargo, perdimos",
+      "correcta": "We played well. However, we lost.",
+      "incorrecta": "We played well, however we lost.",
+      "motivo": "However empieza una oración nueva y lleva coma."
+     },
+     {
+      "pregunta": "Aunque estaba cansado",
+      "correcta": "Although he was tired, he kept working.",
+      "incorrecta": "Despite he was tired, he kept working.",
+      "motivo": "Con sujeto + verbo se usa although."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Aunque jugamos bien, perdimos.\", \"en\": [\"Although we played well, we lost.\", \"Even though we played well, we lost.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Aunque jugamos bien, perdimos.",
+      "en": [
+       "Although we played well, we lost.",
+       "Even though we played well, we lost."
+      ]
+     },
+     {
+      "es": "Salimos a pesar de que estaba lloviendo.",
+      "en": [
+       "We went out despite the fact that it was raining.",
+       "We went out in spite of the fact that it was raining.",
+       "We went out although it was raining."
+      ]
+     },
+     {
+      "es": "Quería quedarme para terminar el informe.",
+      "en": [
+       "I wanted to stay in order to finish the report.",
+       "I wanted to stay to finish the report."
+      ]
+     },
+     {
+      "es": "Estuvimos callados para no despertar al bebé.",
+      "en": [
+       "We were quiet so as not to wake up the baby.",
+       "We were quiet so as not to wake the baby.",
+       "We were quiet in order not to wake the baby."
+      ]
+     },
+     {
+      "es": "Salimos temprano para poder aparcar el carro.",
+      "en": [
+       "We left early so that we could park the car.",
+       "We left early so we could park the car."
+      ]
+     },
+     {
+      "es": "Fueron al bar a tomar algo.",
+      "en": [
+       "They went to the pub for a drink.",
+       "They went to the bar for a drink."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Contraste y propósito",
+    "contenido": {
+     "parrafos": [
+      "Los conectores de **contraste** unen ideas opuestas; los de **propósito** dicen **para qué**. Lo que va después (oración, sustantivo o infinitivo) decide cuál se usa."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Contraste",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "although / even though + sujeto + verbo",
+       "texto": "Although we played well, we lost. (sin coma después)"
+      },
+      {
+       "etiqueta": "however (; o . antes, coma después)",
+       "texto": "We played well. However, we lost."
+      },
+      {
+       "etiqueta": "in spite of / despite + sustantivo o -ing",
+       "texto": "We went out in spite of / despite the rain."
+      },
+      {
+       "etiqueta": "+ the fact that + sujeto + verbo",
+       "texto": "We went out despite the fact that it was raining."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Propósito",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "to + infinitivo",
+       "texto": "The new student worked hard to pass the test."
+      },
+      {
+       "etiqueta": "in order to / in order not to",
+       "texto": "I wanted to stay in order to finish the report."
+      },
+      {
+       "etiqueta": "so as to / so as not to",
+       "texto": "We were quiet so as not to wake up the baby."
+      },
+      {
+       "etiqueta": "so that + sujeto + verbo",
+       "texto": "We left early so that we could park the car."
+      },
+      {
+       "etiqueta": "for + sustantivo",
+       "texto": "They went to the pub for a drink."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Despite** sin of; **in spite of** con of.",
+      "La negativa va **not** antes de **to**: so as **not to**, in order **not to**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: despite + oración",
+    "contenido": {
+     "texto": "Con sujeto + verbo va although o the fact that.",
+     "pares": [
+      {
+       "es": "Aunque llovía",
+       "mal": "despite it was raining",
+       "bien": "although it was raining"
+      },
+      {
+       "es": "Para no despertarlo",
+       "mal": "so as to not wake him",
+       "bien": "so as not to wake him"
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

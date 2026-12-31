@@ -1,0 +1,402 @@
+{
+ "modulo": "b1-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1 Intermediate",
+  "orden": 3
+ },
+ "seccion": {
+  "slug": "presente-perfecto-forma",
+  "nombre_corto": "S4",
+  "titulo": "Presente perfecto: forma",
+  "descripcion": "Have/has + participio en afirmativa, negativa, pregunta y respuesta corta.",
+  "orden": 4,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la forma del presente perfecto: have/has + participio pasado (I have seen, she has seen), haven't/hasn't, Have you seen...?, Yes, I have / No, she hasn't. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"She ___ seen the film.\", \"opciones\": [\"has\", \"have\", \"is\"], \"correcta\": \"has\", \"pista\": \"she\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "She ___ seen the film.",
+      "opciones": [
+       "has",
+       "have",
+       "is"
+      ],
+      "correcta": "has",
+      "pista": "she"
+     },
+     {
+      "frase": "I ___ seen her today.",
+      "opciones": [
+       "hasn't",
+       "haven't",
+       "don't"
+      ],
+      "correcta": "haven't",
+      "pista": "negativa · I"
+     },
+     {
+      "frase": "___ they finished?",
+      "opciones": [
+       "Has",
+       "Have",
+       "Did"
+      ],
+      "correcta": "Have",
+      "pista": "pregunta · they"
+     },
+     {
+      "frase": "He has ___ the car.",
+      "opciones": [
+       "washed",
+       "wash",
+       "washing"
+      ],
+      "correcta": "washed",
+      "pista": "participio"
+     },
+     {
+      "frase": "We've ___ to Rome.",
+      "opciones": [
+       "be",
+       "was",
+       "been"
+      ],
+      "correcta": "been",
+      "pista": "participio de be"
+     },
+     {
+      "frase": "Has he called? No, he ___.",
+      "opciones": [
+       "hasn't",
+       "haven't",
+       "didn't"
+      ],
+      "correcta": "hasn't",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "They ___ eaten yet.",
+      "opciones": [
+       "aren't",
+       "haven't",
+       "hasn't"
+      ],
+      "correcta": "haven't",
+      "pista": "negativa · they"
+     },
+     {
+      "frase": "Have you seen it? Yes, I ___.",
+      "opciones": [
+       "did",
+       "have",
+       "has"
+      ],
+      "correcta": "have",
+      "pista": "respuesta corta"
+     },
+     {
+      "frase": "It ___ stopped raining.",
+      "opciones": [
+       "has",
+       "is",
+       "have"
+      ],
+      "correcta": "has",
+      "pista": "it"
+     },
+     {
+      "frase": "I've ___ that book.",
+      "opciones": [
+       "reading",
+       "readed",
+       "read"
+      ],
+      "correcta": "read",
+      "pista": "participio irregular"
+     },
+     {
+      "frase": "___ she written to you?",
+      "opciones": [
+       "Has",
+       "Have",
+       "Is"
+      ],
+      "correcta": "Has",
+      "pista": "pregunta · she"
+     },
+     {
+      "frase": "You've ___ a mistake.",
+      "opciones": [
+       "made",
+       "make",
+       "maked"
+      ],
+      "correcta": "made",
+      "pista": "participio de make"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Ella ha visto la película\", \"en\": \"She has seen the film\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ha visto la película",
+      "en": "She has seen the film"
+     },
+     {
+      "es": "No la he visto hoy",
+      "en": "I haven't seen her today"
+     },
+     {
+      "es": "¿Han terminado?",
+      "en": "Have they finished?"
+     },
+     {
+      "es": "Hemos estado en Roma",
+      "en": "We have been to Rome"
+     },
+     {
+      "es": "Él ha lavado el carro",
+      "en": "He has washed the car"
+     },
+     {
+      "es": "Ha dejado de llover",
+      "en": "It has stopped raining"
+     },
+     {
+      "es": "¿Te ha escrito ella?",
+      "en": "Has she written to you?"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Ella lo ha visto\", \"correcta\": \"She has seen it.\", \"incorrecta\": \"She have seen it.\", \"motivo\": \"Con he, she e it se usa has.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Ella lo ha visto",
+      "correcta": "She has seen it.",
+      "incorrecta": "She have seen it.",
+      "motivo": "Con he, she e it se usa has."
+     },
+     {
+      "pregunta": "No he terminado",
+      "correcta": "I haven't finished.",
+      "incorrecta": "I haven't finish.",
+      "motivo": "Después de have va el participio: finished."
+     },
+     {
+      "pregunta": "¿La has visto?",
+      "correcta": "Have you seen her?",
+      "incorrecta": "Have you saw her?",
+      "motivo": "Se usa el participio (seen), no el pasado (saw)."
+     },
+     {
+      "pregunta": "—¿Ha llamado? —No",
+      "correcta": "No, he hasn't.",
+      "incorrecta": "No, he haven't.",
+      "motivo": "Con he la respuesta corta es hasn't."
+     },
+     {
+      "pregunta": "Hemos estado en Roma",
+      "correcta": "We've been to Rome.",
+      "incorrecta": "We've went to Rome.",
+      "motivo": "El participio de go/be que se usa aquí es been, no went."
+     },
+     {
+      "pregunta": "Ha cometido un error",
+      "correcta": "He has made a mistake.",
+      "incorrecta": "He has maked a mistake.",
+      "motivo": "Make es irregular: su participio es made."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Ella ha visto la película.\", \"en\": [\"She has seen the film.\", \"She's seen the film.\", \"She has seen the movie.\", \"She's seen the movie.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Ella ha visto la película.",
+      "en": [
+       "She has seen the film.",
+       "She's seen the film.",
+       "She has seen the movie.",
+       "She's seen the movie."
+      ]
+     },
+     {
+      "es": "No la he visto hoy.",
+      "en": [
+       "I haven't seen her today.",
+       "I have not seen her today."
+      ]
+     },
+     {
+      "es": "¿Han terminado ellos?",
+      "en": [
+       "Have they finished?"
+      ]
+     },
+     {
+      "es": "Hemos estado en Roma.",
+      "en": [
+       "We have been to Rome.",
+       "We've been to Rome."
+      ]
+     },
+     {
+      "es": "Ha dejado de llover.",
+      "en": [
+       "It has stopped raining.",
+       "It's stopped raining."
+      ]
+     },
+     {
+      "es": "¿Te ha escrito ella?",
+      "en": [
+       "Has she written to you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Have + participio",
+    "contenido": {
+     "parrafos": [
+      "El presente perfecto se forma con **have/has** y el **participio pasado** del verbo (seen, done, finished)."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "La forma",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Afirmativa",
+       "texto": "I/You/We/They have seen her. · He/She/It has seen her."
+      },
+      {
+       "etiqueta": "Contracción",
+       "texto": "I've seen · She's seen"
+      },
+      {
+       "etiqueta": "Negativa",
+       "texto": "I haven't seen her. · He hasn't seen her."
+      },
+      {
+       "etiqueta": "Pregunta",
+       "texto": "Have you seen her? · Has she seen her?"
+      },
+      {
+       "etiqueta": "Respuesta corta",
+       "texto": "Yes, I have. · No, she hasn't."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Participios frecuentes",
+    "contenido": {
+     "items": [
+      {
+       "en": "see → seen",
+       "es": "ver"
+      },
+      {
+       "en": "go → gone / been",
+       "es": "ir / estar"
+      },
+      {
+       "en": "make → made",
+       "es": "hacer"
+      },
+      {
+       "en": "write → written",
+       "es": "escribir"
+      },
+      {
+       "en": "read → read",
+       "es": "leer"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Para recordar",
+    "contenido": {
+     "items": [
+      "**Has** con he, she, it; **have** con los demás.",
+      "Siempre el **participio**, no el pasado: have **seen**, no have saw.",
+      "Las respuestas cortas no llevan participio: Yes, I **have**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: pasado en vez de participio",
+    "contenido": {
+     "texto": "Con have va el participio.",
+     "pares": [
+      {
+       "es": "La he visto",
+       "mal": "I have saw her.",
+       "bien": "I have seen her."
+      },
+      {
+       "es": "Ha ido",
+       "mal": "She has went.",
+       "bien": "She has gone."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

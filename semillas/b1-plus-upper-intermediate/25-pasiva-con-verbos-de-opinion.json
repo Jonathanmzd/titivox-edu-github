@@ -1,0 +1,383 @@
+{
+ "modulo": "b1-plus-upper-intermediate",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "B1+ Upper intermediate",
+  "orden": 4
+ },
+ "seccion": {
+  "slug": "pasiva-con-verbos-de-opinion",
+  "nombre_corto": "S25",
+  "titulo": "La pasiva con verbos de opinión",
+  "descripcion": "It is said that... / They are believed to be...: contar algo sin hacerse responsable.",
+  "orden": 25,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel B1+ para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la pasiva con verbos de decir u opinar (agree, announce, believe, claim, consider, expect, hope, know, report, say, suggest, think, understand) para tomar distancia: It + verbo pasivo + (that) + oración (It is said that they are in Las Vegas) y sujeto + verbo pasivo + to + infinitivo (They are believed to be in Las Vegas), también con to have + participio para el pasado. Frases cortas, de vocabulario de nivel intermedio, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"It is ___ that they are in Las Vegas.\", \"opciones\": [\"saying\", \"said\", \"say\"], \"correcta\": \"said\", \"pista\": \"it + pasiva\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "It is ___ that they are in Las Vegas.",
+      "opciones": [
+       "saying",
+       "said",
+       "say"
+      ],
+      "correcta": "said",
+      "pista": "it + pasiva"
+     },
+     {
+      "frase": "It ___ believed that they are in Las Vegas.",
+      "opciones": [
+       "is",
+       "has",
+       "are"
+      ],
+      "correcta": "is",
+      "pista": "it is"
+     },
+     {
+      "frase": "They are believed ___ be in Las Vegas.",
+      "opciones": [
+       "for",
+       "to",
+       "that"
+      ],
+      "correcta": "to",
+      "pista": "sujeto + to"
+     },
+     {
+      "frase": "He is said to ___ very rich.",
+      "opciones": [
+       "be",
+       "been",
+       "being"
+      ],
+      "correcta": "be",
+      "pista": "to + verbo"
+     },
+     {
+      "frase": "It is ___ that prices will rise.",
+      "opciones": [
+       "expect",
+       "expected",
+       "expecting"
+      ],
+      "correcta": "expected",
+      "pista": "participio"
+     },
+     {
+      "frase": "She is thought ___ left the country.",
+      "opciones": [
+       "to have",
+       "to",
+       "having"
+      ],
+      "correcta": "to have",
+      "pista": "pasado"
+     },
+     {
+      "frase": "It ___ reported that two people were injured.",
+      "opciones": [
+       "were",
+       "has",
+       "was"
+      ],
+      "correcta": "was",
+      "pista": "pasado"
+     },
+     {
+      "frase": "The president is known ___ love football.",
+      "opciones": [
+       "for",
+       "to",
+       "that"
+      ],
+      "correcta": "to",
+      "pista": "sujeto + to"
+     },
+     {
+      "frase": "It is ___ that the company will close.",
+      "opciones": [
+       "understand",
+       "understood",
+       "understanding"
+      ],
+      "correcta": "understood",
+      "pista": "participio"
+     },
+     {
+      "frase": "They ___ said to be getting married.",
+      "opciones": [
+       "have",
+       "are",
+       "is"
+      ],
+      "correcta": "are",
+      "pista": "plural"
+     },
+     {
+      "frase": "He is claimed to have ___ the money.",
+      "opciones": [
+       "stole",
+       "stolen",
+       "steal"
+      ],
+      "correcta": "stolen",
+      "pista": "to have + participio"
+     },
+     {
+      "frase": "It is considered ___ dangerous area.",
+      "opciones": [
+       "that",
+       "a",
+       "to"
+      ],
+      "correcta": "a",
+      "pista": "it + oración"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 10 palabras en inglés y sin comas. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Se dice que están en Las Vegas\", \"en\": \"It is said that they are in Las Vegas\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Se dice que están en Las Vegas",
+      "en": "It is said that they are in Las Vegas"
+     },
+     {
+      "es": "Se cree que están en Las Vegas",
+      "en": "They are believed to be in Las Vegas"
+     },
+     {
+      "es": "Se dice que es muy rico",
+      "en": "He is said to be very rich"
+     },
+     {
+      "es": "Se espera que suban los precios",
+      "en": "It is expected that prices will rise"
+     },
+     {
+      "es": "Se cree que ha salido del país",
+      "en": "She is thought to have left the country"
+     },
+     {
+      "es": "Se informó de dos heridos",
+      "en": "It was reported that two people were injured"
+     },
+     {
+      "es": "Se sabe que le encanta el fútbol",
+      "en": "He is known to love football"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Se dice que es rico\", \"correcta\": \"He is said to be rich.\", \"incorrecta\": \"He is said that he is rich.\", \"motivo\": \"Con sujeto personal se usa to + verbo, no that.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Se dice que es rico",
+      "correcta": "He is said to be rich.",
+      "incorrecta": "He is said that he is rich.",
+      "motivo": "Con sujeto personal se usa to + verbo, no that."
+     },
+     {
+      "pregunta": "Se dice que es rico",
+      "correcta": "It is said that he is rich.",
+      "incorrecta": "It is said him to be rich.",
+      "motivo": "Con it se usa that + oración."
+     },
+     {
+      "pregunta": "Se cree que se fue",
+      "correcta": "She is believed to have left.",
+      "incorrecta": "She is believed to left.",
+      "motivo": "Para el pasado: to have + participio."
+     },
+     {
+      "pregunta": "Se informó que hubo heridos",
+      "correcta": "It was reported that people were hurt.",
+      "incorrecta": "It reported that people were hurt.",
+      "motivo": "Falta be: It was reported."
+     },
+     {
+      "pregunta": "Se cree que están aquí",
+      "correcta": "They are believed to be here.",
+      "incorrecta": "They believe to be here.",
+      "motivo": "La forma pasiva es are believed."
+     },
+     {
+      "pregunta": "Se dice que robó el dinero",
+      "correcta": "He is said to have stolen the money.",
+      "incorrecta": "He is said to have stole the money.",
+      "motivo": "Después de to have va el participio: stolen."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Se dice que están en Las Vegas.\", \"en\": [\"It is said that they are in Las Vegas.\", \"They are said to be in Las Vegas.\", \"It's said that they are in Las Vegas.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Se dice que están en Las Vegas.",
+      "en": [
+       "It is said that they are in Las Vegas.",
+       "They are said to be in Las Vegas.",
+       "It's said that they are in Las Vegas."
+      ]
+     },
+     {
+      "es": "Se cree que están en Las Vegas.",
+      "en": [
+       "They are believed to be in Las Vegas.",
+       "It is believed that they are in Las Vegas."
+      ]
+     },
+     {
+      "es": "Se dice que es muy rico.",
+      "en": [
+       "He is said to be very rich.",
+       "It is said that he is very rich."
+      ]
+     },
+     {
+      "es": "Se espera que suban los precios.",
+      "en": [
+       "It is expected that prices will rise.",
+       "Prices are expected to rise."
+      ]
+     },
+     {
+      "es": "Se cree que ella ha salido del país.",
+      "en": [
+       "She is thought to have left the country.",
+       "She is believed to have left the country.",
+       "It is thought that she has left the country."
+      ]
+     },
+     {
+      "es": "Se informó de que dos personas resultaron heridas.",
+      "en": [
+       "It was reported that two people were injured.",
+       "It was reported that two people had been injured."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Tomar distancia",
+    "contenido": {
+     "parrafos": [
+      "La pasiva con verbos como **say, believe, think, report** sirve para **contar algo sin hacerse responsable**: lo dijo otro, no yo. Es muy común en las noticias."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Las dos formas",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "It + verbo pasivo + (that) + oración",
+       "texto": "It is believed that they are in Las Vegas."
+      },
+      {
+       "etiqueta": "Sujeto + verbo pasivo + to + infinitivo",
+       "texto": "They are believed to be in Las Vegas."
+      },
+      {
+       "etiqueta": "Para el pasado: to have + participio",
+       "texto": "She is thought to have left the country."
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Activa y pasiva",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Activa (yo lo digo)",
+       "texto": "They are in Las Vegas."
+      },
+      {
+       "etiqueta": "Pasiva (me distancio)",
+       "texto": "It is said that they are in Las Vegas."
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Verbos de opinión",
+    "contenido": {
+     "items": [
+      "**agree, announce, believe, claim, consider, expect, hope, know, report, say, suggest, think, understand**",
+      "Con **it** va **that**; con un **sujeto personal** va **to**."
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: mezclar las dos formas",
+    "contenido": {
+     "texto": "Cada forma tiene su conector.",
+     "pares": [
+      {
+       "es": "Se dice que es rico",
+       "mal": "He is said that he is rich.",
+       "bien": "He is said to be rich."
+      },
+      {
+       "es": "Se cree que se fue",
+       "mal": "She is believed to left.",
+       "bien": "She is believed to have left."
+      }
+     ]
+    },
+    "orden": 5
+   }
+  ]
+ }
+}

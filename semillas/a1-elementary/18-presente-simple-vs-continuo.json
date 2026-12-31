@@ -1,0 +1,404 @@
+{
+ "modulo": "a1-elementary",
+ "modulo_info": {
+  "grupo": "Inglés",
+  "titulo": "A1 Elementary",
+  "orden": 1
+ },
+ "seccion": {
+  "slug": "presente-simple-vs-continuo",
+  "nombre_corto": "S18",
+  "titulo": "Presente simple y presente continuo",
+  "descripcion": "Cuándo usar cada uno: hábitos y hechos (simple) frente a lo que pasa ahora o por estos días (continuo), y los verbos que no van en continuo.",
+  "orden": 18,
+  "config": {
+   "validador": "ninguno",
+   "sistema": "Eres un profesor de inglés nivel A1 para hispanohablantes. Respondes SOLO con un arreglo JSON, sin texto antes ni después. Estás practicando: la diferencia entre el presente simple (hábitos, hechos, verbos de estado) y el presente continuo (acciones ahora o en estos días), con sus palabras clave. Frases cortas, de vocabulario básico, distintas entre sí."
+  },
+  "lecciones": [
+   {
+    "slug": "hueco",
+    "tipo": "hueco",
+    "titulo": "Lección 1 · Completa el hueco",
+    "regla": "Escoge la opción correcta.",
+    "cantidad": 3,
+    "orden": 1,
+    "config": {
+     "instruccion": "Escribe {n} ejercicios de completar el hueco. Claves: \"frase\" (con ___ en lugar de la palabra), \"opciones\" (de 2 a 4), \"correcta\" y, si ayuda, \"pista\". Ejemplo: [{{\"frase\": \"I ___ my hair every day.\", \"opciones\": [\"wash\", \"am washing\"], \"correcta\": \"wash\", \"pista\": \"un hábito\"}}]"
+    },
+    "banco": [
+     {
+      "frase": "I ___ my hair every day.",
+      "opciones": [
+       "wash",
+       "am washing"
+      ],
+      "correcta": "wash",
+      "pista": "un hábito"
+     },
+     {
+      "frase": "I can't talk. I ___ my teeth.",
+      "opciones": [
+       "brush",
+       "am brushing"
+      ],
+      "correcta": "am brushing",
+      "pista": "ahora mismo"
+     },
+     {
+      "frase": "He usually ___ up very early.",
+      "opciones": [
+       "gets",
+       "is getting"
+      ],
+      "correcta": "gets",
+      "pista": "un hábito"
+     },
+     {
+      "frase": "He can't talk now. He ___ a shower.",
+      "opciones": [
+       "has",
+       "is having"
+      ],
+      "correcta": "is having",
+      "pista": "ahora mismo"
+     },
+     {
+      "frase": "Water ___ at 100 degrees.",
+      "opciones": [
+       "boils",
+       "is boiling"
+      ],
+      "correcta": "boils",
+      "pista": "un hecho"
+     },
+     {
+      "frase": "I ___ a new book these days.",
+      "opciones": [
+       "read",
+       "am reading"
+      ],
+      "correcta": "am reading",
+      "pista": "por estos días"
+     },
+     {
+      "frase": "Give me the money. I ___ it now.",
+      "opciones": [
+       "need",
+       "am needing"
+      ],
+      "correcta": "need",
+      "pista": "need es verbo de estado"
+     },
+     {
+      "frase": "She ___ tea every day.",
+      "opciones": [
+       "drinks",
+       "is drinking"
+      ],
+      "correcta": "drinks",
+      "pista": "un hábito"
+     },
+     {
+      "frase": "They ___ TV at the moment.",
+      "opciones": [
+       "watch",
+       "are watching"
+      ],
+      "correcta": "are watching",
+      "pista": "ahora mismo"
+     },
+     {
+      "frase": "I ___ one brother.",
+      "opciones": [
+       "have",
+       "am having"
+      ],
+      "correcta": "have",
+      "pista": "have = posesión"
+     },
+     {
+      "frase": "We ___ yoga twice a week.",
+      "opciones": [
+       "do",
+       "are doing"
+      ],
+      "correcta": "do",
+      "pista": "un hábito"
+     },
+     {
+      "frase": "You ___ sad. What happened?",
+      "opciones": [
+       "look",
+       "are looking"
+      ],
+      "correcta": "look",
+      "pista": "look es verbo de los sentidos"
+     }
+    ]
+   },
+   {
+    "slug": "bloques",
+    "tipo": "bloques",
+    "titulo": "Lección 2 · Bloques de palabras",
+    "regla": "Toca las palabras en orden para construir la frase.",
+    "cantidad": 2,
+    "orden": 2,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con su traducción al inglés, de 3 a 8 palabras en inglés. Claves: \"es\" y \"en\". Ejemplo: [{{\"es\": \"Me lavo el pelo todos los días\", \"en\": \"I wash my hair every day\"}}]"
+    },
+    "banco": [
+     {
+      "es": "Me lavo el pelo todos los días",
+      "en": "I wash my hair every day"
+     },
+     {
+      "es": "Me estoy cepillando los dientes",
+      "en": "I am brushing my teeth"
+     },
+     {
+      "es": "Él normalmente se levanta temprano",
+      "en": "He usually gets up early"
+     },
+     {
+      "es": "Ella se está duchando ahora",
+      "en": "She is having a shower now"
+     },
+     {
+      "es": "El agua hierve a cien grados",
+      "en": "Water boils at 100 degrees"
+     },
+     {
+      "es": "Estoy leyendo un libro nuevo",
+      "en": "I am reading a new book"
+     },
+     {
+      "es": "Necesito el dinero ahora",
+      "en": "I need the money now"
+     }
+    ]
+   },
+   {
+    "slug": "error",
+    "tipo": "error",
+    "titulo": "Lección 3 · Detecta el error",
+    "regla": "Una frase está bien escrita y la otra tiene el error. Toca la correcta.",
+    "cantidad": 2,
+    "orden": 3,
+    "config": {
+     "modo": "par",
+     "instruccion": "Escribe {n} pares de frases en inglés: una correcta y una con el error típico. Claves: \"pregunta\" (qué se pide, en español), \"correcta\", \"incorrecta\" y \"motivo\" (por qué, en español). Ejemplo: [{{\"pregunta\": \"Necesito el dinero ahora\", \"correcta\": \"I need it now.\", \"incorrecta\": \"I am needing it now.\", \"motivo\": \"Need es un verbo de estado: no se usa en presente continuo.\"}}]"
+    },
+    "banco": [
+     {
+      "pregunta": "Necesito el dinero ahora",
+      "correcta": "I need it now.",
+      "incorrecta": "I am needing it now.",
+      "motivo": "Need es un verbo de estado: no se usa en presente continuo."
+     },
+     {
+      "pregunta": "Me lavo el pelo cada día",
+      "correcta": "I wash my hair every day.",
+      "incorrecta": "I am washing my hair every day.",
+      "motivo": "Un hábito va en presente simple."
+     },
+     {
+      "pregunta": "El agua hierve a 100 grados",
+      "correcta": "Water boils at 100 degrees.",
+      "incorrecta": "Water is boiling at 100 degrees.",
+      "motivo": "Un hecho siempre verdadero va en presente simple."
+     },
+     {
+      "pregunta": "Tengo un hermano",
+      "correcta": "I have one brother.",
+      "incorrecta": "I am having one brother.",
+      "motivo": "Have con el sentido de posesión no se usa en continuo."
+     },
+     {
+      "pregunta": "Ella lee un libro ahora",
+      "correcta": "She is reading a book at the moment.",
+      "incorrecta": "She reads a book at the moment.",
+      "motivo": "At the moment indica ahora mismo: presente continuo."
+     },
+     {
+      "pregunta": "Él se está duchando",
+      "correcta": "He is having a shower now.",
+      "incorrecta": "He has a shower now.",
+      "motivo": "Una acción que ocurre ahora va en presente continuo."
+     }
+    ]
+   },
+   {
+    "slug": "traduccion",
+    "tipo": "traduccion",
+    "titulo": "Lección 4 · Traducción directa",
+    "regla": "Escribe la oración completa en inglés, sin opciones ni bloques.",
+    "cantidad": 3,
+    "orden": 4,
+    "config": {
+     "instruccion": "Escribe {n} oraciones en español con TODAS sus traducciones correctas al inglés, con y sin contracción si aplica. Claves: \"es\" y \"en\" (una lista). Ejemplo: [{{\"es\": \"Me lavo el pelo todos los días.\", \"en\": [\"I wash my hair every day.\"]}}]"
+    },
+    "banco": [
+     {
+      "es": "Me lavo el pelo todos los días.",
+      "en": [
+       "I wash my hair every day."
+      ]
+     },
+     {
+      "es": "Ahora me estoy cepillando los dientes.",
+      "en": [
+       "I am brushing my teeth now.",
+       "I'm brushing my teeth now.",
+       "Now I am brushing my teeth.",
+       "Now I'm brushing my teeth."
+      ]
+     },
+     {
+      "es": "Tengo un hermano.",
+      "en": [
+       "I have one brother.",
+       "I have a brother."
+      ]
+     },
+     {
+      "es": "El agua hierve a cien grados.",
+      "en": [
+       "Water boils at 100 degrees.",
+       "Water boils at one hundred degrees."
+      ]
+     },
+     {
+      "es": "Necesito el dinero ahora.",
+      "en": [
+       "I need the money now."
+      ]
+     },
+     {
+      "es": "Ella está leyendo un libro ahora.",
+      "en": [
+       "She is reading a book now.",
+       "She's reading a book now."
+      ]
+     }
+    ]
+   }
+  ],
+  "explicacion": [
+   {
+    "tipo": "texto",
+    "titulo": "Dos tiempos, dos ideas",
+    "contenido": {
+     "parrafos": [
+      "El **presente simple** habla de lo que **haces siempre** y de lo que **es verdad**. El **presente continuo** habla de lo que **está pasando ahora** o por estos días."
+     ]
+    },
+    "orden": 1
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente simple",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Hábitos",
+       "texto": "I wash my hair every day.  ·  He usually gets up very early."
+      },
+      {
+       "etiqueta": "Hechos y situaciones fijas",
+       "texto": "I have one brother.  ·  Water boils at 100 degrees."
+      },
+      {
+       "etiqueta": "Verbos de estado",
+       "texto": "Give me the money. I need it now."
+      },
+      {
+       "etiqueta": "Palabras clave",
+       "texto": "always, never, often, sometimes, every day, once a month, twice a week"
+      }
+     ]
+    },
+    "orden": 2
+   },
+   {
+    "tipo": "tarjeta",
+    "titulo": "Presente continuo",
+    "contenido": {
+     "lineas": [
+      {
+       "etiqueta": "Ahora mismo",
+       "texto": "I'm brushing my teeth.  ·  He's having a shower."
+      },
+      {
+       "etiqueta": "Por estos días",
+       "texto": "I'm reading a new book.  ·  He is training hard these days."
+      },
+      {
+       "etiqueta": "Palabras clave",
+       "texto": "now, at the moment, these days, this week, this month"
+      }
+     ]
+    },
+    "orden": 3
+   },
+   {
+    "tipo": "ejemplos",
+    "titulo": "Misma acción, dos sentidos",
+    "contenido": {
+     "items": [
+      {
+       "en": "I drink tea.",
+       "es": "Tomo té (como costumbre)."
+      },
+      {
+       "en": "I'm drinking tea.",
+       "es": "Estoy tomando té (ahora)."
+      },
+      {
+       "en": "I do yoga.",
+       "es": "Hago yoga (regularmente)."
+      },
+      {
+       "en": "I'm doing yoga.",
+       "es": "Estoy haciendo yoga (ahora)."
+      }
+     ]
+    },
+    "orden": 4
+   },
+   {
+    "tipo": "lista",
+    "titulo": "Verbos que no van en continuo",
+    "contenido": {
+     "items": [
+      "Los **sentidos**: hear, see, smell, look, seem, sound.",
+      "La **opinión**: believe, consider, like, love, hate, prefer, think.",
+      "La **posesión**: have, own, belong.",
+      "Y además: **be, need, mean, remember, want**."
+     ]
+    },
+    "orden": 5
+   },
+   {
+    "tipo": "trampa",
+    "titulo": "La trampa: continuo con verbos de estado",
+    "contenido": {
+     "texto": "Need, have (tener) y like no se usan con -ing.",
+     "pares": [
+      {
+       "es": "Necesito el dinero",
+       "mal": "I am needing it now.",
+       "bien": "I need it now."
+      },
+      {
+       "es": "Tengo un hermano",
+       "mal": "I am having one brother.",
+       "bien": "I have one brother."
+      }
+     ]
+    },
+    "orden": 6
+   }
+  ]
+ }
+}
