@@ -14,7 +14,6 @@ export function PasswordInput(props: Readonly<InputProps>) {
       <Input
         {...props}
         secureTextEntry={!visible}
-        placeholder={props.placeholder ?? "Mínimo 8 caracteres"}
         style={[styles.input, props.style]}
       />
       <Pressable
